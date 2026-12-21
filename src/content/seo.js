@@ -1,0 +1,73 @@
+// Search titles, descriptions and structured data. Used by the pages in the browser and by the build step that writes static HTML.
+import { SITE, slugOf, schema } from './md.js'
+
+// Editable in Admin > Search engines. Titles: about 60 characters. Descriptions: about 155 characters.
+export const seo = {
+  home: 'PowerPoint Design, Excel and Power BI Services | Hashtarg', homeText: 'Professional PowerPoint and Google Slides design, plus Excel and Power BI dashboards. 700+ presentations delivered since 2020. Request a quote.',
+  services: 'Presentation Design and Data Analysis Services | Hashtarg', servicesText: 'PowerPoint and Google Slides design, Excel data analysis and Power BI dashboards from one specialist team. Compare our services and get a quote.',
+  portfolio: 'Presentation and Dashboard Design Portfolio | Hashtarg', portfolioText: 'See pitch decks, company presentations, Excel dashboards and Power BI reports designed for finance, consulting, education and retail clients.',
+  about: 'About Hashtarg | Presentation and Data Specialists', aboutText: 'Hashtarg is a specialist studio founded in 2020. We design presentations and build dashboards that make complex information clear.',
+  contact: 'Contact Hashtarg | Presentation and Dashboard Projects', contactText: 'Discuss a presentation, Excel or Power BI project with Hashtarg. Send your enquiry or book a free 30-minute consultation.',
+  quote: 'Get a Presentation or Dashboard Quote | Hashtarg', quoteText: 'Request a quote for PowerPoint, Google Slides, Excel or Power BI work. Answer a few short questions and receive a clear scope, timeline and price.',
+  book: 'Book a Free 30-Minute Consultation | Hashtarg', bookText: 'Choose a time for a free 30-minute consultation about your presentation, Excel or Power BI project. Meet by Google Meet, Zoom or WhatsApp.',
+  blog: 'Presentation Design, Excel and Power BI Blog | Hashtarg', blogText: 'Practical guides to presentation design, pitch decks, Excel, Power BI, dashboards and data storytelling, written by the Hashtarg team.',
+  faq: [
+    'How much does a presentation or dashboard cost? | The price depends on the size of the project, the condition of the content and the deadline. Send a quote request and you receive the scope, timeline and price before any work begins.',
+    'What do I need to send to get started? | Your content or data in its current state, any brand files, the date you need the result, and a short note about the audience. We advise on anything that is missing.',
+    'Is the consultation really free? | Yes. The initial 30-minute consultation is free of charge, and you are not obliged to place an order afterwards.',
+    'Do you work with clients in other countries? | Yes. We work remotely with businesses worldwide and meet by Google Meet, Zoom or WhatsApp. Booking times are shown in your own time zone.',
+    'Can you follow our brand guidelines? | Yes. Send your logo, colours, fonts and any existing template, and we design within them.',
+  ],
+}
+
+// Added to each service. Editable in Admin > Services.
+export const serviceSeo = {
+  '/powerpoint-presentation': { seoT: 'PowerPoint Presentation Design Services | Hashtarg', seoD: 'Custom PowerPoint presentation design for pitch decks, company profiles, sales and conference presentations. On brand and ready to present. Get a quote.', faq: [
+    'Can you redesign an existing PowerPoint presentation? | Yes. Send the current file and tell us who the audience is. We review the structure as well as the design.',
+    'Can you work with our company template? | Yes. We can design within your template and brand guidelines, or propose a new design where none exists.',
+    'What do I need to provide? | Your draft slides or notes, brand files, the presentation date and the decision you want from the audience.',
+    'How is the price calculated? | It depends on the number of slides, how complete the content is and the deadline. You receive a quotation before work begins.'] },
+  '/google-slides-presentation': { seoT: 'Google Slides Presentation Design Services | Hashtarg', seoD: 'Google Slides design for corporate templates, training materials, proposals and workshops. Fully editable, easy to share and consistent with your brand.', faq: [
+    'Will my team be able to edit the slides? | Yes. The presentation is fully editable and can be shared through Google Drive.',
+    'Can you convert a PowerPoint file to Google Slides? | Yes. Some fonts, animations and effects behave differently in Google Slides, so we adjust the design where needed.',
+    'Do you create reusable Google Slides templates? | Yes. We design corporate templates with layouts your team can use for future presentations.',
+    'Should I choose Google Slides or PowerPoint? | Google Slides suits teams that edit together online. PowerPoint offers more control over design and works better offline. We can advise during the consultation.'] },
+  '/data-analysis-excel': { seoT: 'Excel Data Analysis and Dashboard Services | Hashtarg', seoD: 'Excel data cleaning, analysis and custom dashboards with pivot tables, formulas and clear charts. For sales, finance, surveys and monthly reports.', faq: [
+    'Can you clean and organise messy Excel data? | Yes. We correct duplicates, gaps and inconsistent entries before any analysis begins.',
+    'Will I be able to update the dashboard myself? | Yes. Workbooks are designed for confident use by non-technical teams.',
+    'How is my data handled? | Your files are used only to deliver your project. Please remove personal information that is not needed before you send them. Our privacy policy explains more.',
+    'Do I need Excel or Power BI? | Excel suits smaller data sets and teams that work in spreadsheets. Power BI suits live data and interactive reports for many readers. We recommend one after reviewing your needs.'] },
+  '/data-analysis-power-bi': { seoT: 'Power BI Dashboard and Report Services | Hashtarg', seoD: 'Interactive Power BI dashboards and reports with filters, drill-down and live data connections. Clear KPI reporting for executives and teams. Get a quote.', faq: [
+    'Which data sources can Power BI connect to? | Power BI connects to Excel files, databases and many cloud services. Tell us where your data is kept and we will confirm the best approach.',
+    'Can you improve an existing Power BI report? | Yes. We can review the layout, visuals and structure of a current report and redesign it.',
+    'Do I need a Power BI licence? | Power BI Desktop is free to use. Sharing reports with colleagues usually requires a paid Microsoft licence. We can explain the options for your team.',
+    'How long does a Power BI dashboard take? | It depends on the number of pages, the data sources and the condition of the data. Your quotation includes a timeline.'] },
+}
+
+const KEY = { '': 'home', '/services': 'services', '/portfolio': 'portfolio', '/about': 'about', '/contact': 'contact', '/get-a-quote': 'quote', '/book': 'book', '/blog': 'blog' }
+export const pairs = l => (l || []).map(x => { const i = x.indexOf('|'); return i < 0 ? null : { q: x.slice(0, i).trim(), a: x.slice(i + 1).trim() } }).filter(Boolean)
+const ORG = SITE + '/#organization'
+const faqLd = l => l.length ? [{ '@type': 'FAQPage', mainEntity: l.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }] : []
+const crumbs = l => ({ '@type': 'BreadcrumbList', itemListElement: [['Home', '/'], ...l].map(([name, u], i) => ({ '@type': 'ListItem', position: i + 1, name, item: SITE + u })) })
+const org = c => ({ '@type': 'Organization', '@id': ORG, name: 'Hashtarg', url: SITE + '/', logo: SITE + '/logo.png', image: SITE + '/og.jpg', email: c.site.email, foundingDate: '2020', description: c.seo.homeText, areaServed: 'Worldwide', knowsAbout: c.services.map(s => s.title), sameAs: ['linkedin', 'instagram', 'facebook', 'x'].map(k => c.site[k]).filter(Boolean) })
+
+// Everything a search engine needs for one address, or null when the page does not exist.
+export function metaFor(path, c) {
+  const p = path.replace(/\/+$/, ''), url = SITE + p + '/'
+  const make = (title, text, graph, more) => ({ title, text, path: p + '/', ld: graph && { '@context': 'https://schema.org', '@graph': graph }, ...more })
+  const s = c.services.find(x => x.path === p), k = KEY[p]
+  if (s) return make(s.seoT || `${s.title} | Hashtarg`, s.seoD || s.text, [
+    { '@type': 'Service', '@id': url + '#service', name: s.title, serviceType: s.title, description: s.text, url, areaServed: 'Worldwide', provider: { '@id': ORG }, hasOfferCatalog: { '@type': 'OfferCatalog', name: s.title, itemListElement: s.fit.map(f => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: f } })) } },
+    org(c), crumbs([['Services', '/services/'], [s.title, s.path + '/']]), ...faqLd(pairs(s.faq))])
+  if (k) {
+    const type = { about: 'AboutPage', contact: 'ContactPage', portfolio: 'CollectionPage', services: 'CollectionPage', blog: 'Blog' }[k] || 'WebPage'
+    const page = { '@type': type, '@id': url + '#page', url, name: c.seo[k], description: c.seo[k + 'Text'], isPartOf: { '@id': SITE + '/#website' }, inLanguage: 'en' }
+    if (k === 'blog') page.blogPost = c.posts.map(x => ({ '@type': 'BlogPosting', headline: x.t, url: `${SITE}/blog/${slugOf(x)}/`, datePublished: x.d }))
+    const site = { '@type': 'WebSite', '@id': SITE + '/#website', url: SITE + '/', name: 'Hashtarg', inLanguage: 'en', publisher: { '@id': ORG } }
+    return make(c.seo[k], c.seo[k + 'Text'], [page, org(c), ...(k === 'home' ? [site, ...faqLd(pairs(c.seo.faq))] : [crumbs([[c.pages[k] || c.about.title, p + '/']])])])
+  }
+  if (p === '/privacy-policy') return make('Privacy Policy | Hashtarg', 'How Hashtarg collects, uses and protects the personal information and project files you share with us.', [crumbs([['Privacy policy', p + '/']])])
+  if (p === '/terms-and-conditions') return make('Terms and Conditions | Hashtarg', 'The terms for Hashtarg presentation design and data analysis services: quotations, payment, revisions, ownership and confidentiality.', [crumbs([['Terms and conditions', p + '/']])])
+  const a = p.startsWith('/blog/') && c.posts.find(x => slugOf(x) === p.slice(6))
+  return a ? make(`${a.t} | Hashtarg`, a.s, null, { ld: schema(a), type: 'article', img: a.img, date: a.d }) : null
+}

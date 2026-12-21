@@ -1,0 +1,82 @@
+import { useEffect, useRef, useState } from 'react'
+import { Link } from 'react-router-dom'
+import { motion, useInView, animate } from 'framer-motion'
+import Icon from './Icon'
+import Ribbons from './Ribbons'
+import { useContent, src, small } from '../content/content'
+
+const ease = [.16, 1, .3, 1]
+
+export const Reveal = ({ children, delay = 0, className }) => (
+  <motion.div className={className} initial={{ opacity: 0, y: 32 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: '0px 0px -8% 0px' }} transition={{ duration: .9, delay, ease }}>{children}</motion.div>
+)
+
+// Headline that rises word by word. `hot` marks the words that take the amber gradient.
+export function Rise({ as = 'h2', text, hot = '', className }) {
+  const T = motion[as], h = hot.split(' ')
+  return (
+    <T key={text} className={className} initial="a" whileInView="b" viewport={{ once: true }} transition={{ staggerChildren: .06 }} aria-label={text}>
+      {text.split(' ').map((w, i) => (
+        <span key={i} aria-hidden="true"><span className="mask"><motion.span className={h.includes(w) ? 'hot' : ''} variants={{ a: { y: '115%' }, b: { y: 0 } }} transition={{ duration: 1, ease }}>{w}</motion.span></span>{' '}{w.endsWith('.') && <i className="sb" />}</span>
+      ))}
+    </T>
+  )
+}
+
+// Image that drifts inside its frame as the page scrolls (native CSS scroll animation, see .px).
+export const Drift = ({ img, alt = '', eager }) => <span className="pic"><span className="px"><img src={src(img)} srcSet={small(img) !== src(img) ? `${small(img)} 720w, ${src(img)} 1300w` : undefined} sizes="(max-width: 760px) 92vw, 640px" width="1300" height="1040" alt={alt} decoding="async" loading={eager ? 'eager' : 'lazy'} /></span></span>
+
+export function Btn({ to, href, kind = 'ink', icon = 'arrow', children, ...p }) {
+  const c = <><span className="roll"><span>{children}</span><span aria-hidden="true">{children}</span></span>{icon && <Icon n={icon} s={18} />}</>
+  if (to) return <Link to={to} className={`btn ${kind}`} {...p}>{c}</Link>
+  if (href) return <a href={href} target="_blank" rel="noreferrer" className={`btn ${kind}`} {...p}>{c}</a>
+  return <button className={`btn ${kind}`} {...p}>{c}</button>
+}
+
+// Counts up from zero every time it scrolls into view. The final width is reserved, so nothing shifts.
+export function Counter({ n, s, delay = 0 }) {
+  const r = useRef(null), seen = useInView(r, { margin: '0px 0px -12% 0px' }), [v, set] = useState(0), d = n % 1 ? 1 : 0
+  useEffect(() => {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) { set(n); return }
+    if (!seen) { set(0); return }
+    const c = animate(0, n, { duration: 2.4, delay, ease: [.22, .8, .3, 1], onUpdate: set })
+    return () => c.stop()
+  }, [seen, n, delay])
+  return <span className="count" ref={r}><i>{n.toFixed(d)}{s}</i><span aria-hidden="true">{v.toFixed(d)}{s}</span></span>
+}
+
+export const PageHero = ({ title, hot, text, children }) => (
+  <section className="phero"><Ribbons /><div className="wrap">
+    <Rise as="h1" text={title} hot={hot} />
+    <Reveal delay={.2}><p className="lead">{text}</p></Reveal>{children}
+  </div></section>
+)
+
+export const Shot = ({ w, onClick, eager }) => (
+  <button type="button" className="shot" onClick={onClick} aria-label={`Open ${w.t}, ${w.d}`}>
+    <Drift img={w.img} alt={`${w.t}, ${w.d}, made in ${w.c}`} eager={eager} />
+    <span className="cap"><span><b>{w.t}</b><small>{w.d}</small></span><em>{w.c}</em></span>
+  </button>
+)
+
+export function Lightbox({ list, i, set }) {
+  const r = useRef(null), open = i !== null
+  useEffect(() => {
+    if (!open) return
+    r.current.showModal(); window.__lenis?.stop()
+    return () => window.__lenis?.start()
+  }, [open])
+  if (!open) return null
+  const w = list[i], go = d => set((i + d + list.length) % list.length)
+  const key = e => { if (e.key === 'ArrowRight') go(1); if (e.key === 'ArrowLeft') go(-1) }
+  return (
+    <dialog ref={r} className="lb" data-lenis-prevent aria-label={w.t} onClose={() => set(null)} onClick={e => e.target === r.current && set(null)} onKeyDown={key}>
+      <motion.img key={w.img} src={src(w.img)} width="1300" height="1040" alt={`${w.t}, ${w.d}`} initial={{ opacity: 0, scale: .97 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: .5, ease }} />
+      <div className="lbbar"><p><b>{w.t}</b> {w.d}, {w.c}</p><div>
+        <button className="sq flip" onClick={() => go(-1)} aria-label="Previous project"><Icon n="arrow" /></button>
+        <button className="sq" onClick={() => go(1)} aria-label="Next project"><Icon n="arrow" /></button>
+        <button className="sq" onClick={() => set(null)} aria-label="Close"><Icon n="close" /></button>
+      </div></div>
+    </dialog>
+  )
+}
