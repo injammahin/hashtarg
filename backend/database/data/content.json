@@ -1,0 +1,707 @@
+{
+  "services": [
+    {
+      "path": "/raw-data-to-boardroom-deck",
+      "icon": "flow",
+      "cat": "Data to deck",
+      "title": "Raw Data to Boardroom Deck",
+      "word": "boardroom decks from raw data",
+      "text": "The full journey in one project: we clean and analyse your data, shape the story and design a finished presentation for the boardroom.",
+      "points": [
+        "We make sense of the data: cleaned, analysed and checked for what matters",
+        "We build the story: the findings become one clear message for your audience",
+        "We design the deck: a polished, on-brand presentation ready for the boardroom"
+      ],
+      "fit": [
+        "Board and investor meetings",
+        "Quarterly business reviews",
+        "Client proposals",
+        "Research findings"
+      ],
+      "cover": "/photos/boardroom.webp",
+      "seoT": "Raw Data to Boardroom Deck: Analysis and Design | Hashtarg",
+      "seoD": "One team cleans and analyses your data, builds the story and designs a boardroom-ready deck. Most projects delivered within 48 to 72 hours.",
+      "faq": [
+        "Why use one team for the data and the design? | The numbers do not have to survive a handover. The people who analyse your data also build the story and design the slides, so nothing is lost or explained twice.",
+        "What do I need to send? | Your data in its current form, the goal of the presentation, the audience and any brand files.",
+        "How long does it take? | Most projects are delivered within 48 to 72 hours. We confirm your timeline before we start.",
+        "Are revisions included? | Yes. Three rounds of revisions are included."
+      ]
+    },
+    {
+      "path": "/powerpoint-presentation",
+      "icon": "deck",
+      "cat": "PowerPoint",
+      "title": "PowerPoint Presentation",
+      "word": "PowerPoint presentations",
+      "text": "Story-led, on-brand PowerPoint presentations, fully editable and ready to present or print.",
+      "points": [
+        "Custom slide design aligned with your brand guidelines",
+        "A structured narrative from introduction to conclusion",
+        "Files prepared for both presentation and print"
+      ],
+      "fit": [
+        "Investor and pitch presentations",
+        "Company profiles",
+        "Sales presentations",
+        "Conference presentations"
+      ],
+      "cover": "marquis",
+      "seoT": "PowerPoint Presentation Design Services | Hashtarg",
+      "seoD": "Custom PowerPoint presentation design for pitch decks, company profiles, sales and conference presentations. On brand and ready to present. Get a quote.",
+      "faq": [
+        "Can you redesign an existing PowerPoint presentation? | Yes. Send the current file and tell us who the audience is. We review the structure as well as the design.",
+        "Can you work with our company template? | Yes. We can design within your template and brand guidelines, or propose a new design where none exists.",
+        "What do I need to provide? | Your draft slides or notes, brand files, the presentation date and the decision you want from the audience.",
+        "How is the price calculated? | It depends on the number of slides, how complete the content is and the deadline. You receive a quotation before work begins."
+      ]
+    },
+    {
+      "path": "/google-slides-presentation",
+      "icon": "slides",
+      "cat": "Google Slides",
+      "title": "Google Slides Presentation",
+      "word": "Google Slides presentations",
+      "text": "Shareable Google Slides presentations that your team can edit and present from any device.",
+      "points": [
+        "Fully editable and shareable through Google Drive",
+        "Layouts optimised for screen and projector",
+        "Efficient turnaround with no compromise on quality"
+      ],
+      "fit": [
+        "Corporate templates",
+        "Training materials",
+        "Client proposals",
+        "Workshop presentations"
+      ],
+      "cover": "sparkpr",
+      "seoT": "Google Slides Presentation Design Services | Hashtarg",
+      "seoD": "Google Slides design for corporate templates, training materials, proposals and workshops. Fully editable, easy to share and consistent with your brand.",
+      "faq": [
+        "Will my team be able to edit the slides? | Yes. The presentation is fully editable and can be shared through Google Drive.",
+        "Can you convert a PowerPoint file to Google Slides? | Yes. Some fonts, animations and effects behave differently in Google Slides, so we adjust the design where needed.",
+        "Do you create reusable Google Slides templates? | Yes. We design corporate templates with layouts your team can use for future presentations.",
+        "Should I choose Google Slides or PowerPoint? | Google Slides suits teams that edit together online. PowerPoint offers more control over design and works better offline. We can advise during the consultation."
+      ]
+    },
+    {
+      "path": "/data-analysis-excel",
+      "icon": "sheet",
+      "cat": "Excel",
+      "title": "Data Analysis with Excel",
+      "word": "Excel dashboards",
+      "text": "Clean data, clear charts and easy-to-use dashboards in an editable Excel workbook.",
+      "points": [
+        "Custom dashboards and pivot tables",
+        "Clear charts and visual data summaries",
+        "Designed for confident use by non-technical teams"
+      ],
+      "fit": [
+        "Sales reporting",
+        "Financial summaries",
+        "Survey analysis",
+        "Monthly management reports"
+      ],
+      "cover": "executive-green",
+      "seoT": "Excel Data Analysis and Dashboard Services | Hashtarg",
+      "seoD": "Excel data cleaning, analysis and custom dashboards with pivot tables, formulas and clear charts. For sales, finance, surveys and monthly reports.",
+      "faq": [
+        "Can you clean and organise messy Excel data? | Yes. We correct duplicates, gaps and inconsistent entries before any analysis begins.",
+        "Will I be able to update the dashboard myself? | Yes. Workbooks are designed for confident use by non-technical teams.",
+        "How is my data handled? | Your files are used only to deliver your project. Please remove personal information that is not needed before you send them. Our privacy policy explains more.",
+        "Do I need Excel or Power BI? | Excel suits smaller data sets and teams that work in spreadsheets. Power BI suits live data and interactive reports for many readers. We recommend one after reviewing your needs."
+      ]
+    },
+    {
+      "path": "/data-analysis-power-bi",
+      "icon": "bi",
+      "cat": "Power BI",
+      "title": "Data Analysis with Power BI",
+      "word": "Power BI reports",
+      "text": "Interactive Power BI reports with filters, drill-downs and live data connections.",
+      "points": [
+        "Interactive filters and drill-down views",
+        "Direct connection to your live data sources",
+        "Visual reporting suitable for board-level review"
+      ],
+      "fit": [
+        "Executive overviews",
+        "Operations monitoring",
+        "Revenue analysis",
+        "KPI scorecards"
+      ],
+      "cover": "revenue-teal",
+      "seoT": "Power BI Dashboard and Report Services | Hashtarg",
+      "seoD": "Interactive Power BI dashboards and reports with filters, drill-down and live data connections. Clear KPI reporting for executives and teams. Get a quote.",
+      "faq": [
+        "Which data sources can Power BI connect to? | Power BI connects to Excel files, databases and many cloud services. Tell us where your data is kept and we will confirm the best approach.",
+        "Can you improve an existing Power BI report? | Yes. We can review the layout, visuals and structure of a current report and redesign it.",
+        "Do I need a Power BI licence? | Power BI Desktop is free to use. Sharing reports with colleagues usually requires a paid Microsoft licence. We can explain the options for your team.",
+        "How long does a Power BI dashboard take? | It depends on the number of pages, the data sources and the condition of the data. Your quotation includes a timeline."
+      ]
+    },
+    {
+      "path": "/custom-web-portals",
+      "icon": "portal",
+      "cat": "Web portals",
+      "title": "Custom Web Portals",
+      "word": "custom web portals",
+      "own": true,
+      "text": "Secure, branded portals connected directly to your database. Your team logs in, picks a date range, sees the numbers that matter and exports what they need.",
+      "points": [
+        "Metrics agreed with you before we build",
+        "Filters by date, location, team or category",
+        "One-click data export",
+        "Secure logins with access levels",
+        "Your own branding, on desktop and mobile"
+      ],
+      "fit": [
+        "Sales and revenue tracking",
+        "Operations across several locations",
+        "Team and branch performance",
+        "Customer and order records"
+      ],
+      "cover": "/photos/laptop-dashboard.webp",
+      "steps": [
+        "Discovery: We agree the metrics, users and data sources.",
+        "Design: You approve a clickable preview before we build.",
+        "Build and connect: We link your database and test the figures with you.",
+        "Launch and support: We provide training, hosting and maintenance.",
+        "AI rollout (optional): We test the assistant on real questions before release."
+      ],
+      "seoT": "Custom Web Portals for Your Business Data | Hashtarg",
+      "seoD": "Secure, branded web portals connected to your database, with filters, one-click export and access levels. Optional AI chat assistant. Request a quote.",
+      "faq": [
+        "What is a custom web portal? | A secure website for your team, connected to your own database. Users sign in, choose a date range and filters, and see the figures that matter to them.",
+        "Which figures will the portal show? | We agree the metrics with you before we build, so the portal answers the questions your team actually asks.",
+        "Can different people see different data? | Yes. Logins have access levels, so each person sees what their role allows.",
+        "Can we export the data? | Yes. Data can be exported with one click.",
+        "What is the AI Chat Assistant? | An optional extra. Users ask questions in plain English and get quick answers from their own data, inside the portal. It is added as a later phase if you want it.",
+        "Do you host and maintain the portal? | Yes. After launch we provide training, hosting and maintenance."
+      ]
+    }
+  ],
+  "work": [
+    {
+      "img": "executive-green",
+      "t": "Crestline Group",
+      "d": "Revenue dashboard",
+      "c": "Excel"
+    },
+    {
+      "img": "sparkpr",
+      "t": "Sparkpr",
+      "d": "Investor deck",
+      "c": "Google Slides"
+    },
+    {
+      "img": "marquis",
+      "t": "Marquis",
+      "d": "Technology deck",
+      "c": "PowerPoint"
+    },
+    {
+      "img": "revenue-dark",
+      "t": "Pinnacle",
+      "d": "Analyst performance report",
+      "c": "Power BI"
+    },
+    {
+      "img": "dryden",
+      "t": "Dryden Designs",
+      "d": "Brand presentation",
+      "c": "PowerPoint"
+    },
+    {
+      "img": "finance-night",
+      "t": "Financial overview",
+      "d": "Executive finance dashboard",
+      "c": "Excel"
+    },
+    {
+      "img": "intersection",
+      "t": "Intersection Electric",
+      "d": "Topic presentation",
+      "c": "Google Slides"
+    },
+    {
+      "img": "revenue-teal",
+      "t": "Revenue performance",
+      "d": "Channel and region report",
+      "c": "Power BI"
+    },
+    {
+      "img": "hometrust",
+      "t": "HomeTrust",
+      "d": "Real estate deck",
+      "c": "PowerPoint"
+    },
+    {
+      "img": "commerce-violet",
+      "t": "Commerce overview",
+      "d": "Orders and cash flow report",
+      "c": "Power BI"
+    },
+    {
+      "img": "capital-deck",
+      "t": "Capital formation",
+      "d": "Growth strategy deck",
+      "c": "PowerPoint"
+    },
+    {
+      "img": "manufacturing",
+      "t": "Operations and manufacturing",
+      "d": "Production quality report",
+      "c": "Power BI"
+    },
+    {
+      "img": "health-deck",
+      "t": "Health awareness",
+      "d": "Educational presentation",
+      "c": "Google Slides"
+    },
+    {
+      "img": "cashflow",
+      "t": "Revenue and expenses",
+      "d": "Cash flow dashboard",
+      "c": "Excel"
+    },
+    {
+      "img": "performance",
+      "t": "Sales performance",
+      "d": "Key metrics report",
+      "c": "Power BI"
+    },
+    {
+      "img": "category-violet",
+      "t": "Category performance",
+      "d": "Quarterly revenue dashboard",
+      "c": "Excel"
+    },
+    {
+      "img": "sales-channel",
+      "t": "Sales by channel",
+      "d": "Trend and region dashboard",
+      "c": "Excel"
+    }
+  ],
+  "steps": [
+    {
+      "icon": "brief",
+      "t": "Brief",
+      "d": "We learn the goal, the audience and what you already have."
+    },
+    {
+      "icon": "build",
+      "t": "Build",
+      "d": "We analyse the data, shape the story and design the work."
+    },
+    {
+      "icon": "deliver",
+      "t": "Deliver",
+      "d": "We refine it with your feedback and hand over ready-to-use files."
+    }
+  ],
+  "stats": [
+    {
+      "icon": "delivered",
+      "n": 750,
+      "s": "+",
+      "l": "Presentation and data projects delivered"
+    },
+    {
+      "icon": "satisfied",
+      "n": 99,
+      "s": "%",
+      "l": "Client satisfaction"
+    },
+    {
+      "icon": "rating",
+      "n": 410,
+      "s": "+",
+      "l": "Client reviews on Fiverr"
+    },
+    {
+      "icon": "experience",
+      "n": 6,
+      "s": "+",
+      "l": "Years of turning data into decisions"
+    }
+  ],
+  "reviews": [
+    {
+      "q": "Truly EXCELLED, exceeding expectations in presentation design and delivering in RECORD time! We've completed 29 deals together now, and his commitment to speed and quality never fails to impress. Great job AGAIN.",
+      "r": 5,
+      "a": "matt_j_mfg",
+      "l": "United States"
+    },
+    {
+      "q": "Absolutely outstanding work! I needed multiple presentations redesigned in a very short amount of time, and the result exceeded all my expectations. Comm was smooth, professional, and friendly throughout the process.",
+      "r": 5,
+      "a": "yasemingltekin",
+      "l": "Switzerland"
+    }
+  ],
+  "posts": [
+    {
+      "slug": "choose-the-right-chart",
+      "t": "How to choose the right chart for your data",
+      "c": "Data",
+      "d": "2026-12-21",
+      "art": "visuals",
+      "svc": "Excel",
+      "img": "/photos/team-charts.webp",
+      "alt": "Business team discussing pie charts at a meeting table",
+      "s": "Start with the question, not the chart menu. A practical guide to matching bar, line, scatter and table formats to what your reader needs to know.",
+      "key": [
+        "Write the question first, then choose the chart that answers it.",
+        "Bars compare, lines show change, scatter plots show relationships.",
+        "If the reader needs exact values, use a table."
+      ],
+      "body": "Most unclear charts are not badly drawn. They are the wrong type of chart for the question. Excel and Power BI will happily turn any selection into a pie, a radar or a stacked area, so the decision has to be made before the chart menu is opened.\n\n## Begin with one question\n\nWrite down what the reader should be able to answer after looking at the chart. \"Sales data\" is a topic. \"Which region grew fastest this year?\" is a question, and it already suggests the answer: a sorted comparison of growth by region.\n\n| The question | The chart to use |\n| Which is largest? | Sorted horizontal bars |\n| How has it changed over time? | Line chart |\n| Are we ahead of plan? | Bars showing the variance |\n| Do these two measures move together? | Scatter plot |\n| What makes up the total? | Stacked bar, or a pie with two or three parts |\n| What is the exact figure? | Table |\n\n## Comparing items: use bars\n\nPeople judge length very accurately, which is why bars are the safest choice for comparison. Horizontal bars leave room for long labels. Sort them by value and highlight only the one the text discusses.\n\n::bars Example: enquiries by channel | Referral 128* | Search 96 | Social 61 | Events 34\n\nAlways start the axis of a bar chart at zero. The length of the bar is the message, and a shortened axis changes it.\n\n## Showing change: use a line\n\nA line tells the reader that the points are connected in time. Keep it to four lines or fewer. When there are more, show one in a strong colour and the rest in light grey, or split them into a row of small charts that share the same scale.\n\n> A line chart does not have to start at zero, but the axis should always be labelled so that a small movement is not mistaken for a large one.\n\n## Showing parts of a whole\n\nPie charts work when there are two or three clearly different parts. Beyond that, the reader is comparing angles, which is difficult to do well.\n\n::pair Avoid: A pie chart with nine slices and a legend. | Prefer: A sorted bar chart with nine labelled bars.\n\n## When a table is the better chart\n\nIf the reader will look up individual values, copy them or check them against another document, give them a table. Align numbers to the right, use the same number of decimals throughout, and remove heavy borders.\n\n## A final check\n\n1. Cover the title. Is the main point still visible?\n2. Remove one element at a time. Did anything become less clear?\n3. Ask someone else what the chart says. Their first sentence should match your title.\n\nIf you have a report that needs this kind of review, see our [Excel data analysis service](/data-analysis-excel).",
+      "faq": [
+        "What is the best chart for comparing categories? | A horizontal bar chart sorted by value. It is easy to read accurately and leaves enough space for long category names.",
+        "When should I use a pie chart? | Only when there are two or three parts of a single total and their sizes are clearly different. For anything more detailed, use a sorted bar chart."
+      ]
+    },
+    {
+      "slug": "clean-data-in-excel",
+      "t": "How to clean messy data in Excel: a practical checklist",
+      "c": "Excel",
+      "d": "2026-12-21",
+      "art": "story",
+      "svc": "Excel",
+      "img": "/photos/desk-notes.webp",
+      "alt": "Two people reviewing printed figures beside their laptops",
+      "s": "Duplicate rows, hidden spaces and dates stored as text cause most reporting errors. Work through these steps before you build a single chart.",
+      "key": [
+        "Keep the original file untouched and work on a copy.",
+        "Fix structure first, then text, dates, numbers and duplicates.",
+        "Use Power Query when the same cleaning is needed every month."
+      ],
+      "body": "A dashboard is only as reliable as the table behind it. Data exported from accounting, sales or survey systems almost always needs preparation, and the same few problems appear every time. This checklist deals with them in an order that avoids repeating work.\n\n## 1. Protect the original\n\nSave the export as it arrived and never edit it. Copy the data to a new sheet and clean the copy. If a figure is questioned later, you can always return to the source.\n\n## 2. Fix the structure\n\nFormulas, PivotTables and Power BI all expect the same simple layout: one row for each record, one column for each type of information, and one header row.\n\n- Remove title rows, blank rows and subtotals.\n- Undo merged cells and fill the empty cells that remain.\n- Give every column a short, unique heading.\n\nThen select the range and press **Ctrl + T** to turn it into an Excel table. Formulas and charts will expand automatically as rows are added.\n\n## 3. Clean the text\n\n\"London\", \"london \" and \"LONDON\" may look the same to a reader, but trailing spaces make Excel treat them as different entries in lookups. Three functions solve most cases.\n\n| Problem | Function | Result |\n| Extra spaces | =TRIM(A2) | Removes leading, trailing and repeated spaces |\n| Hidden characters | =CLEAN(A2) | Removes non-printing characters |\n| Inconsistent capitals | =PROPER(A2) | Capitalises each word |\n\n> Data copied from a web page may contain non-breaking spaces, which TRIM does not remove. Use =TRIM(SUBSTITUTE(A2, CHAR(160), \" \")) instead.\n\n## 4. Check dates and numbers\n\nA date stored as text will not sort or group correctly. By default, real dates and numbers align to the right of the cell, and text aligns to the left, which makes a quick visual check possible.\n\nTo convert a column of text dates, select it and use **Data > Text to Columns**, then choose the matching date format on the last step. Take care with exports that mix day-first and month-first dates, because 03/04 is valid in both.\n\n## 5. Remove duplicates carefully\n\n**Data > Remove Duplicates** deletes rows immediately. Before using it, highlight the repeated values with conditional formatting and decide what makes a record unique. Two orders from one customer on the same day may both be correct.\n\n## 6. Reconcile the total\n\nCompare the row count and the main total with the original file. If they differ, you should be able to explain every difference.\n\n::pair Avoid: Repeating these steps by hand every month. | Prefer: Recording them once in Power Query and refreshing.\n\n## Make it repeatable\n\nPower Query, found under **Data > Get & Transform Data**, records each cleaning step and applies it again when a new file arrives. For a monthly report, the time spent setting it up is usually recovered quickly.\n\nIf you would prefer to hand over the preparation, our [Excel data analysis service](/data-analysis-excel) covers cleaning, formulas and dashboards.",
+      "faq": [
+        "Why is my VLOOKUP not finding a value that clearly exists? | The most common causes are extra spaces and numbers stored as text. Clean both columns with TRIM and make sure they have the same data type.",
+        "Is Power Query better than formulas for cleaning data? | For a single file, formulas are often faster. For a task that repeats every week or month, Power Query is more reliable because it applies the same recorded steps each time."
+      ]
+    },
+    {
+      "slug": "one-page-monthly-report",
+      "t": "The one-page monthly report managers will actually read",
+      "c": "Data",
+      "d": "2026-12-21",
+      "art": "visuals",
+      "svc": "Power BI",
+      "img": "/photos/printed-report.webp",
+      "alt": "Printed charts and notes spread across a desk",
+      "s": "A monthly report should tell a manager what changed, why it changed and what to do next. Here is a one-page structure that does all three.",
+      "key": [
+        "Open with a written summary, not a chart.",
+        "Compare every figure with a target or an earlier period.",
+        "End with decisions and owners."
+      ],
+      "body": "Monthly reports tend to grow. A chart is added for one meeting, a table for another, and within a year the document has twenty pages that few people open. A single page forces the useful question: what does the reader need in order to act?\n\n## The structure\n\n1. **Summary.** Three sentences: what happened, why, and what happens next.\n2. **Headline figures.** Three to five measures, each with a comparison.\n3. **One main chart.** The trend that matters most this month.\n4. **What changed.** Two or three short explanations.\n5. **Decisions.** Actions, owners and dates.\n\nThe order matters. A reader who stops after the first section should still leave with the right understanding.\n\n## Write the summary last, place it first\n\nThe summary is easiest to write once the figures are final, but it belongs at the top. Use complete sentences and plain words.\n\n::pair Avoid: Revenue performance was impacted by a number of factors. | Prefer: Revenue fell 4% because two large orders moved into January.\n\n## Give every figure a reference point\n\nA number without a comparison cannot be judged. Choose one reference and keep it the same every month, so that readers learn how to read the page.\n\n| Measure | This month | Target | Difference |\n| Revenue | $482,000 | $500,000 | -4% |\n| New clients | 23 | 20 | +15% |\n| On-time delivery | 96% | 95% | +1 pt |\n\n*The figures above are an example.*\n\n## Choose one chart\n\n::image /photos/laptop-report.webp | A single, clear view is easier to discuss than a page of small charts.\n\nSelect the chart that supports the first sentence of the summary. Other charts can be kept in an appendix or in an interactive Power BI report, where the people who need the detail can find it.\n\n> If a chart has not led to a question or a decision in the last three months, remove it.\n\n## Finish with decisions\n\nReports are read more carefully when they lead to something. Close with a short list of actions, and give each one an owner and a date. Next month, begin by confirming whether they were completed.\n\n## Keep the layout fixed\n\nUse the same positions, colours and measures each month. Familiarity lets readers go straight to what is different, which is the purpose of the report.\n\nOur [Power BI service](/data-analysis-power-bi) can turn this structure into a report that updates from your live data.",
+      "faq": [
+        "How long should a monthly management report be? | One page is enough for most teams, with supporting detail in an appendix or an interactive report for the people who need it.",
+        "How many KPIs should a monthly report include? | Three to five headline measures. More than that makes it difficult for the reader to see what matters most."
+      ]
+    },
+    {
+      "slug": "how-to-brief-a-presentation-designer",
+      "t": "How to brief a presentation designer",
+      "c": "Presentations",
+      "d": "2026-12-21",
+      "art": "pitch",
+      "svc": "PowerPoint",
+      "img": "/photos/team-planning.webp",
+      "alt": "Team planning a presentation with notes on a wall",
+      "s": "A clear brief saves revisions, time and cost. These are the seven points to prepare before you hand over a presentation, with a template to copy.",
+      "key": [
+        "Describe the audience and the decision before the design.",
+        "Mark content as final, draft or missing.",
+        "Agree on one person who gives the feedback."
+      ],
+      "body": "When a presentation needs several rounds of changes, the cause is usually found at the beginning. Something important was known to the client and not to the designer. A brief does not need to be long, but it should answer the questions below.\n\n## 1. Who is the audience?\n\nA board, an investor and a training group need different levels of detail. Say who they are, what they already know and what they are likely to question.\n\n## 2. What should happen afterwards?\n\nName the decision or action you want. \"Approve the budget for phase two\" gives a designer far more direction than \"present the project\".\n\n## 3. How will it be used?\n\n::pair Avoid: We need about fifteen slides by Friday. | Prefer: A 20-minute talk on a large screen, then sent as a PDF.\n\nSlides that support a speaker carry little text. Slides that are read alone need more. If you need both, say so at the start.\n\n## 4. What is the state of the content?\n\nMark each part as final, draft or missing. Design work based on draft figures often has to be repeated, so it is better to be open about what may change.\n\n## 5. What are the brand requirements?\n\nSend the logo in a vector format, the brand colours, the fonts and any existing template. If there are no guidelines, share two or three presentations you like and explain what you like about each.\n\n::image /photos/wireframes.webp | Agreeing the structure before the design keeps later changes small.\n\n## 6. What is the timeline?\n\nGive the date of the meeting and the date you need the final file, which should be earlier. Allow time for at least one round of comments and a rehearsal.\n\n## 7. Who gives feedback?\n\nComments from several people often conflict. Collect them in one place and let one person send a single, agreed list.\n\n> Specific feedback is quicker to act on. \"The revenue figure should stand out more\" is easier to follow than \"make it pop\".\n\n## A brief you can copy\n\n- **Audience:**\n- **Decision or action required:**\n- **Setting and length:**\n- **Content status:**\n- **Brand files:**\n- **Deadline and review dates:**\n- **Contact for feedback:**\n\nOur [quotation page](/get-a-quote) asks for most of these points, so a completed brief makes the request quick to submit. You can also read more about our [PowerPoint presentation service](/powerpoint-presentation).",
+      "faq": [
+        "What should I send to a presentation designer? | Your content in its current state, brand files, the presentation date, and a short note on the audience and the decision you need from them.",
+        "Should the content be final before design begins? | Ideally, yes. If some of it is still a draft, mark those parts clearly so that the design can allow for changes."
+      ]
+    },
+    {
+      "slug": "10-20-30-rule-presentations",
+      "t": "The 10-20-30 rule is dead. Here is what works now.",
+      "c": "Presentations",
+      "d": "2026-12-01",
+      "art": "rule",
+      "svc": "PowerPoint",
+      "img": "/photos/stage.webp",
+      "alt": "Speaker presenting on a large screen to a full audience",
+      "s": "Ten slides, twenty minutes, thirty-point text: a useful rule for its time. These are the principles that suit presentations today.",
+      "key": [
+        "Plan around decisions, not a slide count.",
+        "Give each slide one message and write that message as the title.",
+        "Prepare two versions: one to present and one to read."
+      ],
+      "body": "The 10-20-30 rule was popularised by the investor Guy Kawasaki: no more than ten slides, no longer than twenty minutes, and no text smaller than thirty points. It was a sensible answer to long pitches filled with small text.\n\nThe problem it addressed has not gone away, but the way presentations are used has changed. Most are now shared before the meeting, viewed on a laptop during it, and forwarded afterwards to people who were never in the room.\n\n## Why a fixed slide count no longer helps\n\nA slide count measures the wrong thing. Ten crowded slides take longer to understand than twenty clear ones. When a team is told to stay within ten, the usual result is not a sharper message but smaller text and more columns.\n\n::pair Avoid: One slide containing market size, growth rate and three competitors. | Prefer: Three slides, each making one point in a few seconds.\n\nAudiences do not count slides. They notice when they are lost, and they notice when a slide stays on screen for four minutes.\n\n## Start with the decision\n\nBefore opening PowerPoint, write one sentence: *after this presentation, the audience will agree to…* Every slide should move the audience closer to that sentence. If a slide does not, it belongs in the appendix.\n\n1. Write the decision you need.\n2. List the questions a careful person would ask before agreeing.\n3. Put those questions in the order they would naturally arise.\n4. Answer each one with a single slide.\n\nThis produces a structure that is as long as it needs to be, and no longer.\n\n## Write titles that make the point\n\nA title such as \"Q3 results\" names a topic. A title such as \"Q3 revenue grew 14%, led by returning clients\" delivers a message. Read only the titles of your presentation, in order. If they tell the full story, the structure works.\n\n> A simple test: send a colleague the titles alone. If they can explain your argument back to you, the presentation is ready for design.\n\n## Prepare for both the room and the inbox\n\nA presentation that supports a speaker needs very little text. A presentation that is read without a speaker needs enough text to stand on its own. One file rarely does both well.\n\n| | To present | To read |\n| Text per slide | One short statement | Two or three sentences |\n| Smallest text | 24 points | 12 points |\n| Charts | One highlighted figure | Full labels and source |\n| Length | Set by the time available | Set by the questions to answer |\n\nThe practical approach is to design the reading version first, then remove text for the live version and move the detail into the speaker notes.\n\n## What to keep from the original rule\n\nThe intent behind the rule remains correct: respect the audience's time and make the text readable. Keep the discipline and drop the arithmetic.\n\nIf you have an important presentation ahead, our [PowerPoint presentation service](/powerpoint-presentation) covers structure, writing and design.",
+      "faq": [
+        "How many slides should a 20-minute presentation have? | There is no correct number. Between ten and twenty simple slides is typical, provided each one makes a single point and can be understood in a few seconds.",
+        "What is the minimum font size for a presentation? | For a presentation shown in a room, 24 points is a safe minimum. For a document that will be read on a screen, 12 points is acceptable."
+      ]
+    },
+    {
+      "slug": "power-bi-visuals-executives-read",
+      "t": "Five Power BI visuals executives actually read",
+      "c": "Data",
+      "d": "2026-11-01",
+      "art": "visuals",
+      "svc": "Power BI",
+      "img": "/photos/analytics.webp",
+      "alt": "Analytics dashboard on a dark screen",
+      "s": "Executives give a report a short first look. These five Power BI visuals answer their questions quickly, with guidance on when to use each one.",
+      "key": [
+        "Lead with a small number of headline figures, each with a comparison.",
+        "Choose visuals that answer a question at a glance.",
+        "Keep detail one click away, not on the first page."
+      ],
+      "body": "Power BI offers dozens of visuals, and it is tempting to use them all. Senior readers want something simpler: what happened, whether it is good or bad, and where to look next. Five visuals answer those questions in almost every report.\n\n## 1. The card with a comparison\n\nA headline figure on its own says very little. \"Revenue: $4.2M\" leaves the reader asking whether that is good. Add the target or the previous period, and the figure becomes information.\n\n::pair Avoid: Revenue $4.2M | Prefer: Revenue $4.2M, 6% above target\n\nLimit the first page to between three and five cards. More than that, and nothing stands out.\n\n## 2. The line chart\n\nFor anything measured over time, a line chart is the clearest option. Use one strong colour for the current year and a light neutral for the comparison. Remove data labels except at the points that matter.\n\n## 3. The sorted bar chart\n\nUse horizontal bars to compare regions, products or teams. Always sort by value, because an alphabetical order hides the answer.\n\n::bars Revenue by region, $ thousands | North 412* | West 305 | Central 241 | South 198 | East 182\n\nSorting takes two clicks in Power BI and does more for readability than any formatting change.\n\n## 4. The variance chart\n\nWhen performance is judged against a plan, show the difference rather than the two totals. Bars that extend above or below a zero line make each shortfall visible immediately. A waterfall chart serves the same purpose when the reader needs to see how one total became another.\n\n## 5. The matrix with conditional formatting\n\nSome readers want the table, and they should have it. A matrix with light conditional formatting gives them the figures and still directs attention to the exceptions. Format only one column, otherwise the colour loses its meaning.\n\n> Place the cards at the top, the trend in the middle and the breakdown below. Readers scan from top to bottom, so the page should move from summary to detail.\n\n## Visuals to use with care\n\n- **Gauges** occupy a large area to show one figure. A card with a target does the same job.\n- **Pie charts** become difficult to read beyond three categories. Use a sorted bar chart.\n- **Maps** are useful only when location itself explains the result.\n\n## Design the page around questions\n\nWrite down the three questions the report must answer, then give each one a visual. Anything else can move to a second page, reached through drill-through.\n\nOur [Power BI service](/data-analysis-power-bi) includes this planning stage before any report is built.",
+      "faq": [
+        "How many visuals should a Power BI page contain? | Between five and eight is a practical limit for an executive page. Fewer visuals also help the report load faster.",
+        "Should an executive dashboard include slicers? | Yes, but only a few. Period and business unit are usually enough, and the default view should be useful before anything is selected."
+      ]
+    },
+    {
+      "slug": "tell-a-story-with-a-spreadsheet",
+      "t": "How to tell a story with a spreadsheet",
+      "c": "Excel",
+      "d": "2026-10-01",
+      "art": "story",
+      "svc": "Excel",
+      "img": "/photos/graph-paper.webp",
+      "alt": "Hand-drawn line chart on paper beside a ruler and pens",
+      "s": "A spreadsheet holds the facts, but readers need the message. Follow these five steps to turn an Excel workbook into a report people understand.",
+      "key": [
+        "Separate raw data, calculations and the report into different sheets.",
+        "State the conclusion first and support it with one chart.",
+        "Use a single highlight colour to direct attention."
+      ],
+      "body": "Most spreadsheets are built in the order the work was done: data first, formulas next, and the answer somewhere below row 200. The reader has to repeat the analysis to find the conclusion. A good workbook does the opposite.\n\n## Step 1: Clean before you calculate\n\nInconsistent entries cause most reporting errors. Before any analysis, check for dates stored as text, mixed currencies, duplicate rows and different spellings of the same name.\n\n- Convert the range to an Excel Table, so formulas extend automatically.\n- Use Power Query to repeat the same cleaning steps each month.\n- Keep an untouched copy of the original export.\n\n## Step 2: Separate the workbook into three parts\n\n| Sheet | Purpose | Who uses it |\n| Data | The cleaned export, never edited by hand | The analyst |\n| Calculations | Pivot tables and formulas | The analyst |\n| Report | The message, charts and key figures | Everyone else |\n\nThis separation protects the figures and makes the workbook easy to hand over.\n\n## Step 3: Decide what the data says\n\nFinish this sentence before drawing a chart: *the most important thing this data shows is…* If you cannot finish it, the analysis is not complete. The sentence becomes the title of your report.\n\n## Step 4: Choose one chart that proves it\n\nOne well-chosen chart is more persuasive than six average ones. In the example below, the title carries the message and the highlighted bar provides the proof.\n\n::bars August set the record at $412k | Apr 241 | May 236 | Jun 288 | Jul 305 | Aug 412*\n\nRemove gridlines, borders and legends that do not help the reader. In Excel, select the chart, delete those elements and set every series except one to a neutral grey.\n\n> Colour is an instruction to look. When everything is coloured, the reader receives no instruction at all.\n\n## Step 5: Explain the cause and the next step\n\nA number becomes a story when the reader knows why it happened and what to do next. Add two short lines beneath the chart: one for the cause and one for the recommendation.\n\n::pair Avoid: August revenue: 412,000 | Prefer: Revenue reached $412k after the July campaign. We recommend repeating it in November.\n\n## A short checklist before you share\n\n1. Does the first sheet show the conclusion?\n2. Do all charts have a title that states a message?\n3. Are units and time periods clear?\n4. Can the file be refreshed without rebuilding it?\n\nIf your team spends hours on the same report every month, our [Excel data analysis service](/data-analysis-excel) can turn it into a workbook that updates in minutes.",
+      "faq": [
+        "What is the best chart for monthly data in Excel? | A line chart suits a long period, and a column chart suits fewer than about twelve periods, particularly when one month needs to stand out.",
+        "When should I move from Excel to Power BI? | Consider Power BI when several people need the same live report, when data comes from more than one system, or when the workbook has become slow to open."
+      ]
+    },
+    {
+      "slug": "pitch-deck-investors-remember",
+      "t": "Designing a pitch deck investors remember",
+      "c": "Presentations",
+      "d": "2026-09-01",
+      "art": "pitch",
+      "svc": "PowerPoint",
+      "img": "/photos/boardroom.webp",
+      "alt": "Presenter speaking to a group around a meeting table",
+      "s": "Investors review many decks and remember few. Learn how to structure and design a pitch deck that makes your case clear and easy to repeat.",
+      "key": [
+        "Make the first slide explain the business in one sentence.",
+        "Build the case in the order an investor would question it.",
+        "Give the most important figure a slide of its own."
+      ],
+      "body": "An investor who likes your deck will need to describe it to someone else. That is the real test of a pitch: not whether it was impressive on the day, but whether it can be repeated accurately by a person who heard it once.\n\n## Explain the business in one sentence\n\nThe opening slide should state what you do, for whom, and why it matters. Avoid slogans. A clear sentence is more memorable than a clever one.\n\n::pair Avoid: Reimagining the future of logistics. | Prefer: We help small retailers deliver on the same day, at the cost of standard post.\n\n## Follow the order of an investor's questions\n\nMost early-stage decks cover the same topics. What matters is the sequence, because each slide should answer the question raised by the one before it.\n\n| Slide | The question it answers |\n| Problem | Is this worth solving? |\n| Solution | Does this approach solve it? |\n| Market | How large could it become? |\n| Traction | Is it working already? |\n| Business model | How does it earn money? |\n| Competition | Why this company? |\n| Team | Can these people deliver it? |\n| The request | What is needed, and what will it achieve? |\n\nIf traction is your strongest evidence, move it forward. The order is a guide, not a rule.\n\n## Give your strongest figure its own slide\n\nEvery company has one figure that changes the conversation: retention, growth or a signed contract. Do not place it in a list. Show it alone, large, with a short line of context and the source.\n\n::bars Monthly active customers | Q1 120 | Q2 210 | Q3 390 | Q4 720*\n\nThe chart above uses sample data, but the principle applies to any deck: one message, one highlight and no decoration.\n\n## Keep the design quiet and consistent\n\n- Use one typeface in two weights.\n- Use one brand colour for emphasis and neutrals for everything else.\n- Align every slide to the same grid, so nothing moves unexpectedly.\n- Use photographs of your product or customers instead of stock images.\n\n> Consistency signals care. An investor cannot inspect your operations in a first meeting, but they can see how carefully the deck was prepared.\n\n## Prepare a version for email\n\nMany decks are read before a meeting is agreed. The emailed version needs slightly more explanation than the one you present, and it should be exported as a PDF so that fonts and layout do not change.\n\n## End with a clear request\n\nState the amount, what it will fund and the milestone it will reach. A closing slide that says only \"Thank you\" wastes the moment when attention is highest.\n\nWe design [investor and pitch presentations](/powerpoint-presentation) from first draft to final file, and you can [review examples in our portfolio](/portfolio).",
+      "faq": [
+        "How long should a pitch deck be? | Most fall between ten and fifteen main slides, with supporting detail in an appendix. Clarity matters more than the exact number.",
+        "Should a pitch deck include financial projections? | Yes. Include a concise projection with the main assumptions, and keep the full model available for later discussion."
+      ]
+    },
+    {
+      "slug": "google-slides-vs-powerpoint",
+      "t": "Google Slides vs PowerPoint: picking the right tool",
+      "c": "Tools",
+      "d": "2026-08-01",
+      "art": "tools",
+      "svc": "Google Slides",
+      "img": "/photos/collaboration.webp",
+      "alt": "Three colleagues working together on laptops",
+      "s": "Google Slides or PowerPoint? Compare collaboration, design control, charts and offline use, and choose the right tool for your next presentation.",
+      "key": [
+        "Choose Google Slides when several people edit at the same time.",
+        "Choose PowerPoint for advanced design, animation and complex charts.",
+        "Decide before design begins, because converting later costs time."
+      ],
+      "body": "Both tools can produce an excellent presentation, and both can produce a poor one. The better question is which one suits the way your team works.\n\n## A direct comparison\n\n| | Google Slides | PowerPoint |\n| Working together | Excellent, in any browser | Strong when stored in OneDrive or SharePoint |\n| Design control | Good | Excellent |\n| Animation | Basic | Advanced, including Morph |\n| Charts | Linked to Google Sheets | Linked to Excel, with more chart types |\n| Offline use | Must be enabled in advance | Available in the desktop application |\n| Cost | Free with a Google account | Free online, paid for the full desktop version |\n\n## When Google Slides is the better choice\n\n- Several people write and edit the same presentation.\n- The content changes often, such as training material or weekly updates.\n- Viewers need a link rather than a file.\n- Your organisation already works in Google Workspace.\n\nVersion history and comments are simple to use, and everyone always sees the current version.\n\n## When PowerPoint is the better choice\n\n- The presentation is high-stakes and the design must be exact.\n- You need motion, detailed charts or custom brand fonts.\n- The venue has an unreliable internet connection.\n- Clients expect an editable .pptx file.\n\n> If a presentation will be delivered on an unfamiliar computer, carry a PDF copy as well. It opens anywhere and never changes its layout.\n\n## What happens when you convert between them\n\nGoogle Slides opens PowerPoint files, and exports to the same format. Simple slides convert well. Custom fonts, detailed animation and some chart formatting often do not.\n\n::pair Avoid: Designing in PowerPoint and converting the day before the meeting. | Prefer: Agreeing the final format at the start and designing in it.\n\n## Our recommendation\n\nChoose according to who will edit the file after it is delivered. If that is a team, choose Google Slides. If it is one presenter who needs full control, choose PowerPoint.\n\nWe design in both. See our [Google Slides](/google-slides-presentation) and [PowerPoint](/powerpoint-presentation) services, or [request a quotation](/get-a-quote).",
+      "faq": [
+        "Can Google Slides open PowerPoint files? | Yes. You can upload a .pptx file to Google Drive and open it in Google Slides. Check fonts, animation and charts afterwards, because these are the elements most likely to change.",
+        "Is Google Slides suitable for professional presentations? | Yes. With a well-built template and consistent layouts, it is suitable for proposals, training and corporate presentations."
+      ]
+    },
+    {
+      "slug": "dashboard-colour-best-practice",
+      "t": "Dashboard colour: less is always more",
+      "c": "Design",
+      "d": "2026-07-01",
+      "art": "colour",
+      "svc": "Power BI",
+      "img": "/photos/laptop-dashboard.webp",
+      "alt": "Dashboard with charts on a laptop",
+      "s": "Colour can explain a dashboard or confuse it. Apply these practical rules to choose a palette that is clear, accessible and consistent.",
+      "key": [
+        "Begin in grey and add colour only where it carries meaning.",
+        "Use one colour per meaning across every page.",
+        "Never rely on colour alone to show good or bad."
+      ],
+      "body": "Open a typical dashboard and count the colours. There are often ten or more, and most of them mean nothing. Each one asks the reader to stop and wonder whether it matters.\n\n## Begin with grey\n\nBuild the whole dashboard in neutral tones first. If it cannot be understood in grey, the problem is the layout or the choice of chart, and colour will not solve it. Then add a single accent colour to the most important element on each chart.\n\n::bars Orders by channel | Email 82 | Search 96 | Partners 61 | Direct 148*\n\nThe highlighted bar is seen first, without a legend or an explanation.\n\n## Give every colour one meaning\n\nIf amber represents your company on the first page, it should not represent a region on the second. Write down the meaning of each colour before building.\n\n| Role | Use | How many |\n| Neutral | Text, axes and comparison data | Two or three greys |\n| Accent | The figure you want noticed | One |\n| Status | Good, warning and critical | Up to three |\n| Categories | Separate groups in one chart | No more than five |\n\n## Match the palette to the data\n\n- **Ordered values**, such as low to high, need one hue that moves from light to dark.\n- **Values around a midpoint**, such as profit and loss, need two hues with a neutral centre.\n- **Separate categories** need distinct hues of similar strength.\n\nA rainbow scale suits none of these, because the order of its colours is not obvious to the eye.\n\n## Design for every reader\n\nRed and green are the most common pair in business reports, and also the pair most often confused by people with a colour vision deficiency, which affects roughly one man in twelve.\n\n::pair Avoid: A red figure and a green figure with no other difference. | Prefer: An arrow, a plus or minus sign and a colour together.\n\nCheck contrast as well. The widely used WCAG guideline asks for a ratio of at least 4.5 to 1 for normal text and 3 to 1 for large text and chart elements.\n\n> Print the dashboard in black and white. If the message survives, the colour is doing its proper job of support.\n\n## Save the palette as a theme\n\nIn Power BI, store your colours in a theme file and apply it to every report. In Excel, define them under Page Layout, Colors. The next dashboard will then be consistent without additional effort.\n\nIf you would like your reports reviewed and redesigned, [schedule a consultation](/book) with our team.",
+      "faq": [
+        "How many colours should a dashboard use? | One accent colour with a small set of greys is enough for most dashboards. Add status colours only when the report tracks targets or alerts.",
+        "Which colours are safe for colour-blind readers? | Blue and orange are a dependable pair. Whichever colours you choose, add labels, icons or signs so that the meaning never depends on colour alone."
+      ]
+    }
+  ],
+  "seo": {
+    "home": "From Raw Data to Boardroom Deck | Hashtarg",
+    "homeText": "One team for the analysis, the story and the slides: PowerPoint, Google Slides, Excel and Power BI, plus custom web portals. Request a quote.",
+    "services": "Presentation, Data Analysis and Web Portal Services | Hashtarg",
+    "servicesText": "Raw data to boardroom deck, PowerPoint and Google Slides design, Excel and Power BI analysis, and custom web portals. Use them separately or together.",
+    "portfolio": "Presentation and Dashboard Design Portfolio | Hashtarg",
+    "portfolioText": "See pitch decks, company presentations, Excel dashboards and Power BI reports designed for finance, consulting, education and retail clients.",
+    "about": "About Hashtarg | Data and Presentation Agency",
+    "aboutText": "Founded in 2020, Hashtarg is a data and presentation agency. 750+ projects delivered, with the analysis, the story and the slides from one team.",
+    "contact": "Contact Hashtarg | Presentation and Dashboard Projects",
+    "contactText": "Discuss a presentation, Excel or Power BI project with Hashtarg. Send your enquiry or book a free 30-minute consultation.",
+    "quote": "Get a Presentation or Dashboard Quote | Hashtarg",
+    "quoteText": "Request a quote for PowerPoint, Google Slides, Excel or Power BI work. Answer a few short questions and receive a clear scope, timeline and price.",
+    "book": "Book a Free 30-Minute Consultation | Hashtarg",
+    "bookText": "Choose a time for a free 30-minute consultation about your presentation, Excel or Power BI project. Meet by Google Meet, Zoom or WhatsApp.",
+    "blog": "Presentation Design, Excel and Power BI Blog | Hashtarg",
+    "blogText": "Practical guides to presentation design, pitch decks, Excel, Power BI, dashboards and data storytelling, written by the Hashtarg team.",
+    "faq": [
+      "How long does a project take? | Most projects are delivered within 48 to 72 hours, and we confirm your timeline before we start. Three rounds of revisions are included.",
+      "What do I need to send to get started? | Your content or data in its current state, any brand files, the date you need the result, and a short note about the audience. We advise on anything that is missing.",
+      "Is the consultation really free? | Yes. The initial 30-minute consultation is free of charge, and you are not obliged to place an order afterwards.",
+      "Do you work with clients in other countries? | Yes. We work remotely with businesses worldwide and meet by Google Meet, Zoom or WhatsApp. Booking times are shown in your own time zone.",
+      "Can you follow our brand guidelines? | Yes. Send your logo, colours, fonts and any existing template, and we design within them."
+    ]
+  },
+  "legal": {
+    "updated": "2026-12-21",
+    "privacy": "This policy explains what information Hashtarg (\"we\", \"us\") collects through this website and during a project, why we use it and the choices you have.\n\n## Information we collect\n\n- **Details you send us:** your name, email address, company, phone number and the project information you enter in a quotation, enquiry or booking form.\n- **Project files:** presentations, documents, data and brand material that you share so that we can carry out the work.\n- **How you reached us:** the page from which you sent a form, the first page you visited, the website that referred you and any campaign tags in the link.\n- **Usage statistics:** if analytics is active on this website, and only after you accept it, information about the pages visited and the type of device used.\n\nWe do not ask for payment card details on this website.\n\n## How we use it\n\n- To reply to your enquiry, prepare a quotation and arrange a consultation.\n- To carry out the work you have ordered and to support you afterwards.\n- To keep business records that the law requires.\n- To understand which pages and campaigns are useful, and to improve the website.\n\nWe do not sell your personal information.\n\n## Our legal basis\n\nWhere data protection law requires a legal basis, we rely on your request or our contract with you when we prepare a quotation or deliver work, on our legitimate interest in running and improving our business, on legal obligations for record keeping, and on your consent for analytics.\n\n## Project files and confidential data\n\nWe use your files only to deliver your project. Please remove personal information that is not needed before you send a file, such as names, addresses or account numbers in a spreadsheet. We do not show your work in our portfolio when you have asked us to keep it confidential.\n\n## Who receives information\n\nWe share information only with service providers that help us operate, such as website hosting, form delivery, email, file storage, video meetings and, where active, analytics. They may process information in other countries. If you order through a marketplace such as Fiverr, its own privacy policy also applies. We may disclose information when the law requires it.\n\n## Cookies and browser storage\n\nThe website uses browser storage that is necessary for it to work, for example to remember your choice about analytics and how you reached the site during a visit. Analytics cookies are set only if you accept them. You can remove both in your browser settings at any time.\n\n## How long we keep it\n\nWe keep enquiries and project records only for as long as they are needed for the purposes above or required by law. You may ask us to delete your project files after delivery.\n\n## Your rights\n\nDepending on where you live, you may have the right to access, correct, delete or receive a copy of your personal information, to object to or restrict its use, and to withdraw consent. To make a request, write to [info@hashtarg.com](mailto:info@hashtarg.com). You may also complain to your local data protection authority.\n\n## Security\n\nWe take reasonable measures to protect the information you share. No method of transmission or storage is completely secure, so please tell us in advance if your files need special handling.\n\n## Children\n\nOur services are intended for businesses and are not directed at children.\n\n## Changes and contact\n\nWe may update this policy and will show the date of the latest version at the top of this page. For any question, write to [info@hashtarg.com](mailto:info@hashtarg.com).",
+    "terms": "These terms apply to the use of this website and to the presentation design and data analysis services provided by Hashtarg (\"we\", \"us\"). A written quotation may contain additional terms. If the two differ, the quotation applies.\n\n## Quotations and orders\n\nA request sent through this website is not an order. We reply with a quotation that sets out the scope, timeline and price. An agreement begins when you accept the quotation in writing.\n\nOrders placed through a marketplace such as Fiverr are also subject to the terms of that marketplace.\n\n## Consultations\n\nThe initial 30-minute consultation is free of charge and does not oblige you to place an order. If you cannot attend, please let us know as early as possible so that the time can be offered to someone else.\n\n## Your responsibilities\n\n- Provide complete and accurate content, data and brand material on time.\n- Make sure you have the right to use and share the material you send.\n- Name one person who can give feedback and approve the work.\n- Check all text and figures before you use the final files.\n\nDelays in receiving content or feedback may move the delivery date.\n\n## Revisions and changes\n\nThe number of revision rounds is stated in the quotation. Requests that go beyond the agreed scope are quoted separately before we begin them.\n\n## Prices and payment\n\nPrices, currency, payment dates and any deposit are stated in the quotation. Bank fees and taxes that apply in your country are your responsibility unless the quotation says otherwise. We may pause work when a payment is overdue.\n\n## Cancellation and refunds\n\nYou may cancel a project in writing at any time. Work completed up to that date remains payable. Any refund of an advance payment is calculated from the work not yet carried out. Your statutory rights are not affected.\n\n## Ownership\n\nAfter full payment, you own the final files made for you. Drafts and unused concepts remain ours. Fonts, stock images, icons and software may be covered by the licence of their owner, and we will tell you when a licence is needed.\n\n## Portfolio use\n\nWe may show completed work in our portfolio unless you ask us in writing to keep it confidential. We do not publish confidential figures.\n\n## Confidentiality\n\nBoth sides keep confidential information private and use it only for the project. We can agree a separate confidentiality agreement before you share any files.\n\n## Data analysis\n\nOur analysis is based on the data you provide. It supports your decisions but is not financial, legal, tax or investment advice. You remain responsible for decisions made with the results.\n\n## Liability\n\nWe carry out our work with reasonable skill and care. To the extent the law allows, we are not liable for indirect losses, and our total liability for a project is limited to the amount you paid for it. Nothing in these terms limits liability that cannot be limited by law.\n\n## Website content\n\nThe text, design and images on this website may not be copied for commercial use without permission. Articles are provided for general information.\n\n## Applicable law\n\nThese terms are governed by the law of the country in which Hashtarg is established, unless mandatory consumer law in your country provides otherwise. We ask that both sides first try to resolve any disagreement by discussion.\n\n## Contact\n\nQuestions about these terms can be sent to [info@hashtarg.com](mailto:info@hashtarg.com)."
+  },
+  "site": {
+    "email": "info@hashtarg.com",
+    "whatsapp": "",
+    "waLabel": "WhatsApp us",
+    "waText": "Hello Hashtarg, I would like to discuss a project.",
+    "footer": "From raw data to boardroom deck. Data analysis, presentation design and custom web portals for businesses worldwide.",
+    "book": "Schedule a consultation",
+    "quote": "Get a quote",
+    "footTitle": "Have a presentation, report or portal to prepare?",
+    "footText": "Tell us about your project and receive a clear scope and timeline.",
+    "askTitle": "Not sure where to begin?",
+    "askText": "Discuss your project with us for 30 minutes, free of charge.",
+    "askBtn": "Choose a time",
+    "linkedin": "https://www.linkedin.com/company/hashtarg/",
+    "instagram": "https://www.instagram.com/_hashtarg_",
+    "facebook": "https://www.facebook.com/profile.php?id=61592447143190",
+    "x": "https://x.com/_hashtarg_"
+  },
+  "hero": {
+    "title": "Sharpen your message. Hit your target.",
+    "hot": "target.",
+    "before": "From raw data to boardroom deck. We deliver",
+    "after": "One team for the analysis, the story and the slides.",
+    "second": "View our work",
+    "rating": "4.9",
+    "t1": "from 410+ reviews",
+    "t2": "750+ projects delivered",
+    "t3": "Established in 2020"
+  },
+  "home": {
+    "services": "Presentations and data analysis",
+    "servicesText": "Use our services separately or together. Most projects are delivered within 48 to 72 hours, with three rounds of revisions included.",
+    "compare": "One team for the analysis, the story and the slides",
+    "compareText": "Most providers do either data analysis or presentation design. With us you explain the project once, and the numbers never have to survive a handover.",
+    "flow": [
+      "Analyse: We make sense of the data. We clean it, analyse it and find what matters.",
+      "Story: We build the story, turning the findings into a clear message for your audience.",
+      "Design: We design the deck, polished, on brand and ready for the boardroom."
+    ],
+    "help": "Who we help",
+    "helpText": "Businesses, consultants and teams, from first-time founders to established corporate teams, mostly in finance, consulting, education and retail. They usually come to us with:",
+    "helpList": [
+      "Data they do not have the time or skills to make sense of",
+      "An important board, investor or client presentation coming up",
+      "Slides that do not reflect the quality of their work",
+      "Information locked in a database that their team cannot easily reach"
+    ],
+    "portalTag": "New service",
+    "portalLine": "Your business data, in one place, without the database queries.",
+    "portalBtn": "Explore web portals",
+    "portalAi": "Optional extra: AI Chat Assistant",
+    "portalAiText": "Users ask questions in plain English and get quick answers from their own data, inside the same portal. It is added as a later phase if you want it.",
+    "work": "Selected projects",
+    "workBtn": "View all projects",
+    "story": "How we work: brief, build, deliver.",
+    "reviews": "Trusted by returning clients",
+    "score": "4.9",
+    "scoreText": "Average rating from more than 410 client reviews on Fiverr.",
+    "faq": "Frequently asked questions",
+    "faqText": "Another question? Ask us in a free consultation."
+  },
+  "cta": {
+    "title": "Hand us the hard part.",
+    "hot": "hard part.",
+    "text": "Tell us about your project, and we will give you something you are proud to present. We confirm the scope and timeline before we start, and the initial consultation is free of charge.",
+    "points": [
+      "Most projects delivered within 48 to 72 hours",
+      "Three rounds of revisions included",
+      "Timeline confirmed before we start"
+    ],
+    "form": "Tell us about your project",
+    "formText": "Three short details are enough to begin.",
+    "formBtn": "Send enquiry",
+    "thanks": "Thank you. We have your enquiry.",
+    "thanksText": "We will reply by email. To speak sooner, choose a time that suits you."
+  },
+  "servicePage": {
+    "included": "What is included",
+    "apps": "Typical applications",
+    "appsText": "Select an application to request a quotation.",
+    "work": "{service} projects",
+    "workBtn": "View all projects",
+    "related": "Related articles",
+    "relatedBtn": "All articles",
+    "next": "Next service",
+    "explore": "Explore {service}"
+  },
+  "about": {
+    "title": "A data and presentation agency",
+    "hot": "agency",
+    "text": "Clients come to us with messy data, rough ideas or an important meeting ahead, and we give them something clear, accurate and ready to use.",
+    "heading": "Established in 2020 and built on client work",
+    "img": "dryden",
+    "owner": "/owner.webp",
+    "ownerName": "",
+    "ownerRole": "Founder, Hashtarg",
+    "more": "About Hashtarg",
+    "body": "Hashtarg was founded in 2020 as a data and presentation agency. Most providers do either data analysis or presentation design, so a client who needs both has to hire two people, explain the project twice and hope the numbers survive the handover. We do both under one roof.\n\nSince then, we have delivered more than 750 presentation and data analysis projects for businesses, consultants and teams in finance, consulting, education and retail, from first-time founders to established corporate teams.\n\nToday we also build custom web portals that put a business's data in one place. Our promise stays the same: hand us the hard part, and we give you something you are proud to present."
+  },
+  "pages": {
+    "services": "Presentation, data and web portal services",
+    "servicesHot": "services",
+    "servicesText": "Use our services separately or together, or let one team take your data all the way to a boardroom deck.",
+    "portfolio": "Our presentation and data portfolio",
+    "portfolioHot": "portfolio",
+    "portfolioText": "A selection of presentations and dashboards delivered for clients in finance, consulting, education and retail.",
+    "contact": "Contact our team",
+    "contactHot": "team",
+    "contactText": "Send us a message about your project, or schedule a consultation at a time that suits you.",
+    "quote": "Get a quote for your project",
+    "quoteHot": "quote",
+    "quoteText": "Tell us what you need and we will reply with a clear scope, timeline and price.",
+    "blog": "Insights on presentations and data",
+    "blogHot": "data",
+    "blogText": "Practical guidance on presentation design, Excel, Power BI and data storytelling, written by the Hashtarg team.",
+    "book": "Schedule a consultation",
+    "bookHot": "consultation",
+    "bookText": "A focused discussion of your requirements, with a recommendation on format, scope and timeline.",
+    "process": "How we work"
+  }
+}

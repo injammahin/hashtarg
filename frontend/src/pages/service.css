@@ -1,0 +1,25 @@
+/* Service pages: short content in plain cards. */
+.sv-top { position: relative; isolation: isolate; padding: clamp(130px, 16vh, 170px) 0 var(--sec); overflow: clip; }
+.sv-top > .wrap { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(32px, 6vw, 96px); align-items: center; }
+.sv-top h1 { font-size: clamp(36px, 4.4vw, 60px); line-height: 1.08; letter-spacing: -.025em; }
+.sv-top .lead { margin-top: 20px; max-width: 560px; color: var(--body); }
+.sv-crumb { display: flex; gap: 10px; margin-bottom: 18px; font-size: 15px; color: var(--mut, #756e61); } .sv-crumb a:hover { color: var(--ink); }
+.sv-box { position: relative; background: #fff; border: 1px solid var(--line); transition: border-color .3s; }
+.sv-box::before { content: ''; position: absolute; left: -1px; top: -1px; width: 15px; height: 15px; border-left: 2px solid var(--amber); border-top: 2px solid var(--amber); pointer-events: none; transition: width .5s var(--ease), height .5s var(--ease); }
+.sv-box:hover { border-color: #ecc979; } .sv-box:hover::before { width: 40px; height: 40px; }
+.sv-box > a { display: flex; flex-direction: column; gap: 10px; height: 100%; padding: 26px; }
+.sv-box small { font-size: 14px; color: #9a6a00; font-weight: 500; }
+.sv-box b { font: 500 clamp(19px, 1.6vw, 22px)/1.35 var(--head); color: var(--ink); }
+.sv-inc { padding: clamp(24px, 3vw, 38px); } .sv-inc h2 { margin-top: 22px; font-size: clamp(22px, 2vw, 27px); } .sv-inc .ticks { margin: 18px 0 0; }
+.sv-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: var(--sec); }
+.sv-tabs a { display: flex; align-items: center; gap: 8px; padding: 9px 14px; border: 1px solid var(--line); border-radius: var(--r); font-weight: 500; font-size: 15px; color: var(--body); transition: .25s; }
+.sv-tabs a:hover { border-color: #ecc979; color: var(--ink); } .sv-tabs a.active { background: var(--ink); border-color: var(--ink); color: #fff; }
+.sv-apps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.sv-apps a { min-height: 170px; } .sv-apps .ic { margin-top: auto; color: #c98a00; transition: transform .4s var(--ease); } .sv-apps a:hover .ic { transform: translateX(6px); }
+.sv-ai { margin-bottom: var(--sec); } .sv-ai .wp-ai { max-width: 760px; }
+.sv-reads { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.sv-reads p { color: var(--body); font-size: 15px; line-height: 1.55; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.sv-end { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-bottom: var(--sec); }
+.sv-end .more { margin-top: 8px; align-self: flex-start; }
+@media (max-width: 960px) { .sv-top > .wrap { grid-template-columns: 1fr; } .sv-apps { grid-template-columns: 1fr 1fr; } .sv-reads, .sv-end { grid-template-columns: 1fr; } }
+@media (max-width: 520px) { .sv-apps { grid-template-columns: 1fr; } .sv-apps a { min-height: 0; } }

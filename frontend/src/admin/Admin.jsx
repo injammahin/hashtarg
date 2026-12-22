@@ -1,0 +1,103 @@
+import { useEffect, useRef, useState } from 'react'
+import { Navigate, useLocation, useNavigate } from 'react-router-dom'
+import { motion } from 'framer-motion'
+import Icon from '../components/Icon'
+import Ribbons from '../components/Ribbons'
+import { db, useLoad, refresh } from '../booking/store'
+import { api } from '../api'
+import Dashboard from './Dashboard'
+import Quotes from './Quotes'
+import TopBar from './TopBar'
+import Confirm, { ask } from './Confirm'
+import Content, { guard } from './Content'
+import { Bookings, Cal, Hours, Detail } from './Bookings'
+import '../booking/booking.css'
+import './admin.css'
+
+const NAV = [
+  ['', [['dashboard', 'Dashboard', 'dash']]],
+  ['Requests', [['quotes', 'Quotations', 'brief'], ['bookings', 'Bookings', 'list'], ['calendar', 'Calendar', 'call'], ['availability', 'Availability', 'clock']]],
+  ['Website content', [['home', 'Home page', 'home'], ['services', 'Services', 'build'], ['portfolio', 'Portfolio', 'image'], ['blog', 'Blog', 'doc'], ['reviews', 'Reviews', 'star'], ['about', 'About and figures', 'user'], ['pages', 'Page headings', 'list'], ['seo', 'Search engines', 'search'], ['legal', 'Legal pages', 'doc'], ['settings', 'Site settings', 'sliders']]],
+]
+const keep = (k, d) => { try { return localStorage.getItem(k) ?? d } catch { return d } }
+const Logo = ({ dark }) => <img src={dark ? '/logo-light.png' : '/logo.png'} width="892" height="210" alt="Hashtarg" className="logo" />
+const ALL = NAV.flatMap(g => g[1]), REQ = ['dashboard', 'quotes', 'bookings', 'calendar']
+
+// The server decides who is signed in. `user` is undefined while it is being asked, and null when nobody is.
+export default function Admin() {
+  const [user, setUser] = useState(), [ended, setEnded] = useState(false), ok = !!user, tab = useLocation().pathname.split('/')[2], nav = useNavigate()
+  useEffect(() => {
+    const m = Object.assign(document.createElement('meta'), { name: 'robots', content: 'noindex' })
+    document.head.append(m); return () => m.remove()
+  }, [])
+  useEffect(() => {
+    api('admin/me', { quiet: true, timeout: 10000 }).then(setUser, () => setUser(null))
+    const f = () => setEnded(true) // the session ended while the panel was open
+    addEventListener('hashtarg:signout', f); return () => removeEventListener('hashtarg:signout', f)
+  }, [])
+  useEffect(() => { document.title = `${ok ? ALL.find(t => t[0] === tab)?.[1] || 'Admin' : 'Sign in'} | Hashtarg admin`; window.scrollTo(0, 0) }, [tab, ok])
+  const [dark, setDark] = useState(() => keep('hashtarg.theme') === 'dark')
+  useEffect(() => { document.documentElement.classList.toggle('adark', dark); localStorage.setItem('hashtarg.theme', dark ? 'dark' : 'light'); return () => document.documentElement.classList.remove('adark') }, [dark])
+  if (user === undefined) return <div className="login" role="status" aria-label="Loading" />
+  if (!ok) return <Login dark={dark} done={u => { setUser(u); nav('/admin/dashboard', { replace: true }) }} />
+  if (!ALL.some(t => t[0] === tab)) return <Navigate to="/admin/dashboard" replace />
+  const out = async () => {
+    if (!await guard()) return
+    try { await api('admin/logout', { method: 'POST', quiet: true }) } catch (e) { if (e.status !== 401) return ask({ icon: 'out', title: 'You are still signed in', text: e.message, yes: 'Close', only: true, safe: true }) }
+    setUser(null)
+  }
+  // When the session ends, the sign-in form is placed on top, so unsaved changes underneath are kept.
+  return <>{ended && <div className="relog"><Login dark={dark} note="Your session has ended. Sign in again to continue. Your unsaved changes are kept." done={u => { setUser(u); setEnded(false); refresh() }} /></div>}
+    <Shell ended={ended} tab={tab} dark={dark} setDark={setDark} go={async t => await guard() && nav('/admin/' + t)} out={out} /></>
+}
+
+function Login({ done, dark, note }) {
+  const [f, setF] = useState({ e: '', p: '', keep: false }), [err, setErr] = useState(''), [show, setShow] = useState(false), [busy, setBusy] = useState(false)
+  const submit = async e => {
+    e.preventDefault(); setErr('')
+    setBusy(true)
+    try { done(await api('admin/login', { method: 'POST', body: { email: f.e.trim(), password: f.p, keep: f.keep }, quiet: true })) } catch (x) { setErr(x.message); setBusy(false) }
+  }
+  return (
+    <div className="login"><Ribbons />
+      <motion.form onSubmit={submit} initial={{ opacity: 0, y: 26 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: .8, ease: [.16, 1, .3, 1] }}>
+        <Logo dark={dark} />
+        <div><h1>Sign in</h1><p>{note || 'Manage bookings and website content.'}</p></div>
+        {err && <p className="err" role="alert">{err}</p>}
+        <label>Email<input type="email" required autoComplete="username" value={f.e} onChange={e => setF({ ...f, e: e.target.value })} /></label>
+        <label>Password<span className="pw"><input type={show ? 'text' : 'password'} required autoComplete="current-password" value={f.p} onChange={e => setF({ ...f, p: e.target.value })} /><button type="button" onClick={() => setShow(!show)}>{show ? 'Hide' : 'Show'}</button></span></label>
+        <label className="keep"><input type="checkbox" checked={f.keep} onChange={e => setF({ ...f, keep: e.target.checked })} />Keep me signed in on this device</label>
+        <button className="btn amber" disabled={busy}>{busy ? 'Signing in' : 'Sign in'} <Icon n="arrow" s={18} /></button>
+        <a href="/">Return to website</a>
+      </motion.form></div>
+  )
+}
+
+function Shell({ tab, go, out, dark, setDark, ended }) {
+  const [id, setId] = useState(null), [list, err] = useLoad(db.listBookings, []), [quotes] = useLoad(db.listQuotes, []), pend = list.filter(b => b.status === 'pending').length, sel = list.find(b => b.id === id)
+  const [slim, setSlim] = useState(() => keep('hashtarg.sidebar') === 'slim'), [tip, setTip] = useState(null), t = useRef(0)
+  // New requests appear without reloading the page.
+  useEffect(() => {
+    const f = () => !document.hidden && !ended && refresh(), n = setInterval(f, 60000)
+    document.addEventListener('visibilitychange', f); return () => { clearInterval(n); document.removeEventListener('visibilitychange', f) }
+  }, [ended])
+  const flip = () => { const n = !slim; setSlim(n); setTip(null); localStorage.setItem('hashtarg.sidebar', n ? 'slim' : 'full') }
+  // While collapsed, each icon shows a label beside it. The label can be clicked as well, so it stays open while the pointer moves across.
+  const hide = () => { clearTimeout(t.current); t.current = setTimeout(() => setTip(null), 140) }
+  const label = (l, act) => slim ? { onPointerEnter: e => { clearTimeout(t.current); setTip({ l, act, y: e.currentTarget.getBoundingClientRect().top }) }, onPointerLeave: hide, 'aria-label': l } : {}
+  const pick = act => () => { setTip(null); act() }
+  return (
+    <div className={`adm ${slim ? 'slim' : ''}`}><Confirm />
+      <nav aria-label="Admin"><Logo dark={dark} /><img src="/mark.png" width="512" height="512" alt="Hashtarg" className="mk" />
+        <div className="scroll" data-lenis-prevent onScroll={() => setTip(null)}>{NAV.map(([g, items]) => <div key={g}>{g && <small>{g}</small>}{items.map(([k, l, i]) => <button key={k} aria-current={tab === k ? 'page' : undefined} onClick={pick(() => go(k))} {...label(l, () => go(k))}><Icon n={i} s={22} /><span>{l}</span>{(x => x > 0 && <em aria-label={`${x} new`}>{x}</em>)(k === 'bookings' ? pend : k === 'quotes' ? quotes.filter(x => x.status === 'new').length : 0)}</button>)}</div>)}</div></nav>
+      {tip && <button key={tip.l} type="button" tabIndex={-1} className="menutip" style={{ top: tip.y }} onPointerEnter={() => clearTimeout(t.current)} onPointerLeave={hide} onClick={pick(tip.act)}>{tip.l}</button>}
+      <div className="col"><TopBar pages={ALL} list={list} quotes={quotes} go={go} open={setId} dark={dark} setDark={setDark} slim={slim} flip={flip} out={out} logo={<Logo dark={dark} />} />
+      <main><motion.div key={tab} initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: .5, ease: [.16, 1, .3, 1] }}>
+        {err && !ended && REQ.includes(tab) && <p className="err" role="alert">Requests could not be loaded, so this page may be incomplete. {err.message} <button onClick={refresh}>Try again</button></p>}
+        {tab === 'dashboard' ? <Dashboard list={list} open={setId} go={go} /> : <><h1>{ALL.find(t => t[0] === tab)[1]}</h1>
+          {tab === 'quotes' ? <Quotes list={quotes} /> : tab === 'bookings' ? <Bookings list={list} open={setId} /> : tab === 'calendar' ? <Cal list={list} open={setId} /> : tab === 'availability' ? <Hours /> : <Content tab={tab} />}</>}
+      </motion.div></main></div>
+      {sel && !ended && <Detail key={sel.id} b={sel} close={() => setId(null)} />}
+    </div>
+  )
+}
