@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import Icon from '../components/Icon'
 import { PageHero, Reveal, Btn, Drift, Rise } from '../components/ui'
-import { CTA, Agree } from '../components/Convert'
+import { CTA, Agree, fill } from '../components/Convert'
 import { Founder, Process, Stats, say } from './Home'
 import { useContent } from '../content/content'
 import { db } from '../booking/store'
@@ -39,7 +39,7 @@ export function About() {
 }
 
 export function Contact() {
-  const { services, pages, site } = useContent()
+  const { services, pages, site, forms, contactPage: t } = useContent()
   const q = new URLSearchParams(location.search).get('service')
   const [sel, setSel] = useState(q ? [q] : []), [sent, setSent] = useState(''), [busy, setBusy] = useState(false)
   const tog = c => setSel(s => s.includes(c) ? s.filter(x => x !== c) : [...s, c])
@@ -47,26 +47,26 @@ export function Contact() {
     e.preventDefault(); const form = e.target
     const d = new FormData(form)
     setBusy(true)
-    try { await db.createQuote({ name: d.get('name'), email: d.get('email'), company: d.get('company'), details: d.get('msg'), kind: 'enquiry', services: sel.length ? sel : ['To be confirmed'], ...origin() }); form.reset(); setSel([]); setSent(`Thank you, ${d.get('name')}. We have your enquiry and will reply by email.`) }
-    catch (x) { setSent(x.status === 422 || x.status === 429 ? x.message : `Your enquiry could not be sent. Please try again, or write to ${site.email}.`) }
+    try { await db.createQuote({ name: d.get('name'), email: d.get('email'), company: d.get('company'), details: d.get('msg'), kind: 'enquiry', services: sel.length ? sel : ['To be confirmed'], ...origin() }); form.reset(); setSel([]); setSent(fill(t.sent, { name: d.get('name') })) }
+    catch (x) { setSent(x.status === 422 || x.status === 429 ? x.message : fill(forms.failed, { email: site.email })) }
     setBusy(false)
   }
   return (
     <><PageHero title={pages.contact} hot={pages.contactHot} text={pages.contactText} />
       <section className="wrap sec tight split form">
         <form onSubmit={send}>
-          <fieldset><legend>Services required</legend><div className="pick">{services.map(s => <button type="button" key={s.cat} aria-pressed={sel.includes(s.cat)} onClick={() => tog(s.cat)}><Icon n={s.icon} s={28} />{s.cat}</button>)}</div></fieldset>
-          <div className="two"><label>Full name<input name="name" required autoComplete="name" /></label><label>Business email<input name="email" type="email" required autoComplete="email" /></label></div>
-          <label>Company (optional)<input name="company" autoComplete="organization" /></label>
-          <label>Project details<textarea name="msg" required rows="6" placeholder="Scope, number of slides or type of data, and deadline" /></label>
-          <Btn kind="amber" type="submit" disabled={busy}>Send enquiry</Btn>
+          <fieldset><legend>{t.services}</legend><div className="pick">{services.map(s => <button type="button" key={s.cat} aria-pressed={sel.includes(s.cat)} onClick={() => tog(s.cat)}><Icon n={s.icon} s={28} />{s.cat}</button>)}</div></fieldset>
+          <div className="two"><label>{forms.name}<input name="name" required autoComplete="name" /></label><label>{forms.email}<input name="email" type="email" required autoComplete="email" /></label></div>
+          <label>{forms.company}<input name="company" autoComplete="organization" /></label>
+          <label>{t.details}<textarea name="msg" required rows="6" placeholder={t.detailsHint} /></label>
+          <Btn kind="amber" type="submit" disabled={busy}>{t.send}</Btn>
           <p className={sent ? 'sent' : 'muted'} role="status">{sent}</p><Agree />
         </form>
         <aside>
-          <p>Other ways to reach us</p>
-          <Link to="/get-a-quote"><Tile n="doc" /><span><b>{site.quote}</b>Scope, timeline and price</span><Icon n="arrow" /></Link>
-          <Link to="/book"><Tile n="call" /><span><b>{site.book}</b>30 minutes, free of charge</span><Icon n="arrow" /></Link>
-          <a href={`mailto:${site.email}`}><Tile n="mail" /><span><b>Email</b>{site.email}</span><Icon n="arrow" /></a>
+          <p>{t.other}</p>
+          <Link to="/get-a-quote"><Tile n="doc" /><span><b>{site.quote}</b>{t.quoteText}</span><Icon n="arrow" /></Link>
+          <Link to="/book"><Tile n="call" /><span><b>{site.book}</b>{t.bookText}</span><Icon n="arrow" /></Link>
+          <a href={`mailto:${site.email}`}><Tile n="mail" /><span><b>{t.emailLabel}</b>{site.email}</span><Icon n="arrow" /></a>
         </aside>
       </section></>
   )

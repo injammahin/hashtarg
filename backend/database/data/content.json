@@ -12,6 +12,7 @@
         "We build the story: the findings become one clear message for your audience",
         "We design the deck: a polished, on-brand presentation ready for the boardroom"
       ],
+      "about": "Most organisations have the numbers but not the story. This service takes your spreadsheets, exports and reports, finds what matters and turns it into a clear, persuasive presentation.\n\nIt is designed for leaders who need to present results, request decisions or win support, and who want one team to handle the analysis, the message and the design.",
       "fit": [
         "Board and investor meetings",
         "Quarterly business reviews",
@@ -40,6 +41,7 @@
         "A structured narrative from introduction to conclusion",
         "Files prepared for both presentation and print"
       ],
+      "about": "A PowerPoint presentation is often the first impression your audience has of your business. We design custom, on-brand slides that make your message clear and keep attention from the first slide to the last.\n\nIt is suited to founders, sales teams and executives preparing for investors, clients or conferences, who need a deck that is easy to present and simple to update.",
       "fit": [
         "Investor and pitch presentations",
         "Company profiles",
@@ -68,6 +70,7 @@
         "Layouts optimised for screen and projector",
         "Efficient turnaround with no compromise on quality"
       ],
+      "about": "Google Slides is the natural choice for teams that work together in the cloud. We create professional presentations and templates that stay fully editable, so your team can update and share them with ease.\n\nIt is suited to companies, trainers and agencies that need consistent, on-brand slides used by many people across the organisation.",
       "fit": [
         "Corporate templates",
         "Training materials",
@@ -96,6 +99,7 @@
         "Clear charts and visual data summaries",
         "Designed for confident use by non-technical teams"
       ],
+      "about": "Excel holds the data many businesses rely on, but raw sheets rarely give quick answers. We clean and structure your data, then build dashboards, pivot tables and charts that make the numbers easy to read.\n\nIt is suited to managers and finance teams who need reliable reports in a workbook they already know, without technical expertise.",
       "fit": [
         "Sales reporting",
         "Financial summaries",
@@ -124,6 +128,7 @@
         "Direct connection to your live data sources",
         "Visual reporting suitable for board-level review"
       ],
+      "about": "Power BI turns data from many sources into live, interactive reports. We connect your data, model it correctly and design dashboards that show performance at a glance and allow deeper analysis when needed.\n\nIt is suited to organisations that want up-to-date reporting for leadership, operations and finance, shared securely across teams.",
       "fit": [
         "Executive overviews",
         "Operations monitoring",
@@ -155,6 +160,7 @@
         "Secure logins with access levels",
         "Your own branding, on desktop and mobile"
       ],
+      "about": "When reports and spreadsheets are no longer enough, a custom web portal gives your team one secure place to see the figures that matter, updated from your own data.\n\nIt is suited to businesses with several locations, teams or data sources that need branded, role-based access to their performance on any device.",
       "fit": [
         "Sales and revenue tracking",
         "Operations across several locations",
@@ -569,6 +575,11 @@
     "quoteText": "Request a quote for PowerPoint, Google Slides, Excel or Power BI work. Answer a few short questions and receive a clear scope, timeline and price.",
     "book": "Book a Free 30-Minute Consultation | Hashtarg",
     "bookText": "Choose a time for a free 30-minute consultation about your presentation, Excel or Power BI project. Meet by Google Meet, Zoom or WhatsApp.",
+    "privacy": "Privacy Policy | Hashtarg",
+    "privacyText": "How Hashtarg collects, uses and protects the personal information and project files you share with us.",
+    "terms": "Terms and Conditions | Hashtarg",
+    "termsText": "The terms for Hashtarg presentation design and data analysis services: quotations, payment, revisions, ownership and confidentiality.",
+    "notFound": "Page not found | Hashtarg",
     "blog": "Presentation Design, Excel and Power BI Blog | Hashtarg",
     "blogText": "Practical guides to presentation design, pitch decks, Excel, Power BI, dashboards and data storytelling, written by the Hashtarg team.",
     "faq": [
@@ -581,6 +592,12 @@
   },
   "legal": {
     "updated": "2026-12-21",
+    "updatedLabel": "Last updated: {date}",
+    "toc": "On this page",
+    "privacyTitle": "Privacy policy",
+    "privacyHot": "policy",
+    "termsTitle": "Terms and conditions",
+    "termsHot": "conditions",
     "privacy": "This policy explains what information Hashtarg (\"we\", \"us\") collects through this website and during a project, why we use it and the choices you have.\n\n## Information we collect\n\n- **Details you send us:** your name, email address, company, phone number and the project information you enter in a quotation, enquiry or booking form.\n- **Project files:** presentations, documents, data and brand material that you share so that we can carry out the work.\n- **How you reached us:** the page from which you sent a form, the first page you visited, the website that referred you and any campaign tags in the link.\n- **Usage statistics:** if analytics is active on this website, and only after you accept it, information about the pages visited and the type of device used.\n\nWe do not ask for payment card details on this website.\n\n## How we use it\n\n- To reply to your enquiry, prepare a quotation and arrange a consultation.\n- To carry out the work you have ordered and to support you afterwards.\n- To keep business records that the law requires.\n- To understand which pages and campaigns are useful, and to improve the website.\n\nWe do not sell your personal information.\n\n## Our legal basis\n\nWhere data protection law requires a legal basis, we rely on your request or our contract with you when we prepare a quotation or deliver work, on our legitimate interest in running and improving our business, on legal obligations for record keeping, and on your consent for analytics.\n\n## Project files and confidential data\n\nWe use your files only to deliver your project. Please remove personal information that is not needed before you send a file, such as names, addresses or account numbers in a spreadsheet. We do not show your work in our portfolio when you have asked us to keep it confidential.\n\n## Who receives information\n\nWe share information only with service providers that help us operate, such as website hosting, form delivery, email, file storage, video meetings and, where active, analytics. They may process information in other countries. If you order through a marketplace such as Fiverr, its own privacy policy also applies. We may disclose information when the law requires it.\n\n## Cookies and browser storage\n\nThe website uses browser storage that is necessary for it to work, for example to remember your choice about analytics and how you reached the site during a visit. Analytics cookies are set only if you accept them. You can remove both in your browser settings at any time.\n\n## How long we keep it\n\nWe keep enquiries and project records only for as long as they are needed for the purposes above or required by law. You may ask us to delete your project files after delivery.\n\n## Your rights\n\nDepending on where you live, you may have the right to access, correct, delete or receive a copy of your personal information, to object to or restrict its use, and to withdraw consent. To make a request, write to [info@hashtarg.com](mailto:info@hashtarg.com). You may also complain to your local data protection authority.\n\n## Security\n\nWe take reasonable measures to protect the information you share. No method of transmission or storage is completely secure, so please tell us in advance if your files need special handling.\n\n## Children\n\nOur services are intended for businesses and are not directed at children.\n\n## Changes and contact\n\nWe may update this policy and will show the date of the latest version at the top of this page. For any question, write to [info@hashtarg.com](mailto:info@hashtarg.com).",
     "terms": "These terms apply to the use of this website and to the presentation design and data analysis services provided by Hashtarg (\"we\", \"us\"). A written quotation may contain additional terms. If the two differ, the quotation applies.\n\n## Quotations and orders\n\nA request sent through this website is not an order. We reply with a quotation that sets out the scope, timeline and price. An agreement begins when you accept the quotation in writing.\n\nOrders placed through a marketplace such as Fiverr are also subject to the terms of that marketplace.\n\n## Consultations\n\nThe initial 30-minute consultation is free of charge and does not oblige you to place an order. If you cannot attend, please let us know as early as possible so that the time can be offered to someone else.\n\n## Your responsibilities\n\n- Provide complete and accurate content, data and brand material on time.\n- Make sure you have the right to use and share the material you send.\n- Name one person who can give feedback and approve the work.\n- Check all text and figures before you use the final files.\n\nDelays in receiving content or feedback may move the delivery date.\n\n## Revisions and changes\n\nThe number of revision rounds is stated in the quotation. Requests that go beyond the agreed scope are quoted separately before we begin them.\n\n## Prices and payment\n\nPrices, currency, payment dates and any deposit are stated in the quotation. Bank fees and taxes that apply in your country are your responsibility unless the quotation says otherwise. We may pause work when a payment is overdue.\n\n## Cancellation and refunds\n\nYou may cancel a project in writing at any time. Work completed up to that date remains payable. Any refund of an advance payment is calculated from the work not yet carried out. Your statutory rights are not affected.\n\n## Ownership\n\nAfter full payment, you own the final files made for you. Drafts and unused concepts remain ours. Fonts, stock images, icons and software may be covered by the licence of their owner, and we will tell you when a licence is needed.\n\n## Portfolio use\n\nWe may show completed work in our portfolio unless you ask us in writing to keep it confidential. We do not publish confidential figures.\n\n## Confidentiality\n\nBoth sides keep confidential information private and use it only for the project. We can agree a separate confidentiality agreement before you share any files.\n\n## Data analysis\n\nOur analysis is based on the data you provide. It supports your decisions but is not financial, legal, tax or investment advice. You remain responsible for decisions made with the results.\n\n## Liability\n\nWe carry out our work with reasonable skill and care. To the extent the law allows, we are not liable for indirect losses, and our total liability for a project is limited to the amount you paid for it. Nothing in these terms limits liability that cannot be limited by law.\n\n## Website content\n\nThe text, design and images on this website may not be copied for commercial use without permission. Articles are provided for general information.\n\n## Applicable law\n\nThese terms are governed by the law of the country in which Hashtarg is established, unless mandatory consumer law in your country provides otherwise. We ask that both sides first try to resolve any disagreement by discussion.\n\n## Contact\n\nQuestions about these terms can be sent to [info@hashtarg.com](mailto:info@hashtarg.com)."
   },
@@ -600,7 +617,203 @@
     "linkedin": "https://www.linkedin.com/company/hashtarg/",
     "instagram": "https://www.instagram.com/_hashtarg_",
     "facebook": "https://www.facebook.com/profile.php?id=61592447143190",
-    "x": "https://x.com/_hashtarg_"
+    "x": "https://x.com/_hashtarg_",
+    "navServices": "Services",
+    "navPortfolio": "Portfolio",
+    "navAbout": "About",
+    "navBlog": "Blog",
+    "navContact": "Contact",
+    "footServices": "Services",
+    "footCompany": "Company",
+    "footContact": "Contact",
+    "privacyLink": "Privacy policy",
+    "termsLink": "Terms and conditions",
+    "copyright": "Hashtarg",
+    "freeBtn": "Free consultation",
+    "waAria": "Contact Hashtarg on WhatsApp",
+    "consent": "May we use analytics cookies to understand how this website is used?",
+    "decline": "Decline",
+    "accept": "Accept"
+  },
+  "forms": {
+    "name": "Full name",
+    "email": "Business email",
+    "company": "Company (optional)",
+    "back": "Back",
+    "next": "Continue",
+    "viewWork": "View our work",
+    "agree": "By sending this form you accept our [terms](/terms-and-conditions) and [privacy policy](/privacy-policy).",
+    "failed": "Your enquiry could not be sent. Please try again, or write to {email}."
+  },
+  "contactPage": {
+    "services": "Services required",
+    "details": "Project details",
+    "detailsHint": "Scope, number of slides or type of data, and deadline",
+    "send": "Send enquiry",
+    "sent": "Thank you, {name}. We have your enquiry and will reply by email.",
+    "other": "Other ways to reach us",
+    "quoteText": "Scope, timeline and price",
+    "bookText": "30 minutes, free of charge",
+    "emailLabel": "Email"
+  },
+  "quotePage": {
+    "steps": [
+      "Services",
+      "Scope",
+      "Timing and budget",
+      "Your details"
+    ],
+    "q1": "Which services do you require?",
+    "q1Hint": "Select one or more.",
+    "pickError": "Please select at least one service.",
+    "q2": "How large is the project?",
+    "q2Hint": "An estimate is sufficient. Skip anything you are not sure about.",
+    "slidesLabel": "Number of slides",
+    "slides": [
+      "Up to 10 slides",
+      "11 to 25 slides",
+      "26 to 50 slides",
+      "More than 50 slides"
+    ],
+    "dashLabel": "Number of dashboards",
+    "dash": [
+      "One dashboard",
+      "Two or three dashboards",
+      "Four or more dashboards"
+    ],
+    "readyLabel": "Your content",
+    "ready": [
+      "Content is ready: Text and data are final",
+      "Partly prepared: Some material is available",
+      "Support needed with content: We help structure and write it"
+    ],
+    "q3": "When do you need it, and what is the budget?",
+    "q3Hint": "This helps us recommend a suitable scope.",
+    "whenLabel": "Deadline",
+    "when": [
+      "Within 3 days",
+      "Within 1 week",
+      "Within 2 to 4 weeks",
+      "Flexible"
+    ],
+    "budgetLabel": "Budget",
+    "budget": [
+      "Under $250",
+      "$250 to $1,000",
+      "$1,000 to $5,000",
+      "More than $5,000",
+      "Not decided"
+    ],
+    "q4": "Where should we send the quotation?",
+    "q4Hint": "We use these details only to reply to your request.",
+    "phone": "Phone or WhatsApp (optional)",
+    "purpose": "Purpose (optional)",
+    "details": "Project details",
+    "detailsHint": "Audience, objective and any specific requirements",
+    "submit": "Submit request",
+    "failed": "Your request could not be sent. Please try again, or write to {email}.",
+    "summary": "Your request",
+    "count": "{n} of {total}",
+    "sumServices": "Services",
+    "sumSize": "Size",
+    "sumContent": "Content",
+    "sumDeadline": "Deadline",
+    "sumBudget": "Budget",
+    "none": "Not selected",
+    "talk": "Prefer to talk first?",
+    "after": [
+      "We review your request: Your requirements are read by the people who will do the work.",
+      "You receive a quotation: It sets out a clear scope, timeline and price.",
+      "You decide: Work begins only after you approve the quotation."
+    ],
+    "doneTitle": "Your request has been received",
+    "doneHot": "received",
+    "doneText": "Thank you, {name}. We will review your requirements and send a quotation to {email}.",
+    "ref": "Reference"
+  },
+  "bookPage": {
+    "steps": [
+      "Service",
+      "Date and time",
+      "Your details"
+    ],
+    "summary": "Consultation",
+    "duration": "Duration",
+    "durationText": "{n} minutes, free of charge",
+    "service": "Service",
+    "date": "Date and time",
+    "zone": "Time zone",
+    "none": "Not selected yet",
+    "q1": "Which services do you require?",
+    "q1Hint": "Select one or more.",
+    "q2": "Select a date and time",
+    "q2Hint": "Times are shown in your time zone, {zone}.",
+    "calError": "The calendar could not be loaded.",
+    "retry": "Try again",
+    "pickDay": "Select a date to view the available times.",
+    "noTimes": "No times remain on this date. Please select another.",
+    "morning": "Morning",
+    "afternoon": "Afternoon",
+    "evening": "Evening",
+    "available": "{n} times available",
+    "unavailable": "unavailable",
+    "q3": "Your details",
+    "q3Hint": "We use this information only to prepare for and confirm the meeting.",
+    "whatsapp": "WhatsApp number",
+    "phone": "Phone (optional)",
+    "method": "Preferred meeting method",
+    "details": "Project details (optional)",
+    "detailsHint": "Objective, scope and deadline",
+    "submit": "Confirm booking",
+    "taken": "That time is no longer available. Please select another.",
+    "failed": "Your booking could not be saved. Please try again, or write to {email}.",
+    "doneTitle": "Consultation requested",
+    "doneHot": "requested",
+    "thanks": "Thank you, {name}",
+    "thanksText": "Your request for {date} at {time} has been recorded. We will contact you at {email} to confirm the meeting.",
+    "ref": "Booking reference",
+    "calendar": "Add to calendar"
+  },
+  "blogPage": {
+    "search": "Search articles",
+    "all": "All",
+    "topics": "Filter by topic",
+    "read": "Read article",
+    "minutes": "{n} min read",
+    "noHits": "No articles match “{q}”.",
+    "showAll": "Show all articles",
+    "home": "Home",
+    "blog": "Blog",
+    "toc": "In this article",
+    "key": "Key points",
+    "faq": "Frequently asked questions",
+    "byline": "Written by the Hashtarg team",
+    "copy": "Copy link",
+    "copied": "Link copied",
+    "service": "View the service",
+    "more": "Continue reading",
+    "allBtn": "All articles",
+    "inlineTitle": "Would you like this done for you?",
+    "inlineText": "Our team prepares {service} for business clients. Tell us what you need and receive a clear scope and price.",
+    "missing": "Article not found",
+    "missingText": "This article may have been moved or renamed.",
+    "missingBtn": "View all articles"
+  },
+  "labels": {
+    "all": "All",
+    "filter": "Filter projects",
+    "before": "Before",
+    "after": "After",
+    "compare": "Compare before and after",
+    "prev": "Previous project",
+    "next": "Next project",
+    "close": "Close",
+    "menu": "Menu",
+    "crumb": "Breadcrumb",
+    "lost": "Page not found",
+    "lostText": "The page may have been moved or renamed.",
+    "lostHome": "Go to the home page",
+    "lostServices": "View our services"
   },
   "hero": {
     "title": "Sharpen your message. Hit your target.",
@@ -646,6 +859,10 @@
     "faqText": "Another question? Ask us in a free consultation."
   },
   "cta": {
+    "nameLabel": "Name",
+    "serviceLabel": "Service",
+    "detailsLabel": "What do you need?",
+    "detailsHint": "For example: a 15-slide investor deck by 20 March",
     "title": "Hand us the hard part.",
     "hot": "hard part.",
     "text": "Tell us about your project, and we will give you something you are proud to present. We confirm the scope and timeline before we start, and the initial consultation is free of charge.",
@@ -661,6 +878,10 @@
     "thanksText": "We will reply by email. To speak sooner, choose a time that suits you."
   },
   "servicePage": {
+    "aboutTag": "About this service",
+    "about": "What {service} is for",
+    "aboutBtn": "Discuss your project",
+    "facts": "Why clients choose us",
     "included": "What is included",
     "apps": "Typical applications",
     "appsText": "Select an application to request a quotation.",

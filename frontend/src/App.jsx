@@ -51,8 +51,8 @@ function Site() {
             <Route path="/get-a-quote" element={<Quote />} />
             <Route path="/blog" element={<Blog />} />
             <Route path="/blog/:slug" element={<Post />} />
-            <Route path="/privacy-policy" element={<Legal k="privacy" title="Privacy policy" hot="policy" />} />
-            <Route path="/terms-and-conditions" element={<Legal k="terms" title="Terms and conditions" hot="conditions" />} />
+            <Route path="/privacy-policy" element={<Legal k="privacy" />} />
+            <Route path="/terms-and-conditions" element={<Legal k="terms" />} />
             <Route path="*" element={<NotFound />} />
           </Routes></Suspense>
         </motion.main>

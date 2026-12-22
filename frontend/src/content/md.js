@@ -52,7 +52,7 @@ const one = b => ({
   bars: () => `<p><b>${esc(b.t)}</b>: ${b.l.map(x => `${esc(x.n)} ${x.v}`).join(', ')}</p>`, pair: () => b.l.map(x => `<p><b>${esc(x.h)}:</b> ${inl(x.t)}</p>`).join(''),
   image: () => b.cap ? `<p>${esc(b.cap)}</p>` : '',
 })[b.k]()
-export const postHtml = p => `<main class="wrap post-static"><nav><a href="/">Home</a> / <a href="/blog/">Blog</a></nav><article><h1>${esc(p.t)}</h1><p>${esc(p.s)}</p><p>${esc(p.c)} · ${month(p.d)}</p><h2>Key points</h2><ul>${(p.key || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul>${parse(p.body).map(one).join('')}${faqs(p).length ? `<h2>Frequently asked questions</h2>${faqs(p).map(f => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')}` : ''}</article></main>`
+export const postHtml = (p, t = { home: 'Home', blog: 'Blog', key: 'Key points', faq: 'Frequently asked questions' }) => `<main class="wrap post-static"><nav><a href="/">${esc(t.home)}</a> / <a href="/blog/">${esc(t.blog)}</a></nav><article><h1>${esc(p.t)}</h1><p>${esc(p.s)}</p><p>${esc(p.c)} · ${month(p.d)}</p><h2>${esc(t.key)}</h2><ul>${(p.key || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul>${parse(p.body).map(one).join('')}${faqs(p).length ? `<h2>${esc(t.faq)}</h2>${faqs(p).map(f => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')}` : ''}</article></main>`
 export const listHtml = (posts, pages) => `<main class="wrap post-static"><h1>${esc(pages.blog)}</h1><p>${esc(pages.blogText)}</p>${posts.map(p => `<article><h2><a href="/blog/${slugOf(p)}/">${esc(p.t)}</a></h2><p>${esc(p.s)}</p></article>`).join('')}</main>`
 export const escape = esc
 export const htmlOf = text => parse(text).map(one).join('')

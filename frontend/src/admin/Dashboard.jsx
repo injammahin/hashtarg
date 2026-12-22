@@ -21,8 +21,8 @@ function Donut({ data, unit, anim, center }) {
     <ul>{data.map(d => <li key={d.n}><i style={{ background: d.c }} />{d.n}<b>{d.v}</b><small>{total ? Math.round(d.v / total * 100) : 0}%</small></li>)}</ul></div>
 }
 
-export default function Dashboard({ list, open, go }) {
-  const { work, services, reviews } = useContent(), [days, setDays] = useState(30), anim = !useReducedMotion()
+export default function Dashboard({ list, quotes = [], open, go }) {
+  const { work, services, reviews, posts } = useContent(), [days, setDays] = useState(30), anim = !useReducedMotion()
   const d = useMemo(() => {
     const now = Date.now(), end = new Date().setHours(24, 0, 0, 0), from = end - days * DAY, step = days > 100 ? 28 : days > 60 ? 7 : 3, n = Math.ceil(days / step)
     const inR = (b, a, z) => { const t = +new Date(b.created); return t >= a && t < z }
@@ -37,10 +37,14 @@ export default function Dashboard({ list, open, go }) {
   const sample = list.some(b => b.sample), diff = (a, b, s = '') => a - b === 0 ? 'No change from the previous period' : `${a > b ? '+' : ''}${a - b}${s} from the previous period`
   const demand = services.map(s => ({ n: s.cat, v: d.cur.filter(b => b.services.includes(s.cat)).length })).sort((a, b) => b.v - a.v)
   const kpis = [['Consultation requests', d.cur.length, diff(d.cur.length, d.prev.length), 'v', d.bins], ['Confirmation rate', d.rate[0] + '%', diff(...d.rate, ' points'), 'ok', d.bins], ['Individual clients', d.cl[0], diff(...d.cl), 'cl', d.bins], ['Upcoming consultations', d.up.length, `${d.next.reduce((a, x) => a + x.v, 0)} in the next 7 days`, 'v', d.next]]
-  const pend = list.filter(b => b.status === 'pending').length
+  const pend = list.filter(b => b.status === 'pending').length, enq = quotes.filter(q => q.kind === 'enquiry'), quo = quotes.filter(q => q.kind !== 'enquiry')
+  // Totals of what is stored now, each linked to the page where it is managed.
+  const sum = [['quotes', 'Quotation requests', quo.length, `${quo.filter(q => q.status === 'new').length} awaiting a reply`, 'brief'], ['quotes', 'Enquiries', enq.length, `${enq.filter(q => q.status === 'new').length} awaiting a reply`, 'mail'],
+    ['bookings', 'Bookings', list.length, `${pend} awaiting confirmation`, 'call'], ['services', 'Services', services.filter(s => !s.own).length, (o => o ? `And ${o} separate ${o === 1 ? 'service' : 'services'}` : 'Each with its own page')(services.filter(s => s.own).length), 'build'], ['portfolio', 'Projects', work.length, `${reviews.length} client reviews`, 'image'], ['blog', 'Articles', (posts || []).length, 'Published on the blog', 'doc']]
 
   return <div className="dash">
-    <div className="top"><div><h1>Dashboard</h1><p>{pend ? <>{pend} {pend === 1 ? 'request is' : 'requests are'} awaiting confirmation. <button onClick={() => go('bookings')}>Review requests</button></> : 'No requests are awaiting confirmation.'}</p></div>
+    <div className="osum">{sum.map(([k, l, v, s, i], n) => <motion.button key={l} type="button" onClick={() => go(k)} initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: .45, delay: .04 * n, ease: [.16, 1, .3, 1] }}><span className="tile"><Icon n={i} s={20} /></span><span><small>{l}</small><b>{v}</b><em>{s}</em></span><Icon n="arrow" s={16} /></motion.button>)}</div>
+    <div className="top"><div><h2>Consultation activity</h2><p>{pend ? <>{pend} {pend === 1 ? 'request is' : 'requests are'} awaiting confirmation. <button onClick={() => go('bookings')}>Review requests</button></> : 'No requests are awaiting confirmation.'}</p></div>
       <div className="seg" role="group" aria-label="Period">{[[30, '30 days'], [90, '90 days'], [364, '12 months']].map(([n, l]) => <button key={n} aria-pressed={days === n} onClick={() => setDays(n)}>{l}</button>)}</div></div>
     {sample ? <p className="note">The dashboard includes sample bookings for demonstration. <button onClick={async () => await ask({ title: 'Remove the sample data?', text: 'All sample bookings will be deleted. Real bookings are kept.', yes: 'Remove' }) && db.removeSamples()}>Remove sample data</button></p>
       : !list.length && <p className="note">There are no bookings yet, so the charts are empty. <button onClick={() => db.addSamples(services.map(s => s.cat))}>Add sample data to preview them</button></p>}

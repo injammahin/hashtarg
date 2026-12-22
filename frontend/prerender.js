@@ -25,23 +25,23 @@ function pagesFor(c) {
   const act = `<p>${a('/get-a-quote/', c.site.quote)} ${a('/book/', c.site.book)}</p>`
   const svcList = ul(services.map(s => `${a(s.path + '/', s.title)}: ${esc(s.text)}`)), postList = l => ul(l.map(x => a(`/blog/${slugOf(x)}/`, x.t)))
   const how = `<h2>${esc(p.process)}</h2>${ul(c.steps.map(s => `<b>${esc(s.t)}.</b> ${esc(s.d)}`))}`
-  const top = `<nav>${[['/', 'Hashtarg'], ['/services/', 'Services'], ['/portfolio/', 'Portfolio'], ['/about/', 'About'], ['/blog/', 'Blog'], ['/contact/', 'Contact']].map(x => a(...x)).join(' ')}</nav>`
-  const end = `<footer><p>${esc(c.site.footer)}</p>${a('mailto:' + c.site.email, c.site.email)} ${a('/privacy-policy/', 'Privacy policy')} ${a('/terms-and-conditions/', 'Terms and conditions')}</footer>`
+  const top = `<nav>${[['/', c.site.copyright], ['/services/', c.site.navServices], ['/portfolio/', c.site.navPortfolio], ['/about/', c.site.navAbout], ['/blog/', c.site.navBlog], ['/contact/', c.site.navContact]].map(x => a(...x)).join(' ')}</nav>`
+  const end = `<footer><p>${esc(c.site.footer)}</p>${a('mailto:' + c.site.email, c.site.email)} ${a('/privacy-policy/', c.site.privacyLink)} ${a('/terms-and-conditions/', c.site.termsLink)}</footer>`
   const main = (h1, text, body) => `${top}<main><h1>${esc(h1)}</h1><p>${esc(text)}</p>${body}</main>${end}`
 
   // The text of each page. It mirrors what visitors see once the page has loaded.
   const BODY = {
-    '/': main(c.hero.title, c.cta.text, `${act}<h2>${esc(c.home.services)}</h2>${svcList}<h2>${esc(c.home.work)}</h2>${work.slice(0, 6).map(pic).join('')}${how}<h2>${esc(c.about.heading)}</h2><p>${esc(c.about.body.split('\n\n')[0])}</p>${faq(c.seo.faq)}<h2>Articles</h2>${postList(posts)}`),
+    '/': main(c.hero.title, c.cta.text, `${act}<h2>${esc(c.home.services)}</h2>${svcList}<h2>${esc(c.home.work)}</h2>${work.slice(0, 6).map(pic).join('')}${how}<h2>${esc(c.about.heading)}</h2>${htmlOf(c.about.body.split(/\n\s*\n/).slice(0, 2).join('\n\n'))}${faq(c.seo.faq)}<h2>Articles</h2>${postList(posts)}`),
     '/services/': main(p.services, p.servicesText, svcList + how + act),
     '/portfolio/': main(p.portfolio, p.portfolioText, work.map(w => `<h2>${esc(w.t)}</h2><p>${esc(w.d)}, ${esc(w.c)}</p>${pic(w)}`).join('') + act),
-    '/about/': main(c.about.title, c.about.text, `<h2>${esc(c.about.heading)}</h2>${c.about.body.split('\n\n').map(x => `<p>${esc(x)}</p>`).join('')}${how}${act}`),
+    '/about/': main(c.about.title, c.about.text, `<h2>${esc(c.about.heading)}</h2>${htmlOf(c.about.body)}${how}${act}`),
     '/contact/': main(p.contact, p.contactText, `<p>${a('mailto:' + c.site.email, c.site.email)}</p>${act}`),
     '/get-a-quote/': main(p.quote, p.quoteText, svcList), '/book/': main(p.book, p.bookText, svcList),
-    '/privacy-policy/': main('Privacy policy', `Last updated: ${c.legal.updated}`, htmlOf(c.legal.privacy)),
-    '/terms-and-conditions/': main('Terms and conditions', `Last updated: ${c.legal.updated}`, htmlOf(c.legal.terms)),
+    '/privacy-policy/': main(c.legal.privacyTitle, c.legal.updatedLabel.replaceAll('{date}', c.legal.updated), htmlOf(c.legal.privacy)),
+    '/terms-and-conditions/': main(c.legal.termsTitle, c.legal.updatedLabel.replaceAll('{date}', c.legal.updated), htmlOf(c.legal.terms)),
   }
   const howOf = s => s.steps?.length ? `<h2>${esc(p.process)}</h2>${ul(s.steps.map(x => `<b>${esc(x.slice(0, x.indexOf(':')))}.</b> ${esc(x.slice(x.indexOf(':') + 1).trim())}`))}` : how
-  for (const s of services) BODY[s.path + '/'] = main(s.title, s.text, `${act}<h2>${esc(t.included)}</h2>${ul(s.points.map(esc))}<h2>${esc(t.apps)}</h2>${ul(s.fit.map(esc))}<h2>${esc(t.work.replaceAll('{service}', s.cat))}</h2>${work.filter(w => w.c === s.cat).map(pic).join('')}${howOf(s)}${faq(s.faq)}<h2>${esc(t.related)}</h2>${postList(posts.filter(x => x.svc === s.cat))}`)
+  for (const s of services) BODY[s.path + '/'] = main(s.title, s.text, `${act}${s.about ? `<h2>${esc((t.about || '').replaceAll('{service}', s.cat))}</h2>${htmlOf(s.about)}` : ''}<h2>${esc(t.included)}</h2>${ul(s.points.map(esc))}<h2>${esc(t.apps)}</h2>${ul(s.fit.map(esc))}<h2>${esc(t.work.replaceAll('{service}', s.cat))}</h2>${work.filter(w => w.c === s.cat).map(pic).join('')}${howOf(s)}${faq(s.faq)}<h2>${esc(t.related)}</h2>${postList(posts.filter(x => x.svc === s.cat))}`)
   return { BODY, main, svcList }
 }
 
@@ -60,8 +60,8 @@ export default () => ({ name: 'hashtarg-prerender', apply: 'build', configResolv
     fs.mkdirSync(out + url, { recursive: true }); write(url + 'index.html', html(m.title, m.text, head, blog ? body : `<div class="plain">${body}</div>`))
     return { url, date: m.date, imgs: own ? [m.img] : url === '/portfolio/' ? work.map(w => file(w.img)) : work.filter(w => services.some(s => s.path + '/' === url && s.cat === w.c)).map(w => file(w.img)) }
   }
-  const done = [...Object.entries(BODY).filter(x => x[0] !== '/').map(([u, b]) => page(u, b)), page('/blog/', listHtml(posts, p), true), ...posts.map(x => page(`/blog/${slugOf(x)}/`, postHtml(x), true)), page('/', BODY['/'])]
-  write('/404.html', html('Page not found | Hashtarg', 'This page may have been moved or renamed.', '<meta name="robots" content="noindex">' + quiet, `<div class="plain">${main('Page not found', 'The page may have been moved or renamed.', svcList)}</div>`))
+  const done = [...Object.entries(BODY).filter(x => x[0] !== '/').map(([u, b]) => page(u, b)), page('/blog/', listHtml(posts, p), true), ...posts.map(x => page(`/blog/${slugOf(x)}/`, postHtml(x, c.blogPage), true)), page('/', BODY['/'])]
+  write('/404.html', html(c.seo.notFound, c.labels.lostText, '<meta name="robots" content="noindex">' + quiet, `<div class="plain">${main(c.labels.lost, c.labels.lostText, svcList)}</div>`))
   write('/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${done.reverse().map(d => `<url><loc>${SITE + d.url}</loc>${d.date ? `<lastmod>${d.date}</lastmod>` : ''}${d.imgs.map(i => `<image:image><image:loc>${full(i)}</image:loc></image:image>`).join('')}</url>`).join('\n')}\n</urlset>\n`)
   write('/robots.txt', `User-agent: *\nDisallow: /admin\n\nSitemap: ${SITE}/sitemap.xml\n`)
   write('/feed.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Hashtarg blog</title><link>${SITE}/blog/</link><description>${esc(p.blogText)}</description><language>en</language><atom:link href="${SITE}/feed.xml" rel="self" type="application/rss+xml"/>\n${posts.map(x => `<item><title>${esc(x.t)}</title><link>${SITE}/blog/${slugOf(x)}/</link><guid>${SITE}/blog/${slugOf(x)}/</guid><pubDate>${new Date(x.d + 'T09:00:00Z').toUTCString()}</pubDate><description>${esc(x.s)}</description></item>`).join('\n')}\n</channel></rss>\n`)

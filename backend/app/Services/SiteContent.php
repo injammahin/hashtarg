@@ -23,7 +23,7 @@ class SiteContent
 {
     /** List name => [model, [name in the API => column]] */
     private const LISTS = [
-        'services' => [Service::class, ['path' => 'path', 'icon' => 'icon', 'cat' => 'name', 'title' => 'title', 'word' => 'short_name', 'text' => 'description', 'points' => 'points', 'fit' => 'applications', 'cover' => 'image', 'faq' => 'faq', 'own' => 'separate', 'steps' => 'process', 'seoT' => 'seo_title', 'seoD' => 'seo_description']],
+        'services' => [Service::class, ['path' => 'path', 'icon' => 'icon', 'cat' => 'name', 'title' => 'title', 'word' => 'short_name', 'text' => 'description', 'about' => 'about', 'points' => 'points', 'fit' => 'applications', 'cover' => 'image', 'faq' => 'faq', 'own' => 'separate', 'steps' => 'process', 'seoT' => 'seo_title', 'seoD' => 'seo_description']],
         'work' => [Project::class, ['t' => 'title', 'd' => 'description', 'img' => 'image', 'before' => 'before_image']],
         'steps' => [ProcessStep::class, ['icon' => 'icon', 't' => 'title', 'd' => 'description']],
         'stats' => [CompanyFigure::class, ['icon' => 'icon', 'n' => 'value', 's' => 'suffix', 'l' => 'label']],
@@ -104,6 +104,7 @@ class SiteContent
                 'data.*.title' => ['required', 'string', 'max:120'],
                 'data.*.word' => ['required', 'string', 'max:80'],
                 'data.*.text' => ['required', 'string', 'max:1000'],
+                'data.*.about' => ['nullable', 'string', 'max:10000'],
                 'data.*.points' => ['required', 'array', 'list', 'max:12'], 'data.*.points.*' => $line,
                 'data.*.fit' => ['required', 'array', 'list', 'max:12'], 'data.*.fit.*' => $line,
                 'data.*.cover' => ['required', ...$image],
@@ -170,7 +171,7 @@ class SiteContent
     public function names(string $section): array
     {
         $names = [
-            'services' => ['path' => 'web address', 'icon' => 'icon', 'cat' => 'short label', 'title' => 'service name', 'word' => 'name in the opening section', 'text' => 'description', 'points' => 'list of what is included', 'fit' => 'list of typical applications', 'cover' => 'image', 'faq.*' => 'question (written as Question? | Answer)', 'steps.*' => 'process step (written as Title: description)', 'seoT' => 'search title', 'seoD' => 'search description'],
+            'services' => ['path' => 'web address', 'icon' => 'icon', 'cat' => 'short label', 'title' => 'service name', 'word' => 'name in the opening section', 'text' => 'description', 'about' => 'about this service', 'points' => 'list of what is included', 'fit' => 'list of typical applications', 'cover' => 'image', 'faq.*' => 'question (written as Question? | Answer)', 'steps.*' => 'process step (written as Title: description)', 'seoT' => 'search title', 'seoD' => 'search description'],
             'work' => ['t' => 'project name', 'd' => 'short description', 'c' => 'category', 'img' => 'image', 'before' => 'before image'],
             'steps' => ['icon' => 'icon', 't' => 'step name', 'd' => 'description'],
             'stats' => ['icon' => 'icon', 'n' => 'number', 's' => 'symbol', 'l' => 'label'],

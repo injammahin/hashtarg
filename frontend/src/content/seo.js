@@ -10,6 +10,9 @@ export const seo = {
   contact: 'Contact Hashtarg | Presentation and Dashboard Projects', contactText: 'Discuss a presentation, Excel or Power BI project with Hashtarg. Send your enquiry or book a free 30-minute consultation.',
   quote: 'Get a Presentation or Dashboard Quote | Hashtarg', quoteText: 'Request a quote for PowerPoint, Google Slides, Excel or Power BI work. Answer a few short questions and receive a clear scope, timeline and price.',
   book: 'Book a Free 30-Minute Consultation | Hashtarg', bookText: 'Choose a time for a free 30-minute consultation about your presentation, Excel or Power BI project. Meet by Google Meet, Zoom or WhatsApp.',
+  privacy: 'Privacy Policy | Hashtarg', privacyText: 'How Hashtarg collects, uses and protects the personal information and project files you share with us.',
+  terms: 'Terms and Conditions | Hashtarg', termsText: 'The terms for Hashtarg presentation design and data analysis services: quotations, payment, revisions, ownership and confidentiality.',
+  notFound: 'Page not found | Hashtarg',
   blog: 'Presentation Design, Excel and Power BI Blog | Hashtarg', blogText: 'Practical guides to presentation design, pitch decks, Excel, Power BI, dashboards and data storytelling, written by the Hashtarg team.',
   faq: [
     'How long does a project take? | Most projects are delivered within 48 to 72 hours, and we confirm your timeline before we start. Three rounds of revisions are included.',
@@ -78,8 +81,8 @@ export function metaFor(path, c) {
     const site = { '@type': 'WebSite', '@id': SITE + '/#website', url: SITE + '/', name: 'Hashtarg', inLanguage: 'en', publisher: { '@id': ORG } }
     return make(c.seo[k], c.seo[k + 'Text'], [page, org(c), ...(k === 'home' ? [site, ...faqLd(pairs(c.seo.faq))] : [crumbs([[c.pages[k] || c.about.title, p + '/']])])])
   }
-  if (p === '/privacy-policy') return make('Privacy Policy | Hashtarg', 'How Hashtarg collects, uses and protects the personal information and project files you share with us.', [crumbs([['Privacy policy', p + '/']])])
-  if (p === '/terms-and-conditions') return make('Terms and Conditions | Hashtarg', 'The terms for Hashtarg presentation design and data analysis services: quotations, payment, revisions, ownership and confidentiality.', [crumbs([['Terms and conditions', p + '/']])])
+  if (p === '/privacy-policy') return make(c.seo.privacy, c.seo.privacyText, [crumbs([[c.legal.privacyTitle, p + '/']])])
+  if (p === '/terms-and-conditions') return make(c.seo.terms, c.seo.termsText, [crumbs([[c.legal.termsTitle, p + '/']])])
   const a = p.startsWith('/blog/') && c.posts.find(x => slugOf(x) === p.slice(6))
   return a ? make(`${a.t} | Hashtarg`, a.s, null, { ld: schema(a), type: 'article', img: a.img, date: a.d }) : null
 }

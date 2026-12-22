@@ -440,3 +440,18 @@ aside a > .ic { margin-left: auto; color: var(--ink); }
 .ba .ba-old { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; clip-path: inset(0 calc(100% - var(--x)) 0 0); }
 .ba input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; }
 .ba input:focus-visible ~ .ba-line, .ba:has(input:focus-visible) .ba-line { box-shadow: 0 0 0 3px var(--amber); }
+
+/* Raw data to deck: three floating stage cards on the landscape */
+.stage { position: absolute; inset: 0; z-index: 1; pointer-events: none; }
+.fc { position: absolute; width: clamp(150px, 15vw, 210px); }
+.fc0 { left: 9%; top: 52%; } .fc1 { left: 42%; top: 40%; } .fc2 { left: 72%; top: 27%; }
+.fc-in { padding: 12px 14px 14px; background: rgba(255, 255, 255, .92); border: 1px solid #f0e2c2; box-shadow: 0 24px 50px -24px rgba(120, 80, 0, .4); backdrop-filter: blur(6px); animation: bob 6s ease-in-out infinite; }
+.fc1 .fc-in { animation-delay: -2s; } .fc2 .fc-in { animation-delay: -4s; }
+.fc-top { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; font: 500 15px/1.2 var(--head); color: var(--ink); }
+.fc-top em, .flow h3 em { font-style: normal; font-size: 12px; font-weight: 600; color: #fff; background: var(--amber); padding: 3px 6px; border-radius: var(--r); }
+.flow h3 em { margin-right: 10px; vertical-align: 3px; }
+.fc svg { display: block; width: 100%; height: auto; }
+.fc0::after, .fc1::after { content: ''; position: absolute; top: 50%; left: 100%; width: clamp(60px, 14vw, 260px); border-top: 1.5px dashed rgba(226, 146, 0, .45); transform-origin: left; rotate: -12deg; }
+@keyframes bob { 50% { transform: translateY(-10px); } }
+@media (max-width: 860px) { .fc { width: 118px; } .fc-in { padding: 8px 9px 10px; } .fc-top { font-size: 12px; margin-bottom: 6px; } .fc0 { left: 3%; top: 50%; } .fc1 { left: 36%; top: 34%; } .fc2 { left: auto; right: 3%; top: 12%; } .fc0::after, .fc1::after { display: none; } }
+@media (prefers-reduced-motion: reduce) { .fc-in { animation: none; } }

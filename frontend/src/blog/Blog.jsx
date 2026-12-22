@@ -4,7 +4,7 @@ import { motion, AnimatePresence, useScroll } from 'framer-motion'
 import Icon from '../components/Icon'
 import Ribbons from '../components/Ribbons'
 import { Rise, Reveal, Btn } from '../components/ui'
-import { CTA, Inline } from '../components/Convert'
+import { CTA, Inline, fill } from '../components/Convert'
 import { useContent, src, small } from '../content/content'
 import { parse, inline, slugOf, minutes, month, faqs, SITE } from '../content/md'
 import Art from './Art'
@@ -13,10 +13,10 @@ import './blog.css'
 const ease = [.16, 1, .3, 1]
 const to = p => `/blog/${slugOf(p)}`
 const Cover = ({ p, eager }) => <span className="cov">{p.img ? <img src={src(p.img)} srcSet={/^\/photos\//.test(p.img) ? `${small(p.img)} 700w, ${src(p.img)} 1400w` : undefined} sizes={eager ? '(max-width: 1320px) 94vw, 1224px' : '(max-width: 640px) 92vw, (max-width: 960px) 46vw, 400px'} alt={p.alt || ''} loading={eager ? 'eager' : 'lazy'} decoding="async" /> : <Art k={p.art} seed={p.t} />}</span>
-const Meta = ({ p, date }) => <span className="bmeta"><b>{p.c}</b>{date && <time dateTime={p.d}>{month(p.d)}</time>}<span>{minutes(p)} min read</span></span>
+const Meta = ({ p, date }) => <span className="bmeta"><b>{p.c}</b>{date && <time dateTime={p.d}>{month(p.d)}</time>}<span>{fill(useContent().blogPage.minutes, { n: minutes(p) })}</span></span>
 
 export function Blog() {
-  const { posts, pages } = useContent(), [f, setF] = useState('All'), [q, setQ] = useState('')
+  const { posts, pages, blogPage: t } = useContent(), [f, setF] = useState('All'), [q, setQ] = useState('')
   const topics = ['All', ...new Set(posts.map(p => p.c))], find = q.trim().toLowerCase()
   const hits = posts.filter(p => (f === 'All' || p.c === f) && [p.t, p.s, p.c, p.body].join(' ').toLowerCase().includes(find))
   const all = f === 'All' && !find, top = all && posts[0], list = top ? hits.slice(1) : hits
@@ -25,14 +25,14 @@ export function Blog() {
       <section className="mast"><Ribbons /><div className="wrap">
         <Rise as="h1" text={pages.blog} hot={pages.blogHot} />
         <Reveal delay={.2} className="mside"><p className="lead">{pages.blogText}</p>
-          <label className="find"><Icon n="search" s={20} /><input type="search" placeholder="Search articles" aria-label="Search articles" value={q} onChange={e => setQ(e.target.value)} /></label></Reveal>
+          <label className="find"><Icon n="search" s={20} /><input type="search" placeholder={t.search} aria-label={t.search} value={q} onChange={e => setQ(e.target.value)} /></label></Reveal>
       </div></section>
       <div className="wrap">
-        {top && <Reveal><Link to={to(top)} className="lead-post"><Cover p={top} eager /><div><Meta p={top} date /><h2>{top.t}</h2><p>{top.s}</p><span className="more">Read article <Icon n="arrow" s={17} /></span></div></Link></Reveal>}
-        <div className="topics" role="group" aria-label="Filter by topic">{topics.map(t => <button key={t} aria-pressed={f === t} onClick={() => setF(t)}>{t}<sup>{t === 'All' ? posts.length : posts.filter(p => p.c === t).length}</sup>{f === t && <motion.i layoutId="topic" transition={{ duration: .45, ease }} />}</button>)}</div>
+        {top && <Reveal><Link to={to(top)} className="lead-post"><Cover p={top} eager /><div><Meta p={top} date /><h2>{top.t}</h2><p>{top.s}</p><span className="more">{t.read} <Icon n="arrow" s={17} /></span></div></Link></Reveal>}
+        <div className="topics" role="group" aria-label={t.topics}>{topics.map(c => <button key={c} aria-pressed={f === c} onClick={() => setF(c)}>{c === 'All' ? t.all : c}<sup>{c === 'All' ? posts.length : posts.filter(p => p.c === c).length}</sup>{f === c && <motion.i layoutId="topic" transition={{ duration: .45, ease }} />}</button>)}</div>
         <div className="mosaic" key={f}>{list.map((p, k) => <motion.div key={slugOf(p)} initial={{ opacity: 0, y: 36 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: '0px 0px -6% 0px' }} transition={{ duration: .7, delay: k % 3 * .07, ease }}>
           <Link to={to(p)} className="bpost"><Cover p={p} /><Meta p={p} /><h2>{p.t}</h2><p>{p.s}</p></Link></motion.div>)}</div>
-        {!hits.length && <p className="nohit" role="status">No articles match “{q}”. <button onClick={() => { setQ(''); setF('All') }}>Show all articles</button></p>}
+        {!hits.length && <p className="nohit" role="status">{fill(t.noHits, { q })} <button onClick={() => { setQ(''); setF('All') }}>{t.showAll}</button></p>}
       </div>
       <CTA />
     </div>
@@ -62,22 +62,23 @@ function Toc({ heads }) {
     return () => io.disconnect()
   }, [heads])
   const go = (e, id) => { e.preventDefault(); const el = document.getElementById(id); window.__lenis ? window.__lenis.scrollTo(el, { offset: -110 }) : el.scrollIntoView(); history.replaceState(history.state, '', '#' + id) }
-  return <nav className="toc" aria-label="In this article"><b>In this article</b>{heads.map(h => <a key={h.id} href={'#' + h.id} aria-current={on === h.id ? 'true' : undefined} onClick={e => go(e, h.id)}>{h.t}</a>)}</nav>
+  const { blogPage: t } = useContent()
+  return <nav className="toc" aria-label={t.toc}><b>{t.toc}</b>{heads.map(h => <a key={h.id} href={'#' + h.id} aria-current={on === h.id ? 'true' : undefined} onClick={e => go(e, h.id)}>{h.t}</a>)}</nav>
 }
 
 function Share({ p }) {
-  const [ok, set] = useState(false), u = encodeURIComponent(`${SITE}/blog/${slugOf(p)}/`)
+  const [ok, set] = useState(false), { blogPage: t } = useContent(), u = encodeURIComponent(`${SITE}/blog/${slugOf(p)}/`)
   const copy = async () => { try { await navigator.clipboard.writeText(decodeURIComponent(u)); set(true); setTimeout(() => set(false), 2000) } catch { /* clipboard not available */ } }
-  return <div className="share"><button onClick={copy}>{ok ? 'Link copied' : 'Copy link'}</button><a href={`https://www.linkedin.com/sharing/share-offsite/?url=${u}`} target="_blank" rel="noreferrer">LinkedIn</a><a href={`https://x.com/intent/post?url=${u}&text=${encodeURIComponent(p.t)}`} target="_blank" rel="noreferrer">X</a></div>
+  return <div className="share"><button onClick={copy}>{ok ? t.copied : t.copy}</button><a href={`https://www.linkedin.com/sharing/share-offsite/?url=${u}`} target="_blank" rel="noreferrer">LinkedIn</a><a href={`https://x.com/intent/post?url=${u}&text=${encodeURIComponent(p.t)}`} target="_blank" rel="noreferrer">X</a></div>
 }
 
 export function Post() {
-  const { slug } = useParams(), { posts } = useContent(), p = posts.find(x => slugOf(x) === slug)
-  return p ? <Article key={slug} p={p} /> : <section className="wrap sec nopost"><h1>Article not found</h1><p>This article may have been moved or renamed.</p><Btn to="/blog" kind="amber">View all articles</Btn></section>
+  const { slug } = useParams(), { posts, blogPage: t } = useContent(), p = posts.find(x => slugOf(x) === slug)
+  return p ? <Article key={slug} p={p} /> : <section className="wrap sec nopost"><h1>{t.missing}</h1><p>{t.missingText}</p><Btn to="/blog" kind="amber">{t.missingBtn}</Btn></section>
 }
 
 function Article({ p }) {
-  const { posts, services, site } = useContent(), body = useRef(null), { scrollYProgress } = useScroll({ target: body, offset: ['start 30%', 'end 70%'] })
+  const { posts, services, site, labels, blogPage: t } = useContent(), body = useRef(null), { scrollYProgress } = useScroll({ target: body, offset: ['start 30%', 'end 70%'] })
   const blocks = useMemo(() => parse(p.body), [p.body]), heads = useMemo(() => blocks.filter(b => b.k === 'h2'), [blocks]), fq = faqs(p)
   const mid = blocks.indexOf(heads[Math.min(3, heads.length - 1)]) // the invitation sits before the fourth section
   const s = services.find(x => x.cat === p.svc) || services[0]
@@ -86,7 +87,7 @@ function Article({ p }) {
     <div className="blog">
       <motion.i className="readbar" style={{ scaleX: scrollYProgress }} aria-hidden="true" />
       <header className="phead"><Ribbons /><div className="wrap">
-        <nav aria-label="Breadcrumb"><Link to="/">Home</Link><span aria-hidden="true">/</span><Link to="/blog">Blog</Link></nav>
+        <nav aria-label={labels.crumb}><Link to="/">{t.home}</Link><span aria-hidden="true">/</span><Link to="/blog">{t.blog}</Link></nav>
         <Rise as="h1" text={p.t} />
         <Reveal delay={.2} className="psum"><p className="lead">{p.s}</p><Meta p={p} date /></Reveal>
       </div></header>
@@ -94,15 +95,15 @@ function Article({ p }) {
         <div className="pgrid" ref={body}>
           <div className="pl"><Toc heads={heads} /></div>
           <article className="prose">
-            {p.key?.length > 0 && <section className="keyp"><h2>Key points</h2><ul>{p.key.map(x => <li key={x}><Icon n="check" s={18} />{x}</li>)}</ul></section>}
+            {p.key?.length > 0 && <section className="keyp"><h2>{t.key}</h2><ul>{p.key.map(x => <li key={x}><Icon n="check" s={18} />{x}</li>)}</ul></section>}
             {blocks.map((b, i) => <Fragment key={i}>{i === mid && <Inline s={s} />}<Block b={b} /></Fragment>)}
-            {fq.length > 0 && <section className="faq"><h2>Frequently asked questions</h2>{fq.map(x => <details key={x.q}><summary>{x.q}<Icon n="plus" s={18} /></summary><p>{x.a}</p></details>)}</section>}
-            <footer><span>Written by the Hashtarg team</span><Share p={p} /></footer>
+            {fq.length > 0 && <section className="faq"><h2>{t.faq}</h2>{fq.map(x => <details key={x.q}><summary>{x.q}<Icon n="plus" s={18} /></summary><p>{x.a}</p></details>)}</section>}
+            <footer><span>{t.byline}</span><Share p={p} /></footer>
           </article>
-          <div className="pr"><div className="offer"><span className="tile big"><Icon n={s.icon} s={34} /></span><h2>{s.title}</h2><p>{s.text}</p><Btn to={`/get-a-quote?service=${encodeURIComponent(s.cat)}`} kind="amber">{site.quote}</Btn><Link className="more" to={s.path}>View the service</Link></div></div>
+          <div className="pr"><div className="offer"><span className="tile big"><Icon n={s.icon} s={34} /></span><h2>{s.title}</h2><p>{s.text}</p><Btn to={`/get-a-quote?service=${encodeURIComponent(s.cat)}`} kind="amber">{site.quote}</Btn><Link className="more" to={s.path}>{t.service}</Link></div></div>
         </div>
       </div>
-      <section className="tint"><div className="wrap sec"><div className="head"><Rise text="Continue reading" /><Btn to="/blog" kind="line">All articles</Btn></div>
+      <section className="tint"><div className="wrap sec"><div className="head"><Rise text={t.more} /><Btn to="/blog" kind="line">{t.allBtn}</Btn></div>
         <div className="next">{rest.map(x => <Link key={slugOf(x)} to={to(x)}><Cover p={x} /><span><Meta p={x} /><b>{x.t}</b></span><Icon n="arrow" /></Link>)}</div></div></section>
       <CTA service={s.cat} />
     </div>

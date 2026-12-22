@@ -11,6 +11,13 @@ const BACK = [255, 205, 170], MID = [246, 186, 74], FRONT = [226, 146, 0]
 const SEED = Array.from({ length: ROWS * COLS }, (_, i) => ({ a: rnd(i) * 6.283, r: rnd(i + 5000), s: .7 + rnd(i + 9000) * 1.5, p: rnd(i + 3000) * 6.283 }))
 const LIGHTS = Array.from({ length: 9 }, (_, i) => ({ j: 2 + Math.floor(rnd(i + 40) * (ROWS - 4)), o: i / 9, v: .035 + rnd(i + 70) * .03 }))
 
+// Small drawings on the landscape: loose data, the insight found in it, the finished slide.
+const PICS = [
+  <svg viewBox="0 0 150 70" key="a">{Array.from({ length: 18 }, (_, i) => <circle key={i} cx={8 + rnd(i + 1) * 134} cy={8 + rnd(i + 60) * 54} r={2 + rnd(i + 90) * 2.4} fill={i % 3 ? '#f3c35a' : '#e29200'} opacity={.45 + rnd(i + 30) * .5} />)}</svg>,
+  <svg viewBox="0 0 150 70" key="b">{[22, 34, 28, 44, 62].map((v, i) => <rect key={i} x={8 + i * 28} y={66 - v} width="18" height={v} fill={i === 4 ? '#e29200' : '#f6dfa6'} />)}<path d="M17 40 L45 30 L73 36 L101 22 L129 6" fill="none" stroke="#1c1a17" strokeWidth="1.5" strokeDasharray="3 3" /></svg>,
+  <svg viewBox="0 0 150 70" key="c"><rect x="1" y="1" width="148" height="68" fill="#fff" stroke="#eadfc8" /><rect x="1" y="1" width="148" height="4" fill="#e29200" /><rect x="10" y="14" width="56" height="6" fill="#1c1a17" /><rect x="10" y="25" width="40" height="4" fill="#d9cfbd" /><rect x="10" y="33" width="46" height="4" fill="#d9cfbd" /><circle cx="112" cy="38" r="20" fill="#f6dfa6" /><path d="M112 38 L112 18 A20 20 0 0 1 131 44 Z" fill="#e29200" /><rect x="10" y="50" width="30" height="10" fill="#f0af1e" /></svg>,
+]
+
 export default function Flow({ steps }) {
   const m = useRef({ x: -1, y: 0, k: 0, on: false })
   const ref = useCanvas((c, w, h, t) => {
@@ -54,8 +61,9 @@ export default function Flow({ steps }) {
   const move = e => { const b = e.currentTarget.getBoundingClientRect(); Object.assign(m.current, { x: (e.clientX - b.left) / b.width, y: Math.min(1, Math.max(0, ((e.clientY - b.top) / b.height - .3) / .6)), on: true }) }
   return (
     <div className="flow">
-      <div className="land" onPointerMove={move} onPointerLeave={() => { m.current.on = false }}><canvas ref={ref} aria-hidden="true" /></div>
-      <ol className="wrap">{steps.map((s, i) => { const k = s.indexOf(':'); return <li key={i}><Reveal delay={i * .12}><h3>{s.slice(0, k)}</h3><p>{s.slice(k + 1).trim()}</p></Reveal></li> })}</ol>
+      <div className="land" onPointerMove={move} onPointerLeave={() => { m.current.on = false }}><canvas ref={ref} aria-hidden="true" />
+        <div className="stage" aria-hidden="true">{steps.slice(0, 3).map((s, i) => <div key={i} className={`fc fc${i}`}><div className="fc-in"><span className="fc-top"><em>{String(i + 1).padStart(2, '0')}</em>{s.slice(0, s.indexOf(':'))}</span>{PICS[i]}</div></div>)}</div></div>
+      <ol className="wrap">{steps.map((s, i) => { const k = s.indexOf(':'); return <li key={i}><Reveal delay={i * .12}><h3><em>{String(i + 1).padStart(2, '0')}</em>{s.slice(0, k)}</h3><p>{s.slice(k + 1).trim()}</p></Reveal></li> })}</ol>
     </div>
   )
 }

@@ -11,6 +11,7 @@ import { Rise, Reveal, Btn, Counter, Shot, Drift, Lightbox } from '../components
 import { CTA, Faq } from '../components/Convert'
 import { useContent, small, src } from '../content/content'
 import Reviews from '../components/Reviews'
+import Rich from '../components/Rich'
 
 function Hero({ open }) {
   const { hero, services, site } = useContent(), [i, set] = useState(0), r = useRef(null)
@@ -95,7 +96,7 @@ function Help() {
 }
 
 export function Founder({ full }) {
-  const { about } = useContent(), text = about.body.split(/\n\s*\n/), year = about.heading.match(/\b(?:19|20)\d\d\b/)?.[0]
+  const { about } = useContent(), year = about.heading.match(/\b(?:19|20)\d\d\b/)?.[0]
   return (
     <section className="wrap sec"><div className={`founder ${full ? 'full' : ''}`}>
       <svg className="fwave" viewBox="0 0 1400 520" preserveAspectRatio="none" aria-hidden="true"><path d={WAVES} vectorEffect="non-scaling-stroke" /></svg>
@@ -103,7 +104,7 @@ export function Founder({ full }) {
         {year && <span className="fyear" aria-hidden="true">{year}</span>}
         <Reveal className="fman"><img src={src(about.owner)} width="800" height="800" alt={[about.ownerName, about.ownerRole].filter(Boolean).join(', ')} loading="lazy" decoding="async" /></Reveal>
       </div>
-      <div className="ftext"><Rise text={about.heading} /><Reveal delay={.1}>{(full ? text : text.slice(0, 2)).map((p, i) => <p key={i}>{p}</p>)}
+      <div className="ftext"><Rise text={about.heading} /><Reveal delay={.1}><Rich text={about.body} limit={full ? 0 : 2} />
         <div className="fsig">{!full && <Btn to="/about">{about.more}</Btn>}<span>{about.ownerName && <b>{about.ownerName}</b>}{about.ownerRole}</span></div></Reveal></div>
     </div></section>
   )

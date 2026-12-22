@@ -61,9 +61,9 @@ export const Gallery = ({ list, open }) => (
 )
 
 export default function Portfolio() {
-  const { services, work, pages } = useContent(), box = useRef(null)
+  const { services, work, pages, labels } = useContent(), box = useRef(null)
   const [f, setF] = useState(() => { const c = new URLSearchParams(location.search).get('c'); return work.some(w => w.c === c) ? c : 'All' }), [lb, setLb] = useState(null), list = f === 'All' ? work : work.filter(w => w.c === f)
-  const tabs = [['All', 'dash', work.length], ...services.map(s => [s.cat, s.icon, work.filter(w => w.c === s.cat).length])].filter(t => t[2])
+  const tabs = [['All', 'dash', work.length, labels.all], ...services.map(s => [s.cat, s.icon, work.filter(w => w.c === s.cat).length, s.cat])].filter(t => t[2])
   // One project from every service, then the next one, so the deck shows the full range.
   const lead = services.map(s => work.find(w => w.c === s.cat)).filter(Boolean), deck = [...lead, ...work.filter(w => !lead.includes(w))].slice(0, 5)
   const pick = c => {
@@ -78,8 +78,8 @@ export default function Portfolio() {
       </div></section>
 
       <section ref={box} className="pwork">
-        <div className="ptabs"><div className="wrap" role="group" aria-label="Filter projects">{tabs.map(([c, i, n]) => (
-          <button type="button" key={c} aria-pressed={f === c} onClick={() => pick(c)}><Icon n={i} s={24} /><span>{c}</span><small>{n}</small>{f === c && <motion.i layoutId="ptab" transition={{ duration: .5, ease }} />}</button>
+        <div className="ptabs"><div className="wrap" role="group" aria-label={labels.filter}>{tabs.map(([c, i, n, name]) => (
+          <button type="button" key={c} aria-pressed={f === c} onClick={() => pick(c)}><Icon n={i} s={24} /><span>{name}</span><small>{n}</small>{f === c && <motion.i layoutId="ptab" transition={{ duration: .5, ease }} />}</button>
         ))}</div></div>
         <Gallery key={f} list={list} open={setLb} />
       </section>

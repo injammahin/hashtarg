@@ -11,7 +11,7 @@ export const short = iso => new Date(iso).toLocaleDateString('en-GB', { weekday:
 
 export function Bookings({ list, open }) {
   const now = Date.now(), up = list.filter(b => +new Date(b.start) > now && b.status !== 'cancelled')
-  return <><dl className="nums">{[['Pending requests', list.filter(b => b.status === 'pending').length], ['Upcoming', up.length], ['Next 7 days', up.filter(b => +new Date(b.start) < now + 7 * 864e5).length], ['Completed', list.filter(b => b.status === 'completed').length]].map(([l, n]) => <div key={l}><dt>{l}</dt><dd>{n}</dd></div>)}</dl><List list={list} open={open} /></>
+  return <><dl className="nums">{[['Pending requests', list.filter(b => b.status === 'pending').length], ['Upcoming', up.length], ['Next 7 days', up.filter(b => +new Date(b.start) < now + 7 * 864e5).length], ['Completed', list.filter(b => b.status === 'completed').length]].map(([l, n], i) => <div key={l}><dt><Icon n={['clock', 'call', 'list', 'check'][i]} s={18} />{l}</dt><dd>{n}</dd></div>)}</dl><List list={list} open={open} /></>
 }
 
 function List({ list, open }) {
@@ -22,7 +22,7 @@ function List({ list, open }) {
       <div className="tools"><div className="seg" role="group" aria-label="Filter by status">{['all', ...Object.keys(ST)].map(s => <button key={s} aria-pressed={f === s} onClick={() => setF(s)}>{s === 'all' ? 'All' : ST[s]} <small>{s === 'all' ? list.length : list.filter(b => b.status === s).length}</small></button>)}</div>
         <div className="srch"><Icon n="search" s={18} /><input type="search" aria-label="Search bookings" placeholder="Search name, email or reference" value={q} onChange={e => setQ(e.target.value)} /></div></div>
       {rows.length ? <div className="tbl"><table><thead><tr><th>Client</th><th>Services</th><th>Date and time</th><th>Method</th><th>Status</th><th><span className="sr-only">Open</span></th></tr></thead><tbody>
-        {rows.map(b => <tr key={b.id} onClick={() => open(b.id)}><td><b>{b.name}</b><small>{b.company || b.email}</small></td><td>{b.services.join(', ')}</td><td><b>{short(b.start)}</b><small>{fmtTime(b.start)}</small></td><td><span className="via"><MeetIcon via={b.via} s={16} />{b.via}</span></td><td><Badge s={b.status} /></td><td><button className="sq" aria-label={`Open booking from ${b.name}`} onClick={e => { e.stopPropagation(); open(b.id) }}><Icon n="arrow" s={18} /></button></td></tr>)}
+        {rows.map(b => <tr key={b.id} onClick={() => open(b.id)}><td><span className="bwho"><span className="ini">{b.name[0]}</span><span><b>{b.name}</b><small>{b.company || b.email}</small></span></span></td><td>{b.services.join(', ')}</td><td><b>{short(b.start)}</b><small>{fmtTime(b.start)}</small></td><td><span className="via"><MeetIcon via={b.via} s={16} />{b.via}</span></td><td><Badge s={b.status} /></td><td><button className="sq" aria-label={`Open booking from ${b.name}`} onClick={e => { e.stopPropagation(); open(b.id) }}><Icon n="arrow" s={18} /></button></td></tr>)}
       </tbody></table></div> : <div className="none"><Icon n="call" s={40} w={1.5} /><p>{list.length ? 'No bookings match this filter.' : 'No bookings yet. New requests from the booking page will appear here.'}</p>{!list.length && <a className="btn amber" href="/book">Open the booking page</a>}</div>}
     </div>
   )
@@ -56,9 +56,11 @@ export function Detail({ b, close }) {
   )
 }
 
+export const Skel = ({ n = 3 }) => <div className="skel" aria-hidden="true">{Array.from({ length: n }, (_, i) => <div key={i}><i style={{ width: '32%' }} /><i /><i style={{ width: '72%' }} /></div>)}</div>
+
 export function Hours() {
   const [saved, err] = useLoad(db.getSettings, null)
-  if (!saved) return <section className="panel wait" role="status">{err ? <><b>The availability could not be loaded</b><p>{err.message}</p><button className="btn amber" onClick={refresh}>Try again</button></> : <p>Loading availability</p>}</section>
+  if (!saved) return <section className="panel wait" role="status">{err ? <><b>The availability could not be loaded</b><p>{err.message}</p><button className="btn amber" onClick={refresh}>Try again</button></> : <><p className="sr-only">Loading availability</p><Skel /></>}</section>
   return <HoursForm key={JSON.stringify(saved)} saved={saved} />
 }
 function HoursForm({ saved }) {

@@ -60,7 +60,7 @@ export const Shot = ({ w, onClick, eager }) => (
 )
 
 export function Lightbox({ list, i, set, compare }) {
-  const r = useRef(null), open = i !== null
+  const r = useRef(null), open = i !== null, { labels: t } = useContent()
   useEffect(() => {
     if (!open) return
     r.current.showModal(); window.__lenis?.stop()
@@ -73,9 +73,9 @@ export function Lightbox({ list, i, set, compare }) {
     <dialog ref={r} className="lb" data-lenis-prevent aria-label={w.t} onClose={() => set(null)} onClick={e => e.target === r.current && set(null)} onKeyDown={key}>
       {compare?.(i) && w.before ? <Compare key={w.img} w={w} /> : <motion.img key={w.img} src={src(w.img)} width="1300" height="1040" alt={`${w.t}, ${w.d}`} initial={{ opacity: 0, scale: .97 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: .5, ease }} />}
       <div className="lbbar"><p><b>{w.t}</b> {w.d}, {w.c}</p><div>
-        <button className="sq flip" onClick={() => go(-1)} aria-label="Previous project"><Icon n="arrow" /></button>
-        <button className="sq" onClick={() => go(1)} aria-label="Next project"><Icon n="arrow" /></button>
-        <button className="sq" onClick={() => set(null)} aria-label="Close"><Icon n="close" /></button>
+        <button className="sq flip" onClick={() => go(-1)} aria-label={t.prev}><Icon n="arrow" /></button>
+        <button className="sq" onClick={() => go(1)} aria-label={t.next}><Icon n="arrow" /></button>
+        <button className="sq" onClick={() => set(null)} aria-label={t.close}><Icon n="close" /></button>
       </div></div>
     </dialog>
   )
@@ -83,14 +83,14 @@ export function Lightbox({ list, i, set, compare }) {
 
 // Before and after: drag the handle, or use the arrow keys on it, to reveal the material as it arrived.
 function Compare({ w }) {
-  const [x, setX] = useState(50)
+  const [x, setX] = useState(50), { labels: t } = useContent()
   return (
     <motion.div className="ba" style={{ '--x': x + '%' }} initial={{ opacity: 0, scale: .97 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: .5, ease }}>
       <img src={src(w.img)} width="1300" height="1040" alt={`${w.t} after the work, ${w.d}`} />
       <img className="ba-old" src={src(w.before)} width="1300" height="1040" alt={`${w.t} before the work`} />
       <i className="ba-line" aria-hidden="true" />
-      <span className="ba-tag">Before</span><span className="ba-tag r">After</span>
-      <input type="range" min="0" max="100" value={x} onChange={e => setX(+e.target.value)} onKeyDown={e => e.stopPropagation()} aria-label="Compare before and after" />
+      <span className="ba-tag">{t.before}</span><span className="ba-tag r">{t.after}</span>
+      <input type="range" min="0" max="100" value={x} onChange={e => setX(+e.target.value)} onKeyDown={e => e.stopPropagation()} aria-label={t.compare} />
     </motion.div>
   )
 }

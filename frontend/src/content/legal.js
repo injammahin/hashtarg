@@ -1,6 +1,7 @@
 // Legal pages. Editable in Admin > Legal pages. These are working drafts: have them reviewed before publication.
 export default {
-  updated: '2026-12-21',
+  updated: '2026-12-21', updatedLabel: 'Last updated: {date}', toc: 'On this page',
+  privacyTitle: 'Privacy policy', privacyHot: 'policy', termsTitle: 'Terms and conditions', termsHot: 'conditions',
   privacy: `This policy explains what information Hashtarg ("we", "us") collects through this website and during a project, why we use it and the choices you have.
 
 ## Information we collect
