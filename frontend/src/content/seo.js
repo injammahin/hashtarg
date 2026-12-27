@@ -6,7 +6,7 @@ export const seo = {
   home: 'From Raw Data to Boardroom Deck | Hashtarg', homeText: 'One team for the analysis, the story and the slides: PowerPoint, Google Slides, Excel and Power BI, plus custom web portals. Request a quote.',
   services: 'Presentation, Data Analysis and Web Portal Services | Hashtarg', servicesText: 'Raw data to boardroom deck, PowerPoint and Google Slides design, Excel and Power BI analysis, and custom web portals. Use them separately or together.',
   portfolio: 'Presentation and Dashboard Design Portfolio | Hashtarg', portfolioText: 'See pitch decks, company presentations, Excel dashboards and Power BI reports designed for finance, consulting, education and retail clients.',
-  about: 'About Hashtarg | Data and Presentation Agency', aboutText: 'Founded in 2020, Hashtarg is a data and presentation agency. 750+ projects delivered, with the analysis, the story and the slides from one team.',
+  about: 'About Hashtarg | Data and Presentation Agency', aboutText: 'Founded in 2022, Hashtarg is a data and presentation agency. 750+ projects delivered, with the analysis, the story and the slides from one team.',
   contact: 'Contact Hashtarg | Presentation and Dashboard Projects', contactText: 'Discuss a presentation, Excel or Power BI project with Hashtarg. Send your enquiry or book a free 30-minute consultation.',
   quote: 'Get a Presentation or Dashboard Quote | Hashtarg', quoteText: 'Request a quote for PowerPoint, Google Slides, Excel or Power BI work. Answer a few short questions and receive a clear scope, timeline and price.',
   book: 'Book a Free 30-Minute Consultation | Hashtarg', bookText: 'Choose a time for a free 30-minute consultation about your presentation, Excel or Power BI project. Meet by Google Meet, Zoom or WhatsApp.',
@@ -64,7 +64,7 @@ export const pairs = l => (l || []).map(x => { const i = x.indexOf('|'); return 
 const ORG = SITE + '/#organization'
 const faqLd = l => l.length ? [{ '@type': 'FAQPage', mainEntity: l.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }] : []
 const crumbs = l => ({ '@type': 'BreadcrumbList', itemListElement: [['Home', '/'], ...l].map(([name, u], i) => ({ '@type': 'ListItem', position: i + 1, name, item: SITE + u })) })
-const org = c => ({ '@type': 'Organization', '@id': ORG, name: 'Hashtarg', url: SITE + '/', logo: SITE + '/logo.png', image: SITE + '/og.jpg', email: c.site.email, foundingDate: '2020', description: c.seo.homeText, areaServed: 'Worldwide', knowsAbout: c.services.map(s => s.title), sameAs: ['linkedin', 'instagram', 'facebook', 'x'].map(k => c.site[k]).filter(Boolean) })
+const org = c => ({ '@type': 'Organization', '@id': ORG, name: 'Hashtarg', url: SITE + '/', logo: SITE + '/logo.png', image: SITE + '/og.jpg', email: c.site.email, foundingDate: '2022', description: c.seo.homeText, areaServed: 'Worldwide', knowsAbout: c.services.map(s => s.title), sameAs: ['linkedin', 'instagram', 'facebook', 'x'].map(k => c.site[k]).filter(Boolean) })
 
 // Everything a search engine needs for one address, or null when the page does not exist.
 export function metaFor(path, c) {

@@ -302,7 +302,8 @@ aside a > .ic { margin-left: auto; color: var(--ink); }
 .rev .right .qm { opacity: .75; position: absolute; right: clamp(22px, 3vw, 46px); top: clamp(22px, 3vw, 46px); width: 66px; fill: #ffecc0; }
 .rev .txt { display: grid; flex: 1; }
 .rev .txt > p { grid-area: 1 / 1; position: relative; padding-right: clamp(0px, 5vw, 80px); font: 500 clamp(18px, 1.55vw, 23px)/1.55 var(--head); letter-spacing: -.015em; }
-.rev .who { display: flex; align-items: center; gap: 14px; margin-top: 36px; padding-top: 24px; border-top: 1px solid var(--line); line-height: 1.4; font-size: 15px; color: var(--body); }
+.rev .txt > .room { visibility: hidden; }
+.rev .who { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 36px; padding-top: 24px; border-top: 1px solid var(--line); line-height: 1.4; font-size: 15px; color: var(--body); }
 .who b { display: block; color: var(--ink); font-size: 17px; }
 .dots { display: flex; margin-left: auto; }
 .dots button { padding: 16px 4px; }
@@ -321,6 +322,7 @@ aside a > .ic { margin-left: auto; color: var(--ink); }
 .rc .who { display: flex; align-items: center; gap: 12px; margin-top: auto; font-size: 14px; line-height: 1.35; color: var(--body); }
 .rc .who b { font-size: 16px; }
 .rc .face { width: 42px; height: 42px; }
+@media (max-width: 560px) { .rev .dots { width: 100%; margin-left: -4px; } }
 @media (max-width: 960px) { .rev { grid-template-columns: 1fr; } .rev .left { border-right: 0; border-bottom: 1px solid var(--line); } }
 
 /* sticky WhatsApp */

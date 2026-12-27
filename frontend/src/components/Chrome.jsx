@@ -8,6 +8,8 @@ import { Btn } from './ui'
 import { useContent } from '../content/content'
 
 const links = site => [[site.navPortfolio, '/portfolio'], [site.navAbout, '/about'], [site.navBlog, '/blog'], [site.navContact, '/contact']]
+// The footer lists About first.
+const footLinks = site => { const [portfolio, about, ...rest] = links(site); return [about, portfolio, ...rest] }
 const social = [[faLinkedinIn, 'LinkedIn', 'linkedin'], [faInstagram, 'Instagram', 'instagram'], [faFacebookF, 'Facebook', 'facebook'], [faXTwitter, 'X', 'x']]
 // The first two applications of a service, as one short line.
 export const fits = s => s.fit.slice(0, 2).map((x, i) => i ? x.toLowerCase() : x).join(', ')
@@ -71,7 +73,7 @@ export function Footer() {
       <div className="fgrid">
         <div><Logo name={site.copyright} /><p>{site.footer}</p></div>
         <div><h3>{site.footServices}</h3>{services.map(s => <Link key={s.path} to={s.path}>{s.title}</Link>)}</div>
-        <div><h3>{site.footCompany}</h3>{links(site).map(([l, h]) => <Link key={h} to={h}>{l}</Link>)}</div>
+        <div><h3>{site.footCompany}</h3>{footLinks(site).map(([l, h]) => <Link key={h} to={h}>{l}</Link>)}</div>
         <div><h3>{site.footContact}</h3><a href={`mailto:${site.email}`}>{site.email}</a><Link to="/get-a-quote">{site.quote}</Link><Link to="/book">{site.book}</Link>
           <div className="soc">{social.filter(x => site[x[2]]).map(([i, l, h]) => <a key={l} className="sq" href={site[h]} target="_blank" rel="noreferrer" aria-label={l}><Fa icon={i} /></a>)}</div></div>
       </div>
