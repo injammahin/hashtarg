@@ -89,7 +89,7 @@ export function Compare({ w }) {
       <img src={src(w.img)} width="1300" height="1040" alt={`${w.t} after the work, ${w.d}`} />
       <img className="ba-old" src={src(w.before)} width="1300" height="1040" alt={`${w.t} before the work`} />
       <i className="ba-line" aria-hidden="true" />
-      <span className="ba-tag">{t.before}</span><span className="ba-tag r">{t.after}</span>
+      <span className={`ba-tag${x < 18 ? ' off' : ''}`}>{t.before}</span><span className={`ba-tag r${x > 82 ? ' off' : ''}`}>{t.after}</span>
       <input type="range" min="0" max="100" value={x} onChange={e => setX(+e.target.value)} onKeyDown={e => e.stopPropagation()} aria-label={t.compare} />
     </motion.div>
   )

@@ -526,3 +526,4 @@ aside a > .ic { margin-left: auto; color: var(--ink); }
 .reel-screen video { object-fit: contain; background: #000; }
 .reel-btn.full { right: 64px; }
 .reel-screen video:fullscreen { object-fit: contain; }
+.ba .ba-tag { transition: opacity .25s, transform .25s; } .ba .ba-tag.off { opacity: 0; transform: translateY(-4px); }
