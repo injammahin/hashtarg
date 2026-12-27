@@ -31,7 +31,7 @@ function pagesFor(c) {
 
   // The text of each page. It mirrors what visitors see once the page has loaded.
   const BODY = {
-    '/': main(c.hero.title, c.cta.text, `${act}<h2>${esc(c.home.services)}</h2>${svcList}<h2>${esc(c.home.work)}</h2>${work.slice(0, 6).map(pic).join('')}${how}<h2>${esc(c.about.heading)}</h2>${htmlOf(c.about.body.split(/\n\s*\n/).slice(0, 2).join('\n\n'))}${faq(c.seo.faq)}<h2>Articles</h2>${postList(posts)}`),
+    '/': main(c.hero.title, c.cta.text, `${act}<h2>${esc(c.home.services)}</h2>${svcList}<h2>${esc(c.home.work)}</h2>${(work.some(w => w.before) ? work.filter(w => w.before).slice(0, 7) : work.slice(0, 6)).map(pic).join('')}${how}${faq(c.seo.faq)}<h2>Articles</h2>${postList(posts)}`),
     '/services/': main(p.services, p.servicesText, svcList + how + act),
     '/portfolio/': main(p.portfolio, p.portfolioText, work.map(w => `<h2>${esc(w.t)}</h2><p>${esc(w.d)}, ${esc(w.c)}</p>${pic(w)}`).join('') + act),
     '/about/': main(c.about.title, c.about.text, `<h2>${esc(c.about.heading)}</h2>${htmlOf(c.about.body)}${how}${act}`),

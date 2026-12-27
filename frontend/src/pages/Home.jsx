@@ -169,7 +169,6 @@ export default function Home() {
         <Reveal><Showcase list={featured} open={i => setLb(work.indexOf(featured[i]))} /></Reveal>
       </section>
       <Story fallback={<section className="wrap sec"><Process /></section>} />
-      <Founder />
       <Reviews />
       <Faq list={seo.faq} />
       <CTA />
