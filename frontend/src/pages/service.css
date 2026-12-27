@@ -57,7 +57,7 @@
 
 .sv-shots { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
 .sv-shots figure { margin: 0; border: 1px solid var(--line); background: #fff; overflow: hidden; }
-.sv-shots img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; transition: transform 1s var(--ease); } .sv-shots a:hover img { transform: scale(1.04); }
+.sv-shots img { display: block; width: 100%; aspect-ratio: 5 / 4; object-fit: cover; transition: transform 1s var(--ease); } .sv-shots a:hover img { transform: scale(1.04); }
 .sv-shots figcaption { display: flex; justify-content: space-between; gap: 12px; padding: 16px 20px; border-top: 2px solid var(--amber); } .sv-shots small { color: var(--body); }
 
 .sv-reads { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }

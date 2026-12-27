@@ -59,7 +59,7 @@ class SiteContentTest extends TestCase
         $this->seed();
         $this->assertSame('New heading', $this->content()['hero']['title']);
         $this->assertSame(1, User::count());
-        $this->assertCount(17, $this->content()['work']);
+        $this->assertCount(count(SiteContent::original()["work"]), $this->content()['work']);
     }
 
     public function test_changes_need_a_signed_in_administrator(): void
@@ -111,7 +111,7 @@ class SiteContentTest extends TestCase
         $new = ['t' => 'New project', 'd' => 'Sales deck', 'c' => 'PowerPoint', 'img' => '/storage/uploads/x.webp'];
         $after = $this->putJson('/api/admin/content/work', ['data' => [$new, $second, $first, ...$rest]])->assertOk()->json('work');
 
-        $this->assertCount(17, $after);
+        $this->assertCount(count($work), $after);
         $this->assertSame(['New project', $second['t'], 'Renamed'], array_column(array_slice($after, 0, 3), 't'));
         $this->assertSame($first['id'], $after[2]['id']);
         $this->assertNull(Project::find($work[2]['id']));

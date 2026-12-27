@@ -83,7 +83,7 @@ export default function Portfolio() {
         ))}</div></div>
         <Gallery key={f} list={list} open={setLb} />
       </section>
-      <CTA /><Lightbox list={list} i={lb} set={setLb} />
+      <CTA /><Lightbox list={list} i={lb} set={setLb} compare={() => true} />
     </>
   )
 }

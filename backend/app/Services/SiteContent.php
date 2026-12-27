@@ -35,7 +35,7 @@ class SiteContent
     private const OF_SERVICE = ['work' => 'c', 'posts' => 'svc'];
 
     /** Addresses that belong to other pages and can never be used by a service. */
-    private const RESERVED = ['/services', '/portfolio', '/about', '/book', '/contact', '/get-a-quote', '/blog', '/admin', '/privacy-policy', '/terms-and-conditions', '/api', '/storage', '/assets', '/work', '/photos', '/avatars', '/fonts'];
+    private const RESERVED = ['/services', '/portfolio', '/about', '/book', '/contact', '/get-a-quote', '/blog', '/admin', '/privacy-policy', '/terms-and-conditions', '/api', '/storage', '/assets', '/work', '/photos', '/avatars', '/fonts', '/media'];
 
     /** The original content, also used by the seeder. */
     public static function original(): array

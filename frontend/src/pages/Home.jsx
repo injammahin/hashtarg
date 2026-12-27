@@ -1,10 +1,10 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { motion, AnimatePresence, useScroll, useTransform } from 'framer-motion'
+import { motion, AnimatePresence, useScroll, useTransform, useInView, useReducedMotion } from 'framer-motion'
 import Ribbons from '../components/Ribbons'
 import Arc from '../components/Arc'
 import Story from '../components/Story'
-import Strips from '../components/Strips'
+import Showcase from '../components/Showcase'
 import Flow from '../components/Flow'
 import Icon from '../components/Icon'
 import { Rise, Reveal, Btn, Counter, Shot, Drift, Lightbox } from '../components/ui'
@@ -87,6 +87,43 @@ function Own() {
 export const AiNote = () => { const { home } = useContent(); return <div className="wp-ai"><span className="tile"><Icon n="ai" s={26} /></span><div><b>{home.portalAi}</b><p>{home.portalAiText}</p></div></div> }
 
 const NEED = ['sheet', 'call', 'slides', 'portal']
+// A short film of finished work. It loads only when the visitor comes near it, plays muted while on screen and can be paused.
+function Showreel() {
+  const { home: h } = useContent(), box = useRef(null), v = useRef(null), calm = useReducedMotion()
+  const near = useInView(box, { once: true, margin: '300px 0px' }), seen = useInView(box, { amount: .35 })
+  const [paused, setPaused] = useState(false)
+  useEffect(() => {
+    const el = v.current
+    if (!el || !near) return
+    if (seen && !paused && !calm) el.play().catch(() => setPaused(true)); else el.pause()
+  }, [near, seen, paused, calm])
+  useEffect(() => { if (calm) setPaused(true) }, [calm])
+  if (!h.videoSrc) return null
+  return (
+    <section className="wrap sec reel" ref={box}>
+      <div className="reel-text">
+        <Reveal>{h.videoTag && <span className="wp-tag">{h.videoTag}</span>}</Reveal>
+        <Rise text={h.video} />
+        <Reveal delay={.1}><p>{h.videoText}</p></Reveal>
+        {h.videoPoints?.length > 0 && <Reveal delay={.15}><ul className="reel-pts">{h.videoPoints.map(x => <li key={x}><Icon n="check" s={18} />{x}</li>)}</ul></Reveal>}
+        {h.videoBtn && h.videoLink && <Reveal delay={.2}><Btn to={h.videoLink} kind="line">{h.videoBtn}</Btn></Reveal>}
+      </div>
+      <Reveal delay={.1} className="reel-frame">
+        <div className="reel-bar" aria-hidden="true"><i /><i /><i /><span /></div>
+        <div className="reel-screen">
+          <video ref={v} src={near ? h.videoSrc : undefined} poster={h.videoPoster || undefined} muted loop playsInline preload="none" width="1280" height="720" aria-label={h.video} />
+          <button type="button" className="reel-btn" onClick={() => setPaused(p => !p)} aria-label={paused ? h.videoPlay : h.videoPause}>
+            {paused ? <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" /></svg> : <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" /></svg>}
+          </button>
+          <button type="button" className="reel-btn full" onClick={() => { const el = v.current; setPaused(false); (el.requestFullscreen || el.webkitEnterFullscreen)?.call(el) }} aria-label={h.videoFull}>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5v2H6v3zm10-5h6v5h-2V6h-4zM4 15h2v3h3v2H4zm14 0h2v5h-5v-2h3z" /></svg>
+          </button>
+        </div>
+      </Reveal>
+    </section>
+  )
+}
+
 function Help() {
   const { home } = useContent()
   return (
@@ -112,6 +149,8 @@ export function Founder({ full }) {
 
 export default function Home() {
   const [lb, setLb] = useState(null), { home, work, seo } = useContent()
+  // Projects with a before image are featured with a comparison; without any, the first six are shown.
+  const ba = work.filter(w => w.before).slice(0, 7), featured = ba.length ? ba : work.slice(0, 6)
   return (
     <>
       <Hero open={setLb} />
@@ -123,17 +162,18 @@ export default function Home() {
       <Own />
       <section className="data"><div className="wrap"><div className="head"><Rise text={home.compare} /><Reveal delay={.1}><p>{home.compareText}</p></Reveal></div></div>
         <Flow steps={home.flow} /></section>
+      <Showreel />
       <Help />
       <section className="wrap sec">
         <div className="head"><Rise text={home.work} /><Reveal><Btn to="/portfolio" kind="line">{home.workBtn}</Btn></Reveal></div>
-        <Reveal><Strips list={work.slice(0, 6)} open={setLb} /></Reveal>
+        <Reveal><Showcase list={featured} open={i => setLb(work.indexOf(featured[i]))} /></Reveal>
       </section>
       <Story fallback={<section className="wrap sec"><Process /></section>} />
       <Founder />
       <Reviews />
       <Faq list={seo.faq} />
       <CTA />
-      <Lightbox list={work} i={lb} set={setLb} compare={i => i < 6} />
+      <Lightbox list={work} i={lb} set={setLb} compare={() => true} />
     </>
   )
 }

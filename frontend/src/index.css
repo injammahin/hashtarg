@@ -455,3 +455,74 @@ aside a > .ic { margin-left: auto; color: var(--ink); }
 @keyframes bob { 50% { transform: translateY(-10px); } }
 @media (max-width: 860px) { .fc { width: 118px; } .fc-in { padding: 8px 9px 10px; } .fc-top { font-size: 12px; margin-bottom: 6px; } .fc0 { left: 3%; top: 50%; } .fc1 { left: 36%; top: 34%; } .fc2 { left: auto; right: 3%; top: 12%; } .fc0::after, .fc1::after { display: none; } }
 @media (prefers-reduced-motion: reduce) { .fc-in { animation: none; } }
+
+/* Video section: text beside a framed film */
+.reel { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(32px, 5vw, 72px); align-items: center; }
+.reel-text h2 { margin-bottom: 16px; }
+.reel-text p { color: var(--body); }
+.reel-pts { list-style: none; margin: 22px 0 28px; padding: 0; display: grid; gap: 12px; }
+.reel-pts li { display: flex; gap: 10px; align-items: center; font-weight: 500; }
+.reel-pts svg { flex: none; color: var(--deep); }
+.reel-frame { position: relative; background: #fff; border: 1px solid var(--line); box-shadow: 0 30px 70px -30px rgba(120, 80, 0, .35), 0 2px 6px rgba(0, 0, 0, .04); }
+.reel-frame::before { content: ''; position: absolute; inset: 18px -18px -18px 18px; z-index: -1; background: linear-gradient(135deg, rgba(240, 175, 30, .35), rgba(240, 175, 30, .08)); }
+.reel-bar { display: flex; align-items: center; gap: 6px; height: 34px; padding: 0 14px; border-bottom: 1px solid rgba(20, 16, 8, .08); background: #fbfaf7; }
+.reel-bar i { width: 9px; height: 9px; border-radius: 50%; background: #e6e1d6; }
+.reel-bar i:first-child { background: #f0af1e; }
+.reel-bar span { flex: 1; max-width: 260px; height: 14px; margin-left: 14px; background: #efebe2; border-radius: 5px; }
+.reel-screen { position: relative; aspect-ratio: 16 / 9; background: #eef0fb; overflow: hidden; }
+.reel-screen video { display: block; width: 100%; height: 100%; object-fit: cover; }
+.reel-btn { position: absolute; right: 14px; bottom: 14px; width: 42px; height: 42px; display: grid; place-items: center; border: 0; border-radius: 50%; background: rgba(20, 16, 8, .72); color: #fff; cursor: pointer; transition: background .2s, transform .2s; }
+.reel-btn:hover { background: var(--deep); transform: scale(1.06); }
+.reel-btn:focus-visible { outline: 2px solid #f0af1e; outline-offset: 3px; }
+.reel-btn svg { width: 18px; height: 18px; fill: currentColor; }
+@media (max-width: 960px) {
+  .reel { grid-template-columns: 1fr; }
+  .reel-frame::before { inset: 10px -10px -10px 10px; }
+}
+
+/* Project images are 5:4 and are always shown whole: no zoom, no cropping */
+.px { transform: none !important; animation: none !important; }
+.lane img { aspect-ratio: 5 / 4; object-fit: contain; }
+.strips { --h: clamp(320px, min(40vw, 100vh - 250px), 600px); height: var(--h); }
+.strips button { transition: flex .75s var(--ease); }
+.strips .on { flex: 0 0 calc(var(--h) * 1.25); }
+@media (max-height: 820px) and (min-width: 961px) {
+  .svc .cover { display: flex; justify-content: flex-end; align-items: center; }
+  .svc .cover .pic { width: auto; max-width: 100%; aspect-ratio: 5 / 4; }
+  .svc .cover img { object-fit: contain; }
+}
+@media (max-width: 760px) {
+  .strips { height: auto; } .strips button { flex: none; height: 46px; }
+  .strips .on { height: auto; aspect-ratio: 5 / 4; }
+  .strips .on img, .strips .on .ba-old { width: 100%; height: 100%; top: 0; transform: translateX(-50%); object-fit: contain; }
+}
+
+/* Featured projects: one large before and after view with the project list beside it */
+.show { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: clamp(20px, 2.6vw, 36px); align-items: start; }
+.show-view { border: 1px solid var(--line); background: #fff; box-shadow: 0 30px 60px -36px rgba(120, 80, 0, .35); }
+.show-view .ba { border-radius: 0; }
+.show-view .ba img, .show-pic img { width: 100%; height: auto; aspect-ratio: 5 / 4; }
+.show-pic { display: block; width: 100%; padding: 0; border: 0; cursor: zoom-in; }
+.show-foot { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 14px 18px; border-top: 1px solid var(--line); font-size: 14px; color: var(--body); }
+.show-foot span { display: flex; align-items: center; gap: 8px; }
+.show-foot button { display: inline-flex; align-items: center; gap: 8px; padding: 0; border: 0; background: none; font: inherit; font-weight: 600; color: var(--ink); cursor: pointer; }
+.show-foot button:hover { color: var(--deep); }
+.show-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.show-list li { border-bottom: 1px solid var(--line); }
+.show-list button { position: relative; display: grid; grid-template-columns: 34px minmax(0, 1fr) auto; align-items: center; gap: 14px; width: 100%; padding: 16px 14px 16px 18px; border: 0; background: none; text-align: left; font: inherit; color: var(--ink); cursor: pointer; transition: background .25s; }
+.show-list button::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: var(--amber); transform: scaleY(0); transition: transform .35s var(--ease); }
+.show-list button:hover { background: var(--tint); }
+.show-list .on { background: var(--tint); } .show-list .on::before { transform: none; }
+.show-list em { font-style: normal; font-size: 14px; font-weight: 600; color: #b8b0a0; }
+.show-list .on em { color: var(--deep); }
+.show-list span { display: grid; gap: 2px; min-width: 0; }
+.show-list b { font-weight: 600; font-size: 16px; }
+.show-list small { font-size: 14px; color: var(--body); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.show-list i { font-style: normal; font-size: 13px; font-weight: 500; color: #8a5a00; background: rgba(240, 175, 30, .14); padding: 3px 9px; border-radius: var(--r); white-space: nowrap; }
+.show-list button:focus-visible { outline: 2px solid var(--amber); outline-offset: -2px; }
+@media (max-width: 960px) { .show { grid-template-columns: 1fr; } }
+@media (max-width: 480px) { .show-list i { display: none; } .show-foot { padding: 12px 14px; } }
+.show-foot button { white-space: nowrap; flex: none; }
+.reel-screen video { object-fit: contain; background: #000; }
+.reel-btn.full { right: 64px; }
+.reel-screen video:fullscreen { object-fit: contain; }

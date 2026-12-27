@@ -48,7 +48,7 @@
         "Sales presentations",
         "Conference presentations"
       ],
-      "cover": "marquis",
+      "cover": "ba-01-marrowfield-thistle",
       "seoT": "PowerPoint Presentation Design Services | Hashtarg",
       "seoD": "Custom PowerPoint presentation design for pitch decks, company profiles, sales and conference presentations. On brand and ready to present. Get a quote.",
       "faq": [
@@ -77,7 +77,7 @@
         "Client proposals",
         "Workshop presentations"
       ],
-      "cover": "sparkpr",
+      "cover": "ba-04-emberquill-coffee",
       "seoT": "Google Slides Presentation Design Services | Hashtarg",
       "seoD": "Google Slides design for corporate templates, training materials, proposals and workshops. Fully editable, easy to share and consistent with your brand.",
       "faq": [
@@ -106,7 +106,7 @@
         "Survey analysis",
         "Monthly management reports"
       ],
-      "cover": "executive-green",
+      "cover": "xl-saffrelle-kitchens",
       "seoT": "Excel Data Analysis and Dashboard Services | Hashtarg",
       "seoD": "Excel data cleaning, analysis and custom dashboards with pivot tables, formulas and clear charts. For sales, finance, surveys and monthly reports.",
       "faq": [
@@ -135,7 +135,7 @@
         "Revenue analysis",
         "KPI scorecards"
       ],
-      "cover": "revenue-teal",
+      "cover": "bi-tandriq-saas",
       "seoT": "Power BI Dashboard and Report Services | Hashtarg",
       "seoD": "Interactive Power BI dashboards and reports with filters, drill-down and live data connections. Clear KPI reporting for executives and teams. Get a quote.",
       "faq": [
@@ -167,7 +167,7 @@
         "Team and branch performance",
         "Customer and order records"
       ],
-      "cover": "/photos/laptop-dashboard.webp",
+      "cover": "wp-halden-capital-2",
       "steps": [
         "Discovery: We agree the metrics, users and data sources.",
         "Design: You approve a clickable preview before we build.",
@@ -189,105 +189,406 @@
   ],
   "work": [
     {
-      "img": "executive-green",
-      "t": "Crestline Group",
-      "d": "Revenue dashboard",
-      "c": "Excel"
+      "img": "ba-01-marrowfield-thistle",
+      "before": "ba-01-marrowfield-thistle-before",
+      "t": "Marrowfield & Thistle",
+      "d": "Real estate presentation",
+      "c": "PowerPoint"
     },
     {
-      "img": "sparkpr",
-      "t": "Sparkpr",
-      "d": "Investor deck",
+      "img": "ba-02-caremelle-health",
+      "before": "ba-02-caremelle-health-before",
+      "t": "Caremelle Health",
+      "d": "Healthcare presentation",
+      "c": "PowerPoint"
+    },
+    {
+      "img": "ba-03-brindlework",
+      "before": "ba-03-brindlework-before",
+      "t": "Brindlework",
+      "d": "Human resources presentation",
+      "c": "PowerPoint"
+    },
+    {
+      "img": "ba-04-emberquill-coffee",
+      "before": "ba-04-emberquill-coffee-before",
+      "t": "Emberquill Coffee",
+      "d": "Coffee franchise presentation",
       "c": "Google Slides"
     },
     {
-      "img": "marquis",
-      "t": "Marquis",
-      "d": "Technology deck",
-      "c": "PowerPoint"
+      "img": "ba-05-loopkite-media",
+      "before": "ba-05-loopkite-media-before",
+      "t": "Loopkite Media",
+      "d": "Digital marketing presentation",
+      "c": "Google Slides"
     },
     {
-      "img": "revenue-dark",
-      "t": "Pinnacle",
-      "d": "Analyst performance report",
-      "c": "Power BI"
+      "img": "ba-06-wandermoth-travel",
+      "before": "ba-06-wandermoth-travel-before",
+      "t": "Wandermoth Travel",
+      "d": "Travel presentation",
+      "c": "Google Slides"
     },
     {
-      "img": "dryden",
-      "t": "Dryden Designs",
-      "d": "Brand presentation",
-      "c": "PowerPoint"
+      "img": "ba-07-loamwick-farms",
+      "before": "ba-07-loamwick-farms-before",
+      "t": "Loamwick Farms",
+      "d": "Agriculture presentation",
+      "c": "Google Slides"
     },
     {
-      "img": "finance-night",
-      "t": "Financial overview",
-      "d": "Executive finance dashboard",
+      "img": "dd-saffrelle-kitchens",
+      "t": "Saffrelle Kitchens",
+      "d": "Kitchen retail boardroom deck from raw data",
+      "c": "Data to deck"
+    },
+    {
+      "img": "xl-saffrelle-kitchens",
+      "t": "Saffrelle Kitchens",
+      "d": "Kitchen retail dashboard in excel",
       "c": "Excel"
     },
     {
-      "img": "intersection",
+      "img": "bi-orvelle-thread",
+      "t": "Orvelle Thread",
+      "d": "Fashion retail report in power bi",
+      "c": "Power BI"
+    },
+    {
+      "img": "pp-quorvane-security",
+      "t": "Quorvane Security",
+      "d": "Cybersecurity presentation",
+      "c": "PowerPoint"
+    },
+    {
+      "img": "gs-lumenfold-academy",
+      "t": "Lumenfold Academy",
+      "d": "Education presentation",
+      "c": "Google Slides"
+    },
+    {
+      "img": "wp-brightfield-solar",
+      "t": "Brightfield Solar",
+      "d": "Solar energy client portal",
+      "c": "Web portals"
+    },
+    {
+      "img": "dd-skylorne-airways",
+      "t": "Skylorne Airways",
+      "d": "Airline boardroom deck from raw data",
+      "c": "Data to deck"
+    },
+    {
+      "img": "xl-keystellan-homes",
+      "t": "Keystellan Homes",
+      "d": "Housebuilding dashboard in excel",
+      "c": "Excel"
+    },
+    {
+      "img": "bi-haldenmere-hospital",
+      "t": "Haldenmere Hospital",
+      "d": "Hospital report in power bi",
+      "c": "Power BI"
+    },
+    {
+      "img": "pp-sunharrow-energy",
+      "t": "Sunharrow Energy",
+      "d": "Renewable energy presentation",
+      "c": "PowerPoint"
+    },
+    {
+      "img": "gs-maison-vireline",
+      "t": "Maison Vireline",
+      "d": "Fashion presentation",
+      "c": "Google Slides"
+    },
+    {
+      "img": "wp-brightwell-dental",
+      "t": "Brightwell Dental",
+      "d": "Dental practice client portal",
+      "c": "Web portals"
+    },
+    {
+      "img": "dd-torquelle-motors",
+      "t": "Torquelle Motors",
+      "d": "Automotive boardroom deck from raw data",
+      "c": "Data to deck"
+    },
+    {
+      "img": "xl-aldermoss-college",
+      "t": "Aldermoss College",
+      "d": "Education dashboard in excel",
+      "c": "Excel"
+    },
+    {
+      "img": "bi-northwyck-allied",
+      "t": "Northwyck Allied",
+      "d": "Group performance report in power bi",
+      "c": "Power BI"
+    },
+    {
+      "img": "pp-fennimark-group",
+      "t": "Fennimark Group",
+      "d": "Finance presentation",
+      "c": "PowerPoint"
+    },
+    {
+      "img": "gs-pulsegrove-fitness",
+      "t": "Pulsegrove Fitness",
+      "d": "Fitness presentation",
+      "c": "Google Slides"
+    },
+    {
+      "img": "wp-halden-capital-2",
+      "t": "Halden Capital",
+      "d": "Investor portal on desktop and mobile",
+      "c": "Web portals"
+    },
+    {
+      "img": "dd-brackstead-construction",
+      "t": "Brackstead Construction",
+      "d": "Construction boardroom deck from raw data",
+      "c": "Data to deck"
+    },
+    {
+      "img": "xl-kinetrova-fitness",
+      "t": "Kinetrova Fitness",
+      "d": "Fitness dashboard in excel",
+      "c": "Excel"
+    },
+    {
+      "img": "bi-kestrelrow-bank",
+      "t": "Kestrelrow Bank",
+      "d": "Banking report in power bi",
+      "c": "Power BI"
+    },
+    {
+      "img": "pp-dockwren-logistics",
+      "t": "Dockwren Logistics",
+      "d": "Logistics presentation",
+      "c": "PowerPoint"
+    },
+    {
+      "img": "gs-hazelbloom-events",
+      "t": "Hazelbloom Events",
+      "d": "Wedding events presentation",
+      "c": "Google Slides"
+    },
+    {
+      "img": "wp-halden-capital",
+      "t": "Halden Capital",
+      "d": "Investor portal for limited partners",
+      "c": "Web portals"
+    },
+    {
+      "img": "dd-hopewrenn-trust",
+      "t": "Hopewrenn Trust",
+      "d": "Charity boardroom deck from raw data",
+      "c": "Data to deck"
+    },
+    {
+      "img": "xl-vocalyne-connect",
+      "t": "Vocalyne Connect",
+      "d": "Telecoms dashboard in excel",
+      "c": "Excel"
+    },
+    {
+      "img": "bi-tandriq-saas",
+      "t": "Tandriq SaaS",
+      "d": "Saas report in power bi",
+      "c": "Power BI"
+    },
+    {
+      "img": "pp-stavelock-build",
+      "t": "Stavelock Build",
+      "d": "Construction presentation",
+      "c": "PowerPoint"
+    },
+    {
+      "img": "gs-pennyfinch",
+      "t": "Pennyfinch",
+      "d": "Fintech app presentation",
+      "c": "Google Slides"
+    },
+    {
+      "img": "wp-lumen-and-co",
+      "t": "Lumen and Co",
+      "d": "Business client portal",
+      "c": "Web portals"
+    },
+    {
+      "img": "dd-thornquay-insurance",
+      "t": "Thornquay Insurance",
+      "d": "Insurance boardroom deck from raw data",
+      "c": "Data to deck"
+    },
+    {
+      "img": "xl-skylorne-airways",
+      "t": "Skylorne Airways",
+      "d": "Airline dashboard in excel",
+      "c": "Excel"
+    },
+    {
+      "img": "bi-corvanta-freight",
+      "t": "Corvanta Freight",
+      "d": "Freight report in power bi",
+      "c": "Power BI"
+    },
+    {
+      "img": "pp-nuvarelo",
+      "t": "Nuvarelo",
+      "d": "Ai startup presentation",
+      "c": "PowerPoint"
+    },
+    {
+      "img": "gs-voltmarrow-motors",
+      "t": "Voltmarrow Motors",
+      "d": "Automotive EV presentation",
+      "c": "Google Slides"
+    },
+    {
+      "img": "wp-norvane-logistics",
+      "t": "Norvane Logistics",
+      "d": "Logistics client portal",
+      "c": "Web portals"
+    },
+    {
+      "img": "dd-keystellan-homes",
+      "t": "Keystellan Homes",
+      "d": "Housebuilding boardroom deck from raw data",
+      "c": "Data to deck"
+    },
+    {
+      "img": "xl-thornquay-insurance",
+      "t": "Thornquay Insurance",
+      "d": "Insurance dashboard in excel",
+      "c": "Excel"
+    },
+    {
+      "img": "bi-solmarrow-hotels",
+      "t": "Solmarrow Hotels",
+      "d": "Hotel report in power bi",
+      "c": "Power BI"
+    },
+    {
+      "img": "pp-clearjug-foundation",
+      "t": "Clearjug Foundation",
+      "d": "Non-profit presentation",
+      "c": "PowerPoint"
+    },
+    {
+      "img": "gs-intersection-electric",
       "t": "Intersection Electric",
-      "d": "Topic presentation",
+      "d": "Public speaking presentation",
       "c": "Google Slides"
     },
     {
-      "img": "revenue-teal",
-      "t": "Revenue performance",
-      "d": "Channel and region report",
+      "img": "wp-oakmere-lettings",
+      "t": "Oakmere Lettings",
+      "d": "Lettings client portal",
+      "c": "Web portals"
+    },
+    {
+      "img": "dd-aldermoss-college",
+      "t": "Aldermoss College",
+      "d": "Education boardroom deck from raw data",
+      "c": "Data to deck"
+    },
+    {
+      "img": "xl-brackstead-construction",
+      "t": "Brackstead Construction",
+      "d": "Construction dashboard in excel",
+      "c": "Excel"
+    },
+    {
+      "img": "bi-ferrostadt-components",
+      "t": "Ferrostadt Components",
+      "d": "Manufacturing report in power bi",
       "c": "Power BI"
     },
     {
-      "img": "hometrust",
-      "t": "HomeTrust",
-      "d": "Real estate deck",
+      "img": "pp-dryden-designs",
+      "t": "Dryden Designs",
+      "d": "Luxury pens presentation",
       "c": "PowerPoint"
     },
     {
-      "img": "commerce-violet",
-      "t": "Commerce overview",
-      "d": "Orders and cash flow report",
-      "c": "Power BI"
-    },
-    {
-      "img": "capital-deck",
-      "t": "Capital formation",
-      "d": "Growth strategy deck",
-      "c": "PowerPoint"
-    },
-    {
-      "img": "manufacturing",
-      "t": "Operations and manufacturing",
-      "d": "Production quality report",
-      "c": "Power BI"
-    },
-    {
-      "img": "health-deck",
-      "t": "Health awareness",
-      "d": "Educational presentation",
+      "img": "gs-atlantic-coast-homes",
+      "t": "Atlantic Coast Homes",
+      "d": "Real estate presentation",
       "c": "Google Slides"
     },
     {
-      "img": "cashflow",
-      "t": "Revenue and expenses",
-      "d": "Cash flow dashboard",
+      "img": "wp-saltmarsh-hotels",
+      "t": "Saltmarsh Hotels",
+      "d": "Hotel group client portal",
+      "c": "Web portals"
+    },
+    {
+      "img": "dd-vocalyne-connect",
+      "t": "Vocalyne Connect",
+      "d": "Telecoms boardroom deck from raw data",
+      "c": "Data to deck"
+    },
+    {
+      "img": "xl-harvestrel-farms",
+      "t": "Harvestrel Farms",
+      "d": "Agriculture dashboard in excel",
       "c": "Excel"
     },
     {
-      "img": "performance",
-      "t": "Sales performance",
-      "d": "Key metrics report",
+      "img": "bi-brightfenn-energy",
+      "t": "Brightfenn Energy",
+      "d": "Energy report in power bi",
       "c": "Power BI"
     },
     {
-      "img": "category-violet",
-      "t": "Category performance",
-      "d": "Quarterly revenue dashboard",
+      "img": "pp-excelsior-touring",
+      "t": "Excelsior Touring",
+      "d": "Travel presentation",
+      "c": "PowerPoint"
+    },
+    {
+      "img": "dd-gatherlume-live",
+      "t": "Gatherlume Live",
+      "d": "Live events boardroom deck from raw data",
+      "c": "Data to deck"
+    },
+    {
+      "img": "xl-hopewrenn-trust",
+      "t": "Hopewrenn Trust",
+      "d": "Charity dashboard in excel",
       "c": "Excel"
     },
     {
-      "img": "sales-channel",
-      "t": "Sales by channel",
-      "d": "Trend and region dashboard",
+      "img": "bi-lumequill-media",
+      "t": "Lumequill Media",
+      "d": "Media report in power bi",
+      "c": "Power BI"
+    },
+    {
+      "img": "pp-play-soccer",
+      "t": "Play Soccer",
+      "d": "Sports presentation",
+      "c": "PowerPoint"
+    },
+    {
+      "img": "xl-torquelle-motors",
+      "t": "Torquelle Motors",
+      "d": "Automotive dashboard in excel",
+      "c": "Excel"
+    },
+    {
+      "img": "pp-juno-clinic",
+      "t": "Juno Clinic",
+      "d": "Healthcare presentation",
+      "c": "PowerPoint"
+    },
+    {
+      "img": "xl-gatherlume-live",
+      "t": "Gatherlume Live",
+      "d": "Live events dashboard in excel",
       "c": "Excel"
     }
   ],
@@ -804,6 +1105,8 @@
     "filter": "Filter projects",
     "before": "Before",
     "after": "After",
+    "dragHint": "Drag the handle to compare",
+    "fullView": "View full size",
     "compare": "Compare before and after",
     "prev": "Previous project",
     "next": "Next project",
@@ -836,6 +1139,21 @@
       "Story: We build the story, turning the findings into a clear message for your audience.",
       "Design: We design the deck, polished, on brand and ready for the boardroom."
     ],
+    "videoTag": "See it in action",
+    "video": "A report your team can explore, not just read",
+    "videoText": "This walkthrough shows an interactive Power BI report we designed for a software company: revenue, customers and support in one place, with filters and answers to questions asked in plain English.",
+    "videoPoints": [
+      "Filters by period, segment and team",
+      "Questions answered in plain English",
+      "Designed and built in Power BI"
+    ],
+    "videoBtn": "Explore Power BI reports",
+    "videoLink": "/data-analysis-power-bi",
+    "videoSrc": "/media/home.mp4",
+    "videoPoster": "/media/home-poster.webp",
+    "videoPlay": "Play the video",
+    "videoPause": "Pause the video",
+    "videoFull": "Watch the video full screen",
     "help": "Who we help",
     "helpText": "Businesses, consultants and teams, from first-time founders to established corporate teams, mostly in finance, consulting, education and retail. They usually come to us with:",
     "helpList": [
@@ -897,7 +1215,7 @@
     "hot": "agency",
     "text": "Clients come to us with messy data, rough ideas or an important meeting ahead, and we give them something clear, accurate and ready to use.",
     "heading": "Established in 2020 and built on client work",
-    "img": "dryden",
+    "img": "pp-dryden-designs",
     "owner": "/owner.webp",
     "ownerName": "",
     "ownerRole": "Founder, Hashtarg",

@@ -82,7 +82,7 @@ export function Lightbox({ list, i, set, compare }) {
 }
 
 // Before and after: drag the handle, or use the arrow keys on it, to reveal the material as it arrived.
-function Compare({ w }) {
+export function Compare({ w }) {
   const [x, setX] = useState(50), { labels: t } = useContent()
   return (
     <motion.div className="ba" style={{ '--x': x + '%' }} initial={{ opacity: 0, scale: .97 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: .5, ease }}>
