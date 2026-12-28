@@ -7,9 +7,9 @@ import Icon from './Icon'
 import { Btn } from './ui'
 import { useContent } from '../content/content'
 
-const links = site => [[site.navPortfolio, '/portfolio'], [site.navAbout, '/about'], [site.navBlog, '/blog'], [site.navContact, '/contact']]
+const links = site => [[site.navAbout, '/about'], [site.navPortfolio, '/portfolio'], [site.navBlog, '/blog'], [site.navContact, '/contact']]
 // The footer lists About first.
-const footLinks = site => { const [portfolio, about, ...rest] = links(site); return [about, portfolio, ...rest] }
+const footLinks = links
 const social = [[faLinkedinIn, 'LinkedIn', 'linkedin'], [faInstagram, 'Instagram', 'instagram'], [faFacebookF, 'Facebook', 'facebook'], [faXTwitter, 'X', 'x']]
 // The first two applications of a service, as one short line.
 export const fits = s => s.fit.slice(0, 2).map((x, i) => i ? x.toLowerCase() : x).join(', ')
