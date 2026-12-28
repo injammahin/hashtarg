@@ -1,6 +1,7 @@
 import { useSyncExternalStore } from 'react'
 import defaults from './defaults'
 import { api, ORIGIN } from '../api'
+import { setPublished } from './md'
 
 // CONTENT STORE. The website content comes from the database through the API. The last copy is kept in the browser,
 // so a page can still be shown when the API is slow or unreachable. Without a copy, the original content is used.
@@ -10,8 +11,10 @@ const known = o => Object.fromEntries(Object.entries(o || {}).filter(([k, v]) =>
 let remote = known(read(R)), cur = {}, state = 'wait'
 
 // Parts that did not change keep their identity, so unsaved edits elsewhere in the admin panel are left alone.
+// On the public pages, articles dated in the future are drafts and stay hidden until their date. The admin panel sees them all.
+const due = l => { if (location.pathname.startsWith('/admin')) return l; const today = new Date().toLocaleDateString('en-CA'), on = l.filter(p => p.d <= today); setPublished(on.map(p => p.slug)); return on }
 const build = () => Object.fromEntries(Object.entries(defaults).map(([k, d]) => {
-  const x = remote[k], v = !x ? d : Array.isArray(d) ? x : { ...d, ...x }
+  const x = remote[k], v0 = !x ? d : Array.isArray(d) ? x : { ...d, ...x }, v = k === 'posts' ? due(v0) : v0
   return [k, cur[k] && JSON.stringify(cur[k]) === JSON.stringify(v) ? cur[k] : v]
 }))
 const emit = () => { cur = build(); subs.forEach(f => f()) }
@@ -25,6 +28,7 @@ const take = d => {
   try { localStorage.setItem(R, JSON.stringify(remote)) } catch { /* storage blocked or full */ }
   emit()
 }
+export const loadAll = () => api('admin/content', { timeout: 15000 }).then(take) // the admin panel: scheduled articles included
 export const load = () => api('content', { timeout: 8000 }).then(take).catch(e => { if (state !== 'ok') state = 'fail'; subs.forEach(f => f()); throw e })
 export const loaded = load().catch(() => {})
 
@@ -32,6 +36,10 @@ const watch = f => { subs.add(f); return () => subs.delete(f) }
 export const useContent = () => useSyncExternalStore(watch, () => cur)
 export const useStatus = () => useSyncExternalStore(watch, () => state) // wait, ok or fail
 export const current = k => cur[k]
+
+// The original articles with their full text, for the admin panel and for an article page while the server cannot be reached.
+let full
+export const fullPosts = () => full ??= import('./posts.js?full').then(m => { defaults.posts = m.default; emit() })
 
 export const saveSection = async (k, v) => take(await api('admin/content/' + k, { method: 'PUT', body: { data: v } }))
 
@@ -59,4 +67,4 @@ export async function importAll(text) {
 // Uploaded pictures and built-in ones both have a smaller copy for lists and phones.
 const UP = /^\/storage\/uploads\/(?=[\w-]+\.\w+$)/
 export const src = i => !i ? '' : i.startsWith('/storage/') ? ORIGIN + i : /^(data:|\/|https?:)/.test(i) ? i : `/work/${i}.webp`
-export const small = i => UP.test(i || '') ? ORIGIN + i.replace(UP, '/storage/uploads/s/') : /^\/photos\/[\w-]+\.webp$/.test(i || '') ? i.replace('/photos/', '/photos/s/') : /^[\w-]+$/.test(i || '') ? `/work/s/${i}.webp` : src(i)
+export const small = i => UP.test(i || '') ? ORIGIN + i.replace(UP, '/storage/uploads/s/') : /^\/(photos|work)\/[\w-]+\.webp$/.test(i || '') ? i.replace(/^\/(photos|work)\//, '/$1/s/') : /^[\w-]+$/.test(i || '') ? `/work/s/${i}.webp` : src(i)

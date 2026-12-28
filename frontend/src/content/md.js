@@ -27,9 +27,12 @@ export function parse(text) {
   return out
 }
 // Splits a line into plain, bold, italic and link parts.
+// Links to articles that are not published (yet) are shown as plain text. Set from the list of published articles.
+let published = null
+export const setPublished = slugs => { published = new Set(slugs) }
 export const inline = t => t.split(/(\*\*[^*]+\*\*|\*[^*]+\*|\[[^\]]+\]\([^)\s]+\))/).filter(Boolean).map(x => {
   const a = x.match(/^\[([^\]]+)\]\(([^)\s]+)\)$/)
-  if (a) return /^(\/|https?:|mailto:)/.test(a[2]) ? { k: 'a', t: a[1], h: a[2] } : { t: a[1] }
+  if (a) return /^(\/|https?:|mailto:)/.test(a[2]) && !(published && /^\/blog\/[\w-]+\/?$/.test(a[2]) && !published.has(a[2].split('/')[2])) ? { k: 'a', t: a[1], h: a[2] } : { t: a[1] }
   return x.startsWith('**') ? { k: 'b', t: x.slice(2, -2) } : /^\*[^*]+\*$/.test(x) ? { k: 'i', t: x.slice(1, -1) } : { t: x }
 })
 

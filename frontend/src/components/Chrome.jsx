@@ -1,8 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import { motion, AnimatePresence } from 'framer-motion'
-import { FontAwesomeIcon as Fa } from '@fortawesome/react-fontawesome'
-import { faLinkedinIn, faInstagram, faFacebookF, faXTwitter, faWhatsapp } from '@fortawesome/free-brands-svg-icons'
+import Brand from './Brand'
 import Icon from './Icon'
 import { Btn } from './ui'
 import { useContent } from '../content/content'
@@ -10,7 +9,7 @@ import { useContent } from '../content/content'
 const links = site => [[site.navAbout, '/about'], [site.navPortfolio, '/portfolio'], [site.navBlog, '/blog'], [site.navContact, '/contact']]
 // The footer lists About first.
 const footLinks = links
-const social = [[faLinkedinIn, 'LinkedIn', 'linkedin'], [faInstagram, 'Instagram', 'instagram'], [faFacebookF, 'Facebook', 'facebook'], [faXTwitter, 'X', 'x']]
+const social = [['faLinkedinIn', 'LinkedIn', 'linkedin'], ['faInstagram', 'Instagram', 'instagram'], ['faFacebookF', 'Facebook', 'facebook'], ['faXTwitter', 'X', 'x']]
 // The first two applications of a service, as one short line.
 export const fits = s => s.fit.slice(0, 2).map((x, i) => i ? x.toLowerCase() : x).join(', ')
 const Logo = ({ name }) => <img src="/logo.png" width="892" height="210" alt={name} className="logo" />
@@ -59,7 +58,7 @@ export function Nav() {
 
 export const WhatsApp = () => {
   const { site } = useContent(), num = site.whatsapp.replace(/\D/g, '')
-  const p = { className: 'wa', 'aria-label': site.waAria }, c = <><Fa icon={faWhatsapp} /><span>{site.waLabel}</span></>
+  const p = { className: 'wa', 'aria-label': site.waAria }, c = <><Brand i="faWhatsapp" /><span>{site.waLabel}</span></>
   return num
     ? <a {...p} href={`https://wa.me/${num}?text=${encodeURIComponent(site.waText)}`} target="_blank" rel="noreferrer">{c}</a>
     : <Link {...p} to="/contact">{c}</Link>
@@ -75,7 +74,7 @@ export function Footer() {
         <div><h3>{site.footServices}</h3>{services.map(s => <Link key={s.path} to={s.path}>{s.title}</Link>)}</div>
         <div><h3>{site.footCompany}</h3>{footLinks(site).map(([l, h]) => <Link key={h} to={h}>{l}</Link>)}</div>
         <div><h3>{site.footContact}</h3><a href={`mailto:${site.email}`}>{site.email}</a><Link to="/get-a-quote">{site.quote}</Link><Link to="/book">{site.book}</Link>
-          <div className="soc">{social.filter(x => site[x[2]]).map(([i, l, h]) => <a key={l} className="sq" href={site[h]} target="_blank" rel="noreferrer" aria-label={l}><Fa icon={i} /></a>)}</div></div>
+          <div className="soc">{social.filter(x => site[x[2]]).map(([i, l, h]) => <a key={l} className="sq" href={site[h]} target="_blank" rel="noreferrer" aria-label={l}><Brand i={i} /></a>)}</div></div>
       </div>
       <div className="fbot"><p>© {new Date().getFullYear()} {site.copyright}</p><nav aria-label="Legal"><Link to="/privacy-policy">{site.privacyLink}</Link><Link to="/terms-and-conditions">{site.termsLink}</Link></nav></div>
     </div></footer>

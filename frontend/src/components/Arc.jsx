@@ -4,7 +4,7 @@ import { useContent, small } from '../content/content'
 // The portfolio on the inside of a slowly turning cylinder. Drag to spin, scroll to nudge it, click to open a project.
 export default function Arc({ open }) {
   const { work } = useContent(), box = useRef(null), ring = useRef(null), moved = useRef(0)
-  const n = work.length ? Math.max(16, work.length) : 0
+  const n = work.length ? 16 : 0 // 16 cards, picked evenly across all projects, keep the opening download small
   useEffect(() => {
     const el = box.current, r = ring.current, cards = [...r.children]
     if (!cards.length) return
@@ -39,7 +39,7 @@ export default function Arc({ open }) {
   }, [n])
   return (
     <div className="arc" ref={box} aria-hidden="true"><div ref={ring}>
-      {Array.from({ length: n }, (_, i) => { const k = i % work.length; return <img key={i} src={small(work[k].img)} width="720" height="576" decoding="async" alt="" draggable="false" onClick={() => moved.current < 1 && open(k)} /> })}
+      {Array.from({ length: n }, (_, i) => { const k = Math.floor(i * work.length / n) % work.length, w = work[k].img; return <img key={i} src={small(w)} srcSet={/^[\w-]+$/.test(w) ? `/work/t/${w}.webp 360w, ${small(w)} 720w` : undefined} sizes="(max-width: 760px) 120px, 340px" width="360" height="288" fetchpriority={i < 6 ? 'high' : 'low'} decoding="async" alt="" draggable="false" onClick={() => moved.current < 1 && open(k)} /> })}
     </div></div>
   )
 }

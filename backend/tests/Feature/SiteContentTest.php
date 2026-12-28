@@ -26,7 +26,19 @@ class SiteContentTest extends TestCase
 
     private function content(): array
     {
-        return $this->getJson('/api/content')->assertOk()->json();
+        $this->actingAs(User::first()); // the admin view includes scheduled articles
+
+        return $this->getJson('/api/admin/content')->assertOk()->json();
+    }
+
+    public function test_scheduled_articles_stay_hidden_until_their_date(): void
+    {
+        $today = now()->toDateString();
+        $public = $this->getJson('/api/content')->assertOk()->json('posts');
+        $this->assertNotEmpty($public);
+        $this->assertSame([], array_filter($public, fn ($p) => $p['d'] > $today));
+        $this->getJson('/api/admin/content')->assertUnauthorized();
+        $this->assertCount(count(SiteContent::original()['posts']), $this->content()['posts']);
     }
 
     private function signIn(): void

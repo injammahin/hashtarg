@@ -2,6 +2,7 @@
 
 namespace Tests\Feature;
 
+use App\Services\SiteContent;
 use App\Models\Article;
 use App\Models\Availability;
 use App\Models\Booking;
@@ -120,16 +121,17 @@ class RequestsTest extends TestCase
     public function test_articles_follow_their_service_and_can_be_managed(): void
     {
         $this->actingAs(User::first());
-        $c = $this->getJson('/api/content')->json();
-        $this->assertCount(10, $c['posts']);
+        $c = $this->getJson('/api/admin/content')->json();
+        $this->assertCount(count(SiteContent::original()['posts']), $c['posts']);
 
         $c['services'][array_search('Excel', array_column($c['services'], 'cat'))]['cat'] = 'Spreadsheets';
         $after = $this->putJson('/api/admin/content/services', ['data' => $c['services']])->assertOk()->json('posts');
-        $this->assertSame('Spreadsheets', $after[0]['svc']);
+        $this->assertContains('Spreadsheets', array_column($after, 'svc'));
+        $this->assertNotContains('Excel', array_column($after, 'svc'));
 
         $new = ['t' => 'A new article', 'slug' => '', 'c' => 'Data', 'd' => '2027-01-04', 'svc' => '', 's' => 'Summary', 'body' => 'Text', 'key' => [], 'faq' => []];
         $after = $this->putJson('/api/admin/content/posts', ['data' => [$new, ...$after]])->assertOk()->json('posts');
-        $this->assertSame(['a-new-article', '', 11], [$after[0]['slug'], $after[0]['svc'], Article::count()]);
+        $this->assertSame(['a-new-article', '', 'ok'], [$after[0]['slug'], $after[0]['svc'], count(SiteContent::original()['posts']) + 1 === Article::count() ? 'ok' : Article::count()]);
         $this->putJson('/api/admin/content/posts', ['data' => [$new, $new]])->assertUnprocessable();
 
         $legal = ['privacy' => 'New text'] + $c['legal'];

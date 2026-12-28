@@ -1,5 +1,4 @@
-import { FontAwesomeIcon as Fa } from '@fortawesome/react-fontawesome'
-import { faWhatsapp } from '@fortawesome/free-brands-svg-icons'
+import Brand from './Brand'
 
 // Brand marks for the meeting methods, matched on the method's name.
 export default function MeetIcon({ via, s = 20 }) {
@@ -16,5 +15,5 @@ export default function MeetIcon({ via, s = 20 }) {
       <rect width="24" height="24" rx="5.5" fill="#0b5cff" /><path fill="#fff" d="M4.5 8.200h7.600a2.400 2.400 0 0 1 2.400 2.400v5.200H6.900a2.400 2.400 0 0 1-2.400-2.400zM15.500 10.700l3.200-2.300c.4-.3.800-.1.800.4v6.400c0 .5-.4.700-.8.400l-3.200-2.300z" />
     </svg>
   )
-  return /whatsapp/i.test(via) ? <Fa className="mi" icon={faWhatsapp} style={{ width: s * 1.1, height: s * 1.1, color: '#1fb955' }} /> : null
+  return /whatsapp/i.test(via) ? <span className="mi" style={{ display: 'inline-flex', fontSize: s * 1.1, color: '#1fb955' }}><Brand i="faWhatsapp" /></span> : null
 }

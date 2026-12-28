@@ -23,6 +23,7 @@ Route::prefix('admin')->group(function () {
         Route::get('me', [AuthController::class, 'me']);
         Route::post('logout', [AuthController::class, 'logout']);
         Route::put('password', [AuthController::class, 'password'])->middleware('throttle:10,1');
+        Route::get('content', [ContentController::class, 'full']);
         Route::put('content/{section}', [ContentController::class, 'update']);
         Route::post('uploads', [UploadController::class, 'store']);
 

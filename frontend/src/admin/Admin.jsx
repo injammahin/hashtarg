@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import { fullPosts, loadAll } from '../content/content'
 import { Navigate, useLocation, useNavigate } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import Icon from '../components/Icon'
@@ -44,6 +45,8 @@ const ALL = NAV.flatMap(g => g[1]), REQ = ['dashboard', 'quotes', 'bookings', 'c
 // The server decides who is signed in. `user` is undefined while it is being asked, and null when nobody is.
 export default function Admin() {
   const [user, setUser] = useState(), [ended, setEnded] = useState(false), ok = !!user, tab = useLocation().pathname.split('/')[2], nav = useNavigate()
+  useEffect(() => { fullPosts() }, [])
+  useEffect(() => { if (user) loadAll().catch(() => {}) }, [user])
   useEffect(() => {
     const m = Object.assign(document.createElement('meta'), { name: 'robots', content: 'noindex' })
     document.head.append(m); return () => m.remove()

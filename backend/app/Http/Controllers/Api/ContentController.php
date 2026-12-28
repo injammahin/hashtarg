@@ -12,10 +12,20 @@ class ContentController extends Controller
 {
     public function __construct(private SiteContent $content) {}
 
-    /** Everything the public website shows. */
+    /** Everything the public website shows. Articles dated in the future are drafts: they appear on their date. */
     public function index(): JsonResponse
     {
-        return response()->json($this->content->all());
+        $all = $this->content->all();
+        $today = now()->toDateString();
+        $all['posts'] = array_values(array_filter($all['posts'], fn ($p) => $p['d'] <= $today));
+
+        return response()->json($all);
+    }
+
+    /** Everything, scheduled articles included, for the admin panel. */
+    public function full(): JsonResponse
+    {
+        return response()->json($this->content->all())->header('Cache-Control', 'no-store');
     }
 
     /** Saves one part of the content and returns everything, because a change can affect other parts. */
@@ -40,6 +50,6 @@ class ContentController extends Controller
         array_is_list($input['data']) && ksort($data);
         $this->content->save($section, $data);
 
-        return $this->index();
+        return $this->full(); // the admin view, scheduled articles included
     }
 }

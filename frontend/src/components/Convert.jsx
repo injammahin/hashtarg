@@ -1,8 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { AnimatePresence, motion } from 'framer-motion'
-import { FontAwesomeIcon as Fa } from '@fortawesome/react-fontawesome'
-import { faWhatsapp } from '@fortawesome/free-brands-svg-icons'
+import Brand from './Brand'
 import Icon from './Icon'
 import Ribbons from './Ribbons'
 import { Btn, Reveal, Rise } from './ui'
@@ -97,7 +96,7 @@ export function Prompts() {
   const reply = v => { answer(v); setAsk(false) }
   return (
     <>
-      {!off && <div className={`mbar ${down && !ask ? 'on' : ''}`}><Link className="btn amber" to="/get-a-quote">{site.quote}</Link><Link className="btn line" to="/book">{site.freeBtn}</Link>{num && <a className="sq" href={`https://wa.me/${num}?text=${encodeURIComponent(site.waText)}`} target="_blank" rel="noreferrer" aria-label={site.waLabel}><Fa icon={faWhatsapp} /></a>}</div>}
+      {!off && <div className={`mbar ${down && !ask ? 'on' : ''}`}><Link className="btn amber" to="/get-a-quote">{site.quote}</Link><Link className="btn line" to="/book">{site.freeBtn}</Link>{num && <a className="sq" href={`https://wa.me/${num}?text=${encodeURIComponent(site.waText)}`} target="_blank" rel="noreferrer" aria-label={site.waLabel}><Brand i="faWhatsapp" /></a>}</div>}
       <AnimatePresence>{card && !ask && (
         <motion.aside className="nudge" aria-label={site.freeBtn} initial={{ opacity: 0, y: 40 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: 30 }} transition={{ duration: .6, ease: [.16, 1, .3, 1] }}>
           <button className="nx" aria-label={labels.close} onClick={() => setCard(false)}><Icon n="close" s={18} /></button><Icon n="call" s={30} />

@@ -73,7 +73,7 @@ export default function Portfolio() {
   return (
     <>
       <section className="pfhead"><Ribbons /><div className="wrap">
-        <div><Rise as="h1" text={pages.portfolio} hot={pages.portfolioHot} /><Reveal delay={.2}><p className="lead">{pages.portfolioText}</p></Reveal></div>
+        <div><Rise as="h1" text={pages.portfolio} hot={pages.portfolioHot} /><Reveal now delay={.2}><p className="lead">{pages.portfolioText}</p></Reveal></div>
         <motion.div initial={{ opacity: 0, y: 50 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 1.1, delay: .15, ease }}><Deck list={deck} open={w => { setF('All'); setLb(work.indexOf(w)) }} /></motion.div>
       </div></section>
 

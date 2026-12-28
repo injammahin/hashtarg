@@ -25,12 +25,12 @@ function Hero({ open }) {
   return (
     <section className="hero" ref={r}><Ribbons />
       <motion.div className="htext" style={{ y: up, opacity: fade }}>
-        {hero.h1 && <Reveal><h1 className="hkick">{hero.h1}</h1></Reveal>}
-        <Rise as={hero.h1 ? 'p' : 'h1'} className="hbig" text={hero.title} hot={hero.hot} />
-        <Reveal delay={.25}><p className="lead">{hero.before}{' '}
+        {hero.h1 && <Reveal now><h1 className="hkick">{hero.h1}</h1></Reveal>}
+        <Rise as={hero.h1 ? 'p' : 'h1'} now className="hbig" text={hero.title} hot={hero.hot} />
+        <Reveal now delay={.25}><p className="lead">{hero.before}{' '}
           <span className="swap"><AnimatePresence mode="wait" initial={false}><motion.b key={i} initial={{ y: 14, opacity: 0 }} animate={{ y: 0, opacity: 1 }} exit={{ y: -14, opacity: 0 }} transition={{ duration: .2 }}>{services[i % services.length].word}</motion.b></AnimatePresence></span>
           <br />{hero.after}</p></Reveal>
-        <Reveal delay={.35}>
+        <Reveal now delay={.35}>
           <div className="row"><Btn to="/book" kind="amber" icon="call">{site.book}</Btn><Btn to="/portfolio" kind="line">{hero.second}</Btn></div>
           <ul className="trust"><li><Icon n="star" s={17} /><b>{hero.rating}</b> {hero.t1}</li><li>{hero.t2}</li><li>{hero.t3}</li></ul>
         </Reveal>

@@ -5,7 +5,7 @@ import Icon from '../components/Icon'
 import Ribbons from '../components/Ribbons'
 import { Rise, Reveal, Btn } from '../components/ui'
 import { CTA, Inline, fill } from '../components/Convert'
-import { useContent, src, small } from '../content/content'
+import { useContent, src, small, fullPosts } from '../content/content'
 import { parse, inline, slugOf, minutes, month, faqs, SITE } from '../content/md'
 import Art from './Art'
 import './blog.css'
@@ -74,6 +74,7 @@ function Share({ p }) {
 
 export function Post() {
   const { slug } = useParams(), { posts, blogPage: t } = useContent(), p = posts.find(x => slugOf(x) === slug)
+  useEffect(() => { if (p && !p.body) fullPosts() }, [p])
   return p ? <Article key={slug} p={p} /> : <section className="wrap sec nopost"><h1>{t.missing}</h1><p>{t.missingText}</p><Btn to="/blog" kind="amber">{t.missingBtn}</Btn></section>
 }
 

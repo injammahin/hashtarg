@@ -2,11 +2,11 @@ import { lazy, Suspense, useEffect, useState } from 'react'
 import { Routes, Route, useLocation } from 'react-router-dom'
 import { AnimatePresence, motion, MotionConfig } from 'framer-motion'
 import Lenis from 'lenis'
-import Loader from './components/Loader'
 import { Nav, Footer, WhatsApp } from './components/Chrome'
 import { Prompts, Seo } from './components/Convert'
 import { startAnalytics, visit } from './lead'
 import Home from './pages/Home'
+import { boot } from './components/ui'
 import { useContent } from './content/content'
 // Only the home page is in the first download. The other pages follow once the browser is idle.
 const rest = () => import('./pages/Rest'), book = () => import('./booking/Book')
@@ -21,8 +21,6 @@ export default function App() {
 }
 
 function Site() {
-  const [blog] = useState(() => location.pathname.startsWith('/blog')) // readers arriving from a search result skip the loader
-  const [ready, setReady] = useState(blog)
   const { services } = useContent(), loc = useLocation(), path = loc.pathname.replace(/\/+$/, '').toLowerCase()
   useEffect(() => {
     history.scrollRestoration = 'manual'; visit(); startAnalytics()
@@ -30,15 +28,15 @@ function Site() {
     const l = window.__lenis = new Lenis({ lerp: .16, autoRaf: true })
     return () => { l.destroy(); window.__lenis = null }
   }, [])
-  useEffect(() => { if (!ready) return; const t = setTimeout(() => { rest(); book(); loadBlog() }, 2500); return () => clearTimeout(t) }, [ready])
+  useEffect(() => { requestAnimationFrame(() => setTimeout(() => { boot.on = false }, 600)) }, [])
+  useEffect(() => { const t = setTimeout(() => { rest(); book(); loadBlog() }, 2500); return () => clearTimeout(t) }, [])
   const top = () => { window.__lenis?.scrollTo(0, { immediate: true, force: true }); window.scrollTo(0, 0) }
   return (
     <MotionConfig reducedMotion="user">
       <Seo />
-      {!blog && <Loader onExit={() => setReady(true)} />}
-      {ready && <>
+      <>
       <Nav />
-      <AnimatePresence mode="wait" onExitComplete={top}>
+      <AnimatePresence mode="wait" initial={false} onExitComplete={top}>
         <motion.main key={path} initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: .25 }}>
           <Suspense fallback={<div style={{ minHeight: '100vh' }} />}><Routes location={loc}>
             <Route path="/" element={<Home />} />
@@ -59,7 +57,7 @@ function Site() {
       </AnimatePresence>
       <Footer />
       <WhatsApp /><Prompts />
-      </>}
+      </>
     </MotionConfig>
   )
 }

@@ -7,15 +7,17 @@ import { useContent, src, small } from '../content/content'
 
 const ease = [.16, 1, .3, 1]
 
-export const Reveal = ({ children, delay = 0, className }) => (
-  <motion.div className={className} initial={{ opacity: 0, y: 32 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: '0px 0px -8% 0px' }} transition={{ duration: .9, delay, ease }}>{children}</motion.div>
+// First paint shows the opening screen at once; entrance motion starts only after the site has loaded.
+export const boot = { on: true }
+export const Reveal = ({ children, delay = 0, className, now }) => (
+  <motion.div className={className} initial={now && boot.on ? false : { opacity: 0, y: 32 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: '0px 0px -8% 0px' }} transition={{ duration: .9, delay, ease }}>{children}</motion.div>
 )
 
 // Headline that rises word by word. `hot` marks the words that take the amber gradient.
-export function Rise({ as = 'h2', text, hot = '', className }) {
+export function Rise({ as = 'h2', text, hot = '', className, now }) {
   const T = motion[as], h = hot.split(' ')
   return (
-    <T key={text} className={className} initial="a" whileInView="b" viewport={{ once: true }} transition={{ staggerChildren: .06 }} aria-label={text}>
+    <T key={text} className={className} initial={(now || as === 'h1') && boot.on ? false : 'a'} whileInView="b" viewport={{ once: true }} transition={{ staggerChildren: .06 }} aria-label={text}>
       {text.split(' ').map((w, i) => (
         <span key={i} aria-hidden="true"><span className="mask"><motion.span className={h.includes(w) ? 'hot' : ''} variants={{ a: { y: '115%' }, b: { y: 0 } }} transition={{ duration: 1, ease }}>{w}</motion.span></span>{' '}{w.endsWith('.') && <i className="sb" />}</span>
       ))}
@@ -33,14 +35,13 @@ export function Btn({ to, href, kind = 'ink', icon = 'arrow', children, ...p }) 
   return <button className={`btn ${kind}`} {...p}>{c}</button>
 }
 
-// Counts up from zero every time it scrolls into view. The final width is reserved, so nothing shifts.
+// Shows the real figure from the start (crawlers, screenshots, slow devices) and counts up once when first seen.
 export function Counter({ n, s, delay = 0 }) {
-  const r = useRef(null), seen = useInView(r, { margin: '0px 0px -12% 0px' }), [v, set] = useState(0), d = n % 1 ? 1 : 0
+  const r = useRef(null), seen = useInView(r, { once: true, amount: .3 }), [v, set] = useState(n), d = n % 1 ? 1 : 0
   useEffect(() => {
-    if (matchMedia('(prefers-reduced-motion: reduce)').matches) { set(n); return }
-    if (!seen) { set(0); return }
+    if (!seen || matchMedia('(prefers-reduced-motion: reduce)').matches) { set(n); return }
     const c = animate(0, n, { duration: 2.4, delay, ease: [.22, .8, .3, 1], onUpdate: set })
-    return () => c.stop()
+    return () => { c.stop(); set(n) }
   }, [seen, n, delay])
   return <span className="count" ref={r}><i>{n.toFixed(d)}{s}</i><span aria-hidden="true">{v.toFixed(d)}{s}</span></span>
 }
@@ -48,7 +49,7 @@ export function Counter({ n, s, delay = 0 }) {
 export const PageHero = ({ title, hot, text, children }) => (
   <section className="phero"><Ribbons /><div className="wrap">
     <Rise as="h1" text={title} hot={hot} />
-    <Reveal delay={.2}><p className="lead">{text}</p></Reveal>{children}
+    <Reveal now delay={.2}><p className="lead">{text}</p></Reveal>{children}
   </div></section>
 )
 

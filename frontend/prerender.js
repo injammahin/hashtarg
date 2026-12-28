@@ -2,7 +2,8 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import defaults from './src/content/defaults.js'
-import { SITE, slugOf, postHtml, listHtml, htmlOf, escape as esc } from './src/content/md.js'
+import { SITE, slugOf, postHtml, listHtml, htmlOf, setPublished, escape as esc } from './src/content/md.js'
+const c0slugs = (all, today) => all.posts.filter(x => x.d <= today).map(x => x.slug)
 import { metaFor, pairs } from './src/content/seo.js'
 
 const file = i => /^(\/|https?:)/.test(i) ? i : `/work/${i}.webp`, full = i => /^\//.test(i) ? SITE + i : i
@@ -47,7 +48,8 @@ function pagesFor(c) {
 
 let env = {}
 export default () => ({ name: 'hashtarg-prerender', apply: 'build', configResolved(x) { env = x.env }, async closeBundle() {
-  const c = await content(env), { pages: p, services, posts, work } = c, { BODY, main, svcList } = pagesFor(c)
+  // Articles dated in the future are drafts: they get a page, a sitemap entry and a feed item on their date (the server rebuilds daily).
+  const all = await content(env), today = new Date().toISOString().slice(0, 10), c = { ...all, posts: all.posts.filter(x => x.d <= today) }, _ = setPublished(c0slugs(all, today)), { pages: p, services, posts, work } = c, { BODY, main, svcList } = pagesFor(c)
   const out = path.resolve('dist'), base = fs.readFileSync(out + '/index.html', 'utf8'), write = (f, t) => fs.writeFileSync(out + f, t)
   const css = fs.readdirSync(out + '/assets').filter(f => /^Blog-.*\.css$/.test(f)).map(f => `<link rel="stylesheet" href="/assets/${f}">`).join('')
   const check = [['google-site-verification', env.VITE_GOOGLE_VERIFY], ['msvalidate.01', env.VITE_BING_VERIFY]].filter(x => x[1]).map(([n, v]) => `<meta name="${n}" content="${esc(v)}">`).join('')
