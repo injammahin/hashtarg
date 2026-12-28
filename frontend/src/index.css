@@ -28,7 +28,7 @@ h1, h2, h3, .btn, legend, label { font-synthesis: none; }
 .mask > .hot { background: linear-gradient(100deg, #f2ae12, #e07a10 45%, #b85a00 65%, #f2ae12); background-size: 220% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: sheen 3.5s ease-in-out .6s 1 both; padding: 0 .06em .2em 0; margin: 0 -.06em -.2em 0; }
 @keyframes sheen { to { background-position: 100% 0; } }
 
-.hero h1 .sb { display: block; }
+.hero .hbig .sb { display: block; }
 
 /* buttons, icon tiles, images */
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 12px; height: 50px; padding: 0 22px; border-radius: var(--r); font-weight: 500; font-size: 16px; white-space: nowrap; transition: background .3s, border-color .3s, box-shadow .4s, transform .15s; }
@@ -96,7 +96,7 @@ a:hover .pic img, button:hover .pic img, a.pic:hover img { transform: scale(1.03
 .hero, .phero, .cta { position: relative; isolation: isolate; text-align: center; }
 .hero { padding-top: clamp(96px, 12.5vh, 156px); overflow: clip; }
 .htext { position: relative; z-index: 1; padding-inline: 20px; }
-.hero h1 { margin: 0 auto clamp(20px, 2vw, 30px); font-size: clamp(44px, 4.5vw, 84px); font-weight: 600; line-height: 1.06; letter-spacing: -.035em; }
+.hero .hbig { margin: 0 auto clamp(20px, 2vw, 30px); font-size: clamp(44px, 4.5vw, 84px); font-weight: 600; line-height: 1.06; letter-spacing: -.035em; }
 .hero .lead, .phero .lead, .cta .lead { margin-inline: auto; }
 .hero .row, .phero .row, .cta .row { justify-content: center; }
 .swap { display: inline-block; position: relative; }
@@ -385,7 +385,7 @@ aside a > .ic { margin-left: auto; color: var(--ink); }
   .head { flex-direction: column; align-items: flex-start; }
   .track { display: none; }
   .pick { grid-template-columns: 1fr 1fr; }
-  .hero h1 { font-size: clamp(36px, 11.2vw, 52px); }
+  .hero .hbig { font-size: clamp(36px, 11.2vw, 52px); }
   .swap { display: block; text-align: center; }
   .hero br { display: none; }
   .hero .row .btn { flex: 1 1 100%; }
@@ -532,3 +532,5 @@ aside a > .ic { margin-left: auto; color: var(--ink); }
 
 /* Images cannot be dragged or selected on the public pages */
 img, video { -webkit-user-drag: none; user-select: none; -webkit-touch-callout: none; }
+
+.hkick { display: inline-block; margin: 0 0 18px; padding: 6px 14px; font: 600 14px/1.4 'Figtree', sans-serif; letter-spacing: .02em; color: #8a5a00; background: rgba(240, 175, 30, .16); border-radius: var(--r); }

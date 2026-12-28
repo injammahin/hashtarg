@@ -23,16 +23,16 @@ class SiteContent
 {
     /** List name => [model, [name in the API => column]] */
     private const LISTS = [
-        'services' => [Service::class, ['path' => 'path', 'icon' => 'icon', 'cat' => 'name', 'title' => 'title', 'word' => 'short_name', 'text' => 'description', 'about' => 'about', 'points' => 'points', 'fit' => 'applications', 'cover' => 'image', 'faq' => 'faq', 'own' => 'separate', 'steps' => 'process', 'seoT' => 'seo_title', 'seoD' => 'seo_description']],
+        'services' => [Service::class, ['path' => 'path', 'icon' => 'icon', 'cat' => 'name', 'title' => 'title', 'heading' => 'heading', 'word' => 'short_name', 'text' => 'description', 'about' => 'about', 'points' => 'points', 'fit' => 'applications', 'deliver' => 'deliverables', 'time' => 'delivery', 'price' => 'price', 'cover' => 'image', 'faq' => 'faq', 'own' => 'separate', 'steps' => 'process', 'seoT' => 'seo_title', 'seoD' => 'seo_description']],
         'work' => [Project::class, ['t' => 'title', 'd' => 'description', 'img' => 'image', 'before' => 'before_image']],
         'steps' => [ProcessStep::class, ['icon' => 'icon', 't' => 'title', 'd' => 'description']],
         'stats' => [CompanyFigure::class, ['icon' => 'icon', 'n' => 'value', 's' => 'suffix', 'l' => 'label']],
-        'reviews' => [Review::class, ['q' => 'quote', 'r' => 'rating', 'a' => 'client', 'l' => 'country', 'img' => 'image']],
+        'reviews' => [Review::class, ['q' => 'quote', 'r' => 'rating', 'a' => 'client', 'l' => 'country', 'img' => 'image']], // svc: the service the review is about
         'posts' => [Article::class, ['slug' => 'slug', 't' => 'title', 'c' => 'topic', 'd' => 'published_on', 'img' => 'image', 'alt' => 'image_alt', 'art' => 'artwork', 's' => 'summary', 'key' => 'key_points', 'body' => 'body', 'faq' => 'faq']],
     ];
 
     /** Lists whose items belong to a service => name of that value in the API. */
-    private const OF_SERVICE = ['work' => 'c', 'posts' => 'svc'];
+    private const OF_SERVICE = ['work' => 'c', 'posts' => 'svc', 'reviews' => 'svc'];
 
     /** Addresses that belong to other pages and can never be used by a service. */
     private const RESERVED = ['/services', '/portfolio', '/about', '/book', '/contact', '/get-a-quote', '/blog', '/admin', '/privacy-policy', '/terms-and-conditions', '/api', '/storage', '/assets', '/work', '/photos', '/avatars', '/fonts', '/media'];
@@ -105,6 +105,10 @@ class SiteContent
                 'data.*.word' => ['required', 'string', 'max:80'],
                 'data.*.text' => ['required', 'string', 'max:1000'],
                 'data.*.about' => ['nullable', 'string', 'max:10000'],
+                'data.*.heading' => ['nullable', 'string', 'max:120'],
+                'data.*.deliver' => ['nullable', 'array', 'list', 'max:12'], 'data.*.deliver.*' => $line,
+                'data.*.time' => ['nullable', 'string', 'max:200'],
+                'data.*.price' => ['nullable', 'string', 'max:80'],
                 'data.*.points' => ['required', 'array', 'list', 'max:12'], 'data.*.points.*' => $line,
                 'data.*.fit' => ['required', 'array', 'list', 'max:12'], 'data.*.fit.*' => $line,
                 'data.*.cover' => ['required', ...$image],
@@ -143,6 +147,7 @@ class SiteContent
                 'data.*.id' => ['nullable', 'integer'],
                 'data.*.q' => ['required', 'string', 'max:3000'],
                 'data.*.r' => ['required', 'integer', 'between:1,5'],
+                'data.*.svc' => ['nullable', 'string', 'exists:services,name'],
                 'data.*.a' => ['required', 'string', 'max:80'],
                 'data.*.l' => ['nullable', 'string', 'max:80'],
                 'data.*.img' => ['nullable', ...$image],
@@ -171,11 +176,11 @@ class SiteContent
     public function names(string $section): array
     {
         $names = [
-            'services' => ['path' => 'web address', 'icon' => 'icon', 'cat' => 'short label', 'title' => 'service name', 'word' => 'name in the opening section', 'text' => 'description', 'about' => 'about this service', 'points' => 'list of what is included', 'fit' => 'list of typical applications', 'cover' => 'image', 'faq.*' => 'question (written as Question? | Answer)', 'steps.*' => 'process step (written as Title: description)', 'seoT' => 'search title', 'seoD' => 'search description'],
+            'services' => ['path' => 'web address', 'icon' => 'icon', 'cat' => 'short label', 'title' => 'service name', 'heading' => 'main heading', 'deliver' => 'list of deliverables', 'time' => 'delivery time', 'price' => 'starting price', 'word' => 'name in the opening section', 'text' => 'description', 'about' => 'about this service', 'points' => 'list of what is included', 'fit' => 'list of typical applications', 'cover' => 'image', 'faq.*' => 'question (written as Question? | Answer)', 'steps.*' => 'process step (written as Title: description)', 'seoT' => 'search title', 'seoD' => 'search description'],
             'work' => ['t' => 'project name', 'd' => 'short description', 'c' => 'category', 'img' => 'image', 'before' => 'before image'],
             'steps' => ['icon' => 'icon', 't' => 'step name', 'd' => 'description'],
             'stats' => ['icon' => 'icon', 'n' => 'number', 's' => 'symbol', 'l' => 'label'],
-            'reviews' => ['q' => 'review', 'r' => 'star rating', 'a' => 'client name', 'l' => 'country', 'img' => 'photo'],
+            'reviews' => ['q' => 'review', 'r' => 'star rating', 'a' => 'client name', 'l' => 'country', 'img' => 'photo', 'svc' => 'service'],
             'posts' => ['t' => 'title', 'slug' => 'web address', 'c' => 'topic', 'd' => 'date', 'svc' => 'related service', 'img' => 'cover image', 'alt' => 'image description', 's' => 'summary', 'key' => 'key points', 'body' => 'article text', 'faq.*' => 'question (written as Question? | Answer)'],
         ][$section] ?? [];
 
@@ -245,7 +250,7 @@ class SiteContent
 
         foreach ($plan as $position => [$row, $item]) {
             foreach ($map as $key => $column) {
-                $row->$column = $item[$key] ?? (in_array($key, ['faq', 'key', 'steps'], true) ? [] : ($key === 'own' ? false : null));
+                $row->$column = $item[$key] ?? (in_array($key, ['faq', 'key', 'steps', 'deliver'], true) ? [] : ($key === 'own' ? false : null));
             }
             if ($services) {
                 $row->service_id = $services->first(fn ($id, $name) => mb_strtolower($name) === mb_strtolower($item[$link] ?? ''));

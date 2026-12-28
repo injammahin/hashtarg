@@ -31,7 +31,7 @@ function pagesFor(c) {
 
   // The text of each page. It mirrors what visitors see once the page has loaded.
   const BODY = {
-    '/': main(c.hero.title, c.cta.text, `${act}<h2>${esc(c.home.services)}</h2>${svcList}<h2>${esc(c.home.work)}</h2>${(work.some(w => w.before) ? work.filter(w => w.before).slice(0, 7) : work.slice(0, 6)).map(pic).join('')}${how}${faq(c.seo.faq)}<h2>Articles</h2>${postList(posts)}`),
+    '/': main(c.hero.h1 || c.hero.title, c.cta.text, `${act}<h2>${esc(c.home.services)}</h2>${svcList}<h2>${esc(c.home.work)}</h2>${(work.some(w => w.before) ? work.filter(w => w.before).slice(0, 7) : work.slice(0, 6)).map(pic).join('')}${how}${faq(c.seo.faq)}<h2>Articles</h2>${postList(posts)}`),
     '/services/': main(p.services, p.servicesText, svcList + how + act),
     '/portfolio/': main(p.portfolio, p.portfolioText, work.map(w => `<h2>${esc(w.t)}</h2><p>${esc(w.d)}, ${esc(w.c)}</p>${pic(w)}`).join('') + act),
     '/about/': main(c.about.title, c.about.text, `<h2>${esc(c.about.heading)}</h2>${htmlOf(c.about.body)}${how}${act}`),
@@ -41,7 +41,7 @@ function pagesFor(c) {
     '/terms-and-conditions/': main(c.legal.termsTitle, c.legal.updatedLabel.replaceAll('{date}', c.legal.updated), htmlOf(c.legal.terms)),
   }
   const howOf = s => s.steps?.length ? `<h2>${esc(p.process)}</h2>${ul(s.steps.map(x => `<b>${esc(x.slice(0, x.indexOf(':')))}.</b> ${esc(x.slice(x.indexOf(':') + 1).trim())}`))}` : how
-  for (const s of services) BODY[s.path + '/'] = main(s.title, s.text, `${act}${s.about ? `<h2>${esc((t.about || '').replaceAll('{service}', s.cat))}</h2>${htmlOf(s.about)}` : ''}<h2>${esc(t.included)}</h2>${ul(s.points.map(esc))}<h2>${esc(t.apps)}</h2>${ul(s.fit.map(esc))}<h2>${esc(t.work.replaceAll('{service}', s.cat))}</h2>${work.filter(w => w.c === s.cat).map(pic).join('')}${howOf(s)}${faq(s.faq)}<h2>${esc(t.related)}</h2>${postList(posts.filter(x => x.svc === s.cat))}`)
+  for (const s of services) BODY[s.path + '/'] = main(s.heading || s.title, s.text, `${act}${s.deliver?.length ? `<h2>${esc((t.deliver || '').replaceAll('{service}', s.cat))}</h2>${ul(s.deliver.map(esc))}` : ''}${s.time ? `<p>${esc(t.time)}: ${esc(s.time)}</p>` : ''}${s.price ? `<p>${esc(t.price)}: ${esc(s.price)}</p>` : ''}${s.about ? `<h2>${esc((t.about || '').replaceAll('{service}', s.cat))}</h2>${htmlOf(s.about)}` : ''}<h2>${esc(t.included)}</h2>${ul(s.points.map(esc))}<h2>${esc(t.apps)}</h2>${ul(s.fit.map(esc))}<h2>${esc(t.work.replaceAll('{service}', s.cat))}</h2>${work.filter(w => w.c === s.cat).map(pic).join('')}${howOf(s)}${faq(s.faq)}<h2>${esc(t.others)}</h2>${ul(services.filter(o => o !== s && !!o.own === !!s.own).map(o => a(o.path + '/', o.heading || o.title)))}<h2>${esc(t.related)}</h2>${postList(posts.filter(x => x.svc === s.cat))}`)
   return { BODY, main, svcList }
 }
 

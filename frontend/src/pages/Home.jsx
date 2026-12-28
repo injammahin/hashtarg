@@ -25,7 +25,8 @@ function Hero({ open }) {
   return (
     <section className="hero" ref={r}><Ribbons />
       <motion.div className="htext" style={{ y: up, opacity: fade }}>
-        <Rise as="h1" text={hero.title} hot={hero.hot} />
+        {hero.h1 && <Reveal><h1 className="hkick">{hero.h1}</h1></Reveal>}
+        <Rise as={hero.h1 ? 'p' : 'h1'} className="hbig" text={hero.title} hot={hero.hot} />
         <Reveal delay={.25}><p className="lead">{hero.before}{' '}
           <span className="swap"><AnimatePresence mode="wait" initial={false}><motion.b key={i} initial={{ y: 14, opacity: 0 }} animate={{ y: 0, opacity: 1 }} exit={{ y: -14, opacity: 0 }} transition={{ duration: .2 }}>{services[i % services.length].word}</motion.b></AnimatePresence></span>
           <br />{hero.after}</p></Reveal>

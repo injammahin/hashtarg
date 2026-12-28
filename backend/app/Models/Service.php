@@ -11,7 +11,7 @@ class Service extends Model
 
     protected function casts(): array
     {
-        return ['separate' => 'boolean', 'process' => 'array', 'points' => 'array', 'applications' => 'array', 'faq' => 'array'];
+        return ['separate' => 'boolean', 'process' => 'array', 'points' => 'array', 'applications' => 'array', 'faq' => 'array', 'deliverables' => 'array'];
     }
 
     public function projects(): HasMany

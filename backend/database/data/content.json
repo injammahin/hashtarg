@@ -6,13 +6,29 @@
       "cat": "Data to deck",
       "title": "Raw Data to Boardroom Deck",
       "word": "boardroom decks from raw data",
-      "text": "The full journey in one project: we clean and analyse your data, shape the story and design a finished presentation for the boardroom.",
+      "heading": "Data Analysis and Presentation Design in One Project",
+      "text": "For founders, managers and consultants who have the numbers but need the story. You send raw data; one team cleans and analyses it, builds the storyline and designs a finished, on-brand boardroom deck.",
       "points": [
         "We make sense of the data: cleaned, analysed and checked for what matters",
         "We build the story: the findings become one clear message for your audience",
         "We design the deck: a polished, on-brand presentation ready for the boardroom"
       ],
       "about": "Most organisations have the numbers but not the story. This service takes your spreadsheets, exports and reports, finds what matters and turns it into a clear, persuasive presentation.\n\nIt is designed for leaders who need to present results, request decisions or win support, and who want one team to handle the analysis, the message and the design.",
+      "deliver": [
+        "Cleaned and checked data set",
+        "Summary of the key findings",
+        "Storyline agreed before design begins",
+        "Fully editable PowerPoint or Google Slides deck",
+        "Charts built from your own figures",
+        "Three rounds of revisions"
+      ],
+      "time": "Most projects are delivered within 48 to 72 hours. Larger data sets get a timeline in the quotation.",
+      "steps": [
+        "Brief: We agree the goal, the audience and the decision you need.",
+        "Analyse: We clean the data and find what matters.",
+        "Story: We turn the findings into one clear message and outline.",
+        "Design and deliver: We design the deck, refine it with you and hand over editable files."
+      ],
       "fit": [
         "Board and investor meetings",
         "Quarterly business reviews",
@@ -26,7 +42,10 @@
         "Why use one team for the data and the design? | The numbers do not have to survive a handover. The people who analyse your data also build the story and design the slides, so nothing is lost or explained twice.",
         "What do I need to send? | Your data in its current form, the goal of the presentation, the audience and any brand files.",
         "How long does it take? | Most projects are delivered within 48 to 72 hours. We confirm your timeline before we start.",
-        "Are revisions included? | Yes. Three rounds of revisions are included."
+        "Are revisions included? | Yes. Three rounds of revisions are included.",
+        "What formats can I send my data in? | Excel, CSV, Google Sheets, database exports or PDF reports. If your data is spread across several files, send them all and we will combine them.",
+        "Do you check the accuracy of the figures? | Yes. We check totals, gaps and inconsistencies before the analysis and flag anything that needs your confirmation.",
+        "Can the deck follow our brand guidelines? | Yes. Send your logo, colours, fonts or template and the deck will match them."
       ]
     },
     {
@@ -35,13 +54,29 @@
       "cat": "PowerPoint",
       "title": "PowerPoint Presentation",
       "word": "PowerPoint presentations",
-      "text": "Story-led, on-brand PowerPoint presentations, fully editable and ready to present or print.",
+      "heading": "PowerPoint Presentation Design Services",
+      "text": "For founders, sales teams and executives with an important presentation ahead. You get custom, on-brand PowerPoint slides with a clear structure, fully editable and ready to present or print.",
       "points": [
         "Custom slide design aligned with your brand guidelines",
         "A structured narrative from introduction to conclusion",
         "Files prepared for both presentation and print"
       ],
       "about": "A PowerPoint presentation is often the first impression your audience has of your business. We design custom, on-brand slides that make your message clear and keep attention from the first slide to the last.\n\nIt is suited to founders, sales teams and executives preparing for investors, clients or conferences, who need a deck that is easy to present and simple to update.",
+      "deliver": [
+        "Custom slide design in your brand",
+        "A clear narrative from opening to close",
+        "Charts, icons and visuals designed for each slide",
+        "Master slides and layouts for future use",
+        "Editable .pptx file and a PDF version",
+        "Three rounds of revisions"
+      ],
+      "time": "Most presentations are delivered within 48 to 72 hours, depending on the number of slides.",
+      "steps": [
+        "Brief: You share your draft or notes, the audience and the deadline.",
+        "Structure: We review the flow and propose a clear storyline.",
+        "Design: We design every slide in your brand and build the visuals.",
+        "Refine and deliver: We revise with your feedback and send the final files."
+      ],
       "fit": [
         "Investor and pitch presentations",
         "Company profiles",
@@ -55,7 +90,10 @@
         "Can you redesign an existing PowerPoint presentation? | Yes. Send the current file and tell us who the audience is. We review the structure as well as the design.",
         "Can you work with our company template? | Yes. We can design within your template and brand guidelines, or propose a new design where none exists.",
         "What do I need to provide? | Your draft slides or notes, brand files, the presentation date and the decision you want from the audience.",
-        "How is the price calculated? | It depends on the number of slides, how complete the content is and the deadline. You receive a quotation before work begins."
+        "How is the price calculated? | It depends on the number of slides, how complete the content is and the deadline. You receive a quotation before work begins.",
+        "How many slides can you design? | Any number, from a short pitch to a full company profile. The slide count is confirmed in your quotation.",
+        "Do you improve the wording as well? | Yes. We tighten and restructure the text so each slide carries one clear message.",
+        "Will I receive an editable file? | Yes. You receive a fully editable .pptx file, and a PDF if you need one."
       ]
     },
     {
@@ -64,13 +102,29 @@
       "cat": "Google Slides",
       "title": "Google Slides Presentation",
       "word": "Google Slides presentations",
-      "text": "Shareable Google Slides presentations that your team can edit and present from any device.",
+      "heading": "Google Slides Design Services",
+      "text": "For teams, trainers and agencies that work in the cloud. You get professional Google Slides presentations and templates that stay fully editable and easy to share from any device.",
       "points": [
         "Fully editable and shareable through Google Drive",
         "Layouts optimised for screen and projector",
         "Efficient turnaround with no compromise on quality"
       ],
       "about": "Google Slides is the natural choice for teams that work together in the cloud. We create professional presentations and templates that stay fully editable, so your team can update and share them with ease.\n\nIt is suited to companies, trainers and agencies that need consistent, on-brand slides used by many people across the organisation.",
+      "deliver": [
+        "Custom presentation built in Google Slides",
+        "Reusable layouts and a master theme",
+        "Charts and visuals that stay editable",
+        "Shared directly to your Google Drive",
+        "PDF or PowerPoint version on request",
+        "Three rounds of revisions"
+      ],
+      "time": "Most presentations are delivered within 48 to 72 hours, depending on the number of slides.",
+      "steps": [
+        "Brief: You share your content, the audience and the deadline.",
+        "Structure: We organise the content into a clear flow.",
+        "Design: We build the theme, layouts and visuals in Google Slides.",
+        "Refine and deliver: We revise with your feedback and share the final file."
+      ],
       "fit": [
         "Corporate templates",
         "Training materials",
@@ -84,7 +138,10 @@
         "Will my team be able to edit the slides? | Yes. The presentation is fully editable and can be shared through Google Drive.",
         "Can you convert a PowerPoint file to Google Slides? | Yes. Some fonts, animations and effects behave differently in Google Slides, so we adjust the design where needed.",
         "Do you create reusable Google Slides templates? | Yes. We design corporate templates with layouts your team can use for future presentations.",
-        "Should I choose Google Slides or PowerPoint? | Google Slides suits teams that edit together online. PowerPoint offers more control over design and works better offline. We can advise during the consultation."
+        "Should I choose Google Slides or PowerPoint? | Google Slides suits teams that edit together online. PowerPoint offers more control over design and works better offline. We can advise during the consultation.",
+        "How will I receive the presentation? | We share it to your Google account, so it appears in your Drive with full editing rights.",
+        "Can several people edit the presentation at once? | Yes. Your whole team can edit and comment at the same time.",
+        "Which fonts and images do you use? | Google Fonts and licensed or free-to-use images, so the presentation displays correctly for everyone."
       ]
     },
     {
@@ -93,13 +150,29 @@
       "cat": "Excel",
       "title": "Data Analysis with Excel",
       "word": "Excel dashboards",
-      "text": "Clean data, clear charts and easy-to-use dashboards in an editable Excel workbook.",
+      "heading": "Excel Data Analysis and Dashboard Services",
+      "text": "For managers, finance teams and small businesses that rely on spreadsheets. You get clean data, clear analysis and an easy-to-use Excel dashboard that answers your questions at a glance.",
       "points": [
         "Custom dashboards and pivot tables",
         "Clear charts and visual data summaries",
         "Designed for confident use by non-technical teams"
       ],
       "about": "Excel holds the data many businesses rely on, but raw sheets rarely give quick answers. We clean and structure your data, then build dashboards, pivot tables and charts that make the numbers easy to read.\n\nIt is suited to managers and finance teams who need reliable reports in a workbook they already know, without technical expertise.",
+      "deliver": [
+        "Cleaned and structured data",
+        "Interactive dashboard with slicers and filters",
+        "Pivot tables and clear charts",
+        "Formulas that update when new data is added",
+        "Short guide to using the workbook",
+        "Three rounds of revisions"
+      ],
+      "time": "Most projects are delivered within 48 to 72 hours. Larger data sets get a timeline in the quotation.",
+      "steps": [
+        "Brief: We agree the questions the dashboard must answer.",
+        "Clean: We correct duplicates, gaps and inconsistent entries.",
+        "Analyse and build: We build the analysis, charts and dashboard.",
+        "Deliver: We refine it with you and hand over the workbook."
+      ],
       "fit": [
         "Sales reporting",
         "Financial summaries",
@@ -113,7 +186,10 @@
         "Can you clean and organise messy Excel data? | Yes. We correct duplicates, gaps and inconsistent entries before any analysis begins.",
         "Will I be able to update the dashboard myself? | Yes. Workbooks are designed for confident use by non-technical teams.",
         "How is my data handled? | Your files are used only to deliver your project. Please remove personal information that is not needed before you send them. Our privacy policy explains more.",
-        "Do I need Excel or Power BI? | Excel suits smaller data sets and teams that work in spreadsheets. Power BI suits live data and interactive reports for many readers. We recommend one after reviewing your needs."
+        "Do I need Excel or Power BI? | Excel suits smaller data sets and teams that work in spreadsheets. Power BI suits live data and interactive reports for many readers. We recommend one after reviewing your needs.",
+        "Which version of Excel do I need? | Microsoft 365 or Excel 2019 and later work best. Tell us your version and we will build for it.",
+        "Can you automate a monthly report? | Yes. We can set up the workbook so new data updates the dashboard with little manual work.",
+        "Do you use macros? | Only when they are needed. Most dashboards use formulas, pivot tables and slicers, which are easier to maintain."
       ]
     },
     {
@@ -122,13 +198,29 @@
       "cat": "Power BI",
       "title": "Data Analysis with Power BI",
       "word": "Power BI reports",
-      "text": "Interactive Power BI reports with filters, drill-downs and live data connections.",
+      "heading": "Power BI Dashboard and Report Services",
+      "text": "For organisations that want live, interactive reporting. You get Power BI dashboards connected to your data, with clear KPIs, filters and drill-down views your leadership can rely on.",
       "points": [
         "Interactive filters and drill-down views",
         "Direct connection to your live data sources",
         "Visual reporting suitable for board-level review"
       ],
       "about": "Power BI turns data from many sources into live, interactive reports. We connect your data, model it correctly and design dashboards that show performance at a glance and allow deeper analysis when needed.\n\nIt is suited to organisations that want up-to-date reporting for leadership, operations and finance, shared securely across teams.",
+      "deliver": [
+        "Data model connected to your sources",
+        "Interactive report pages with filters and drill-down",
+        "KPI cards and visuals designed for quick reading",
+        "Measures checked against your own figures",
+        ".pbix file and publishing support",
+        "Three rounds of revisions"
+      ],
+      "time": "Most reports are delivered within 48 to 72 hours. Larger data models get a timeline in the quotation.",
+      "steps": [
+        "Brief: We agree the KPIs, users and data sources.",
+        "Model: We connect and model your data correctly.",
+        "Design: We build interactive pages that show performance at a glance.",
+        "Deliver: We refine the report with you and help you publish it."
+      ],
       "fit": [
         "Executive overviews",
         "Operations monitoring",
@@ -142,7 +234,10 @@
         "Which data sources can Power BI connect to? | Power BI connects to Excel files, databases and many cloud services. Tell us where your data is kept and we will confirm the best approach.",
         "Can you improve an existing Power BI report? | Yes. We can review the layout, visuals and structure of a current report and redesign it.",
         "Do I need a Power BI licence? | Power BI Desktop is free to use. Sharing reports with colleagues usually requires a paid Microsoft licence. We can explain the options for your team.",
-        "How long does a Power BI dashboard take? | It depends on the number of pages, the data sources and the condition of the data. Your quotation includes a timeline."
+        "How long does a Power BI dashboard take? | It depends on the number of pages, the data sources and the condition of the data. Your quotation includes a timeline.",
+        "Can the report refresh automatically? | Yes. Once published to the Power BI Service, reports can refresh on a schedule from supported data sources.",
+        "Can you publish the report to our workspace? | Yes. We can publish it for you or guide your team through it.",
+        "Will the report work on phones? | Yes. We can add mobile layouts so the key pages read well on a phone."
       ]
     },
     {
@@ -152,7 +247,8 @@
       "title": "Custom Web Portals",
       "word": "custom web portals",
       "own": true,
-      "text": "Secure, branded portals connected directly to your database. Your team logs in, picks a date range, sees the numbers that matter and exports what they need.",
+      "heading": "Custom Web Portal Development",
+      "text": "For businesses with several locations, teams or data sources. You get a secure, branded web portal connected to your database: your team logs in, picks a date range, sees the numbers that matter and exports what they need.",
       "points": [
         "Metrics agreed with you before we build",
         "Filters by date, location, team or category",
@@ -161,6 +257,15 @@
         "Your own branding, on desktop and mobile"
       ],
       "about": "When reports and spreadsheets are no longer enough, a custom web portal gives your team one secure place to see the figures that matter, updated from your own data.\n\nIt is suited to businesses with several locations, teams or data sources that need branded, role-based access to their performance on any device.",
+      "deliver": [
+        "Secure portal with logins and access levels",
+        "Dashboards for the metrics agreed with you",
+        "Filters by date, location, team or category",
+        "One-click data export",
+        "Desktop and mobile layouts in your branding",
+        "Training, hosting and maintenance"
+      ],
+      "time": "Your timeline is agreed after the discovery stage and depends on the scope.",
       "fit": [
         "Sales and revenue tracking",
         "Operations across several locations",
@@ -183,7 +288,8 @@
         "Can different people see different data? | Yes. Logins have access levels, so each person sees what their role allows.",
         "Can we export the data? | Yes. Data can be exported with one click.",
         "What is the AI Chat Assistant? | An optional extra. Users ask questions in plain English and get quick answers from their own data, inside the portal. It is added as a later phase if you want it.",
-        "Do you host and maintain the portal? | Yes. After launch we provide training, hosting and maintenance."
+        "Do you host and maintain the portal? | Yes. After launch we provide training, hosting and maintenance.",
+        "How long does a portal take to build? | It depends on the number of screens, users and data sources. You receive a timeline after the discovery stage."
       ]
     }
   ],
@@ -652,7 +758,8 @@
       "q": "Excellent work. Very strong in both the technical and visual aspects of Powerpoint. Highly recommended!",
       "r": 5,
       "a": "tfn123",
-      "l": "United States"
+      "l": "United States",
+      "svc": "PowerPoint"
     },
     {
       "q": "Excellent to work with, visually appealing. Fast turnaround.",
@@ -712,7 +819,8 @@
       "q": "Very professional seller. Timely delivery and great quality work, I highly recommend this seller and trust them with keeping work confidential. If you need a PowerPoint presentation do not hesitate to contact and work with this seller. I will return.",
       "r": 5,
       "a": "pixiej202",
-      "l": "United States"
+      "l": "United States",
+      "svc": "PowerPoint"
     },
     {
       "q": "Awesome experience he understood the concept and delivered much before the time line.",
@@ -730,7 +838,8 @@
       "q": "He has been great any time I asked him to do up my power point slides and to carry out any revisions that may have been necessary. His work is excellent. I will return for futher work at any time.",
       "r": 5,
       "a": "john_barton",
-      "l": "Ireland"
+      "l": "Ireland",
+      "svc": "PowerPoint"
     },
     {
       "q": "He did an AMAZING job with our presentation design! The creativity and visual appeal truly EXCEEDED our expectations. Working with him was a pleasure—timely, polite, and fluent throughout the process. 👍",
@@ -1269,6 +1378,7 @@
     "lostServices": "View our services"
   },
   "hero": {
+    "h1": "Presentation Design and Data Analysis Services",
     "title": "Sharpen your message. Hit your target.",
     "hot": "target.",
     "before": "From raw data to boardroom deck. We deliver",
@@ -1358,7 +1468,16 @@
     "related": "Related articles",
     "relatedBtn": "All articles",
     "next": "Next service",
-    "explore": "Explore {service}"
+    "explore": "Explore {service}",
+    "deliverTag": "What you get",
+    "deliver": "What you receive with {service}",
+    "time": "Delivery time",
+    "price": "Starting price",
+    "priceNote": "The final price depends on the scope and deadline, and is confirmed in your quotation before work begins.",
+    "quoteText": "Tell us about your project and receive a tailored quotation, usually within a few hours.",
+    "reviews": "What clients say",
+    "others": "Related services",
+    "caseStudies": "Recent work delivered by our team."
   },
   "about": {
     "title": "A data and presentation agency",

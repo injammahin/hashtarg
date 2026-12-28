@@ -67,3 +67,31 @@
 
 @media (max-width: 960px) { .sv-top > .wrap, .sv-about { grid-template-columns: 1fr; } .sv-apps, .sv-facts { grid-template-columns: 1fr 1fr; } .sv-reads { grid-template-columns: 1fr; } }
 @media (max-width: 620px) { .sv-apps, .sv-shots { grid-template-columns: 1fr; } .sv-apps a { min-height: 0; } .sv-sheet::before, .sv-about figure::before { inset: 10px -10px -10px 10px; } .sv-about figure, .sv-sheet { margin-right: 10px; } .sv-end a { flex-wrap: wrap; } .sv-facts .sv-box { padding: 20px; } }
+
+/* Deliverables with delivery time, price and the quote button */
+.sv-offer { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: clamp(28px, 4vw, 64px); align-items: start; }
+.sv-deliver { list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.sv-deliver li { display: flex; gap: 12px; align-items: flex-start; padding: 16px 18px; background: #fff; border: 1px solid var(--line); font-weight: 500; line-height: 1.45; }
+.sv-deliver svg { flex: none; margin-top: 2px; color: var(--deep); }
+.sv-price { position: sticky; top: 110px; display: grid; gap: 18px; padding: clamp(22px, 2.4vw, 32px); background: var(--tint); border: 1px solid #f0dfb8; border-top: 3px solid var(--amber); }
+.sv-price small { display: block; margin-bottom: 4px; font-size: 13px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: #9a6a00; }
+.sv-price b { font: 600 clamp(28px, 2.6vw, 36px)/1.1 var(--head); color: var(--ink); }
+.sv-price p { display: flex; gap: 10px; align-items: flex-start; margin: 0; font-weight: 500; }
+.sv-price p svg { flex: none; margin-top: 3px; color: var(--deep); }
+.sv-price .sv-note { display: block; font-weight: 400; font-size: 15px; color: var(--body); }
+.sv-price .btn { justify-content: center; }
+/* Projects, reviews and related services */
+.sv-shots { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.sv-show .head p { margin: 0 0 14px; }
+.sv-said { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.sv-said .sv-box { display: flex; flex-direction: column; gap: 14px; padding: 26px; }
+.sv-stars { color: var(--amber); letter-spacing: 2px; }
+.sv-said blockquote { flex: 1; margin: 0; line-height: 1.6; color: var(--ink); }
+.sv-said footer { display: flex; flex-direction: column; gap: 2px; padding-top: 14px; border-top: 1px solid var(--line); }
+.sv-said footer b { font-size: 16px; font-family: inherit; font-weight: 600; }
+.sv-others { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 18px; }
+.sv-others a > span:nth-child(2) { display: flex; flex-direction: column; gap: 6px; flex: 1; }
+.sv-others small { color: var(--body) !important; font-weight: 400 !important; line-height: 1.55; }
+.sv-others .tile { color: #c98a00; }
+@media (max-width: 960px) { .sv-offer, .sv-said { grid-template-columns: 1fr; } .sv-price { position: static; } }
+@media (max-width: 640px) { .sv-deliver { grid-template-columns: 1fr; } }
