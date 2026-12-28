@@ -1,0 +1,31 @@
+# Hashtarg
+
+> One team for the analysis, the story and the slides: PowerPoint, Google Slides, Excel and Power BI, plus custom web portals. Request a quote.
+
+## Services
+
+- [Raw Data to Boardroom Deck](https://hashtarg.com/raw-data-to-boardroom-deck/): For founders, managers and consultants who have the numbers but need the story. You send raw data; one team cleans and analyses it, builds the storyline and designs a finished, on-brand boardroom deck.
+- [PowerPoint Presentation](https://hashtarg.com/powerpoint-presentation/): For founders, sales teams and executives with an important presentation ahead. You get custom, on-brand PowerPoint slides with a clear structure, fully editable and ready to present or print.
+- [Google Slides Presentation](https://hashtarg.com/google-slides-presentation/): For teams, trainers and agencies that work in the cloud. You get professional Google Slides presentations and templates that stay fully editable and easy to share from any device.
+- [Data Analysis with Excel](https://hashtarg.com/data-analysis-excel/): For managers, finance teams and small businesses that rely on spreadsheets. You get clean data, clear analysis and an easy-to-use Excel dashboard that answers your questions at a glance.
+- [Data Analysis with Power BI](https://hashtarg.com/data-analysis-power-bi/): For organisations that want live, interactive reporting. You get Power BI dashboards connected to your data, with clear KPIs, filters and drill-down views your leadership can rely on.
+- [Custom Web Portals](https://hashtarg.com/custom-web-portals/): For businesses with several locations, teams or data sources. You get a secure, branded web portal connected to your database: your team logs in, picks a date range, sees the numbers that matter and exports what they need.
+
+## Articles
+
+- [How to choose the right chart for your data](https://hashtarg.com/blog/choose-the-right-chart/): Start with the question, not the chart menu. A practical guide to matching bar, line, scatter and table formats to what your reader needs to know.
+- [How to clean messy data in Excel: a practical checklist](https://hashtarg.com/blog/clean-data-in-excel/): Duplicate rows, hidden spaces and dates stored as text cause most reporting errors. Work through these steps before you build a single chart.
+- [The one-page monthly report managers will actually read](https://hashtarg.com/blog/one-page-monthly-report/): A monthly report should tell a manager what changed, why it changed and what to do next. Here is a one-page structure that does all three.
+- [How to brief a presentation designer](https://hashtarg.com/blog/how-to-brief-a-presentation-designer/): A clear brief saves revisions, time and cost. These are the seven points to prepare before you hand over a presentation, with a template to copy.
+- [The 10-20-30 rule is dead. Here is what works now.](https://hashtarg.com/blog/10-20-30-rule-presentations/): Ten slides, twenty minutes, thirty-point text: a useful rule for its time. These are the principles that suit presentations today.
+- [Five Power BI visuals executives actually read](https://hashtarg.com/blog/power-bi-visuals-executives-read/): Executives give a report a short first look. These five Power BI visuals answer their questions quickly, with guidance on when to use each one.
+- [How to tell a story with a spreadsheet](https://hashtarg.com/blog/tell-a-story-with-a-spreadsheet/): A spreadsheet holds the facts, but readers need the message. Follow these five steps to turn an Excel workbook into a report people understand.
+- [Designing a pitch deck investors remember](https://hashtarg.com/blog/pitch-deck-investors-remember/): Investors review many decks and remember few. Learn how to structure and design a pitch deck that makes your case clear and easy to repeat.
+- [Google Slides vs PowerPoint: picking the right tool](https://hashtarg.com/blog/google-slides-vs-powerpoint/): Google Slides or PowerPoint? Compare collaboration, design control, charts and offline use, and choose the right tool for your next presentation.
+- [Dashboard colour: less is always more](https://hashtarg.com/blog/dashboard-colour-best-practice/): Colour can explain a dashboard or confuse it. Apply these practical rules to choose a palette that is clear, accessible and consistent.
+
+## Contact
+
+- [Get a quote](https://hashtarg.com/get-a-quote/)
+- [Schedule a consultation](https://hashtarg.com/book/)
+- info@hashtarg.com
