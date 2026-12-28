@@ -118,7 +118,7 @@ const stats = [
   { icon: 'delivered', n: 750, s: '+', l: 'Presentation and data projects delivered' },
   { icon: 'satisfied', n: 99, s: '%', l: 'Client satisfaction' },
   { icon: 'rating', n: 410, s: '+', l: 'Client reviews on Fiverr' },
-  { icon: 'experience', n: 6, s: '+', l: 'Years of turning data into decisions' },
+  { icon: 'experience', n: 4, s: '+', l: 'Years of turning data into decisions' },
 ]
 
 const reviews = [

@@ -111,7 +111,7 @@ function Showreel() {
       <Reveal delay={.1} className="reel-frame">
         <div className="reel-bar" aria-hidden="true"><i /><i /><i /><span /></div>
         <div className="reel-screen">
-          <video ref={v} src={near ? h.videoSrc : undefined} poster={h.videoPoster || undefined} muted loop playsInline preload="none" width="1280" height="720" aria-label={h.video} />
+          <video ref={v} src={near ? h.videoSrc : undefined} poster={h.videoPoster || undefined} muted loop playsInline preload="none" controlsList="nodownload noplaybackrate" disablePictureInPicture width="1280" height="720" aria-label={h.video} />
           <button type="button" className="reel-btn" onClick={() => setPaused(p => !p)} aria-label={paused ? h.videoPlay : h.videoPause}>
             {paused ? <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" /></svg> : <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" /></svg>}
           </button>
