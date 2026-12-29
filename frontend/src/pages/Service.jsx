@@ -5,7 +5,8 @@ import Ribbons from '../components/Ribbons'
 import { Btn, Reveal, Rise, Counter } from '../components/ui'
 import { CTA, Faq } from '../components/Convert'
 import { useContent, src, small } from '../content/content'
-import { slugOf } from '../content/md'
+import { slugOf, parse } from '../content/md'
+import { subsOf, workFor, readsFor } from '../content/seo'
 import Rich from '../components/Rich'
 import { Process, say, AiNote } from './Home'
 import './service.css'
@@ -17,11 +18,15 @@ const Pic = ({ img, alt, eager }) => <img src={src(img)} srcSet={small(img) !== 
 
 // A service page: what it is, what it is for, what is included, where it is used, how we work, proof and questions.
 function Page({ s }) {
-  const { services: all, work, site, posts, stats, hero, cta, labels, reviews, servicePage: t } = useContent()
+  const c = useContent(), { services: all, work, site, posts, stats, hero, cta, labels, reviews, servicePage: t } = c
   const services = all.filter(o => !!o.own === !!s.own) // a page links only to services of the same kind
-  const mine = work.filter(w => w.c === s.cat), n = mine.length, q = encodeURIComponent(s.cat)
-  const reads = [...posts.filter(x => x.svc === s.cat), ...(s.own ? [] : posts.filter(x => x.svc !== s.cat && !all.find(o => o.cat === x.svc)?.own))].slice(0, 3)
-  const pic = s.cover || mine[0]?.img, others = services.filter(o => o !== s), quote = `/get-a-quote?service=${q}`
+  const subs = subsOf(c), kids = subs.filter(x => x.parent.path === (s.sub ? s.parent.path : s.path)) // specialist pages of this main service
+  const mine = workFor(s, work), n = mine.length, q = encodeURIComponent(s.cat)
+  const reads = s.sub ? readsFor(s, posts).slice(0, 3) : [...posts.filter(x => x.svc === s.cat), ...(s.own ? [] : posts.filter(x => x.svc !== s.cat && !all.find(o => o.cat === x.svc)?.own))].slice(0, 3)
+  const pic = s.cover || mine[0]?.img, quote = `/get-a-quote?service=${q}`
+  const others = s.sub ? [s.parent, ...kids.filter(o => o.path !== s.path), ...subs.filter(o => o.parent.path !== s.parent.path)].slice(0, 6) : services.filter(o => o !== s)
+  // A specialist page's text: the opening paragraphs sit beside the image, the rest is a guide with its own contents list.
+  const blocks = parse(s.about || ''), cut = blocks.findIndex(b => b.k === 'h2'), intro = cut < 0 ? blocks : blocks.slice(0, cut), guide = cut < 0 ? [] : blocks.slice(cut)
   // Reviews about this service first, then general reviews that suit its kind of work (presentations or data), three in all.
   const deck = /deck|point|slide/i.test(s.cat), fits = r => !r.svc && /present|slide|powerpoint|deck/i.test(r.q) === deck
   const said = [...reviews.filter(r => r.svc === s.cat), ...reviews.filter(fits)].filter(r => r.q.length > 60).slice(0, 3)
@@ -29,26 +34,27 @@ function Page({ s }) {
     <>
       <section className="sv-top"><Ribbons /><div className="wrap">
         <div>
-          <nav className="sv-crumb" aria-label={labels.crumb}><Link to="/services">{site.navServices}</Link><Icon n="arrow" s={13} />{s.cat}</nav>
-          <Rise as="h1" text={s.heading || s.title} hot={(s.heading || s.title).includes(s.cat) ? s.cat : (s.heading || s.title).split(' ').pop()} />
+          <nav className="sv-crumb" aria-label={labels.crumb}><Link to="/services">{site.navServices}</Link><Icon n="arrow" s={13} />{s.sub ? <><Link to={s.parent.path}>{s.parent.cat}</Link><Icon n="arrow" s={13} />{s.title}</> : s.cat}</nav>
+          <Rise as="h1" text={s.heading || s.title} hot={s.sub ? s.title.split(' ').slice(0, 2).join(' ') : (s.heading || s.title).includes(s.cat) ? s.cat : (s.heading || s.title).split(' ').pop()} />
           <Reveal delay={.15}><p className="lead">{s.text}</p><div className="row"><Btn to={quote} kind="amber">{site.quote}</Btn><Btn to={`/book?service=${q}`} kind="line" icon="call">{site.book}</Btn></div>
             {hero.rating && <p className="sv-rate"><span aria-hidden="true">★★★★★</span><b>{hero.rating}</b> {hero.t1}</p>}</Reveal>
         </div>
         <motion.div className="sv-sheet" initial={{ opacity: 0, y: 40 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: .9, delay: .2, ease }}>
-          <header><span className="tile"><Icon n={s.icon} s={26} /></span><div><small>{s.cat}</small><h2>{t.included}</h2></div></header>
+          <header><span className="tile"><Icon n={s.icon} s={26} /></span><div><small>{s.label || s.cat}</small><h2>{t.included}</h2></div></header>
           <ol>{s.points.map((x, k) => <li key={x}><span>{String(k + 1).padStart(2, '0')}</span>{x}</li>)}</ol>
-          {cta.points?.length > 0 && <footer>{cta.points.slice(0, 2).map(x => <span key={x}><Icon n="check" s={16} />{x}</span>)}</footer>}
+          {(s.sub ? s.deliver : cta.points)?.length > 0 && <footer>{(s.sub ? s.deliver : cta.points).slice(0, 2).map(x => <span key={x}><Icon n="check" s={16} />{x}</span>)}</footer>}
         </motion.div>
       </div></section>
 
-      {services.length > 1 && <nav className="sv-tabs wrap" aria-label={site.navServices}>{services.map(o => <NavLink key={o.path} to={o.path}><Icon n={o.icon} s={20} />{o.cat}</NavLink>)}</nav>}
+      {s.sub ? <nav className="sv-tabs sv-chips wrap" aria-label={t.specialTag}><NavLink to={s.parent.path} end><Icon n={s.icon} s={20} />{t.main}: {s.parent.cat}</NavLink>{kids.map(o => <NavLink key={o.path} to={o.path}>{o.title}</NavLink>)}</nav>
+        : services.length > 1 && <nav className="sv-tabs wrap" aria-label={site.navServices}>{services.map(o => <NavLink key={o.path} to={o.path}><Icon n={o.icon} s={20} />{o.cat}</NavLink>)}</nav>}
 
       <section className="wrap sec tight sv-about">
         {pic && <motion.figure {...up} transition={{ duration: .9, ease }}><Pic img={pic} alt={`${s.title} by Hashtarg`} /><figcaption><Icon n={s.icon} s={20} />{s.cat}</figcaption></motion.figure>}
         <div>
           <Reveal><span className="wp-tag">{t.aboutTag}</span></Reveal>
           <Rise text={say(t.about, s)} />
-          <Reveal delay={.1}><Rich text={s.about || s.text} />
+          <Reveal delay={.1}>{s.sub ? <Rich blocks={intro.length ? intro : parse(s.text)} /> : <Rich text={s.about || s.text} />}
             <ul className="sv-fit">{s.fit.map(f => <li key={f}>{f}</li>)}</ul>
             <Btn to={quote} kind="ink">{t.aboutBtn}</Btn></Reveal>
         </div>
@@ -68,6 +74,17 @@ function Page({ s }) {
         </motion.aside>
       </section>}
 
+      {s.sub && guide.length > 0 && <section className="wrap sec tight sv-guide">
+        <aside><div className="sv-toc"><small>{t.contents}</small>{guide.filter(b => b.k === 'h2').map(b => <a key={b.id} href={`#${b.id}`}>{b.t}</a>)}</div>
+          <div className="sv-ask"><b>{s.title}</b><p>{s.time || t.quoteText}</p><Btn to={quote} kind="amber">{site.quote}</Btn></div></aside>
+        <article><Reveal><span className="wp-tag">{t.guideTag}</span></Reveal><Rich blocks={guide} /></article>
+      </section>}
+
+      {!s.sub && kids.length > 0 && <section className="wrap sec tight sv-special">
+        <div className="head"><div><Reveal><span className="wp-tag">{t.specialTag}</span></Reveal><Rise text={say(t.special, s)} /></div><Reveal delay={.1}><p>{t.specialText}</p></Reveal></div>
+        <div className="sv-kids">{kids.map((o, k) => <Card key={o.path} k={k}><Link to={o.path}><i aria-hidden="true">{String(k + 1).padStart(2, '0')}</i><b>{o.title}</b><small>{o.text}</small><span className="more">{t.more} <Icon n="arrow" s={17} /></span></Link></Card>)}</div>
+      </section>}
+
       {stats.length > 0 && <section className="wrap sv-facts" aria-label={t.facts}>{stats.map((x, k) => <Card key={x.l} k={k}><span className="tile"><Icon n={x.icon} s={22} /></span><b><Counter n={+x.n} s={x.s} delay={k * .1} /></b><small>{x.l}</small></Card>)}</section>}
 
       <section className="wrap sec tight">
@@ -80,7 +97,7 @@ function Page({ s }) {
 
       {n > 0 && <section className="wrap sec tight sv-show">
         <div className="head"><Rise text={say(t.work, s)} /><Reveal delay={.1}><p>{t.caseStudies}</p><Btn to={`/portfolio?c=${q}`} kind="line">{t.workBtn}</Btn></Reveal></div>
-        <div className="sv-shots">{mine.slice(0, 4).map((w, k) => <motion.figure key={w.img + w.t} {...up} transition={{ duration: .8, delay: k * .1, ease }}><Link to={`/portfolio?c=${q}`}><Pic img={w.img} alt={`${w.t}, ${w.d}, made in ${w.c}`} /><figcaption><b>{w.t}</b><small>{w.d}</small></figcaption></Link></motion.figure>)}</div>
+        <div className="sv-shots">{mine.slice(0, 4).map((w, k) => <motion.figure key={w.img + w.t} {...up} transition={{ duration: .8, delay: k * .1, ease }}><Link to={`/portfolio?c=${encodeURIComponent(w.c)}`}><Pic img={w.img} alt={`${w.t}, ${w.d}, made in ${w.c}`} /><figcaption><b>{w.t}</b><small>{w.d}</small></figcaption></Link></motion.figure>)}</div>
       </section>}
 
       {said.length > 0 && <section className="wrap sec tight"><div className="head"><Rise text={t.reviews} />{hero.rating && <Reveal delay={.1}><p className="sv-rate"><span aria-hidden="true">★★★★★</span><b>{hero.rating}</b> {hero.t1}</p></Reveal>}</div>
@@ -89,7 +106,7 @@ function Page({ s }) {
       <Faq list={s.faq} />
 
       {others.length > 0 && <section className="wrap sec tight"><div className="head"><Rise text={t.others} /></div>
-        <div className="sv-others">{others.map((o, k) => <Card key={o.path} k={k}><Link to={o.path}><span className="tile"><Icon n={o.icon} s={24} /></span><span><b>{o.heading || o.title}</b><small>{o.text}</small></span><span className="more">{say(t.explore, o)} <Icon n="arrow" s={17} /></span></Link></Card>)}</div></section>}
+        <div className="sv-others">{others.map((o, k) => <Card key={o.path} k={k}><Link to={o.path}><span className="tile"><Icon n={o.icon} s={24} /></span><span><b>{o.sub ? o.title : o.heading || o.title}</b><small>{o.text}</small></span><span className="more">{say(t.explore, o)} <Icon n="arrow" s={17} /></span></Link></Card>)}</div></section>}
 
       {reads.length > 0 && <section className="wrap sec tight"><div className="head"><Rise text={t.related} /><Reveal delay={.1}><Btn to="/blog" kind="line">{t.relatedBtn}</Btn></Reveal></div>
         <div className="sv-reads">{reads.map((x, k) => <Card key={slugOf(x)} k={k}><Link to={`/blog/${slugOf(x)}`}><small>{x.c}</small><b>{x.t}</b><p>{x.s}</p></Link></Card>)}</div></section>}
@@ -100,6 +117,6 @@ function Page({ s }) {
 }
 
 export default function Service({ path }) {
-  const s = useContent().services.find(x => x.path === path)
+  const c = useContent(), s = c.services.find(x => x.path === path) || subsOf(c).find(x => x.path === path)
   return s ? <Page key={path} s={s} /> : null
 }

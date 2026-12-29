@@ -41,7 +41,7 @@ function Hero({ open }) {
 }
 
 // Texts can name the service they belong to by writing {service}.
-export const say = (t, s) => t.replaceAll('{service}', s.cat)
+export const say = (t, s) => t.replaceAll('{service}', s.label || s.cat)
 
 // Cards pin and shrink back a little as the next one slides over them. The movement is native CSS, see .svc.
 function Stack() {

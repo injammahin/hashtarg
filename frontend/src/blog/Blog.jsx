@@ -8,6 +8,7 @@ import { CTA, Inline, fill } from '../components/Convert'
 import { useContent, src, small, fullPosts } from '../content/content'
 import { parse, inline, slugOf, minutes, month, faqs, SITE } from '../content/md'
 import Art from './Art'
+import { subsOf } from '../content/seo'
 import './blog.css'
 
 const ease = [.16, 1, .3, 1]
@@ -79,10 +80,10 @@ export function Post() {
 }
 
 function Article({ p }) {
-  const { posts, services, site, labels, blogPage: t } = useContent(), body = useRef(null), { scrollYProgress } = useScroll({ target: body, offset: ['start 30%', 'end 70%'] })
+  const c = useContent(), { posts, services, site, labels, blogPage: t } = c, body = useRef(null), { scrollYProgress } = useScroll({ target: body, offset: ['start 30%', 'end 70%'] })
   const blocks = useMemo(() => parse(p.body), [p.body]), heads = useMemo(() => blocks.filter(b => b.k === 'h2'), [blocks]), fq = faqs(p)
   const mid = blocks.indexOf(heads[Math.min(3, heads.length - 1)]) // the invitation sits before the fourth section
-  const s = services.find(x => x.cat === p.svc) || services[0]
+  const s = subsOf(c).find(x => x.reads?.includes(slugOf(p))) || services.find(x => x.cat === p.svc) || services[0] // the most specific service page for this article
   const rest = [...posts.filter(x => x !== p && x.c === p.c), ...posts.filter(x => x !== p && x.c !== p.c)].slice(0, 3)
   return (
     <div className="blog">

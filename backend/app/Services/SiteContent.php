@@ -9,6 +9,7 @@ use App\Models\ProcessStep;
 use App\Models\Project;
 use App\Models\Review;
 use App\Models\Service;
+use App\Models\SpecialistPage;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Str;
 use Illuminate\Validation\ValidationException;
@@ -24,6 +25,7 @@ class SiteContent
     /** List name => [model, [name in the API => column]] */
     private const LISTS = [
         'services' => [Service::class, ['path' => 'path', 'icon' => 'icon', 'cat' => 'name', 'title' => 'title', 'heading' => 'heading', 'word' => 'short_name', 'text' => 'description', 'about' => 'about', 'points' => 'points', 'fit' => 'applications', 'deliver' => 'deliverables', 'time' => 'delivery', 'price' => 'price', 'cover' => 'image', 'faq' => 'faq', 'own' => 'separate', 'steps' => 'process', 'seoT' => 'seo_title', 'seoD' => 'seo_description']],
+        'subs' => [SpecialistPage::class, ['slug' => 'slug', 'title' => 'title', 'heading' => 'heading', 'text' => 'description', 'about' => 'about', 'points' => 'points', 'fit' => 'applications', 'deliver' => 'deliverables', 'time' => 'delivery', 'price' => 'price', 'cover' => 'image', 'match' => 'keywords', 'reads' => 'articles', 'faq' => 'faq', 'seoT' => 'seo_title', 'seoD' => 'seo_description']], // svc: the main service
         'work' => [Project::class, ['t' => 'title', 'd' => 'description', 'img' => 'image', 'before' => 'before_image']],
         'steps' => [ProcessStep::class, ['icon' => 'icon', 't' => 'title', 'd' => 'description']],
         'stats' => [CompanyFigure::class, ['icon' => 'icon', 'n' => 'value', 's' => 'suffix', 'l' => 'label']],
@@ -32,7 +34,7 @@ class SiteContent
     ];
 
     /** Lists whose items belong to a service => name of that value in the API. */
-    private const OF_SERVICE = ['work' => 'c', 'posts' => 'svc', 'reviews' => 'svc'];
+    private const OF_SERVICE = ['subs' => 'svc', 'work' => 'c', 'posts' => 'svc', 'reviews' => 'svc'];
 
     /** Addresses that belong to other pages and can never be used by a service. */
     private const RESERVED = ['/services', '/portfolio', '/about', '/book', '/contact', '/get-a-quote', '/blog', '/admin', '/privacy-policy', '/terms-and-conditions', '/api', '/storage', '/assets', '/work', '/photos', '/avatars', '/fonts', '/media'];
@@ -72,7 +74,7 @@ class SiteContent
     /** Fills in what the administrator may leave empty. Runs before validation. */
     public function prepare(string $section, mixed $data): mixed
     {
-        [$key, $from, $start] = ['services' => ['path', 'title', '/'], 'posts' => ['slug', 't', '']][$section] ?? [null, null, null];
+        [$key, $from, $start] = ['services' => ['path', 'title', '/'], 'posts' => ['slug', 't', ''], 'subs' => ['slug', 'title', '']][$section] ?? [null, null, null];
         if ($key === null || ! is_array($data)) {
             return $data;
         }
@@ -115,6 +117,27 @@ class SiteContent
                 'data.*.faq' => ['nullable', 'array', 'list', 'max:20'], 'data.*.faq.*' => [...$line, 'regex:/\S\s*\|\s*\S/'],
                 'data.*.own' => ['nullable', 'boolean'],
                 'data.*.steps' => ['nullable', 'array', 'list', 'max:8'], 'data.*.steps.*' => [...$line, 'regex:/\S\s*:\s*\S/'],
+                'data.*.seoT' => ['nullable', 'string', 'max:160'],
+                'data.*.seoD' => ['nullable', 'string', 'max:400'],
+            ],
+            'subs' => [
+                'data' => ['present', 'array', 'list', 'max:60'],
+                'data.*.id' => ['nullable', 'integer'],
+                'data.*.svc' => ['required', 'string', 'exists:services,name'],
+                'data.*.slug' => ['required', 'string', 'max:120', 'regex:~^[a-z0-9]+(-[a-z0-9]+)*$~'],
+                'data.*.title' => ['required', 'string', 'max:120'],
+                'data.*.heading' => ['nullable', 'string', 'max:160'],
+                'data.*.text' => ['required', 'string', 'max:1000'],
+                'data.*.about' => ['nullable', 'string', 'max:60000'],
+                'data.*.points' => ['required', 'array', 'list', 'max:12'], 'data.*.points.*' => $line,
+                'data.*.fit' => ['required', 'array', 'list', 'max:12'], 'data.*.fit.*' => $line,
+                'data.*.deliver' => ['nullable', 'array', 'list', 'max:12'], 'data.*.deliver.*' => $line,
+                'data.*.time' => ['nullable', 'string', 'max:200'],
+                'data.*.price' => ['nullable', 'string', 'max:80'],
+                'data.*.cover' => ['nullable', ...$image],
+                'data.*.match' => ['nullable', 'string', 'max:255'],
+                'data.*.reads' => ['nullable', 'array', 'list', 'max:6'], 'data.*.reads.*' => ['required', 'string', 'max:120'],
+                'data.*.faq' => ['nullable', 'array', 'list', 'max:20'], 'data.*.faq.*' => [...$line, 'regex:/\S\s*\|\s*\S/'],
                 'data.*.seoT' => ['nullable', 'string', 'max:160'],
                 'data.*.seoD' => ['nullable', 'string', 'max:400'],
             ],
@@ -177,6 +200,7 @@ class SiteContent
     {
         $names = [
             'services' => ['path' => 'web address', 'icon' => 'icon', 'cat' => 'short label', 'title' => 'service name', 'heading' => 'main heading', 'deliver' => 'list of deliverables', 'time' => 'delivery time', 'price' => 'starting price', 'word' => 'name in the opening section', 'text' => 'description', 'about' => 'about this service', 'points' => 'list of what is included', 'fit' => 'list of typical applications', 'cover' => 'image', 'faq.*' => 'question (written as Question? | Answer)', 'steps.*' => 'process step (written as Title: description)', 'seoT' => 'search title', 'seoD' => 'search description'],
+            'subs' => ['svc' => 'main service', 'slug' => 'web address', 'title' => 'page name', 'heading' => 'main heading', 'text' => 'opening text', 'about' => 'page content', 'points' => 'list of what is included', 'fit' => 'list of typical uses', 'deliver' => 'list of deliverables', 'time' => 'delivery time', 'price' => 'starting price', 'cover' => 'image', 'match' => 'project keywords', 'reads' => 'related articles', 'faq.*' => 'question (written as Question? | Answer)', 'seoT' => 'search title', 'seoD' => 'search description'],
             'work' => ['t' => 'project name', 'd' => 'short description', 'c' => 'category', 'img' => 'image', 'before' => 'before image'],
             'steps' => ['icon' => 'icon', 't' => 'step name', 'd' => 'description'],
             'stats' => ['icon' => 'icon', 'n' => 'number', 's' => 'symbol', 'l' => 'label'],
@@ -233,7 +257,7 @@ class SiteContent
 
         $plan = [];
         foreach ($items as $item) {
-            $row = $rows->get($item['id'] ?? 0) ?? ($section === 'services' ? $rows->firstWhere('path', $item['path']) : ($section === 'posts' ? $rows->firstWhere('slug', $item['slug']) : null));
+            $row = $rows->get($item['id'] ?? 0) ?? ($section === 'services' ? $rows->firstWhere('path', $item['path']) : (in_array($section, ['posts', 'subs'], true) ? $rows->firstWhere('slug', $item['slug']) : null));
             // The same row cannot be used twice.
             $plan[] = [$row && ! in_array($row->id, array_column(array_column($plan, 0), 'id'), true) ? $row : new $model, $item];
         }
@@ -250,7 +274,7 @@ class SiteContent
 
         foreach ($plan as $position => [$row, $item]) {
             foreach ($map as $key => $column) {
-                $row->$column = $item[$key] ?? (in_array($key, ['faq', 'key', 'steps', 'deliver'], true) ? [] : ($key === 'own' ? false : null));
+                $row->$column = $item[$key] ?? (in_array($key, ['faq', 'key', 'steps', 'deliver', 'reads'], true) ? [] : ($key === 'own' ? false : null));
             }
             if ($services) {
                 $row->service_id = $services->first(fn ($id, $name) => mb_strtolower($name) === mb_strtolower($item[$link] ?? ''));

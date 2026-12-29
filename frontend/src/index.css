@@ -338,6 +338,7 @@ aside a > .ic { margin-left: auto; color: var(--ink); }
 /* footer */
 #root > footer { border-top: 1px solid var(--line); padding: clamp(40px, 4.4vw, 64px) 0 28px; }
 .fgrid { display: grid; grid-template-columns: 1.6fr 1.2fr .8fr 1.1fr; gap: 40px; }
+@media (min-width: 961px) { .fgrid:has(> :nth-child(5)) { grid-template-columns: 1.4fr 1.1fr 1.1fr .8fr 1fr; gap: 32px; } }
 .fgrid p { margin-top: 20px; color: var(--body); }
 .fgrid h3 { font-size: 18px; letter-spacing: -.01em; margin-bottom: 14px; }
 .fgrid div > a:not(.sq) { display: block; padding: 5px 0; color: var(--body); transition: color .2s; }
@@ -534,3 +535,14 @@ aside a > .ic { margin-left: auto; color: var(--ink); }
 img, video { -webkit-user-drag: none; user-select: none; -webkit-touch-callout: none; }
 
 .hkick { display: inline-block; margin: 0 0 18px; padding: 6px 14px; font: 600 14px/1.4 'Figtree', sans-serif; letter-spacing: .02em; color: #8a5a00; background: rgba(240, 175, 30, .16); border-radius: var(--r); }
+
+/* Services menu with the specialist pages in a second column. */
+.menu.wide { width: 720px; }
+.menu.wide > div { display: grid; grid-template-columns: 1fr 250px; gap: 8px; }
+.msub { display: flex; flex-direction: column; padding: 12px 8px 12px 18px; border-left: 1px solid var(--line); background: linear-gradient(180deg, #fffaf0, #fff); }
+.msub small, .ssub small { display: block; margin: 0 0 6px; font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: #9a6a00; }
+.menu .msub a { padding: 7px 10px; font-size: 15px; font-weight: 500; color: #433d31; }
+.menu .msub a:hover { color: var(--ink); }
+.ssub { padding: 10px 0 4px; } .ssub > div { display: flex; flex-wrap: wrap; gap: 8px; }
+.sheet .ssub a { padding: 7px 12px; border: 1px solid var(--line); font-size: 14px; font-weight: 500; }
+@media (max-width: 1100px) { .menu.wide { width: 640px; } }

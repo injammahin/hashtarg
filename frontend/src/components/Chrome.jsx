@@ -4,6 +4,7 @@ import { motion, AnimatePresence } from 'framer-motion'
 import Brand from './Brand'
 import Icon from './Icon'
 import { Btn } from './ui'
+import { subsOf } from '../content/seo'
 import { useContent } from '../content/content'
 
 const links = site => [[site.navAbout, '/about'], [site.navPortfolio, '/portfolio'], [site.navBlog, '/blog'], [site.navContact, '/contact']]
@@ -15,7 +16,7 @@ export const fits = s => s.fit.slice(0, 2).map((x, i) => i ? x.toLowerCase() : x
 const Logo = ({ name }) => <img src="/logo.png" width="892" height="210" alt={name} className="logo" />
 
 export function Nav() {
-  const { services, site, labels } = useContent()
+  const c = useContent(), { services, site, labels, servicePage: t } = c, subs = subsOf(c)
   const [open, setOpen] = useState(false), [sc, setSc] = useState(false), { pathname } = useLocation()
   useEffect(() => {
     const f = () => setSc(scrollY > 16)
@@ -36,9 +37,12 @@ export function Nav() {
         <Link to="/" aria-label={site.copyright}><Logo name={site.copyright} /></Link>
         <nav aria-label="Main">
           <div className="drop"><NavLink to="/services">{site.navServices} <Icon n="down" s={14} /></NavLink>
-            <div className="menu"><div>{services.map((s, k) => [k > 0 && s.own && !services[k - 1].own && <hr key={k} />, (
-              <Link key={s.path} to={s.path}><span className="tile"><Icon n={s.icon} s={26} /></span><span><b>{s.title}</b><small>{fits(s)}</small></span></Link>
-            )])}</div></div>
+            <div className={`menu ${subs.length ? 'wide' : ''}`}><div>
+              <div>{services.map((s, k) => [k > 0 && s.own && !services[k - 1].own && <hr key={k} />, (
+                <Link key={s.path} to={s.path}><span className="tile"><Icon n={s.icon} s={26} /></span><span><b>{s.title}</b><small>{fits(s)}</small></span></Link>
+              )])}</div>
+              {subs.length > 0 && <div className="msub"><small>{t.specialTag}</small>{subs.map(s => <Link key={s.path} to={s.path}>{s.title}</Link>)}</div>}
+            </div></div>
           </div>
           {links(site).map(([l, h]) => <NavLink key={h} to={h}>{l}</NavLink>)}
         </nav>
@@ -48,6 +52,7 @@ export function Nav() {
       <AnimatePresence>{open && (
         <motion.div className="sheet" data-lenis-prevent initial={{ opacity: 0, y: -12 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -12 }} transition={{ duration: .3 }}>
           {services.map(s => <Link key={s.path} to={s.path}><span className="tile"><Icon n={s.icon} s={26} /></span>{s.title}</Link>)}
+          {subs.length > 0 && <div className="ssub"><small>{t.specialTag}</small><div>{subs.map(s => <Link key={s.path} to={s.path}>{s.title}</Link>)}</div></div>}
           <hr />{links(site).map(([l, h]) => <Link key={h} to={h}>{l}</Link>)}
           <Btn to="/get-a-quote" kind="line">{site.quote}</Btn><Btn to="/book" kind="amber" icon="call">{site.book}</Btn>
         </motion.div>
@@ -65,13 +70,14 @@ export const WhatsApp = () => {
 }
 
 export function Footer() {
-  const { services, site } = useContent()
+  const c = useContent(), { services, site, servicePage: t } = c, subs = subsOf(c)
   return (
     <footer><div className="wrap">
       <div className="fcta"><div><b>{site.footTitle}</b>{site.footText}</div><div className="row"><Btn to="/get-a-quote">{site.quote}</Btn><Btn to="/book" kind="line" icon="call">{site.book}</Btn></div></div>
       <div className="fgrid">
         <div><Logo name={site.copyright} /><p>{site.footer}</p></div>
         <div><h3>{site.footServices}</h3>{services.map(s => <Link key={s.path} to={s.path}>{s.title}</Link>)}</div>
+        {subs.length > 0 && <div><h3>{t.specialTag}</h3>{subs.map(s => <Link key={s.path} to={s.path}>{s.title}</Link>)}</div>}
         <div><h3>{site.footCompany}</h3>{footLinks(site).map(([l, h]) => <Link key={h} to={h}>{l}</Link>)}</div>
         <div><h3>{site.footContact}</h3><a href={`mailto:${site.email}`}>{site.email}</a><Link to="/get-a-quote">{site.quote}</Link><Link to="/book">{site.book}</Link>
           <div className="soc">{social.filter(x => site[x[2]]).map(([i, l, h]) => <a key={l} className="sq" href={site[h]} target="_blank" rel="noreferrer" aria-label={l}><Brand i={i} /></a>)}</div></div>

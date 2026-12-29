@@ -75,6 +75,22 @@ export const serviceSeo = {
     'Will the report work on phones? | Yes. We can add mobile layouts so the key pages read well on a phone.'] },
 }
 
+// Specialist pages as full page objects: each sits under its main service and borrows its icon, label and kind.
+export const subsOf = c => (c.subs || []).map(x => {
+  const p = c.services.find(s => s.cat.toLowerCase() === String(x.svc || '').toLowerCase())
+  return p && x.slug && { ...x, sub: true, parent: p, path: `${p.path}/${x.slug}`, cat: p.cat, label: x.title, icon: p.icon, own: p.own, word: x.title }
+}).filter(Boolean)
+
+// Projects for a page: a specialist page first shows projects matching its keywords (before = redesigns), then its main service's.
+export function workFor(s, work) {
+  if (!s.sub) return work.filter(w => w.c === s.cat)
+  const deck = /deck|point|slide/i, kind = deck.test(s.cat), words = String(s.match || '').split(',').map(x => x.trim()).filter(Boolean)
+  const hit = w => words.some(k => k.toLowerCase() === 'before' ? !!w.before : new RegExp(`\\b${k.replace(/[^\w ]/g, '')}\\b`, 'i').test(`${w.t} ${w.d}`))
+  const pool = work.filter(w => deck.test(w.c) === kind && !/portal/i.test(w.c))
+  return [...pool.filter(hit), ...pool.filter(w => !hit(w) && w.c === s.cat)]
+}
+export const readsFor = (s, posts) => { const l = (s.reads || []).map(r => posts.find(x => slugOf(x) === r)).filter(Boolean); return l.length ? l : posts.filter(x => x.svc === s.cat) }
+
 const KEY = { '': 'home', '/services': 'services', '/portfolio': 'portfolio', '/about': 'about', '/contact': 'contact', '/get-a-quote': 'quote', '/book': 'book', '/blog': 'blog' }
 export const pairs = l => (l || []).map(x => { const i = x.indexOf('|'); return i < 0 ? null : { q: x.slice(0, i).trim(), a: x.slice(i + 1).trim() } }).filter(Boolean)
 const ORG = SITE + '/#organization'
@@ -93,6 +109,10 @@ export function metaFor(path, c) {
   if (s) return make(s.seoT || `${s.title} | Hashtarg`, s.seoD || s.text, [
     { '@type': 'Service', '@id': url + '#service', name: s.heading || s.title, serviceType: s.title, description: s.text, url, areaServed: 'Worldwide', provider: { '@id': ORG }, ...offer(s.price), hasOfferCatalog: { '@type': 'OfferCatalog', name: s.title, itemListElement: s.fit.map(f => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: f } })) } },
     org(c), crumbs([['Services', '/services/'], [s.title, s.path + '/']]), ...faqLd(pairs(s.faq))])
+  const sp = !s && subsOf(c).find(x => x.path === p)
+  if (sp) return make(sp.seoT || `${sp.title} | Hashtarg`, sp.seoD || sp.text, [
+    { '@type': 'Service', '@id': url + '#service', name: sp.heading || sp.title, serviceType: sp.title, description: sp.text, url, areaServed: 'Worldwide', provider: { '@id': ORG }, isRelatedTo: { '@type': 'Service', name: sp.parent.title, url: SITE + sp.parent.path + '/' }, ...offer(sp.price), hasOfferCatalog: { '@type': 'OfferCatalog', name: sp.title, itemListElement: sp.fit.map(f => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: f } })) } },
+    org(c), crumbs([['Services', '/services/'], [sp.parent.title, sp.parent.path + '/'], [sp.title, sp.path + '/']]), ...faqLd(pairs(sp.faq))])
   if (k) {
     const type = { about: 'AboutPage', contact: 'ContactPage', portfolio: 'CollectionPage', services: 'CollectionPage', blog: 'Blog' }[k] || 'WebPage'
     const page = { '@type': type, '@id': url + '#page', url, name: c.seo[k], description: c.seo[k + 'Text'], isPartOf: { '@id': SITE + '/#website' }, inLanguage: 'en' }

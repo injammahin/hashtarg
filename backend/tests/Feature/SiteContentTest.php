@@ -63,6 +63,21 @@ class SiteContentTest extends TestCase
         $this->assertEquals(self::plain(SiteContent::original()), self::plain($this->content()));
     }
 
+    public function test_specialist_pages_are_saved_under_their_main_service(): void
+    {
+        $this->signIn();
+        $subs = $this->content()['subs'];
+        $this->assertCount(count(SiteContent::original()['subs']), $subs);
+
+        $subs[0]['title'] = 'Investor Deck Design';
+        $subs[0]['slug'] = '';
+        $this->putJson('/api/admin/content/subs', ['data' => $subs])->assertOk();
+        $this->assertSame('investor-deck-design', $this->content()['subs'][0]['slug']);
+
+        $subs[0]['svc'] = 'No such service';
+        $this->putJson('/api/admin/content/subs', ['data' => $subs])->assertUnprocessable();
+    }
+
     public function test_seeding_again_keeps_edits(): void
     {
         $this->signIn();

@@ -1,4 +1,5 @@
 import posts from './posts.js'
+import subs from './subs.js'
 import legal from './legal.js'
 import { seo, serviceSeo } from './seo.js'
 
@@ -163,7 +164,7 @@ const reviews = [
 ]
 
 export default {
-  services: services.map(s => ({ ...s, ...serviceSeo[s.path] })), work, steps, stats, reviews, posts, seo, legal,
+  services: services.map(s => ({ ...s, ...serviceSeo[s.path] })), subs, work, steps, stats, reviews, posts, seo, legal,
   site: { email: 'info@hashtarg.com', whatsapp: '', waLabel: 'WhatsApp us', waText: 'Hello Hashtarg, I would like to discuss a project.', footer: 'From raw data to boardroom deck. Data analysis, presentation design and custom web portals for businesses worldwide.', book: 'Schedule a consultation', quote: 'Get a quote',
     footTitle: 'Have a presentation, report or portal to prepare?', footText: 'Tell us about your project and receive a clear scope and timeline.', askTitle: 'Not sure where to begin?', askText: 'Discuss your project with us for 30 minutes, free of charge.', askBtn: 'Choose a time',
     linkedin: 'https://www.linkedin.com/company/hashtarg/', instagram: 'https://www.instagram.com/_hashtarg_', facebook: 'https://www.facebook.com/profile.php?id=61592447143190', x: 'https://x.com/_hashtarg_',
@@ -213,7 +214,7 @@ export default {
     points: ['Most projects delivered within 48 to 72 hours', 'Three rounds of revisions included', 'Timeline confirmed before we start'], form: 'Tell us about your project', formText: 'Three short details are enough to begin.', formBtn: 'Send enquiry', thanks: 'Thank you. We have your enquiry.', thanksText: 'We will reply by email. To speak sooner, choose a time that suits you.' },
   // Headings shown on every service page.
   servicePage: { aboutTag: 'About this service', about: 'What {service} is for', aboutBtn: 'Discuss your project', facts: 'Why clients choose us', included: 'What is included', apps: 'Typical applications', appsText: 'Select an application to request a quotation.', work: '{service} projects', workBtn: 'View all projects', related: 'Related articles', relatedBtn: 'All articles', next: 'Next service', explore: 'Explore {service}',
-    deliverTag: 'What you get', deliver: 'What you receive with {service}', time: 'Delivery time', price: 'Starting price', priceNote: 'The final price depends on the scope and deadline, and is confirmed in your quotation before work begins.', quoteText: 'Tell us about your project and receive a tailored quotation, usually within a few hours.', reviews: 'What clients say', others: 'Related services', caseStudies: 'Recent work delivered by our team.' },
+    deliverTag: 'What you get', deliver: 'What you receive with {service}', time: 'Delivery time', price: 'Starting price', priceNote: 'The final price depends on the scope and deadline, and is confirmed in your quotation before work begins.', quoteText: 'Tell us about your project and receive a tailored quotation, usually within a few hours.', reviews: 'What clients say', others: 'Related services', caseStudies: 'Recent work delivered by our team.', specialTag: 'Specialist services', special: 'Specialist {service} services', specialText: 'Focused services for specific needs. Each page explains the scope, the process and examples of our work.', contents: 'On this page', guideTag: 'The complete guide', main: 'Main service', more: 'Learn more' },
   about: { title: 'A data and presentation agency', hot: 'agency', text: 'Clients come to us with messy data, rough ideas or an important meeting ahead, and we give them something clear, accurate and ready to use.', heading: 'Established in 2022 and built on client work', img: 'pp-dryden-designs', owner: '/owner.webp', ownerName: '', ownerRole: 'Founder, Hashtarg', more: 'About Hashtarg',
     body: 'Hashtarg was founded in 2022 as a data and presentation agency. Most providers do either data analysis or presentation design, so a client who needs both has to hire two people, explain the project twice and hope the numbers survive the handover. We do both under one roof.\n\nSince then, we have delivered more than 750 presentation and data analysis projects for businesses, consultants and teams in finance, consulting, education and retail, from first-time founders to established corporate teams.\n\nToday we also build custom web portals that put a business\'s data in one place. Our promise stays the same: hand us the hard part, and we give you something you are proud to present.' },
   pages: { services: 'Presentation, data and web portal services', servicesHot: 'services', servicesText: 'Use our services separately or together, or let one team take your data all the way to a boardroom deck.',

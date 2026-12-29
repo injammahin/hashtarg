@@ -6,6 +6,7 @@ use App\Models\Article;
 use App\Models\Availability;
 use App\Models\PageSection;
 use App\Models\Service;
+use App\Models\SpecialistPage;
 use App\Models\User;
 use App\Services\SiteContent;
 use Illuminate\Database\Seeder;
@@ -20,6 +21,8 @@ class DatabaseSeeder extends Seeder
             if ($new) {
                 $content->save($section, $data);
             } elseif ($section === 'posts' && Article::doesntExist()) {
+                $content->save($section, $data);
+            } elseif ($section === 'subs' && SpecialistPage::doesntExist()) {
                 $content->save($section, $data);
             } elseif (! array_is_list($data) && ! PageSection::where('key', $section)->exists()) {
                 $content->save($section, $data); // a part of the site added in a later version

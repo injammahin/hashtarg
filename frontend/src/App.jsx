@@ -8,6 +8,7 @@ import { startAnalytics, visit } from './lead'
 import Home from './pages/Home'
 import { boot } from './components/ui'
 import { useContent } from './content/content'
+import { subsOf } from './content/seo'
 // Only the home page is in the first download. The other pages follow once the browser is idle.
 const rest = () => import('./pages/Rest'), book = () => import('./booking/Book')
 const page = n => lazy(() => rest().then(m => ({ default: m[n] })))
@@ -21,7 +22,7 @@ export default function App() {
 }
 
 function Site() {
-  const { services } = useContent(), loc = useLocation(), path = loc.pathname.replace(/\/+$/, '').toLowerCase()
+  const c = useContent(), { services } = c, loc = useLocation(), path = loc.pathname.replace(/\/+$/, '').toLowerCase()
   useEffect(() => {
     history.scrollRestoration = 'manual'; visit(); startAnalytics()
     if (matchMedia('(prefers-reduced-motion: reduce)').matches) return
@@ -41,7 +42,7 @@ function Site() {
           <Suspense fallback={<div style={{ minHeight: '100vh' }} />}><Routes location={loc}>
             <Route path="/" element={<Home />} />
             <Route path="/services" element={<Services />} />
-            {services.map(s => <Route key={s.path} path={s.path} element={<Service path={s.path} />} />)}
+            {[...services, ...subsOf(c)].map(s => <Route key={s.path} path={s.path} element={<Service path={s.path} />} />)}
             <Route path="/portfolio" element={<Portfolio />} />
             <Route path="/about" element={<About />} />
             <Route path="/book" element={<Book />} />
