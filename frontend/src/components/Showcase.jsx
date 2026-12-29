@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Compare } from './ui'
 import Icon from './Icon'
-import { useContent, src } from '../content/content'
+import { useContent, src, small } from '../content/content'
 
 // Featured projects: a large before and after comparison of the chosen project, with the list of projects beside it.
 export default function Showcase({ list, open }) {
@@ -10,7 +10,7 @@ export default function Showcase({ list, open }) {
   return (
     <div className="show">
       <div className="show-view">
-        {w.before ? <Compare key={w.img} w={w} /> : <button type="button" className="show-pic" onClick={() => open(on)}><img src={src(w.img)} width="1000" height="800" alt={`${w.t}, ${w.d}`} /></button>}
+        {w.before ? <Compare key={w.img} w={w} /> : <button type="button" className="show-pic" onClick={() => open(on)}><img src={src(w.img)} srcSet={`${small(w.img)} 720w, ${src(w.img)} 1000w`} sizes="(max-width: 760px) 92vw, 760px" width="1000" height="800" alt={`${w.t}, ${w.d}`} loading="lazy" decoding="async" /></button>}
         <div className="show-foot">
           <span>{w.before && <><Icon n="drag" s={18} />{t.dragHint}</>}</span>
           <button type="button" onClick={() => open(on)}>{t.fullView}<Icon n="arrow" s={18} /></button>

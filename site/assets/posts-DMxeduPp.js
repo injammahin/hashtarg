@@ -1,4 +1,4 @@
-const e=[{slug:"common-powerpoint-design-mistakes",t:"Common PowerPoint design mistakes and how to fix them",c:"Presentations",d:"2027-01-13",art:"rule",svc:"PowerPoint",img:"/work/ba-01-marrowfield-thistle-before.webp",alt:"Original slides of a real estate presentation before redesign",s:"The PowerPoint design mistakes that make slides hard to read, from text walls to cluttered charts, with practical fixes you can apply in minutes.",key:["Most PowerPoint design mistakes come from putting the document on the slide instead of the message.","Topic titles waste the most valuable space; write headlines that state the point.","Inconsistent fonts, colours and alignment make a deck look untrustworthy.","Charts need a single highlighted message, readable labels and no decoration.","Fixing the template and Slide Master prevents many mistakes from recurring."],body:`Most presentations are not bad because their authors lack taste. They are bad because of a small number of predictable PowerPoint design mistakes, repeated slide after slide: too much text, vague titles, cluttered charts, inconsistent formatting and effects that distract rather than help. Each one is easy to make under deadline pressure, and each one quietly reduces how much the audience understands and trusts.
+const e=[{slug:"common-powerpoint-design-mistakes",t:"Common PowerPoint design mistakes and how to fix them",c:"Presentations",d:"2026-12-29",art:"rule",svc:"PowerPoint",img:"/work/ba-01-marrowfield-thistle-before.webp",alt:"Original slides of a real estate presentation before redesign",s:"The PowerPoint design mistakes that make slides hard to read, from text walls to cluttered charts, with practical fixes you can apply in minutes.",key:["Most PowerPoint design mistakes come from putting the document on the slide instead of the message.","Topic titles waste the most valuable space; write headlines that state the point.","Inconsistent fonts, colors and alignment make a deck look untrustworthy.","Charts need a single highlighted message, readable labels and no decoration.","Fixing the template and Slide Master prevents many mistakes from recurring."],body:`Most presentations are not bad because their authors lack taste. They are bad because of a small number of predictable PowerPoint design mistakes, repeated slide after slide: too much text, vague titles, cluttered charts, inconsistent formatting and effects that distract rather than help. Each one is easy to make under deadline pressure, and each one quietly reduces how much the audience understands and trusts.
 
 The good news is that these mistakes are just as easy to fix once you can see them. Below are the most common problems we find when redesigning business decks, why each one matters, and a practical fix for each that you can apply in your own slides today.
 
@@ -29,7 +29,7 @@ The most common problem by far is a slide filled with full paragraphs, often pas
 
 Titles such as 'Results', 'Market overview' or 'Q3 update' occupy the most prominent space on the slide and tell the reader nothing. The audience has to work out the point for themselves.
 
-**How to fix it:** Write each title as a headline that states the conclusion in a full sentence. 'Q3 revenue beat plan by 6 per cent, driven by renewals' tells the audience what to look for in the chart below. A useful check is to read only the titles of your deck in order. If they tell the story on their own, the structure works.
+**How to fix it:** Write each title as a headline that states the conclusion in a full sentence. 'Q3 revenue beat plan by 6 percent, driven by renewals' tells the audience what to look for in the chart below. A useful check is to read only the titles of your deck in order. If they tell the story on their own, the structure works.
 
 ### Mistake 3: too many ideas on one slide
 
@@ -53,21 +53,21 @@ If content will not fit at these sizes, the slide has too much content, not too 
 
 ## Formatting and visual PowerPoint design mistakes
 
-The second group concerns how the slides look: type, colour, charts, images and motion.
+The second group concerns how the slides look: type, color, charts, images and motion.
 
-### Mistake 5: inconsistent fonts, colours and positions
+### Mistake 5: inconsistent fonts, colors and positions
 
 Titles that jump a few pixels between slides, three different fonts, five shades of blue and logos in different corners all signal a deck assembled from many sources. Readers notice the inconsistency even if they cannot name it.
 
 **How to fix it:**
 
-1. Use a proper template with theme fonts and colours set in the Slide Master.
+1. Use a proper template with theme fonts and colors set in the Slide Master.
 2. Use layouts and placeholders rather than free text boxes.
 3. Select a messy slide and press **Home, Reset** to restore its layout formatting.
 4. Use **Replace Fonts** (Home, Replace, Replace Fonts) to remove stray typefaces across the whole deck.
 5. Turn on guides and use the **Align** tools on the Shape Format tab rather than nudging by eye.
 
-If your organisation's template is the cause, our guide on [how to create a PowerPoint template your team will use](/blog/powerpoint-template-for-teams) explains how to fix it at the source.
+If your organization's template is the cause, our guide on [how to create a PowerPoint template your team will use](/blog/powerpoint-template-for-teams) explains how to fix it at the source.
 
 ### Mistake 6: cluttered and decorated charts
 
@@ -78,7 +78,7 @@ Charts pasted with default settings carry gridlines, legends, borders, 3D effect
 - Choose the chart for the question. Bars compare, lines show change over time.
 - Remove 3D effects, shadows, heavy gridlines and chart borders.
 - Label data directly and delete the legend where possible.
-- Show one series in your accent colour and the rest in grey.
+- Show one series in your accent color and the rest in gray.
 - Use the headline to state what the chart proves.
 
 ::bars Example: share of audience attention on a cluttered chart (illustrative) | Legend and labels 35 | Gridlines and effects 25 | The actual data 40*
@@ -89,7 +89,7 @@ If you have a deck full of charts that need this treatment, our [PowerPoint pres
 
 ### Mistake 7: low contrast and busy backgrounds
 
-Light grey text on white, white text over a detailed photograph or brand colours that are attractive but faint all reduce legibility, especially on projectors, which tend to wash out colour.
+Light gray text on white, white text over a detailed photograph or brand colors that are attractive but faint all reduce legibility, especially on projectors, which tend to wash out color.
 
 **How to fix it:**
 
@@ -134,13 +134,13 @@ Before you send or present any deck, run through these questions. Each takes sec
 - Does every title state a point rather than a topic?
 - Does each slide carry one main message?
 - Is body text at least 18 points?
-- Are fonts, colours and positions consistent throughout?
+- Are fonts, colors and positions consistent throughout?
 - Does every chart have a clear message, direct labels and no decoration?
 - Is text readable against its background?
 - Is every animation there for a reason?
 - Do the final slides state the decision and next steps?
 
-> Print the deck as six slides per page, or view it in Slide Sorter. Inconsistent alignment, colour and density become obvious when you see the slides side by side.
+> Print the deck as six slides per page, or view it in Slide Sorter. Inconsistent alignment, color and density become obvious when you see the slides side by side.
 
 ## When a redesign makes more sense than a fix
 
@@ -152,9 +152,9 @@ Hashtarg's team handles the story, the data and the design together. We have del
 
 The most common PowerPoint design mistakes are text walls, topic titles, crowded slides, small type, inconsistent formatting, cluttered charts, poor contrast, needless animation, generic imagery and weak endings. Each has a straightforward fix, and many disappear once the template and Slide Master are set up properly.
 
-If you would like a second pair of eyes or a full redesign, [request a free quote](/get-a-quote?service=PowerPoint) for our [PowerPoint presentation service](/powerpoint-presentation), or [book a free 30-minute consultation](/book) to review your deck together.`,faq:["What is the most common PowerPoint design mistake? | Putting too much text on a slide. Move explanations to the speaker notes and keep only the key point and supporting evidence visible.","What font size should I use in PowerPoint? | Use at least 28 points for titles and 18 points for body text. Chart labels can go down to 12 to 14 points if they remain readable.","How many words should be on a slide? | Most slides work best with about 30 to 50 words of visible text. If more is needed, consider a handout or a document instead.","Should I use animations in a business presentation? | Only when they explain something, such as revealing steps in order. A simple and consistent transition is enough for most business decks.","How do I make my slides consistent quickly? | Apply a proper template, use Reset on each slide to restore layout formatting, and use Replace Fonts to remove stray typefaces.","Is it better to fix or redesign an old deck? | If most slides have several of these problems, rebuilding the storyline in a clean template is usually faster than fixing each slide."]},{slug:"google-slides-template-for-your-brand",t:"How to make a Google Slides template for your brand",c:"Presentations",d:"2027-01-13",art:"colour",svc:"Google Slides",img:"/work/gs-maison-vireline.webp",alt:"Branded Google Slides presentation designed for Maison Vireline, a fashion house",s:"Build a Google Slides template for your brand: Theme builder, brand colours, Google Fonts, layouts, sharing it with your team and keeping it consistent.",key:["A Google Slides template for your brand is built in the Theme builder, not on individual slides.","Set brand colours in the theme colour palette so shapes, charts and text follow automatically.","Google Slides only offers Google Fonts, so choose brand-compatible fonts early.","Design and clearly name layouts for the slides your team creates most often.","Share the template through a template gallery or a forced copy link, never as an editable master."],body:`Google Slides is where a great deal of everyday business presenting now happens: team updates, client proposals, onboarding decks and sales pitches built collaboratively in the browser. It is also where brand consistency tends to fall apart, because anyone can start a deck from a blank Simple Light theme and colleagues often copy slides from whatever they find in the shared drive.
+If you would like a second pair of eyes or a full redesign, [request a free quote](/get-a-quote?service=PowerPoint) for our [PowerPoint presentation service](/powerpoint-presentation), or [book a free 30-minute consultation](/book) to review your deck together.`,faq:["What is the most common PowerPoint design mistake? | Putting too much text on a slide. Move explanations to the speaker notes and keep only the key point and supporting evidence visible.","What font size should I use in PowerPoint? | Use at least 28 points for titles and 18 points for body text. Chart labels can go down to 12 to 14 points if they remain readable.","How many words should be on a slide? | Most slides work best with about 30 to 50 words of visible text. If more is needed, consider a handout or a document instead.","Should I use animations in a business presentation? | Only when they explain something, such as revealing steps in order. A simple and consistent transition is enough for most business decks.","How do I make my slides consistent quickly? | Apply a proper template, use Reset on each slide to restore layout formatting, and use Replace Fonts to remove stray typefaces.","Is it better to fix or redesign an old deck? | If most slides have several of these problems, rebuilding the storyline in a clean template is usually faster than fixing each slide."]},{slug:"google-slides-template-for-your-brand",t:"How to make a Google Slides template for your brand",c:"Presentations",d:"2026-12-29",art:"colour",svc:"Google Slides",img:"/work/gs-maison-vireline.webp",alt:"Branded Google Slides presentation designed for Maison Vireline, a fashion house",s:"Build a Google Slides template for your brand: Theme builder, brand colors, Google Fonts, layouts, sharing it with your team and keeping it consistent.",key:["A Google Slides template for your brand is built in the Theme builder, not on individual slides.","Set brand colors in the theme color palette so shapes, charts and text follow automatically.","Google Slides only offers Google Fonts, so choose brand-compatible fonts early.","Design and clearly name layouts for the slides your team creates most often.","Share the template through a template gallery or a forced copy link, never as an editable master."],body:`Google Slides is where a great deal of everyday business presenting now happens: team updates, client proposals, onboarding decks and sales pitches built collaboratively in the browser. It is also where brand consistency tends to fall apart, because anyone can start a deck from a blank Simple Light theme and colleagues often copy slides from whatever they find in the shared drive.
 
-A proper Google Slides template for your brand solves this. When it is built correctly, every new deck starts with your colours, fonts, logo and layouts already in place, and building an on-brand slide becomes quicker than building an off-brand one. This guide walks through the full process: planning, the Theme builder, colours and fonts, layouts, sharing the template with your team and keeping it in use.
+A proper Google Slides template for your brand solves this. When it is built correctly, every new deck starts with your colors, fonts, logo and layouts already in place, and building an on-brand slide becomes quicker than building an off-brand one. This guide walks through the full process: planning, the Theme builder, colors and fonts, layouts, sharing the template with your team and keeping it in use.
 
 ## What makes a good Google Slides template for a brand
 
@@ -162,7 +162,7 @@ A brand template is not a set of attractive example slides. It is a theme: a set
 
 A good template should:
 
-- Apply your brand colours to text, shapes, tables and charts automatically.
+- Apply your brand colors to text, shapes, tables and charts automatically.
 - Use fonts that match or closely resemble your brand typography.
 - Offer named layouts for the slides your team actually creates.
 - Place logos, footers and page numbers consistently without manual work.
@@ -170,9 +170,9 @@ A good template should:
 
 ## Step 1: plan before you open the Theme builder
 
-Gather your brand guidelines: logo files, colour values in hex, typefaces and any existing presentations. Then look at 15 to 20 recent decks from your team and list the slide types that appear most often. In most organisations a small set dominates: title slides, section dividers, text with bullets, two columns, a chart or table with commentary, image with text, key figures and a closing slide.
+Gather your brand guidelines: logo files, color values in hex, typefaces and any existing presentations. Then look at 15 to 20 recent decks from your team and list the slide types that appear most often. In most organizations a small set dominates: title slides, section dividers, text with bullets, two columns, a chart or table with commentary, image with text, key figures and a closing slide.
 
-::bars Slide types to prioritise in a brand template (illustrative share of use) | Text and bullets 30* | Charts and tables 22 | Two columns 14 | Image and text 12 | Section dividers 10 | Other 12
+::bars Slide types to prioritize in a brand template (illustrative share of use) | Text and bullets 30* | Charts and tables 22 | Two columns 14 | Image and text 12 | Section dividers 10 | Other 12
 
 The numbers above are illustrative, but they show where to spend your design effort: the everyday slides, not the showpieces.
 
@@ -182,29 +182,29 @@ Also decide the slide size early under **File, Page setup**. Widescreen 16:9 sui
 
 Create a new blank presentation and give it a clear name, such as 'Brand template, version 1'. Then open **Slide, Edit theme**, or **View, Theme builder**. You will see two levels on the left:
 
-1. **The theme (master) at the top.** Changes here affect every layout: background, default text styles, colours and fonts.
+1. **The theme (master) at the top.** Changes here affect every layout: background, default text styles, colors and fonts.
 2. **Layouts underneath.** Each layout inherits from the theme and adds its own placeholders and design elements.
 
 Work from the top down. Set the global styles on the theme first, then adjust individual layouts. Rename the theme itself using the **Rename** button at the top of the Theme builder so your brand name appears in the theme list.
 
-## Step 2: set your brand colours in the theme
+## Step 2: set your brand colors in the theme
 
-This is the step most teams skip, and it is the most important. In the Theme builder, select the theme at the top, click **Colours**, and set each slot from the dropdown.
+This is the step most teams skip, and it is the most important. In the Theme builder, select the theme at the top, click **Colors**, and set each slot from the dropdown.
 
-| Theme colour slot | What it controls | Suggested setting |
+| Theme color slot | What it controls | Suggested setting |
 | Text and background Dark 1 | Main text on light slides | A near-black or dark brand neutral |
 | Text and background Light 1 | Main background | White or an off-white |
 | Dark 2 and Light 2 | Secondary text and fills | A second brand neutral and a light tint |
-| Accent 1 to Accent 6 | Shapes, tables and chart series in order | Primary brand colour first, then supporting colours |
-| Hyperlink | Link text | A colour readable on your background |
+| Accent 1 to Accent 6 | Shapes, tables and chart series in order | Primary brand color first, then supporting colors |
+| Hyperlink | Link text | A color readable on your background |
 
-Once these are set, your brand colours appear in the Theme section of every colour picker in the deck, which means colleagues pick the right colours by default rather than guessing.
+Once these are set, your brand colors appear in the Theme section of every color picker in the deck, which means colleagues pick the right colors by default rather than guessing.
 
-> Put your most important brand colour in Accent 1 and choose Accent 2 to contrast clearly with it. Charts created in Google Slides, and charts linked from Google Sheets, use the accent colours in order.
+> Put your most important brand color in Accent 1 and choose Accent 2 to contrast clearly with it. Charts created in Google Slides, and charts linked from Google Sheets, use the accent colors in order.
 
 Check contrast as you go. Text should have a contrast ratio of at least 4.5 to 1 against its background to remain readable for everyone, including on projectors and small laptop screens.
 
-::pair Avoid: Typing hex codes into the custom colour box on each slide. | Prefer: Setting brand colours once in the theme so they appear in every colour picker.
+::pair Avoid: Typing hex codes into the custom color box on each slide. | Prefer: Setting brand colors once in the theme so they appear in every color picker.
 
 ## Step 3: choose fonts that Google Slides supports
 
@@ -223,7 +223,7 @@ With the theme set, build the layouts. Google Slides provides a default set; del
 A practical brand layout set:
 
 1. Title slide with logo and a large title area
-2. Section divider in a strong brand colour
+2. Section divider in a strong brand color
 3. Title and body
 4. Title only, for custom content and charts
 5. Two columns
@@ -245,10 +245,10 @@ If you would rather have this built for you, our [Google Slides design service](
 
 Layouts handle structure, but teams also benefit from a few example slides showing the template in use. After closing the Theme builder, add slides that demonstrate:
 
-- A well-formatted chart in brand colours, ideally linked from Google Sheets.
+- A well-formatted chart in brand colors, ideally linked from Google Sheets.
 - A table with the approved style.
 - An approved icon set and diagram styles, such as a process or timeline.
-- A short do and do not page summarising the rules.
+- A short do and do not page summarizing the rules.
 
 Keep these examples in a separate section at the end of the template, or in a companion slide library file, so they do not clutter every new deck.
 
@@ -256,9 +256,9 @@ Keep these examples in a separate section at the end of the template, or in a co
 
 How you distribute the template determines whether people use it. There are three good options.
 
-### A template gallery for your organisation
+### A template gallery for your organization
 
-On many paid Google Workspace plans, administrators can enable a custom template gallery. Your brand template then appears in the template gallery when anyone in the organisation creates a new presentation. This is the most reliable route because it is built into the normal workflow.
+On many paid Google Workspace plans, administrators can enable a custom template gallery. Your brand template then appears in the template gallery when anyone in the organization creates a new presentation. This is the most reliable route because it is built into the normal workflow.
 
 ### A forced copy link
 
@@ -274,7 +274,7 @@ Colleagues can apply the template to an existing deck through **Slide, Change th
 
 A short launch makes a large difference to adoption:
 
-- Run a 15 to 20 minute walkthrough: starting a deck, choosing layouts, using theme colours and importing the theme into old decks.
+- Run a 15 to 20 minute walkthrough: starting a deck, choosing layouts, using theme colors and importing the theme into old decks.
 - Share a one-page guide listing layout names and when to use each.
 - Show colleagues how to right-click a slide and choose **Apply layout** to fix slides that have drifted.
 - Name a template owner and collect feedback in the first month.
@@ -282,7 +282,7 @@ A short launch makes a large difference to adoption:
 
 ## Google Slides or PowerPoint for your brand template?
 
-Many organisations need both, for example when the sales team works in Google Workspace but some clients require PowerPoint files. A PowerPoint template can be imported into Google Slides, but fonts and some layout details often change on the way. It is usually better to build and test a dedicated version for each platform. Our comparison of [Google Slides vs PowerPoint](/blog/google-slides-vs-powerpoint) covers the trade-offs, and [how to create a PowerPoint template your team will use](/blog/powerpoint-template-for-teams) explains the PowerPoint side.
+Many organizations need both, for example when the sales team works in Google Workspace but some clients require PowerPoint files. A PowerPoint template can be imported into Google Slides, but fonts and some layout details often change on the way. It is usually better to build and test a dedicated version for each platform. Our comparison of [Google Slides vs PowerPoint](/blog/google-slides-vs-powerpoint) covers the trade-offs, and [how to create a PowerPoint template your team will use](/blog/powerpoint-template-for-teams) explains the PowerPoint side.
 
 Once your template is in place, it also makes other decks faster to produce, from a [company profile presentation](/blog/company-profile-presentation) to weekly team updates. To avoid undoing the template's good work with poor slides, see [common PowerPoint design mistakes and how to fix them](/blog/common-powerpoint-design-mistakes); nearly all of them apply to Google Slides too.
 
@@ -292,9 +292,9 @@ Hashtarg designs and builds brand templates in Google Slides and PowerPoint, wit
 
 ## Next steps
 
-To make a Google Slides template for your brand, plan the slide types your team uses, build everything in the Theme builder, set brand colours in the theme palette, choose suitable Google Fonts, create a short list of clearly named layouts, and share the file through a template gallery or a forced copy link. Then train your team briefly and keep the template up to date.
+To make a Google Slides template for your brand, plan the slide types your team uses, build everything in the Theme builder, set brand colors in the theme palette, choose suitable Google Fonts, create a short list of clearly named layouts, and share the file through a template gallery or a forced copy link. Then train your team briefly and keep the template up to date.
 
-If you would like a template that works perfectly from day one, [request a free quote](/get-a-quote?service=Google%20Slides) or [book a free 30-minute consultation](/book) to discuss your brand and your team's needs.`,faq:["Can I upload my own brand font to Google Slides? | No. Google Slides only supports Google Fonts, so choose the closest available Google Font as your approved digital alternative.","Where is the master slide in Google Slides? | Open Slide, Edit theme, or View, Theme builder. The theme at the top controls every layout, and the layouts below control individual slide types.","How do I add brand colours to Google Slides? | In the Theme builder, select the theme, click Colours and set each theme colour slot. They will then appear in every colour picker in the presentation.","How do I stop people editing my Google Slides template? | Share it as view-only and give colleagues a link ending in /copy, or publish it in your organisation's template gallery.","Can I use a PowerPoint template in Google Slides? | Yes, through Slide, Change theme, Import theme. Fonts and some layout details may change, so check every layout after importing.","How do I apply my brand template to an existing deck? | Use Slide, Change theme, Import theme and select the template file, then apply the correct layout to each slide."]},{slug:"present-bad-results-to-leadership",t:"How to present bad results to leadership without losing trust",c:"Data",d:"2027-01-12",art:"story",svc:"Data to deck",img:"/work/dd-torquelle-motors.webp",alt:"Performance review deck built from automotive data for Torquelle Motors",s:"How to present bad results to leadership: lead with the facts, explain the causes, show the impact and bring a recovery plan, with examples.",key:["Raise bad news early and put it at the front of the presentation, not on the last slide.","State the facts plainly and separate them from causes and opinions.","Explain the drivers with data, distinguishing one-off issues from lasting trends.","Always bring a recovery plan with options, a recommendation and a realistic forecast.","Take ownership without blaming others, and agree how progress will be reported."],body:`Every manager eventually has to stand in front of senior leaders and explain that the numbers are not where they should be. Sales are behind target, a project is over budget, customer complaints have risen or a launch has underperformed. The instinct is to soften the message, delay it or bury it in the middle of a long deck. Those instincts almost always make things worse.
+If you would like a template that works perfectly from day one, [request a free quote](/get-a-quote?service=Google%20Slides) or [book a free 30-minute consultation](/book) to discuss your brand and your team's needs.`,faq:["Can I upload my own brand font to Google Slides? | No. Google Slides only supports Google Fonts, so choose the closest available Google Font as your approved digital alternative.","Where is the master slide in Google Slides? | Open Slide, Edit theme, or View, Theme builder. The theme at the top controls every layout, and the layouts below control individual slide types.","How do I add brand colors to Google Slides? | In the Theme builder, select the theme, click Colors and set each theme color slot. They will then appear in every color picker in the presentation.","How do I stop people editing my Google Slides template? | Share it as view-only and give colleagues a link ending in /copy, or publish it in your organization's template gallery.","Can I use a PowerPoint template in Google Slides? | Yes, through Slide, Change theme, Import theme. Fonts and some layout details may change, so check every layout after importing.","How do I apply my brand template to an existing deck? | Use Slide, Change theme, Import theme and select the template file, then apply the correct layout to each slide."]},{slug:"present-bad-results-to-leadership",t:"How to present bad results to leadership without losing trust",c:"Data",d:"2026-12-28",art:"story",svc:"Data to deck",img:"/work/dd-torquelle-motors.webp",alt:"Performance review deck built from automotive data for Torquelle Motors",s:"How to present bad results to leadership: lead with the facts, explain the causes, show the impact and bring a recovery plan, with examples.",key:["Raise bad news early and put it at the front of the presentation, not on the last slide.","State the facts plainly and separate them from causes and opinions.","Explain the drivers with data, distinguishing one-off issues from lasting trends.","Always bring a recovery plan with options, a recommendation and a realistic forecast.","Take ownership without blaming others, and agree how progress will be reported."],body:`Every manager eventually has to stand in front of senior leaders and explain that the numbers are not where they should be. Sales are behind target, a project is over budget, customer complaints have risen or a launch has underperformed. The instinct is to soften the message, delay it or bury it in the middle of a long deck. Those instincts almost always make things worse.
 
 This guide explains how to present bad results to leadership in a way that protects your credibility and leads to useful decisions. It covers when to raise the issue, how to structure the presentation, how to explain causes with data, what a good recovery plan looks like and how to handle the conversation in the room.
 
@@ -305,7 +305,7 @@ Leaders expect that not every quarter, project or initiative will go to plan. Wh
 When you present bad results well, three things happen:
 
 - **Leadership understands the real position** and can plan around it.
-- **Your credibility increases,** because you have shown control and judgement.
+- **Your credibility increases,** because you have shown control and judgment.
 - **The discussion moves quickly to solutions** rather than to blame.
 
 > Bad news does not improve with age. The earlier leaders hear it, the more options they have to respond.
@@ -322,7 +322,7 @@ It can feel natural to build up to bad news with context, successes and caveats.
 
 ::pair Avoid: Ten slides of achievements before revealing on slide eleven that revenue is 15% behind target. | Prefer: Slide two states the shortfall, the main cause and the recovery plan in three sentences.
 
-Your executive summary should state the result plainly, explain the main reason and summarise what you propose. Our guide to the [executive summary slide](/blog/executive-summary-slide) shows how to do this in under 90 words.
+Your executive summary should state the result plainly, explain the main reason and summarize what you propose. Our guide to the [executive summary slide](/blog/executive-summary-slide) shows how to do this in under 90 words.
 
 ## A structure to present bad results to leadership
 
@@ -431,7 +431,7 @@ If results are discussed at a regular review, our guide to the [quarterly busine
 1. Have the key leaders had a heads-up before the meeting?
 2. Is the bad news stated plainly on the first content slide?
 3. Are facts separated from causes and interpretation?
-4. Are causes supported by data and labelled as one-off or ongoing?
+4. Are causes supported by data and labeled as one-off or ongoing?
 5. Is the impact quantified, with a range where needed?
 6. Is there a recovery plan with options and a recommendation?
 7. Is the revised forecast realistic, with assumptions stated?
@@ -441,13 +441,13 @@ If results are discussed at a regular review, our guide to the [quarterly busine
 
 To present bad results to leadership well, raise the issue early, put the headline first, state the facts plainly, explain the causes with data, show the impact honestly and bring a realistic recovery plan. Handled this way, a difficult meeting can strengthen your reputation rather than damage it.
 
-If you would like help preparing a performance review that is clear and credible, our [Raw Data to Boardroom Deck service](/raw-data-to-boardroom-deck) combines analysis, storytelling and design in one team. We have delivered more than 750 presentation and data projects and are rated 4.9 from over 410 client reviews. [Request a free quote](/get-a-quote?service=Data%20to%20deck) or [book a free 30-minute consultation](/book) to talk it through.`,faq:["How do you present bad results to leadership? | Give a heads-up before the meeting, state the result plainly at the start, explain the causes with data, quantify the impact and present a recovery plan with options and a recommendation.","Should bad news go at the start or the end of a presentation? | At the start. Senior audiences want the headline first, and delaying bad news makes it look as though it is being hidden.","How do I explain why targets were missed? | Use a bridge chart to show each driver of the gap, separate one-off causes from ongoing trends and be honest about which factors were within your control.","What should a recovery plan include? | Actions already taken, two or three options with their costs and risks, a clear recommendation, a realistic revised forecast and what you need from leadership.","How do I avoid losing credibility when results are poor? | Be early, factual and direct, take ownership, avoid over-promising a quick recovery and report progress regularly in a consistent format.","Can you help us prepare a performance review deck? | Yes. A data to deck service can analyse your results, explain the drivers clearly and design a presentation that leadership can act on."]},{slug:"turn-word-report-into-presentation",t:"How to turn a Word report into a presentation people will follow",c:"Presentations",d:"2027-01-12",art:"story",svc:"PowerPoint",img:"/photos/printed-report.webp",alt:"Printed business report with charts on a desk",s:"How to turn a report into a presentation: find the message, plan the storyline, cut the text, rebuild the charts and convert Word into slides properly.",key:["To turn a report into a presentation, rebuild the story around the audience's decision rather than copying the report's chapters.","Write the key message and the slide headlines before opening PowerPoint.","Each slide carries one point; detail stays in the report or an appendix.","Rebuild charts for the screen instead of pasting tables from Word.","PowerPoint can import a Word outline, but it is only a starting point."],body:`You have spent weeks on a report. It is thorough, carefully argued and forty pages long. Now someone has asked you to present it to the leadership team on Thursday, in fifteen minutes. The temptation is to copy the headings into slides, paste in the paragraphs and shrink the font until it fits. The result is a deck nobody can read and a meeting that ends without a decision.
+If you would like help preparing a performance review that is clear and credible, our [Raw Data to Boardroom Deck service](/raw-data-to-boardroom-deck) combines analysis, storytelling and design in one team. We have delivered more than 750 presentation and data projects and are rated 4.9 from over 410 client reviews. [Request a free quote](/get-a-quote?service=Data%20to%20deck) or [book a free 30-minute consultation](/book) to talk it through.`,faq:["How do you present bad results to leadership? | Give a heads-up before the meeting, state the result plainly at the start, explain the causes with data, quantify the impact and present a recovery plan with options and a recommendation.","Should bad news go at the start or the end of a presentation? | At the start. Senior audiences want the headline first, and delaying bad news makes it look as though it is being hidden.","How do I explain why targets were missed? | Use a bridge chart to show each driver of the gap, separate one-off causes from ongoing trends and be honest about which factors were within your control.","What should a recovery plan include? | Actions already taken, two or three options with their costs and risks, a clear recommendation, a realistic revised forecast and what you need from leadership.","How do I avoid losing credibility when results are poor? | Be early, factual and direct, take ownership, avoid over-promising a quick recovery and report progress regularly in a consistent format.","Can you help us prepare a performance review deck? | Yes. A data to deck service can analyze your results, explain the drivers clearly and design a presentation that leadership can act on."]},{slug:"turn-word-report-into-presentation",t:"How to turn a Word report into a presentation people will follow",c:"Presentations",d:"2026-12-28",art:"story",svc:"PowerPoint",img:"/photos/printed-report.webp",alt:"Printed business report with charts on a desk",s:"How to turn a report into a presentation: find the message, plan the storyline, cut the text, rebuild the charts and convert Word into slides properly.",key:["To turn a report into a presentation, rebuild the story around the audience's decision rather than copying the report's chapters.","Write the key message and the slide headlines before opening PowerPoint.","Each slide carries one point; detail stays in the report or an appendix.","Rebuild charts for the screen instead of pasting tables from Word.","PowerPoint can import a Word outline, but it is only a starting point."],body:`You have spent weeks on a report. It is thorough, carefully argued and forty pages long. Now someone has asked you to present it to the leadership team on Thursday, in fifteen minutes. The temptation is to copy the headings into slides, paste in the paragraphs and shrink the font until it fits. The result is a deck nobody can read and a meeting that ends without a decision.
 
 A report and a presentation do different jobs. A report is read at the reader's pace and can hold every caveat. A presentation is heard at your pace and must land a few points clearly. This guide shows how to turn a report into a presentation step by step: finding the message, building the storyline, converting the content, rebuilding the charts and using PowerPoint's own tools to save time.
 
 ## Why you cannot simply copy the report
 
-Reports are usually organised in the order the work was done: background, method, findings, discussion, recommendations. That order makes sense when someone is checking your reasoning. It works badly in a meeting, because the audience waits twenty minutes to hear the conclusion they came for.
+Reports are usually organized in the order the work was done: background, method, findings, discussion, recommendations. That order makes sense when someone is checking your reasoning. It works badly in a meeting, because the audience waits twenty minutes to hear the conclusion they came for.
 
 A presentation should usually run the other way round: the answer first, then the evidence that supports it, then what you need from the audience.
 
@@ -467,7 +467,7 @@ A board approving a budget needs different slides from an operations team implem
 
 ## Step 2: write the key message in one sentence
 
-Read the report's executive summary and conclusions, then write the single sentence you want the audience to remember. For example: 'Moving the three smallest depots into one site would save around 12 per cent of logistics costs within two years, with a manageable risk to delivery times.' The figures here are illustrative, but the shape is the point: what, how much, by when and at what risk.
+Read the report's executive summary and conclusions, then write the single sentence you want the audience to remember. For example: 'Moving the three smallest depots into one site would save around 12 percent of logistics costs within two years, with a manageable risk to delivery times.' The figures here are illustrative, but the shape is the point: what, how much, by when and at what risk.
 
 If you cannot write that sentence, the presentation is not ready to build. Spend the time here; it shortens everything that follows.
 
@@ -480,12 +480,12 @@ Now plan the slides as a list of headlines, each written as a full sentence that
 | Section | Slides | Headline example |
 | The answer | 1 | We recommend consolidating three depots into one site |
 | The situation | 1 to 2 | Volumes have fallen while fixed costs have not |
-| Findings | 3 to 5 | Two depots run below 60 per cent capacity |
+| Findings | 3 to 5 | Two depots run below 60 percent capacity |
 | Options considered | 1 to 2 | Consolidation outperforms the two alternatives |
 | Risks and mitigation | 1 | Delivery times are the main risk and can be protected |
 | Decision and next steps | 1 | We ask the board to approve the business case today |
 
-Read the headlines in order. They should tell the complete story without any slide content. If a headline is a topic, such as 'Capacity analysis', rewrite it as a finding, such as 'Two depots run below 60 per cent capacity'.
+Read the headlines in order. They should tell the complete story without any slide content. If a headline is a topic, such as 'Capacity analysis', rewrite it as a finding, such as 'Two depots run below 60 percent capacity'.
 
 As a rough guide, plan for one slide per one to two minutes of speaking. A fifteen-minute slot usually means eight to twelve main slides plus an appendix.
 
@@ -516,10 +516,10 @@ If your report contains many tables of figures, consider whether a specialist wo
 
 Charts and tables in Word reports are designed to be studied up close. On a screen at the far end of a meeting room they become unreadable. Rebuild them rather than pasting them.
 
-1. **Keep only the series that matter.** A report chart with eight lines might become a slide chart with one highlighted line and the rest in grey.
+1. **Keep only the series that matter.** A report chart with eight lines might become a slide chart with one highlighted line and the rest in gray.
 2. **Increase every font size.** Axis labels at 14 points or more; data labels where they help.
-3. **Write the conclusion as the chart title.** 'Costs rose 18 per cent while volumes fell' rather than 'Costs and volumes, 2022 to 2026'.
-4. **Remove the legend where possible** by labelling lines directly.
+3. **Write the conclusion as the chart title.** 'Costs rose 18 percent while volumes fell' rather than 'Costs and volumes, 2022 to 2026'.
+4. **Remove the legend where possible** by labeling lines directly.
 5. **Turn large tables into a chart or a short table.** Show the five rows that matter and move the full table to the appendix.
 
 If the source figures live in Excel, link or paste from Excel rather than from Word so you can update them. Our guide on how to [turn Excel data into a PowerPoint presentation](/blog/turn-excel-data-into-powerpoint) explains the options, and [how to choose the right chart for your data](/blog/choose-the-right-chart) helps with chart types.
@@ -536,11 +536,11 @@ The result is rough, but it saves typing. Apply your template's layouts afterwar
 
 ### Use Copilot or Designer with care
 
-If your organisation has Microsoft 365 Copilot, it can draft a presentation from a Word document. Treat the output as a first draft: check every figure against the report, rewrite generic titles and remove slides that do not support the key message. PowerPoint Designer can suggest layouts for individual slides, which is useful for image and text slides but less reliable for data.
+If your organization has Microsoft 365 Copilot, it can draft a presentation from a Word document. Treat the output as a first draft: check every figure against the report, rewrite generic titles and remove slides that do not support the key message. PowerPoint Designer can suggest layouts for individual slides, which is useful for image and text slides but less reliable for data.
 
 ### Start from your template
 
-Always build in your organisation's template so the deck is on brand without manual formatting. If your template is weak, see [how to create a PowerPoint template your team will use](/blog/powerpoint-template-for-teams).
+Always build in your organization's template so the deck is on brand without manual formatting. If your template is weak, see [how to create a PowerPoint template your team will use](/blog/powerpoint-template-for-teams).
 
 ### A checklist before you present
 
@@ -562,7 +562,7 @@ Run through this list once the deck is built:
 
 Imagine a 32-page customer service review. The report runs through survey method, response rates, results by channel, staff interviews, benchmarking and nine recommendations. The audience is the executive team, with fifteen minutes on the agenda.
 
-A strong presentation version might be nine slides: the recommendation to invest in a self-service help centre; the headline finding that most contacts are simple repeat questions; three slides of evidence; a comparison of two options; the main risk; the cost and benefit; and the decision requested. The survey method, interview notes and the other eight recommendations move to the appendix or stay in the report. The example is illustrative, but it shows the scale of reduction that usually works. For survey material in particular, see [how to present survey results clearly](/blog/present-survey-results).
+A strong presentation version might be nine slides: the recommendation to invest in a self-service help center; the headline finding that most contacts are simple repeat questions; three slides of evidence; a comparison of two options; the main risk; the cost and benefit; and the decision requested. The survey method, interview notes and the other eight recommendations move to the appendix or stay in the report. The example is illustrative, but it shows the scale of reduction that usually works. For survey material in particular, see [how to present survey results clearly](/blog/present-survey-results).
 
 ### When to get help
 
@@ -572,13 +572,13 @@ Turning a report into a presentation is quicker when the person doing it is not 
 
 To turn a report into a presentation, start with the audience and the decision, write the key message in one sentence, plan the storyline as headlines, keep only the evidence that supports the decision, rebuild the charts for the screen and move the detail into an appendix. Use PowerPoint's outline import to save typing, but never let it decide the structure.
 
-If you have a report to present and little time to prepare, [request a free quote](/get-a-quote?service=PowerPoint) for our [PowerPoint presentation service](/powerpoint-presentation), or [book a free 30-minute consultation](/book) to talk it through.`,faq:["Can PowerPoint convert a Word document into slides automatically? | Yes. Use Home, New Slide, Slides from Outline and choose a Word file that uses Heading styles. Each Heading 1 becomes a slide title, but you will still need to rewrite and design the slides.","How many slides should a report presentation have? | Plan roughly one slide per one to two minutes of speaking. For a fifteen-minute slot, eight to twelve main slides plus an appendix is typical.","Should I put the executive summary on the first slide? | Yes, in a short form. Open with the key message and the decision you need so the audience knows why the rest matters.","What do I do with all the detail from the report? | Put supporting tables and methodology in appendix slides and circulate the full report. The main slides should carry only what supports the decision.","Should I paste tables from Word into PowerPoint? | It is better to rebuild them. Show the few rows that matter as a short table or chart with larger fonts, and move the full table to the appendix."]},{slug:"excel-dashboard-examples-small-business",t:"Excel dashboard examples for small businesses, and how to build them",c:"Excel",d:"2027-01-11",art:"colour",svc:"Excel",img:"/work/xl-kinetrova-fitness.webp",alt:"Excel dashboard designed for Kinetrova Fitness, a gym business",s:"Nine Excel dashboard examples for small businesses, from cash flow and sales to stock and memberships, with the measures, formulas and charts each one needs.",key:["The best first dashboard for a small business answers the question the owner asks most often.","Cash flow, sales and profit dashboards suit almost every business; others depend on the sector.","Each example needs only a few measures, one clean data table and two or three charts.","SUMIFS, XLOOKUP, pivot tables and slicers cover the calculations for most small business dashboards.","A simple dashboard that is updated every week is worth more than an ambitious one that is abandoned."],body:`Small business owners rarely lack data. Sales sit in the till or the online shop, costs in the accounting software, bookings in a calendar and stock in a spreadsheet someone updates on Fridays. What is missing is one page that brings the important figures together, so decisions are based on numbers rather than on a feeling about how the month is going. Looking at Excel dashboard examples is a good way to decide what that page should contain.
+If you have a report to present and little time to prepare, [request a free quote](/get-a-quote?service=PowerPoint) for our [PowerPoint presentation service](/powerpoint-presentation), or [book a free 30-minute consultation](/book) to talk it through.`,faq:["Can PowerPoint convert a Word document into slides automatically? | Yes. Use Home, New Slide, Slides from Outline and choose a Word file that uses Heading styles. Each Heading 1 becomes a slide title, but you will still need to rewrite and design the slides.","How many slides should a report presentation have? | Plan roughly one slide per one to two minutes of speaking. For a fifteen-minute slot, eight to twelve main slides plus an appendix is typical.","Should I put the executive summary on the first slide? | Yes, in a short form. Open with the key message and the decision you need so the audience knows why the rest matters.","What do I do with all the detail from the report? | Put supporting tables and methodology in appendix slides and circulate the full report. The main slides should carry only what supports the decision.","Should I paste tables from Word into PowerPoint? | It is better to rebuild them. Show the few rows that matter as a short table or chart with larger fonts, and move the full table to the appendix."]},{slug:"excel-dashboard-examples-small-business",t:"Excel dashboard examples for small businesses, and how to build them",c:"Excel",d:"2026-12-27",art:"colour",svc:"Excel",img:"/work/xl-kinetrova-fitness.webp",alt:"Excel dashboard designed for Kinetrova Fitness, a gym business",s:"Nine Excel dashboard examples for small businesses, from cash flow and sales to stock and memberships, with the measures, formulas and charts each one needs.",key:["The best first dashboard for a small business answers the question the owner asks most often.","Cash flow, sales and profit dashboards suit almost every business; others depend on the sector.","Each example needs only a few measures, one clean data table and two or three charts.","SUMIFS, XLOOKUP, pivot tables and slicers cover the calculations for most small business dashboards.","A simple dashboard that is updated every week is worth more than an ambitious one that is abandoned."],body:`Small business owners rarely lack data. Sales sit in the till or the online shop, costs in the accounting software, bookings in a calendar and stock in a spreadsheet someone updates on Fridays. What is missing is one page that brings the important figures together, so decisions are based on numbers rather than on a feeling about how the month is going. Looking at Excel dashboard examples is a good way to decide what that page should contain.
 
 This article describes nine practical dashboards that suit small businesses, grouped by financial, customer and operational needs. For each one we set out the questions it answers, the measures to include, the charts that work and the Excel features that do the heavy lifting. All figures mentioned are illustrative examples. At the end you will find a short method for building your first dashboard and the mistakes to avoid.
 
 ## What makes a good Excel dashboard for a small business
 
-Large organisations have analysts, data warehouses and licensed business intelligence tools. A small business usually has an owner, a manager and a few hours a month. That changes what good looks like:
+Large organizations have analysts, data warehouses and licensed business intelligence tools. A small business usually has an owner, a manager and a few hours a month. That changes what good looks like:
 
 - **Few measures.** Five to eight figures the owner genuinely acts on.
 - **Simple sources.** Exports from systems already in use, such as Xero, QuickBooks, Shopify, Square or a booking platform, saved as CSV files.
@@ -596,7 +596,7 @@ Cash is the measure that closes small businesses, so it is often the best first 
 - **Questions:** How much cash do we have? How many weeks will it last? When are the pinch points?
 - **Measures:** opening and closing bank balance, cash in, cash out, overdue debtors, upcoming large payments, weeks of cash cover.
 - **Charts:** a line of projected weekly balance for the next thirteen weeks with a horizontal line at your minimum comfortable balance; a bar chart of debtors by age band.
-- **Excel features:** a 13-week forecast table where each week's closing balance is =opening+SUMIFS(receipts for the week)-SUMIFS(payments for the week); conditional formatting to colour any week below the minimum.
+- **Excel features:** a 13-week forecast table where each week's closing balance is =opening+SUMIFS(receipts for the week)-SUMIFS(payments for the week); conditional formatting to color any week below the minimum.
 
 ### 2. Profit and loss dashboard
 
@@ -629,11 +629,11 @@ This suits gyms, studios, clubs, subscription boxes and software businesses, whe
 - **Charts:** a line of active members over time; a column chart of joiners against leavers each month; a bar chart of retention by membership type.
 - **Excel features:** COUNTIFS to count members active on a date, for example =COUNTIFS(Members[Start], "<="&D2, Members[End], ">="&D2)+COUNTIFS(Members[Start], "<="&D2, Members[End], ""), where an empty end date means the member is still active.
 
-### 6. Marketing and enquiries dashboard
+### 6. Marketing and inquiries dashboard
 
-- **Questions:** Where do our enquiries come from? Which channels convert into paying customers? What does each customer cost to acquire?
-- **Measures:** enquiries by source, conversion rate by source, marketing spend, cost per enquiry, cost per new customer.
-- **Charts:** a sorted bar chart of enquiries by source with conversion rate shown as data labels; a simple funnel from enquiry to quote to sale.
+- **Questions:** Where do our inquiries come from? Which channels convert into paying customers? What does each customer cost to acquire?
+- **Measures:** inquiries by source, conversion rate by source, marketing spend, cost per inquiry, cost per new customer.
+- **Charts:** a sorted bar chart of inquiries by source with conversion rate shown as data labels; a simple funnel from inquiry to quote to sale.
 - **Excel features:** a lead table with Source and Status columns; COUNTIFS for each stage; a funnel chart from **Insert > Insert Waterfall, Funnel, Stock, Surface or Radar Chart > Funnel**.
 
 If you would rather hand this over, [request a free quote](/get-a-quote?service=Excel) and we will reply within a few hours. Our [Excel dashboard service](/data-analysis-excel) builds dashboards like these from the exports you already have.
@@ -659,8 +659,8 @@ This suits trades, agencies, consultancies and construction firms that run many 
 ### 9. Staff and capacity dashboard
 
 - **Questions:** Do we have enough people for next week? What is overtime costing? Who is close to their holiday limit?
-- **Measures:** hours scheduled against available hours, utilisation %, overtime hours and cost, holiday taken and remaining.
-- **Charts:** a column chart of scheduled against available hours by week; a heat map of utilisation by person and week using colour scales from **Home > Conditional Formatting > Color Scales**.
+- **Measures:** hours scheduled against available hours, utilization %, overtime hours and cost, holiday taken and remaining.
+- **Charts:** a column chart of scheduled against available hours by week; a heat map of utilization by person and week using color scales from **Home > Conditional Formatting > Color Scales**.
 - **Excel features:** SUMIFS on a rota table by person and week; a pivot table for overtime by department.
 
 | Business type | Good first dashboard | Second dashboard |
@@ -693,8 +693,8 @@ A simple scoring approach helps: for each candidate dashboard, rate from one to 
 ## Design tips that make small business dashboards easier to read
 
 - Give every chart a title that states the finding, such as 'Membership cancellations fell for the third month', not just 'Cancellations'.
-- Use one main colour, one highlight colour and greys. Our article on [dashboard colour best practice](/blog/dashboard-colour-best-practice) explains a simple palette.
-- Show comparisons next to every headline figure: '+£4,200 on last month' is more useful than the total alone. The figure here is an example.
+- Use one main color, one highlight color and greys. Our article on [dashboard color best practice](/blog/dashboard-colour-best-practice) explains a simple palette.
+- Show comparisons next to every headline figure: '+$4,200 on last month' is more useful than the total alone. The figure here is an example.
 - Hide gridlines under **View > Show** and align charts to the cell grid by holding **Alt** while dragging.
 - Show the date of the latest data on the page, for example with ="Updated to "&TEXT(MAX(Sales[Date]),"d mmm yyyy").
 
@@ -712,7 +712,7 @@ A simple scoring approach helps: for each candidate dashboard, rate from one to 
 
 The Excel dashboard examples above cover the needs of most small businesses: cash flow, profit, budget, sales, memberships, marketing, stock, jobs and staff. Choose the one that answers your most frequent question, build it on clean data with a refresh in mind and keep it to a single readable page. Once it is trusted, add the next.
 
-If you would like a dashboard built for your business, our [Excel data analysis and dashboard service](/data-analysis-excel) turns your existing exports into a clear, refreshable dashboard. Most projects are delivered within 48 to 72 hours, with three rounds of revisions included. [Request a free quote](/get-a-quote?service=Excel) or [book a free 30-minute consultation](/book) to discuss which dashboard would help you most.`,faq:["What is the best Excel dashboard for a small business to start with? | Usually a cash flow or sales dashboard, because those are the figures owners check most often. Start with whichever question you ask most and add others later.","Can I build a small business dashboard in Excel without Power BI? | Yes. Excel tables, pivot tables, slicers, charts and Power Query cover the needs of most small businesses. Power BI is worth considering for very large data or wide online sharing.","How many measures should a small business dashboard show? | Five to eight headline figures is usually enough, each compared with a target, last month or last year, with two or three supporting charts.","Can an Excel dashboard pull data from Xero, QuickBooks or Shopify? | The simplest route is to export reports from those systems as CSV files and load them with Power Query, so each update is a refresh rather than a copy and paste.","How often should a small business dashboard be updated? | Cash and sales dashboards are often updated weekly, while profit and budget dashboards are usually monthly, after the books are closed.","How long does it take to build an Excel dashboard? | A simple dashboard on clean data can be built in a day or two. Most of the time goes into preparing the data and agreeing which questions it should answer."]},{slug:"powerpoint-template-for-teams",t:"How to create a PowerPoint template for business your team will actually use",c:"Presentations",d:"2027-01-11",art:"tools",svc:"PowerPoint",img:"/work/pp-stavelock-build.webp",alt:"Branded PowerPoint template slides designed for Stavelock Build",s:"How to build a PowerPoint template for business that teams adopt: Slide Master setup, layouts, theme colours, fonts, placeholders, rollout and upkeep.",key:["A PowerPoint template for business succeeds when it makes the right slide quicker to build than the wrong one.","Build everything in the Slide Master: theme colours, theme fonts, layouts and placeholders.","Design layouts around the slides your team actually makes, not around a showcase.","Save it as a .potx file and distribute it centrally so everyone starts from the same version.","Train people briefly, collect feedback and update the template on a schedule."],body:`Almost every organisation has a PowerPoint template, and almost every organisation has staff who ignore it. They copy an old deck, paste in slides from a colleague, drag text boxes around and pick colours from the toolbar. Six months later the company has a hundred presentations that look like they came from a hundred different companies.
+If you would like a dashboard built for your business, our [Excel data analysis and dashboard service](/data-analysis-excel) turns your existing exports into a clear, refreshable dashboard. Most projects are delivered within 48 to 72 hours, with three rounds of revisions included. [Request a free quote](/get-a-quote?service=Excel) or [book a free 30-minute consultation](/book) to discuss which dashboard would help you most.`,faq:["What is the best Excel dashboard for a small business to start with? | Usually a cash flow or sales dashboard, because those are the figures owners check most often. Start with whichever question you ask most and add others later.","Can I build a small business dashboard in Excel without Power BI? | Yes. Excel tables, pivot tables, slicers, charts and Power Query cover the needs of most small businesses. Power BI is worth considering for very large data or wide online sharing.","How many measures should a small business dashboard show? | Five to eight headline figures is usually enough, each compared with a target, last month or last year, with two or three supporting charts.","Can an Excel dashboard pull data from Xero, QuickBooks or Shopify? | The simplest route is to export reports from those systems as CSV files and load them with Power Query, so each update is a refresh rather than a copy and paste.","How often should a small business dashboard be updated? | Cash and sales dashboards are often updated weekly, while profit and budget dashboards are usually monthly, after the books are closed.","How long does it take to build an Excel dashboard? | A simple dashboard on clean data can be built in a day or two. Most of the time goes into preparing the data and agreeing which questions it should answer."]},{slug:"powerpoint-template-for-teams",t:"How to create a PowerPoint template for business your team will actually use",c:"Presentations",d:"2026-12-27",art:"tools",svc:"PowerPoint",img:"/work/pp-stavelock-build.webp",alt:"Branded PowerPoint template slides designed for Stavelock Build",s:"How to build a PowerPoint template for business that teams adopt: Slide Master setup, layouts, theme colors, fonts, placeholders, rollout and upkeep.",key:["A PowerPoint template for business succeeds when it makes the right slide quicker to build than the wrong one.","Build everything in the Slide Master: theme colors, theme fonts, layouts and placeholders.","Design layouts around the slides your team actually makes, not around a showcase.","Save it as a .potx file and distribute it centrally so everyone starts from the same version.","Train people briefly, collect feedback and update the template on a schedule."],body:`Almost every organization has a PowerPoint template, and almost every organization has staff who ignore it. They copy an old deck, paste in slides from a colleague, drag text boxes around and pick colors from the toolbar. Six months later the company has a hundred presentations that look like they came from a hundred different companies.
 
 The problem is rarely that people do not care about the brand. It is that the template makes their job harder. A PowerPoint template for business only works when building a good slide with it is faster than building one without it. This guide explains how to set one up properly in the Slide Master, which layouts to include, how to roll it out and how to keep it in use.
 
@@ -722,7 +722,7 @@ Before building anything, it is worth understanding why templates fail. The caus
 
 - **It is a picture, not a template.** The file contains a few nicely designed example slides, but the layouts behind them are empty or broken, so new slides come out unstyled.
 - **The layouts do not match real work.** There is a beautiful quote slide and a full-bleed photo slide, but no layout for a table with a chart beside it, which is what the finance team needs every week.
-- **Colours are not in the theme.** Brand colours were applied by hand, so the colour picker still offers the default Office palette and charts come out in default blue and orange.
+- **Colors are not in the theme.** Brand colors were applied by hand, so the color picker still offers the default Office palette and charts come out in default blue and orange.
 - **Nobody can find the latest version.** Three copies circulate by email, each slightly different.
 - **Nobody was shown how to use it.** Staff do not know the difference between a layout and a slide, so they paste over placeholders.
 
@@ -742,25 +742,25 @@ Write down, for each department, the five slides they build most. Those become t
 
 Open a new presentation, go to **View, Slide Master**, and work only there until the template is finished. The theme is the foundation: if it is right, every chart, table, SmartArt graphic and shape will follow the brand automatically.
 
-### Theme colours
+### Theme colors
 
-In the Slide Master, choose **Colours, Customise Colours** and define the full set. PowerPoint uses twelve theme colour slots, and charts draw on the six accent colours in order.
+In the Slide Master, choose **Colors, Customize Colors** and define the full set. PowerPoint uses twelve theme color slots, and charts draw on the six accent colors in order.
 
 | Slot | What it controls | Practical advice |
 | Text/Background Dark 1 | Main text | Near-black, not pure black |
 | Text/Background Light 1 | Main background | Usually white |
-| Dark 2 and Light 2 | Secondary text and fills | A brand neutral and a light grey |
-| Accent 1 | First chart series, default shapes | Your main brand colour |
-| Accents 2 to 6 | Further chart series | Distinct colours that work together |
+| Dark 2 and Light 2 | Secondary text and fills | A brand neutral and a light gray |
+| Accent 1 | First chart series, default shapes | Your main brand color |
+| Accents 2 to 6 | Further chart series | Distinct colors that work together |
 | Hyperlink and followed link | Link text | Readable on your background |
 
-> Order the accent colours deliberately. Accent 1 should be the colour you most want on charts, and Accent 2 should contrast clearly with it, because most charts use only two or three series.
+> Order the accent colors deliberately. Accent 1 should be the color you most want on charts, and Accent 2 should contrast clearly with it, because most charts use only two or three series.
 
-Check contrast for accessibility. Text colours should meet a contrast ratio of at least 4.5 to 1 against their background; free contrast checkers will confirm this in seconds.
+Check contrast for accessibility. Text colors should meet a contrast ratio of at least 4.5 to 1 against their background; free contrast checkers will confirm this in seconds.
 
 ### Theme fonts
 
-Choose **Fonts, Customise Fonts** and set a heading font and a body font. If your brand font is not installed on every computer, PowerPoint will substitute something else, often badly. Either make sure the font is deployed company-wide, or choose a widely available alternative such as Arial, Calibri, Segoe UI or Aptos for the template and keep the brand font for professionally designed materials.
+Choose **Fonts, Customize Fonts** and set a heading font and a body font. If your brand font is not installed on every computer, PowerPoint will substitute something else, often badly. Either make sure the font is deployed company-wide, or choose a widely available alternative such as Arial, Calibri, Segoe UI or Aptos for the template and keep the brand font for professionally designed materials.
 
 ### Slide size
 
@@ -807,13 +807,13 @@ Layouts handle structure, but teams also need ready-made components: icons, diag
 
 A useful slide library often contains:
 
-- Correctly formatted chart examples (bar, line, combination) in theme colours.
+- Correctly formatted chart examples (bar, line, combination) in theme colors.
 - Table styles with right-aligned figures and light borders.
 - An approved icon set in a single style.
 - Process, timeline and comparison diagrams.
 - Example case study and team slides.
 
-If you use Microsoft 365, the slide library can be shared through an organisational asset library in SharePoint so it appears directly inside PowerPoint for everyone.
+If you use Microsoft 365, the slide library can be shared through an organizational asset library in SharePoint so it appears directly inside PowerPoint for everyone.
 
 ## Step 5: save and distribute the PowerPoint template for business use
 
@@ -821,7 +821,7 @@ Save the finished file as a PowerPoint Template (**.potx**) using **File, Save A
 
 Distribution is where many good templates are lost. Choose one route and stick to it:
 
-- **Organisational templates in Microsoft 365.** Your IT team can publish templates so they appear under the organisation's name when staff create a new presentation.
+- **Organizational templates in Microsoft 365.** Your IT team can publish templates so they appear under the organization's name when staff create a new presentation.
 - **A shared workgroup templates folder.** Set in **File, Options, Save** as the default personal templates location, so templates appear under Personal or Shared.
 - **A single, clearly named file on the intranet.** The simplest option, provided old versions are removed.
 
@@ -843,14 +843,14 @@ A template launched by email with an attachment is usually forgotten within a we
 
 These are the problems we see most often when reviewing business templates:
 
-- Brand colours applied by hand instead of set in the theme.
+- Brand colors applied by hand instead of set in the theme.
 - Logos placed on individual slides instead of in the Slide Master.
 - Background images so detailed that text on top is hard to read.
 - Placeholder font sizes that are too small, encouraging people to cram text.
 - Layouts with unclear names such as 'Custom Layout' or 'Copy of Title'.
 - No chart or table guidance, so data slides look inconsistent.
 
-For broader slide design problems, read [common PowerPoint design mistakes and how to fix them](/blog/common-powerpoint-design-mistakes). If your organisation also uses Google Workspace, see [how to make a Google Slides template for your brand](/blog/google-slides-template-for-your-brand), since the two need slightly different approaches.
+For broader slide design problems, read [common PowerPoint design mistakes and how to fix them](/blog/common-powerpoint-design-mistakes). If your organization also uses Google Workspace, see [how to make a Google Slides template for your brand](/blog/google-slides-template-for-your-brand), since the two need slightly different approaches.
 
 ## Keeping the template alive
 
@@ -860,13 +860,13 @@ A well-built template also makes other work faster. A [company profile presentat
 
 ### Getting help with your template
 
-Building a template that works technically, looks right and suits every department takes time and experience with the Slide Master. Our team designs and builds business templates in PowerPoint and Google Slides, including layouts, theme colours, chart styles and slide libraries. We have delivered more than 750 presentation and data projects and are rated 4.9 from over 410 client reviews. Most projects are delivered within 48 to 72 hours, with three rounds of revisions included. See our [PowerPoint presentation service](/powerpoint-presentation) for examples.
+Building a template that works technically, looks right and suits every department takes time and experience with the Slide Master. Our team designs and builds business templates in PowerPoint and Google Slides, including layouts, theme colors, chart styles and slide libraries. We have delivered more than 750 presentation and data projects and are rated 4.9 from over 410 client reviews. Most projects are delivered within 48 to 72 hours, with three rounds of revisions included. See our [PowerPoint presentation service](/powerpoint-presentation) for examples.
 
 ## Next steps
 
-A PowerPoint template for business succeeds when it is easier to use than to ignore. Audit the slides your team really makes, set the theme colours and fonts in the Slide Master, build named layouts with proper placeholders, add a slide library, distribute one version from one place, and spend twenty minutes showing people how to use it.
+A PowerPoint template for business succeeds when it is easier to use than to ignore. Audit the slides your team really makes, set the theme colors and fonts in the Slide Master, build named layouts with proper placeholders, add a slide library, distribute one version from one place, and spend twenty minutes showing people how to use it.
 
-If you would like a template built properly the first time, [request a free quote](/get-a-quote?service=PowerPoint), or [book a free 30-minute consultation](/book) to discuss what your teams need.`,faq:["What is the difference between a PowerPoint theme and a template? | A theme is the set of colours, fonts and effects. A template includes the theme plus slide layouts, placeholders, guides and sometimes example content, saved as a .potx file.","How many layouts should a business PowerPoint template have? | Twelve to eighteen layouts suits most organisations. That covers the common slide types without making the New Slide menu hard to use.","Why do my charts not use our brand colours? | The brand colours have probably not been set as theme accent colours. Define them in the Slide Master under Colours and charts will use them automatically.","How do I apply a new template to an old presentation? | Open the old deck, go to Design, Browse for Themes and select the template, then apply the correct layout to each slide and use Reset to clear manual formatting.","Should I use our brand font in the template? | Only if it is installed on every computer that will open the files. Otherwise choose a widely available font to avoid unpredictable substitutions.","Can one template work in both PowerPoint and Google Slides? | A PowerPoint template can be imported into Google Slides, but some layout and font features change. It is usually better to build and test a version for each."]},{slug:"company-profile-presentation",t:"How to make a company profile presentation that wins meetings",c:"Presentations",d:"2027-01-10",art:"visuals",svc:"PowerPoint",img:"/work/pp-quorvane-security.webp",alt:"Company profile presentation slides designed for Quorvane Security",s:"A practical guide to building a company profile presentation: the slides to include, the order that works, design rules and how to keep it current.",key:["A company profile presentation should answer what you do, for whom, and why a buyer should trust you.","Lead with the client's problem and your results, not your founding story.","Build one master deck and cut versions for sales, partners, investors and recruitment.","Use proof the reader can check: named services, clear numbers, real project examples.","Review the deck every quarter so figures, people and logos stay current."],body:`Most companies have a company profile presentation, and most of them are quietly costing sales. They open with a mission statement, spend four slides on history, show an organisation chart nobody asked for, and finish with a crowded slide of logos. The buyer who opened the file to decide whether you are worth a meeting closes it without an answer.
+If you would like a template built properly the first time, [request a free quote](/get-a-quote?service=PowerPoint), or [book a free 30-minute consultation](/book) to discuss what your teams need.`,faq:["What is the difference between a PowerPoint theme and a template? | A theme is the set of colors, fonts and effects. A template includes the theme plus slide layouts, placeholders, guides and sometimes example content, saved as a .potx file.","How many layouts should a business PowerPoint template have? | Twelve to eighteen layouts suits most organizations. That covers the common slide types without making the New Slide menu hard to use.","Why do my charts not use our brand colors? | The brand colors have probably not been set as theme accent colors. Define them in the Slide Master under Colors and charts will use them automatically.","How do I apply a new template to an old presentation? | Open the old deck, go to Design, Browse for Themes and select the template, then apply the correct layout to each slide and use Reset to clear manual formatting.","Should I use our brand font in the template? | Only if it is installed on every computer that will open the files. Otherwise choose a widely available font to avoid unpredictable substitutions.","Can one template work in both PowerPoint and Google Slides? | A PowerPoint template can be imported into Google Slides, but some layout and font features change. It is usually better to build and test a version for each."]},{slug:"company-profile-presentation",t:"How to make a company profile presentation that wins meetings",c:"Presentations",d:"2026-12-26",art:"visuals",svc:"PowerPoint",img:"/work/pp-quorvane-security.webp",alt:"Company profile presentation slides designed for Quorvane Security",s:"A practical guide to building a company profile presentation: the slides to include, the order that works, design rules and how to keep it current.",key:["A company profile presentation should answer what you do, for whom, and why a buyer should trust you.","Lead with the client's problem and your results, not your founding story.","Build one master deck and cut versions for sales, partners, investors and recruitment.","Use proof the reader can check: named services, clear numbers, real project examples.","Review the deck every quarter so figures, people and logos stay current."],body:`Most companies have a company profile presentation, and most of them are quietly costing sales. They open with a mission statement, spend four slides on history, show an organization chart nobody asked for, and finish with a crowded slide of logos. The buyer who opened the file to decide whether you are worth a meeting closes it without an answer.
 
 A good company profile presentation does one job well: it lets a busy reader understand what you do, who you do it for and why they should believe you, in a few minutes and without you in the room. This guide explains the structure that works, the slides to include, the design decisions that make it credible, and how to keep it useful after the first month.
 
@@ -875,7 +875,7 @@ A good company profile presentation does one job well: it lets a busy reader und
 A company profile deck is sent before a first meeting, attached to a tender response, shared with a prospective partner, or shown at the start of a pitch. In almost every case the reader is asking the same three questions:
 
 1. Do these people solve a problem I have?
-2. Have they done it before for organisations like mine?
+2. Have they done it before for organizations like mine?
 3. Is it easy and safe to take the next step with them?
 
 Every slide should help answer one of those questions. If a slide only answers a question the reader is not asking, such as the exact year each office opened, it belongs in an appendix or nowhere at all.
@@ -892,13 +892,13 @@ The structure below suits most service businesses, manufacturers and B2B technol
 | 1. Cover | Set the tone | Company name, one-line positioning, a strong image |
 | 2. The problem you solve | Show you understand the buyer | Two or three pains in the buyer's own words |
 | 3. What you do | Explain the offer simply | Your services or products, grouped into three to five |
-| 4. Who you work with | Help the reader recognise themselves | Industries, company sizes, typical roles |
+| 4. Who you work with | Help the reader recognize themselves | Industries, company sizes, typical roles |
 | 5. How you work | Reduce perceived risk | A simple four or five step process |
 | 6. Results | Provide proof | Outcomes with numbers, where you can share them |
 | 7. Selected work | Make it tangible | Two or three short project examples |
 | 8. Clients and reviews | Social proof | Logos you have permission to use, ratings, quotes |
 | 9. Team | Put faces to the name | Leaders or the people the client will meet |
-| 10. Why choose us | Summarise the case | Three differentiators that are true and specific |
+| 10. Why choose us | Summarize the case | Three differentiators that are true and specific |
 | 11. Next step | Convert interest | One clear action and contact details |
 
 Notice what is missing from the front of the deck: the founding story, the vision statement and the office photographs. These can work, but they work better after the reader is interested. Place a short About us slide after the results if your history is genuinely relevant, for example when longevity is a selling point in a regulated sector.
@@ -939,7 +939,7 @@ Give each slide a headline that states its point as a full sentence, such as 'We
 ### A restrained visual system
 
 - Two typefaces at most, ideally your brand fonts.
-- One accent colour used for emphasis, with neutral greys for everything else.
+- One accent color used for emphasis, with neutral greys for everything else.
 - A consistent grid, so titles, images and logos sit in the same place on every slide.
 - Real photographs of your people and work in place of generic stock handshakes wherever possible.
 
@@ -973,7 +973,7 @@ If you are starting from scratch or rebuilding an old deck, work through the ste
 2. **Write the headlines first.** Draft the 10 to 14 slide headlines in a document. Read them in order. Do they tell a convincing story on their own?
 3. **Gather the proof.** Collect the numbers, reviews, examples and permissions you need. Remove any claim you cannot support.
 4. **Sketch each slide.** On paper or in a blank file, decide what goes where. One message, one main visual.
-5. **Apply the design system.** Build the slides in your template, using consistent layouts, colours and fonts.
+5. **Apply the design system.** Build the slides in your template, using consistent layouts, colors and fonts.
 6. **Edit ruthlessly.** Cut every word that does not help the reader decide. Most first drafts can lose a third of their text.
 7. **Test it.** Send it to someone outside the company and ask them to tell you, in one sentence, what you do and why they would call you.
 8. **Export and check.** Produce a PDF for email and check file size, links and how it reads on a phone.
@@ -985,7 +985,7 @@ If you are starting from scratch or rebuilding an old deck, work through the ste
 Most weak profile decks fail in the same handful of ways. Checking for them before you send yours is one of the quickest improvements you can make.
 
 - **Starting with history.** Founded in a given year matters less than what you can do for the reader today.
-- **Too many services.** A long list dilutes your positioning. Group and prioritise.
+- **Too many services.** A long list dilutes your positioning. Group and prioritize.
 - **Claims without proof.** Words such as leading, innovative and world-class are ignored unless something backs them up.
 - **Wall-of-logos slides.** Forty tiny logos are unreadable. Choose eight to twelve relevant ones.
 - **Out-of-date content.** A departed team member or a two-year-old figure quietly undermines trust.
@@ -1015,7 +1015,7 @@ At Hashtarg, one team handles the structure, the writing and the design, so the 
 
 A strong company profile presentation answers three questions quickly: what you do, who you do it for and why the reader should trust you. Lead with the client's problem, give most of the space to proof, keep the design restrained and consistent, and finish with a single clear next step. Build one master deck, cut tailored versions from it, and review it every quarter.
 
-If your current deck is out of date or not winning meetings, we can help. [Request a free quote](/get-a-quote?service=PowerPoint) for a new or redesigned company profile, or [book a free 30-minute consultation](/book) to talk through what your buyers need to see.`,faq:["How many slides should a company profile presentation have? | Most work well at 10 to 14 slides. That is enough to cover the problem, your services, proof and a next step without losing the reader.","What should be on the first slide of a company profile? | Your company name, a one-line statement of what you do and for whom, and a strong relevant image. Leave the history and mission statement for later.","Should a company profile presentation include prices? | Usually not. Prices depend on scope and are better handled in a proposal or quote, so the profile can focus on fit and proof.","Is a company profile deck the same as a pitch deck? | No. A pitch deck usually targets investors and focuses on market, traction and funding, while a company profile introduces your business to clients and partners.","How often should I update my company profile presentation? | Review it every quarter. Update figures, team details, logos and case examples so that nothing in the deck is out of date.","Should I send the profile as PowerPoint or PDF? | Send a PDF for email so the layout stays fixed and it opens on any device. Keep the editable PowerPoint file as the master."]},{slug:"present-survey-results",t:"How to present survey results clearly",c:"Data",d:"2027-01-10",art:"visuals",svc:"Data to deck",img:"/work/dd-aldermoss-college.webp",alt:"Survey and performance results presented for Aldermoss College",s:"How to present survey results clearly: find the key findings, choose charts for rating scales and open questions, show sample sizes and act on results.",key:["Present survey results as findings and actions, not as a question-by-question list.","Always show the number of respondents and treat small groups with caution.","Use diverging or stacked bars for rating scales and sorted bars for multiple choice.","Summarise open comments into themes and support each theme with a short quote.","Compare results with a previous survey or a target wherever possible."],body:`Surveys produce a lot of data very quickly. A staff engagement survey, customer feedback questionnaire or student survey can easily generate dozens of questions, hundreds of responses and thousands of comments. The temptation is to present all of it, one chart per question, in the order the questions were asked. The result is a long deck in which the important findings are hard to find.
+If your current deck is out of date or not winning meetings, we can help. [Request a free quote](/get-a-quote?service=PowerPoint) for a new or redesigned company profile, or [book a free 30-minute consultation](/book) to talk through what your buyers need to see.`,faq:["How many slides should a company profile presentation have? | Most work well at 10 to 14 slides. That is enough to cover the problem, your services, proof and a next step without losing the reader.","What should be on the first slide of a company profile? | Your company name, a one-line statement of what you do and for whom, and a strong relevant image. Leave the history and mission statement for later.","Should a company profile presentation include prices? | Usually not. Prices depend on scope and are better handled in a proposal or quote, so the profile can focus on fit and proof.","Is a company profile deck the same as a pitch deck? | No. A pitch deck usually targets investors and focuses on market, traction and funding, while a company profile introduces your business to clients and partners.","How often should I update my company profile presentation? | Review it every quarter. Update figures, team details, logos and case examples so that nothing in the deck is out of date.","Should I send the profile as PowerPoint or PDF? | Send a PDF for email so the layout stays fixed and it opens on any device. Keep the editable PowerPoint file as the master."]},{slug:"present-survey-results",t:"How to present survey results clearly",c:"Data",d:"2026-12-26",art:"visuals",svc:"Data to deck",img:"/work/dd-aldermoss-college.webp",alt:"Survey and performance results presented for Aldermoss College",s:"How to present survey results clearly: find the key findings, choose charts for rating scales and open questions, show sample sizes and act on results.",key:["Present survey results as findings and actions, not as a question-by-question list.","Always show the number of respondents and treat small groups with caution.","Use diverging or stacked bars for rating scales and sorted bars for multiple choice.","Summarize open comments into themes and support each theme with a short quote.","Compare results with a previous survey or a target wherever possible."],body:`Surveys produce a lot of data very quickly. A staff engagement survey, customer feedback questionnaire or student survey can easily generate dozens of questions, hundreds of responses and thousands of comments. The temptation is to present all of it, one chart per question, in the order the questions were asked. The result is a long deck in which the important findings are hard to find.
 
 This guide explains how to present survey results clearly so that your audience understands what people said, why it matters and what should happen next. It covers preparing the data, structuring the presentation, choosing the right charts for each type of question, handling open comments and avoiding the most common mistakes.
 
@@ -1097,7 +1097,7 @@ When respondents can select several options, the percentages add up to more than
 
 ### Comparing groups
 
-To compare results between departments, regions or customer types, a dot plot or a grouped bar chart works well. Highlight the group that differs most and grey out the others. Our article on how to [choose the right chart](/blog/choose-the-right-chart) covers these options in more detail.
+To compare results between departments, regions or customer types, a dot plot or a grouped bar chart works well. Highlight the group that differs most and gray out the others. Our article on how to [choose the right chart](/blog/choose-the-right-chart) covers these options in more detail.
 
 ## Show sample sizes and treat small groups carefully
 
@@ -1110,7 +1110,7 @@ Audiences need to know how many people a result is based on. A 90% satisfaction 
 
 ::pair Avoid: Satisfaction in the Leeds office rose to 87.5%. | Prefer: Satisfaction in the Leeds office was 88% (n = 8), a small group, so treat this with caution.
 
-If you are short of time to analyse and design all of this, our [Raw Data to Boardroom Deck service](/raw-data-to-boardroom-deck) can turn your survey export into a finished presentation. [Request a free quote](/get-a-quote?service=Data%20to%20deck) and we will reply within a few hours.
+If you are short of time to analyze and design all of this, our [Raw Data to Boardroom Deck service](/raw-data-to-boardroom-deck) can turn your survey export into a finished presentation. [Request a free quote](/get-a-quote?service=Data%20to%20deck) and we will reply within a few hours.
 
 ## Presenting open comments
 
@@ -1143,7 +1143,7 @@ The table above is an illustrative example. If the survey was completed by staff
 - **Pie charts for rating scales.** Use stacked or diverging bars instead.
 - **Hiding the sample size.** Always show it.
 - **Over-reading small changes.** Say when a difference is too small to be meaningful.
-- **Inconsistent colours.** Use the same colours for the same responses throughout, for example a darker shade for strongly agree.
+- **Inconsistent colors.** Use the same colors for the same responses throughout, for example a darker shade for strongly agree.
 - **No actions.** A survey presentation that ends with data rather than decisions wastes the effort of everyone who responded.
 
 ### A checklist before you present
@@ -1160,7 +1160,7 @@ The table above is an illustrative example. If the survey was completed by staff
 
 To present survey results clearly, clean the data, find the few findings that matter, choose the right chart for each question type, be open about sample sizes, turn comments into themes and finish with actions. The audience should leave knowing what people said and what will change because of it.
 
-If you would like help, our [Raw Data to Boardroom Deck service](/raw-data-to-boardroom-deck) turns survey exports into clear, designed presentations, with one team handling the analysis, the story and the design. Most projects are delivered within 48 to 72 hours with three rounds of revisions included. [Request a free quote](/get-a-quote?service=Data%20to%20deck) or [book a free 30-minute consultation](/book) to discuss your survey.`,faq:["What is the best way to present survey results? | Lead with three to five key findings, show each with a clear chart and headline, state the sample size, summarise open comments as themes and finish with recommended actions.","What chart should I use for Likert scale survey questions? | A diverging or 100% stacked bar chart works best for rating scales, sorted from most positive to least positive so the balance of opinion is clear.","Should I use pie charts for survey results? | Rarely. Pie charts do not suit rating scales or multiple choice questions where totals exceed 100%. Sorted bar charts are almost always clearer.","How do I present open-ended survey responses? | Group comments into themes, count how often each theme appears, show the themes as a sorted bar chart and add one or two short anonymised quotes for each major theme.","Why should I show the sample size? | The number of respondents tells the audience how reliable a result is. A score based on a small group should be treated with more caution than one based on hundreds of responses.","Can you turn our survey data into a presentation? | Yes. A data to deck service can clean and analyse your survey export, identify the key findings and design a clear presentation with recommendations."]},{slug:"budget-vs-actual-report-excel",t:"Budget vs actual reports in Excel: how to build one step by step",c:"Excel",d:"2027-01-09",art:"visuals",svc:"Excel",img:"/work/xl-brackstead-construction.webp",alt:"Excel budget and cost dashboard designed for Brackstead Construction",s:"Build a budget vs actual report in Excel: structure the data, map accounts, calculate favourable and adverse variances, and add year to date and clear charts.",key:["Store budget and actual figures in the same long format so one set of formulas can compare them.","Map ledger accounts to a short list of report lines before you calculate anything.","Show variances so that positive always means favourable, for both income and costs.","Report the month, the year to date and a full-year forecast side by side.","Explain the largest variances in words; numbers alone do not tell managers what to do."],body:`Budgets are agreed with great care and then, too often, compared with actual results in a spreadsheet that nobody fully trusts. Signs flip between tabs, account codes are mapped by hand and the commentary is written the night before the meeting. A well-built budget vs actual report in Excel turns that monthly scramble into a short, reliable routine.
+If you would like help, our [Raw Data to Boardroom Deck service](/raw-data-to-boardroom-deck) turns survey exports into clear, designed presentations, with one team handling the analysis, the story and the design. Most projects are delivered within 48 to 72 hours with three rounds of revisions included. [Request a free quote](/get-a-quote?service=Data%20to%20deck) or [book a free 30-minute consultation](/book) to discuss your survey.`,faq:["What is the best way to present survey results? | Lead with three to five key findings, show each with a clear chart and headline, state the sample size, summarize open comments as themes and finish with recommended actions.","What chart should I use for Likert scale survey questions? | A diverging or 100% stacked bar chart works best for rating scales, sorted from most positive to least positive so the balance of opinion is clear.","Should I use pie charts for survey results? | Rarely. Pie charts do not suit rating scales or multiple choice questions where totals exceed 100%. Sorted bar charts are almost always clearer.","How do I present open-ended survey responses? | Group comments into themes, count how often each theme appears, show the themes as a sorted bar chart and add one or two short anonymised quotes for each major theme.","Why should I show the sample size? | The number of respondents tells the audience how reliable a result is. A score based on a small group should be treated with more caution than one based on hundreds of responses.","Can you turn our survey data into a presentation? | Yes. A data to deck service can clean and analyze your survey export, identify the key findings and design a clear presentation with recommendations."]},{slug:"budget-vs-actual-report-excel",t:"Budget vs actual reports in Excel: how to build one step by step",c:"Excel",d:"2026-12-25",art:"visuals",svc:"Excel",img:"/work/xl-brackstead-construction.webp",alt:"Excel budget and cost dashboard designed for Brackstead Construction",s:"Build a budget vs actual report in Excel: structure the data, map accounts, calculate favourable and adverse variances, and add year to date and clear charts.",key:["Store budget and actual figures in the same long format so one set of formulas can compare them.","Map ledger accounts to a short list of report lines before you calculate anything.","Show variances so that positive always means favourable, for both income and costs.","Report the month, the year to date and a full-year forecast side by side.","Explain the largest variances in words; numbers alone do not tell managers what to do."],body:`Budgets are agreed with great care and then, too often, compared with actual results in a spreadsheet that nobody fully trusts. Signs flip between tabs, account codes are mapped by hand and the commentary is written the night before the meeting. A well-built budget vs actual report in Excel turns that monthly scramble into a short, reliable routine.
 
 This guide explains how to structure the data, map accounts to report lines, calculate variances that read the right way for both income and costs, add year-to-date and forecast views, choose charts that make the gaps obvious and write commentary that leads to decisions. It suits management accounts, departmental budgets and project cost reports alike.
 
@@ -1183,11 +1183,11 @@ Keep the number of report lines manageable. Twenty to thirty lines grouped into 
 
 The most common structural mistake is to keep the budget as a wide grid, with one column per month, and the actuals as a long ledger export with one row per transaction. Comparing the two then needs complicated formulas. Instead, put both in the same long format:
 
-| Month | Account | Cost centre | Type | Amount |
+| Month | Account | Cost center | Type | Amount |
 | 01/04/2026 | 5000 | Site A | Actual | 18,250 |
 | 01/04/2026 | 5000 | Site A | Budget | 17,500 |
 
-The figures above are illustrative. If the budget arrives as a grid, Power Query converts it in seconds. Load it with **Data > From Table/Range**, select the Account and Cost centre columns, then choose **Transform > Unpivot Other Columns**. The month columns become two columns, Attribute and Value, which you rename to Month and Amount and set to the correct data types. Our guide on [how to automate monthly reports with Power Query](/blog/automate-monthly-reports-power-query) explains how to make this refresh every month.
+The figures above are illustrative. If the budget arrives as a grid, Power Query converts it in seconds. Load it with **Data > From Table/Range**, select the Account and Cost center columns, then choose **Transform > Unpivot Other Columns**. The month columns become two columns, Attribute and Value, which you rename to Month and Amount and set to the correct data types. Our guide on [how to automate monthly reports with Power Query](/blog/automate-monthly-reports-power-query) explains how to make this refresh every month.
 
 Store each month as the first day of the month, as a real date, so that filtering by month and year to date is simple. Convert the combined data to an Excel table with **Ctrl + T** and name it, for example, Ledger.
 
@@ -1229,7 +1229,7 @@ Label the column clearly, for example 'Variance (favourable +)', and use a custo
 
 ### Flag what matters
 
-Not every variance deserves attention. Set a materiality threshold, such as variances above 10 per cent and above a fixed amount, and highlight only those. Use **Home > Conditional Formatting > New Rule > Use a formula to determine which cells to format** with a rule like =AND(ABS($F6)>0.1, ABS($E6)>5000). The thresholds here are examples; choose levels that suit the size of the budget.
+Not every variance deserves attention. Set a materiality threshold, such as variances above 10 percent and above a fixed amount, and highlight only those. Use **Home > Conditional Formatting > New Rule > Use a formula to determine which cells to format** with a rule like =AND(ABS($F6)>0.1, ABS($E6)>5000). The thresholds here are examples; choose levels that suit the size of the budget.
 
 If you would rather hand this over, [request a free quote](/get-a-quote?service=Excel) and we will reply within a few hours. Our [Excel data analysis service](/data-analysis-excel) builds budget reports that reconcile to your ledger.
 
@@ -1253,7 +1253,7 @@ A table of variances is precise, but a chart shows the pattern faster. Three cha
 
 ::bars Example: cost variances against budget, adverse shown first (illustrative, thousands) | Subcontractors 42* | Materials 27 | Plant hire 11 | Site overheads 6
 
-Use colour consistently: one colour for adverse, a neutral colour for favourable and grey for budget. Our article on [dashboard colour best practice](/blog/dashboard-colour-best-practice) explains why too many colours weaken the message.
+Use color consistently: one color for adverse, a neutral color for favourable and gray for budget. Our article on [dashboard color best practice](/blog/dashboard-colour-best-practice) explains why too many colors weaken the message.
 
 ::pair Avoid: Two pie charts, one for budget and one for actual, side by side. | Prefer: A sorted bar chart of variances, so the reader sees the largest gaps first.
 
@@ -1289,7 +1289,7 @@ If the report goes to a board or a senior team, lead with a three-sentence summa
 
 A reliable budget vs actual report in Excel rests on a few decisions: one long data table for budget and actuals, a mapping from accounts to report lines, variances signed so that positive means favourable, year-to-date and forecast views alongside the month and short commentary on the variances that matter. Build it once and the monthly cycle becomes a refresh, a reconciliation and a few well-chosen sentences.
 
-If you would like a budget report or cost dashboard built around your own ledger and budget, our [Excel data analysis and dashboard service](/data-analysis-excel) covers the data model, the formulas, the charts and the layout. Most projects are delivered within 48 to 72 hours, with three rounds of revisions included. [Request a free quote](/get-a-quote?service=Excel) or [book a free 30-minute consultation](/book) to discuss your reporting.`,faq:["What is a budget vs actual report? | It compares what an organisation planned to earn and spend with what it actually recorded, usually for the month and the year to date, and highlights the differences that need explanation.","How do I calculate a budget variance in Excel? | Subtract budget from actual for income and actual from budget for costs, so that a positive result always means favourable. A LET formula with an IF on the line type handles both in one formula.","What is the difference between a favourable and an adverse variance? | A favourable variance improves profit compared with budget, such as higher income or lower costs. An adverse variance reduces profit compared with budget.","Which chart is best for budget vs actual? | A sorted bar chart of variances shows where the gaps are, a combo chart shows actual against budget over time and a waterfall chart explains the movement from budgeted to actual profit.","How do I handle a budget stored with one column per month? | Load it into Power Query and use Unpivot Other Columns. The months become rows, matching the layout of the actuals so the same formulas can compare them.","How often should a budget vs actual report be produced? | Monthly is the most common rhythm for management reporting, with year-to-date and forecast figures included so that one unusual month is seen in context."]},{slug:"power-bi-report-slow-fix",t:"Why your Power BI report is slow and how to fix it",c:"Power BI",d:"2027-01-09",art:"rule",svc:"Power BI",img:"/work/bi-ferrostadt-components.webp",alt:"Power BI manufacturing report designed for Ferrostadt Components",s:"Power BI report slow to load or refresh? Find the cause with Performance Analyzer and fix it: fewer visuals, a star schema, leaner columns and better DAX.",key:["Measure before you change anything: Performance Analyzer shows which visual is slow and why.","Most slow reports are caused by the data model, not by Power BI itself.","A star schema, fewer columns and lower cardinality make the model smaller and faster.","Too many visuals on one page is the most common design cause of slowness.","Slow refresh and slow visuals have different causes and need different fixes."],body:`A Power BI report that takes ten seconds to respond to every click quickly loses its readers. People go back to the spreadsheet, or they stop asking questions of the data altogether. The frustrating part is that Power BI is capable of handling very large volumes quickly. When a report is slow, there is almost always a specific, fixable cause.
+If you would like a budget report or cost dashboard built around your own ledger and budget, our [Excel data analysis and dashboard service](/data-analysis-excel) covers the data model, the formulas, the charts and the layout. Most projects are delivered within 48 to 72 hours, with three rounds of revisions included. [Request a free quote](/get-a-quote?service=Excel) or [book a free 30-minute consultation](/book) to discuss your reporting.`,faq:["What is a budget vs actual report? | It compares what an organization planned to earn and spend with what it actually recorded, usually for the month and the year to date, and highlights the differences that need explanation.","How do I calculate a budget variance in Excel? | Subtract budget from actual for income and actual from budget for costs, so that a positive result always means favourable. A LET formula with an IF on the line type handles both in one formula.","What is the difference between a favourable and an adverse variance? | A favourable variance improves profit compared with budget, such as higher income or lower costs. An adverse variance reduces profit compared with budget.","Which chart is best for budget vs actual? | A sorted bar chart of variances shows where the gaps are, a combo chart shows actual against budget over time and a waterfall chart explains the movement from budgeted to actual profit.","How do I handle a budget stored with one column per month? | Load it into Power Query and use Unpivot Other Columns. The months become rows, matching the layout of the actuals so the same formulas can compare them.","How often should a budget vs actual report be produced? | Monthly is the most common rhythm for management reporting, with year-to-date and forecast figures included so that one unusual month is seen in context."]},{slug:"power-bi-report-slow-fix",t:"Why your Power BI report is slow and how to fix it",c:"Power BI",d:"2026-12-25",art:"rule",svc:"Power BI",img:"/work/bi-ferrostadt-components.webp",alt:"Power BI manufacturing report designed for Ferrostadt Components",s:"Power BI report slow to load or refresh? Find the cause with Performance Analyzer and fix it: fewer visuals, a star schema, leaner columns and better DAX.",key:["Measure before you change anything: Performance Analyzer shows which visual is slow and why.","Most slow reports are caused by the data model, not by Power BI itself.","A star schema, fewer columns and lower cardinality make the model smaller and faster.","Too many visuals on one page is the most common design cause of slowness.","Slow refresh and slow visuals have different causes and need different fixes."],body:`A Power BI report that takes ten seconds to respond to every click quickly loses its readers. People go back to the spreadsheet, or they stop asking questions of the data altogether. The frustrating part is that Power BI is capable of handling very large volumes quickly. When a report is slow, there is almost always a specific, fixable cause.
 
 This guide explains how to diagnose a Power BI report slow to load or refresh, the most common causes in order of likelihood, and the practical fixes for each. It is written for report authors and analysts who have access to the PBIX file, but managers will find the checklist useful when briefing someone to fix it.
 
@@ -1302,7 +1302,7 @@ People say a report is slow when they mean one of three different things, and ea
 | The scheduled refresh takes hours or times out | Data refresh | Power Query, source systems, data volume |
 | Everything is slow in DirectQuery mode | Queries sent to the source | Source database, model design, storage mode |
 
-Knowing which one you face saves a lot of wasted effort. Improving DAX will not shorten a refresh, and optimising Power Query will not make a crowded page render faster.
+Knowing which one you face saves a lot of wasted effort. Improving DAX will not shorten a refresh, and optimizing Power Query will not make a crowded page render faster.
 
 ## Diagnose a slow Power BI report with Performance Analyzer
 
@@ -1335,7 +1335,7 @@ If your Power BI report is slow on one particular page, check this first. Every 
 - Replace several single-value cards with one multi-row card or a small table.
 - Move detailed tables to a drill-through page that loads only when needed.
 - Use the **Edit interactions** option to stop visuals filtering others when that filtering adds nothing.
-- Consider an **Apply** button on slicers, under the optimisation presets, so the page queries once rather than after every selection.
+- Consider an **Apply** button on slicers, under the optimization presets, so the page queries once rather than after every selection.
 
 ::pair Avoid: A summary page with twenty-four cards, three tables and six slicers. | Prefer: Six headline measures, two charts and a drill-through page for detail.
 
@@ -1437,7 +1437,7 @@ If a Power BI report slow to respond lands on your desk, work through these in o
 
 When a Power BI report is slow, the cause is usually one of a small number of issues: too many visuals, a model that is not a star schema, wide high-cardinality tables, inefficient DAX or the wrong storage mode. Measure first with Performance Analyzer, fix the largest problem, and measure again. The improvement is often dramatic, and the report becomes easier to maintain as well as faster.
 
-If you would rather hand the problem over, we can review your PBIX file, identify the causes and rebuild the parts that need it. We have delivered more than 750 data and presentation projects, and most are completed within 48 to 72 hours. [Request a free quote](/get-a-quote?service=Power%20BI), [book a free 30-minute consultation](/book), or read more about our [Power BI dashboards and reports](/data-analysis-power-bi). If you are planning a new report, our guide to [Power BI dashboard cost](/blog/power-bi-dashboard-cost) explains what to budget for.`,faq:["Why is my Power BI report so slow? | The most common causes are too many visuals on a page, a data model that is not a star schema, large high-cardinality columns and inefficient DAX measures. Performance Analyzer in Power BI Desktop shows which of these applies.","How do I find which visual is slowing down my report? | Open Performance Analyzer, start recording and refresh the visuals. Each visual shows its DAX query, visual display and other time, so the slowest one is easy to identify.","Does turning off Auto date/time make Power BI faster? | It usually reduces the size of the model, because Power BI no longer creates a hidden date table for every date column. Replace it with a single marked date table.","Is DirectQuery slower than Import mode? | Usually, because every interaction sends a query to the source database. Import mode answers queries from the compressed in-memory model and is the better default when the data allows it.","How can I speed up Power BI refresh? | Filter rows and columns early, keep query folding working, avoid unnecessary merges and consider incremental refresh for large tables. Check the gateway if one is used.","Can a slow Power BI report be fixed without rebuilding it? | Often yes. Removing unused columns, simplifying pages and rewriting a few measures can make a large difference, though a badly shaped model may need restructuring."]},{slug:"executive-summary-slide",t:"How to write an executive summary slide that leaders read",c:"Data",d:"2027-01-08",art:"rule",svc:"Data to deck",img:"/work/dd-keystellan-homes.webp",alt:"Executive summary slides built from housebuilding data for Keystellan Homes",s:"How to write an executive summary slide: lead with the answer, support it with three key points and end with the decision you need, with examples.",key:["An executive summary slide states the conclusion first and the evidence second.","Write it last, after the analysis, but place it at the front of the deck.","Use full sentences that carry meaning, not topic labels such as Revenue or Risks.","Limit it to one message, three supporting points and one clear ask.","Test it by asking whether a leader who reads only this slide could act on it."],body:`Senior leaders often read the first slide of a presentation and decide from there whether to keep reading, ask questions or move on. If that first slide is an agenda or a vague introduction, the most valuable minute of their attention is wasted. The executive summary slide is where you win or lose that minute.
+If you would rather hand the problem over, we can review your PBIX file, identify the causes and rebuild the parts that need it. We have delivered more than 750 data and presentation projects, and most are completed within 48 to 72 hours. [Request a free quote](/get-a-quote?service=Power%20BI), [book a free 30-minute consultation](/book), or read more about our [Power BI dashboards and reports](/data-analysis-power-bi). If you are planning a new report, our guide to [Power BI dashboard cost](/blog/power-bi-dashboard-cost) explains what to budget for.`,faq:["Why is my Power BI report so slow? | The most common causes are too many visuals on a page, a data model that is not a star schema, large high-cardinality columns and inefficient DAX measures. Performance Analyzer in Power BI Desktop shows which of these applies.","How do I find which visual is slowing down my report? | Open Performance Analyzer, start recording and refresh the visuals. Each visual shows its DAX query, visual display and other time, so the slowest one is easy to identify.","Does turning off Auto date/time make Power BI faster? | It usually reduces the size of the model, because Power BI no longer creates a hidden date table for every date column. Replace it with a single marked date table.","Is DirectQuery slower than Import mode? | Usually, because every interaction sends a query to the source database. Import mode answers queries from the compressed in-memory model and is the better default when the data allows it.","How can I speed up Power BI refresh? | Filter rows and columns early, keep query folding working, avoid unnecessary merges and consider incremental refresh for large tables. Check the gateway if one is used.","Can a slow Power BI report be fixed without rebuilding it? | Often yes. Removing unused columns, simplifying pages and rewriting a few measures can make a large difference, though a badly shaped model may need restructuring."]},{slug:"executive-summary-slide",t:"How to write an executive summary slide that leaders read",c:"Data",d:"2026-12-24",art:"rule",svc:"Data to deck",img:"/work/dd-keystellan-homes.webp",alt:"Executive summary slides built from housebuilding data for Keystellan Homes",s:"How to write an executive summary slide: lead with the answer, support it with three key points and end with the decision you need, with examples.",key:["An executive summary slide states the conclusion first and the evidence second.","Write it last, after the analysis, but place it at the front of the deck.","Use full sentences that carry meaning, not topic labels such as Revenue or Risks.","Limit it to one message, three supporting points and one clear ask.","Test it by asking whether a leader who reads only this slide could act on it."],body:`Senior leaders often read the first slide of a presentation and decide from there whether to keep reading, ask questions or move on. If that first slide is an agenda or a vague introduction, the most valuable minute of their attention is wasted. The executive summary slide is where you win or lose that minute.
 
 This guide explains how to write an executive summary slide that gives leaders the answer immediately, with a clear structure, practical templates, worked examples and the mistakes to avoid. It applies to board decks, quarterly reviews, project updates, investment cases and research findings.
 
@@ -1483,7 +1483,7 @@ Here is the structure as a simple template:
 
 ### Step 1: Finish the analysis first
 
-You cannot summarise what you have not concluded. Write the executive summary slide last, once the analysis and the main slides are complete, then place it at the front.
+You cannot summarize what you have not concluded. Write the executive summary slide last, once the analysis and the main slides are complete, then place it at the front.
 
 ### Step 2: Write the main message as one sentence
 
@@ -1511,7 +1511,7 @@ The examples below use illustrative figures to show the pattern.
 
 ### Example 1: Investment proposal
 
-**Headline:** Opening a second distribution centre would cut delivery times and pay back within three years.
+**Headline:** Opening a second distribution center would cut delivery times and pay back within three years.
 
 - Our current site is operating at about 95% of capacity, and peak orders are already delayed.
 - A northern site would reduce average delivery time for 40% of customers from three days to one.
@@ -1589,7 +1589,7 @@ For board presentations, the executive summary is usually the first content slid
 
 To write an executive summary slide that leaders read, lead with the answer, support it with three specific points and finish with a clear ask. Write it last, place it first, and use it as the map for the rest of the presentation. It is often the most valuable slide you will write.
 
-If you want help turning your analysis into a clear executive summary and a finished deck, our [Raw Data to Boardroom Deck service](/raw-data-to-boardroom-deck) brings the analysis, the story and the design together in one team. We have delivered more than 750 presentation and data projects and are rated 4.9 from over 410 client reviews. [Request a free quote](/get-a-quote?service=Data%20to%20deck) or [book a free 30-minute consultation](/book) to talk about your next presentation.`,faq:["What should an executive summary slide include? | The main conclusion or recommendation, three supporting points with key figures and a clear ask, such as a decision or approval with a timeframe.","How long should an executive summary slide be? | Around 50 to 90 words is a good target. It should fit comfortably on one slide in a readable font size without crowding.","Where does the executive summary slide go in a presentation? | Usually immediately after the title slide, so leaders see the conclusion first. Write it last, once the analysis is complete.","Should the executive summary slide have a chart? | Usually not. Use clear sentences and key figures instead, unless a single number or simple comparison is the entire message.","What is the pyramid principle? | It is a way of structuring communication that states the conclusion first, then the main supporting arguments, then the detail, so readers can stop at any level and still understand the point.","Can you write the executive summary for our deck? | Yes. A data to deck service can analyse your data, identify the main message and write and design the executive summary along with the rest of the presentation."]},{slug:"sales-presentation-structure",t:"Sales presentation structure: a slide-by-slide guide",c:"Presentations",d:"2027-01-08",art:"story",svc:"PowerPoint",img:"/work/pp-dockwren-logistics.webp",alt:"Sales presentation slides designed for Dockwren Logistics",s:"A proven sales presentation structure, slide by slide: open with the buyer's problem, show value and proof, handle objections and close with a clear next step.",key:["A strong sales presentation structure starts with the buyer's situation, not your company history.","Twelve core slides cover the problem, the cost of inaction, your solution, proof, pricing and the next step.","Build a modular deck so sales teams can swap industry and case slides without breaking the design.","Every slide title should state a benefit or a conclusion the buyer can agree with.","End every sales presentation with one specific, agreed next step."],body:`Many sales decks are built in the wrong order. They open with the company history, move to an office map and a wall of logos, then spend ten slides on product features before the buyer's problem is mentioned. By the time the presenter reaches the part the buyer cares about, attention has already drifted.
+If you want help turning your analysis into a clear executive summary and a finished deck, our [Raw Data to Boardroom Deck service](/raw-data-to-boardroom-deck) brings the analysis, the story and the design together in one team. We have delivered more than 750 presentation and data projects and are rated 4.9 from over 410 client reviews. [Request a free quote](/get-a-quote?service=Data%20to%20deck) or [book a free 30-minute consultation](/book) to talk about your next presentation.`,faq:["What should an executive summary slide include? | The main conclusion or recommendation, three supporting points with key figures and a clear ask, such as a decision or approval with a timeframe.","How long should an executive summary slide be? | Around 50 to 90 words is a good target. It should fit comfortably on one slide in a readable font size without crowding.","Where does the executive summary slide go in a presentation? | Usually immediately after the title slide, so leaders see the conclusion first. Write it last, once the analysis is complete.","Should the executive summary slide have a chart? | Usually not. Use clear sentences and key figures instead, unless a single number or simple comparison is the entire message.","What is the pyramid principle? | It is a way of structuring communication that states the conclusion first, then the main supporting arguments, then the detail, so readers can stop at any level and still understand the point.","Can you write the executive summary for our deck? | Yes. A data to deck service can analyze your data, identify the main message and write and design the executive summary along with the rest of the presentation."]},{slug:"sales-presentation-structure",t:"Sales presentation structure: a slide-by-slide guide",c:"Presentations",d:"2026-12-24",art:"story",svc:"PowerPoint",img:"/work/pp-dockwren-logistics.webp",alt:"Sales presentation slides designed for Dockwren Logistics",s:"A proven sales presentation structure, slide by slide: open with the buyer's problem, show value and proof, handle objections and close with a clear next step.",key:["A strong sales presentation structure starts with the buyer's situation, not your company history.","Twelve core slides cover the problem, the cost of inaction, your solution, proof, pricing and the next step.","Build a modular deck so sales teams can swap industry and case slides without breaking the design.","Every slide title should state a benefit or a conclusion the buyer can agree with.","End every sales presentation with one specific, agreed next step."],body:`Many sales decks are built in the wrong order. They open with the company history, move to an office map and a wall of logos, then spend ten slides on product features before the buyer's problem is mentioned. By the time the presenter reaches the part the buyer cares about, attention has already drifted.
 
 A good sales presentation structure reverses that order. It starts with the buyer, shows that you understand their situation, then introduces your solution as the answer and backs it with proof. This guide gives you a slide-by-slide structure you can adapt for most B2B sales conversations, with notes on what each slide should contain, how long to spend on it and how to design the deck so your whole sales team can use it.
 
@@ -1625,7 +1625,7 @@ Notice that a third of the time goes on the buyer's situation before the solutio
 
 ### 1. Title slide
 
-Use the buyer's name and logo alongside yours, and a title that states the outcome, for example Reducing delivery delays across your UK network. This tells the buyer immediately that the presentation is about them.
+Use the buyer's name and logo alongside yours, and a title that states the outcome, for example Reducing delivery delays across your national network. This tells the buyer immediately that the presentation is about them.
 
 ### 2. Agenda and meeting goal
 
@@ -1633,7 +1633,7 @@ Three or four agenda points and one line on what you hope to agree by the end. A
 
 ### 3. Their situation
 
-Summarise what you know about their business, market and priorities, ideally using what they told you in discovery. Keep it short and invite correction. If you get something wrong here, it is far better to find out now.
+Summarize what you know about their business, market and priorities, ideally using what they told you in discovery. Keep it short and invite correction. If you get something wrong here, it is far better to find out now.
 
 ### 4. The problem
 
@@ -1663,7 +1663,7 @@ Evidence makes the argument credible. Use real, approved case examples, measurab
 
 ### 10. Why you
 
-Explain your difference honestly. Focus on two or three points that matter to this buyer, such as speed, expertise or support. Avoid criticising competitors by name.
+Explain your difference honestly. Focus on two or three points that matter to this buyer, such as speed, expertise or support. Avoid criticizing competitors by name.
 
 ### 11. Investment and plan
 
@@ -1700,7 +1700,7 @@ Build the deck on a proper slide master with named layouts, so a salesperson can
 1. **One message per slide.** If it needs two, split it.
 2. **Show, do not list.** Use diagrams, before-and-after comparisons and simple charts in place of long bullet lists.
 3. **Make data easy to read.** Highlight the one number that matters, and follow the advice in our guide to [choosing the right chart](/blog/choose-the-right-chart).
-4. **Use the buyer's brand thoughtfully.** Their logo on the title slide is welcome. Their colours throughout is not.
+4. **Use the buyer's brand thoughtfully.** Their logo on the title slide is welcome. Their colors throughout is not.
 5. **Keep text large.** If the deck may be shown on a video call, assume a small screen.
 6. **Prepare a leave-behind.** If the buyer will share the deck internally, create a version with fuller explanations, since you will not be there to present it.
 
@@ -1737,7 +1737,7 @@ We design sales decks and modular slide libraries as part of our [PowerPoint pre
 
 A strong sales presentation structure puts the buyer first: their situation, their problem and the cost of leaving it unsolved, followed by your solution, proof, investment and a clear next step. Write conclusion titles, keep one message per slide, and build a modular deck so your team can tailor it without breaking the design.
 
-To turn your current deck into one that follows this structure, [request a free quote for sales presentation design](/get-a-quote?service=PowerPoint), or [book a free 30-minute consultation](/book) to discuss your sales process and audience.`,faq:["What is the best structure for a sales presentation? | Start with the buyer's situation and problem, show the cost of inaction and the better outcome, then present your solution, proof, investment and one clear next step.","How many slides should a sales presentation have? | Around 10 to 15 core slides suits most meetings, with optional industry slides and an appendix for technical detail and full pricing.","Should I include pricing in a sales presentation? | Usually yes, once the value is clear. Present it after the problem and proof slides, ideally as two or three options linked to the cost of inaction.","How do I end a sales presentation? | End with one specific next step, a date and an owner, such as a workshop or proposal review, rather than a generic thank-you slide.","What is a modular sales deck? | It is a deck with fixed core slides and a library of optional slides for industries, products and proof, built on one master so they always match.","Can Hashtarg design our sales presentation? | Yes. We structure, write and design sales decks and modular slide libraries, and most projects are delivered within 48 to 72 hours."]},{slug:"automate-monthly-reports-power-query",t:"How to automate monthly reports with Power Query in Excel",c:"Excel",d:"2027-01-07",art:"rule",svc:"Excel",img:"/work/xl-vocalyne-connect.webp",alt:"Automated Excel report designed for Vocalyne Connect, a telecoms company",s:"Automate monthly reports with Power Query: combine exports from a folder, record the cleaning once, add lookups and checks, then refresh in one click.",key:["Power Query records each cleaning step once and repeats it every time new data arrives.","The From Folder connector combines every monthly export into one table automatically.","A folder path parameter makes the report portable between computers and colleagues.","Load clean data to a table or the Data Model, and build pivot tables and charts on top of it.","Add row-count and total checks so a refresh never silently produces wrong figures."],body:`Every month the same routine repeats: download the exports, paste them into the workbook, delete the header rows, fix the dates, redo the lookups, refresh the pivot tables and hope nothing was missed. For many teams this takes a day or more, and the risk of a silent mistake grows with every manual step. If you want to automate monthly reports, Power Query is the tool already built into Excel that removes most of that work.
+To turn your current deck into one that follows this structure, [request a free quote for sales presentation design](/get-a-quote?service=PowerPoint), or [book a free 30-minute consultation](/book) to discuss your sales process and audience.`,faq:["What is the best structure for a sales presentation? | Start with the buyer's situation and problem, show the cost of inaction and the better outcome, then present your solution, proof, investment and one clear next step.","How many slides should a sales presentation have? | Around 10 to 15 core slides suits most meetings, with optional industry slides and an appendix for technical detail and full pricing.","Should I include pricing in a sales presentation? | Usually yes, once the value is clear. Present it after the problem and proof slides, ideally as two or three options linked to the cost of inaction.","How do I end a sales presentation? | End with one specific next step, a date and an owner, such as a workshop or proposal review, rather than a generic thank-you slide.","What is a modular sales deck? | It is a deck with fixed core slides and a library of optional slides for industries, products and proof, built on one master so they always match.","Can Hashtarg design our sales presentation? | Yes. We structure, write and design sales decks and modular slide libraries, and most projects are delivered within 48 to 72 hours."]},{slug:"automate-monthly-reports-power-query",t:"How to automate monthly reports with Power Query in Excel",c:"Excel",d:"2026-12-23",art:"rule",svc:"Excel",img:"/work/xl-vocalyne-connect.webp",alt:"Automated Excel report designed for Vocalyne Connect, a telecoms company",s:"Automate monthly reports with Power Query: combine exports from a folder, record the cleaning once, add lookups and checks, then refresh in one click.",key:["Power Query records each cleaning step once and repeats it every time new data arrives.","The From Folder connector combines every monthly export into one table automatically.","A folder path parameter makes the report portable between computers and colleagues.","Load clean data to a table or the Data Model, and build pivot tables and charts on top of it.","Add row-count and total checks so a refresh never silently produces wrong figures."],body:`Every month the same routine repeats: download the exports, paste them into the workbook, delete the header rows, fix the dates, redo the lookups, refresh the pivot tables and hope nothing was missed. For many teams this takes a day or more, and the risk of a silent mistake grows with every manual step. If you want to automate monthly reports, Power Query is the tool already built into Excel that removes most of that work.
 
 This guide explains how to set up a monthly report so that the next update is a matter of dropping a file into a folder and clicking Refresh All. It covers combining files, recording the cleaning steps, adding lookups, making the setup portable and building in checks so that automation does not mean blind trust. The steps refer to Excel for Microsoft 365 on Windows; Excel 2016 and later have the same core features under **Data > Get & Transform Data**.
 
@@ -1793,7 +1793,7 @@ Rename each step in the Applied Steps pane with a short description, such as 'Ex
 
 ## Add lookups, categories and calculated columns
 
-Most monthly reports enrich the raw export: product codes become product names and categories, account codes become cost centres, sales people become teams. In Power Query this is a merge rather than a VLOOKUP.
+Most monthly reports enrich the raw export: product codes become product names and categories, account codes become cost centers, sales people become teams. In Power Query this is a merge rather than a VLOOKUP.
 
 1. Keep the mapping list in an Excel table, for example ProductMap, and load it with **Data > From Table/Range**, choosing **Close & Load To > Only Create Connection**.
 2. In the main query, choose **Home > Merge Queries**, select ProductMap, click the matching column in each table and choose a **Left Outer** join.
@@ -1802,7 +1802,7 @@ Most monthly reports enrich the raw export: product codes become product names a
 
 For simple calculations, use **Add Column > Custom Column**. A margin column, for instance, can be written as [Revenue] - [Cost]. A conditional label, such as a size band, is easier with **Add Column > Conditional Column**, which writes the logic for you.
 
-Aggregations, such as totals by customer and month, can be done with **Home > Group By**, although it is usually better to load the detailed rows and summarise them with a pivot table, so the report can still be drilled into.
+Aggregations, such as totals by customer and month, can be done with **Home > Group By**, although it is usually better to load the detailed rows and summarize them with a pivot table, so the report can still be drilled into.
 
 If you would rather hand this over, [request a free quote](/get-a-quote?service=Excel) and we will reply within a few hours. Our [Excel data analysis service](/data-analysis-excel) builds automated monthly reports from your existing exports.
 
@@ -1854,7 +1854,7 @@ When a refresh does fail, the Power Query Editor shows which step raised the err
 
 To automate monthly reports with Power Query, collect the exports in one folder, combine them with From Folder, record the cleaning and lookups as named steps, replace hard-coded paths with a parameter, load the clean data to a table or the Data Model and build the report on top. Add a checks sheet and the monthly update shrinks from a day of copying and pasting to a refresh you can trust.
 
-If you would like an automated report built around your own exports, our [Excel data analysis and dashboard service](/data-analysis-excel) sets up the queries, the checks and the finished report together. Most projects are delivered within 48 to 72 hours, with three rounds of revisions included. [Request a free quote](/get-a-quote?service=Excel) or [book a free 30-minute consultation](/book) to discuss your current process.`,faq:["Can Power Query automate monthly reports in Excel? | Yes. Power Query records each cleaning and combining step, so when a new month's export is added you only need to choose Data, then Refresh All, to update the whole report.","How do I combine several monthly files with Power Query? | Put the files in one folder with the same column layout, choose Data, Get Data, From File, From Folder, then Combine and Transform Data. Power Query stacks every file into one table.","Is Power Query better than VBA macros for reporting? | For importing, cleaning and combining data it is usually easier to maintain, because every step is listed and editable without code. VBA remains useful for tasks such as emailing reports or formatting outputs.","Why does my Power Query refresh fail on another computer? | The query often points at a local file path. Replace the path with a parameter or use a SharePoint folder source so every user refreshes from the same location.","Can Excel refresh Power Query automatically? | Excel desktop can refresh when the file opens or at a set interval through the query's connection properties. Fully scheduled refreshes without opening the file usually need Power BI or another automation tool.","Do I need Power BI to use Power Query? | No. Power Query is built into Excel 2016 and later under Data, Get and Transform Data. The same engine is also used in Power BI, so the skills transfer directly."]},{slug:"connect-excel-to-power-bi",t:"How to connect Excel data to Power BI",c:"Power BI",d:"2027-01-07",art:"tools",svc:"Power BI",img:"/work/bi-corvanta-freight.webp",alt:"Power BI freight report built from Excel data for Corvanta Freight",s:"Connect Excel to Power BI the right way: prepare tables, choose local or SharePoint files, combine monthly workbooks and set up refresh that keeps working.",key:["Format your Excel data as tables before you connect it to Power BI.","Store workbooks in SharePoint or OneDrive so the Power BI service can refresh them without a gateway.","Use the Folder or SharePoint Folder connector to combine monthly files automatically.","Do the cleaning in Power Query, not by editing the source workbook each month.","Check data types and relationships before building any visuals."],body:`Excel is still where most business data lives. Targets, budgets, price lists, exports from accounting systems and manually maintained trackers all sit in workbooks, and they are often the first thing people want to see in Power BI. Connecting them takes a few clicks. Connecting them so that the report keeps refreshing reliably next month takes a little more thought.
+If you would like an automated report built around your own exports, our [Excel data analysis and dashboard service](/data-analysis-excel) sets up the queries, the checks and the finished report together. Most projects are delivered within 48 to 72 hours, with three rounds of revisions included. [Request a free quote](/get-a-quote?service=Excel) or [book a free 30-minute consultation](/book) to discuss your current process.`,faq:["Can Power Query automate monthly reports in Excel? | Yes. Power Query records each cleaning and combining step, so when a new month's export is added you only need to choose Data, then Refresh All, to update the whole report.","How do I combine several monthly files with Power Query? | Put the files in one folder with the same column layout, choose Data, Get Data, From File, From Folder, then Combine and Transform Data. Power Query stacks every file into one table.","Is Power Query better than VBA macros for reporting? | For importing, cleaning and combining data it is usually easier to maintain, because every step is listed and editable without code. VBA remains useful for tasks such as emailing reports or formatting outputs.","Why does my Power Query refresh fail on another computer? | The query often points at a local file path. Replace the path with a parameter or use a SharePoint folder source so every user refreshes from the same location.","Can Excel refresh Power Query automatically? | Excel desktop can refresh when the file opens or at a set interval through the query's connection properties. Fully scheduled refreshes without opening the file usually need Power BI or another automation tool.","Do I need Power BI to use Power Query? | No. Power Query is built into Excel 2016 and later under Data, Get and Transform Data. The same engine is also used in Power BI, so the skills transfer directly."]},{slug:"connect-excel-to-power-bi",t:"How to connect Excel data to Power BI",c:"Power BI",d:"2026-12-23",art:"tools",svc:"Power BI",img:"/work/bi-corvanta-freight.webp",alt:"Power BI freight report built from Excel data for Corvanta Freight",s:"Connect Excel to Power BI the right way: prepare tables, choose local or SharePoint files, combine monthly workbooks and set up refresh that keeps working.",key:["Format your Excel data as tables before you connect it to Power BI.","Store workbooks in SharePoint or OneDrive so the Power BI service can refresh them without a gateway.","Use the Folder or SharePoint Folder connector to combine monthly files automatically.","Do the cleaning in Power Query, not by editing the source workbook each month.","Check data types and relationships before building any visuals."],body:`Excel is still where most business data lives. Targets, budgets, price lists, exports from accounting systems and manually maintained trackers all sit in workbooks, and they are often the first thing people want to see in Power BI. Connecting them takes a few clicks. Connecting them so that the report keeps refreshing reliably next month takes a little more thought.
 
 This guide explains how to connect Excel to Power BI step by step, how to prepare your workbook so the connection is robust, where to store the file so that scheduled refresh works, and how to combine a folder of monthly files into one table. It also covers the most common errors and how to fix them.
 
@@ -1903,7 +1903,7 @@ Power BI Desktop can read it, but the Power BI service in the cloud cannot see y
 
 ### A file in SharePoint or OneDrive for work or school
 
-This is usually the better choice. Because the file is already in the Microsoft cloud, the Power BI service can refresh it without a gateway, using your organisational credentials.
+This is usually the better choice. Because the file is already in the Microsoft cloud, the Power BI service can refresh it without a gateway, using your organizational credentials.
 
 To connect to a single file in SharePoint or OneDrive reliably:
 
@@ -1963,15 +1963,15 @@ Once the Excel tables are loaded, they need to fit into a data model. A few rule
 - **Separate facts from dimensions.** Transactions and targets are facts; products, regions and customers are dimensions.
 - **Relate on clean keys.** Product codes and region names must match exactly across tables, including spaces and capitals.
 - **Use one-to-many relationships** from dimension to fact, with single-direction filtering as the default.
-- **Write explicit measures** in DAX, such as Total Sales = SUM(Sales[Amount]), rather than relying on automatic summarisation.
+- **Write explicit measures** in DAX, such as Total Sales = SUM(Sales[Amount]), rather than relying on automatic summarization.
 
 ::bars Typical time spent connecting Excel to a model (illustrative) | Preparing the workbook 30 | Connecting 10 | Power Query shaping 35* | Relationships and measures 25
 
-When the Excel workbook is one of several sources, such as a targets file alongside an accounting system, this modelling step is what allows them to be compared accurately.
+When the Excel workbook is one of several sources, such as a targets file alongside an accounting system, this modeling step is what allows them to be compared accurately.
 
 ## Publishing and setting up scheduled refresh
 
-When the report is ready, publish it from Power BI Desktop with **Home > Publish** and choose a workspace. Sharing in the Power BI service generally requires a Pro or Premium Per User licence, or a workspace on capacity, depending on your organisation's set-up.
+When the report is ready, publish it from Power BI Desktop with **Home > Publish** and choose a workspace. Sharing in the Power BI service generally requires a Pro or Premium Per User license, or a workspace on capacity, depending on your organization's set-up.
 
 In the Power BI service:
 
@@ -1990,13 +1990,13 @@ After the first scheduled refresh, check the refresh history to confirm it succe
 - **The file is locked.** Someone has the workbook open with changes that are not yet saved. Files in SharePoint are usually less affected, but large files can still cause timeouts.
 - **Numbers appear as text.** A stray text value in the column has forced the type to text. Find and correct it, then set the type explicitly.
 - **Duplicate rows after combining files.** The same month has been saved twice, or a backup copy is in the folder. Filter the file list by name or date.
-- **Relationships do not filter.** Keys do not match exactly. Trim and standardise them in Power Query.
+- **Relationships do not filter.** Keys do not match exactly. Trim and standardize them in Power Query.
 
 ## Next steps
 
 To connect Excel to Power BI reliably, tidy the workbook into named tables, store it in SharePoint or OneDrive, shape it in Power Query rather than editing the source, and build a proper model around it. For recurring exports, combine a folder of files so new months are picked up automatically. With those foundations, your Excel data can feed a dashboard that refreshes without manual effort.
 
-If you are deciding whether to move a report at all, our comparison of [Power BI vs Excel](/blog/power-bi-vs-excel) will help. If you would like us to connect your workbooks and build the report for you, [request a free quote](/get-a-quote?service=Power%20BI), [book a free 30-minute consultation](/book), or read more about our [Power BI dashboards and reports](/data-analysis-power-bi).`,faq:["Can Power BI connect directly to an Excel file? | Yes. In Power BI Desktop choose Get data, then Excel workbook, and select the tables or sheets you need. For scheduled refresh, storing the file in SharePoint or OneDrive is usually the simplest option.","Will my Power BI report update when the Excel file changes? | It updates when the dataset is refreshed. In Desktop you select Refresh, and in the Power BI service you can schedule refresh so changes in the workbook appear automatically.","Do I need a gateway to refresh an Excel file? | Only if the file is on your own computer or a network drive. Files stored in SharePoint or OneDrive for work or school can usually be refreshed by the Power BI service without a gateway.","Should I use a table or a sheet when connecting Excel to Power BI? | Use a named Excel table wherever possible. Tables expand automatically with new rows and are less affected by stray cells elsewhere on the sheet.","How do I combine several Excel files in Power BI? | Put files with the same structure in one folder, then use the Folder or SharePoint folder connector and select Combine and Transform Data. New files with the same layout are added on the next refresh.","Why does my refresh fail after someone edits the workbook? | Usually a column was renamed, a sheet was renamed or the structure changed. Keep the layout fixed and make adjustments in Power Query instead of the source file."]},{slug:"how-many-slides-pitch-deck",t:"How many slides should a pitch deck have?",c:"Presentations",d:"2027-01-06",art:"pitch",svc:"PowerPoint",img:"/work/pp-nuvarelo.webp",alt:"Pitch deck slides designed for Nuvarelo, an AI start-up",s:"How many slides in a pitch deck? Most investor decks work best at 10 to 15 slides. See the ideal slide order, what to cut and when to use an appendix.",key:["Most investor pitch decks work best at 10 to 15 main slides, with extra detail in an appendix.","The right number depends on how the deck is used: presented live, sent ahead by email or left behind after a meeting.","Each slide should answer one investor question, and its title should state the answer.","An appendix lets you keep the main story short while still having detail ready for due diligence.","Cut any slide that does not change an investor's view of the opportunity, the team or the risk."],body:`Founders often ask the same question just before a fundraising round: how many slides in a pitch deck is right? Too few and the deck feels thin. Too many and investors lose interest before they reach the numbers that matter. The pressure to include everything is understandable, because every part of the business feels important when you are the one building it.
+If you are deciding whether to move a report at all, our comparison of [Power BI vs Excel](/blog/power-bi-vs-excel) will help. If you would like us to connect your workbooks and build the report for you, [request a free quote](/get-a-quote?service=Power%20BI), [book a free 30-minute consultation](/book), or read more about our [Power BI dashboards and reports](/data-analysis-power-bi).`,faq:["Can Power BI connect directly to an Excel file? | Yes. In Power BI Desktop choose Get data, then Excel workbook, and select the tables or sheets you need. For scheduled refresh, storing the file in SharePoint or OneDrive is usually the simplest option.","Will my Power BI report update when the Excel file changes? | It updates when the dataset is refreshed. In Desktop you select Refresh, and in the Power BI service you can schedule refresh so changes in the workbook appear automatically.","Do I need a gateway to refresh an Excel file? | Only if the file is on your own computer or a network drive. Files stored in SharePoint or OneDrive for work or school can usually be refreshed by the Power BI service without a gateway.","Should I use a table or a sheet when connecting Excel to Power BI? | Use a named Excel table wherever possible. Tables expand automatically with new rows and are less affected by stray cells elsewhere on the sheet.","How do I combine several Excel files in Power BI? | Put files with the same structure in one folder, then use the Folder or SharePoint folder connector and select Combine and Transform Data. New files with the same layout are added on the next refresh.","Why does my refresh fail after someone edits the workbook? | Usually a column was renamed, a sheet was renamed or the structure changed. Keep the layout fixed and make adjustments in Power Query instead of the source file."]},{slug:"how-many-slides-pitch-deck",t:"How many slides should a pitch deck have?",c:"Presentations",d:"2026-12-22",art:"pitch",svc:"PowerPoint",img:"/work/pp-nuvarelo.webp",alt:"Pitch deck slides designed for Nuvarelo, an AI start-up",s:"How many slides in a pitch deck? Most investor decks work best at 10 to 15 slides. See the ideal slide order, what to cut and when to use an appendix.",key:["Most investor pitch decks work best at 10 to 15 main slides, with extra detail in an appendix.","The right number depends on how the deck is used: presented live, sent ahead by email or left behind after a meeting.","Each slide should answer one investor question, and its title should state the answer.","An appendix lets you keep the main story short while still having detail ready for due diligence.","Cut any slide that does not change an investor's view of the opportunity, the team or the risk."],body:`Founders often ask the same question just before a fundraising round: how many slides in a pitch deck is right? Too few and the deck feels thin. Too many and investors lose interest before they reach the numbers that matter. The pressure to include everything is understandable, because every part of the business feels important when you are the one building it.
 
 There is a practical answer. For most investor presentations, 10 to 15 main slides is the range that works, with detailed material in an appendix. This guide explains why, gives a slide-by-slide structure you can adapt, and shows how to adjust the length for different stages, audiences and ways of sharing the deck.
 
@@ -2096,10 +2096,10 @@ A shorter deck has to work harder on each slide. Whatever answer you settle on f
 
 - **Write the message as the title.** Revenue has grown 3x in 12 months says more than Traction.
 - **One idea per slide.** If a slide has two points, split it or cut one.
-- **Use charts that make one point.** Highlight the bar or line that matters and grey out the rest.
+- **Use charts that make one point.** Highlight the bar or line that matters and gray out the rest.
 - **Keep text short.** Aim for a headline and a few supporting words, not paragraphs.
 - **Use real product images.** Screenshots and photos are more convincing than generic icons.
-- **Be consistent.** The same fonts, colours and layouts throughout make the deck feel professional.
+- **Be consistent.** The same fonts, colors and layouts throughout make the deck feel professional.
 
 For more on what makes a deck memorable, read our guide to building a [pitch deck investors remember](/blog/pitch-deck-investors-remember).
 
@@ -2119,7 +2119,7 @@ Our [PowerPoint presentation design service](/powerpoint-presentation) includes 
 
 So, how many slides in a pitch deck? For most investor meetings, 10 to 15 main slides, each answering one question, with an appendix for the detail. Use a shorter version for teasers and demo days, and a slightly longer, more explanatory version when the deck will be read without you.
 
-If you would like help turning your draft into a focused, investor-ready deck, [request a free quote](/get-a-quote?service=PowerPoint) and we will reply within a few hours, or [book a free 30-minute consultation](/book) to talk through your story first.`,faq:["How many slides should a pitch deck have? | Most investor pitch decks work best with 10 to 15 main slides, plus an appendix for detailed financials, data and supporting material.","Is a 20-slide pitch deck too long? | For a live pitch it usually is. Move detail into an appendix and keep the main story to around 10 to 15 slides, unless the deck is meant to be read without you.","What slides must every pitch deck include? | Problem, solution, market, business model, traction, competition, team, financials and the ask are the core slides most investors expect.","Should I send my pitch deck before the meeting? | Many investors ask for one. Send a version written to be read on its own, with full-sentence titles and a little more context than your presentation deck.","How many slides do I need for a demo day pitch? | For a three- to five-minute pitch, 6 to 10 slides is usually enough, focusing on the problem, solution, traction, team and ask.","What goes in a pitch deck appendix? | Detailed financials, cohort and retention data, technical architecture, full competitor comparisons, extended team biographies and use of funds."]},{slug:"turn-excel-data-into-powerpoint",t:"How to turn Excel data into a PowerPoint presentation",c:"Data",d:"2027-01-06",art:"tools",svc:"Data to deck",img:"/work/dd-saffrelle-kitchens.webp",alt:"Presentation built from Excel sales data for Saffrelle Kitchens",s:"Turn Excel data into a PowerPoint presentation people understand: find the message, build clean charts, link or paste them correctly and design clear slides.",key:["Decide the message of the presentation before you copy a single chart from Excel.","Prepare a tidy summary sheet in Excel that feeds every chart in the deck.","Choose between pasting as a picture, embedding and linking based on how often the data changes.","Rebuild charts for slides: fewer series, larger labels, one highlight colour and an action headline.","Never paste a full spreadsheet onto a slide; summarise it and move the detail to an appendix."],body:`Excel is where most business data lives, and PowerPoint is where most business decisions are discussed. Moving from one to the other looks simple: copy, paste, done. In practice, the result is often a slide crowded with gridlines, tiny numbers and a default chart that nobody can read from the back of the room.
+If you would like help turning your draft into a focused, investor-ready deck, [request a free quote](/get-a-quote?service=PowerPoint) and we will reply within a few hours, or [book a free 30-minute consultation](/book) to talk through your story first.`,faq:["How many slides should a pitch deck have? | Most investor pitch decks work best with 10 to 15 main slides, plus an appendix for detailed financials, data and supporting material.","Is a 20-slide pitch deck too long? | For a live pitch it usually is. Move detail into an appendix and keep the main story to around 10 to 15 slides, unless the deck is meant to be read without you.","What slides must every pitch deck include? | Problem, solution, market, business model, traction, competition, team, financials and the ask are the core slides most investors expect.","Should I send my pitch deck before the meeting? | Many investors ask for one. Send a version written to be read on its own, with full-sentence titles and a little more context than your presentation deck.","How many slides do I need for a demo day pitch? | For a three- to five-minute pitch, 6 to 10 slides is usually enough, focusing on the problem, solution, traction, team and ask.","What goes in a pitch deck appendix? | Detailed financials, cohort and retention data, technical architecture, full competitor comparisons, extended team biographies and use of funds."]},{slug:"turn-excel-data-into-powerpoint",t:"How to turn Excel data into a PowerPoint presentation",c:"Data",d:"2026-12-22",art:"tools",svc:"Data to deck",img:"/work/dd-saffrelle-kitchens.webp",alt:"Presentation built from Excel sales data for Saffrelle Kitchens",s:"Turn Excel data into a PowerPoint presentation people understand: find the message, build clean charts, link or paste them correctly and design clear slides.",key:["Decide the message of the presentation before you copy a single chart from Excel.","Prepare a tidy summary sheet in Excel that feeds every chart in the deck.","Choose between pasting as a picture, embedding and linking based on how often the data changes.","Rebuild charts for slides: fewer series, larger labels, one highlight color and an action headline.","Never paste a full spreadsheet onto a slide; summarize it and move the detail to an appendix."],body:`Excel is where most business data lives, and PowerPoint is where most business decisions are discussed. Moving from one to the other looks simple: copy, paste, done. In practice, the result is often a slide crowded with gridlines, tiny numbers and a default chart that nobody can read from the back of the room.
 
 This guide explains how to turn Excel data into a PowerPoint presentation properly. It covers how to find the story in your spreadsheet, how to prepare the data, the different ways of moving charts from Excel to PowerPoint, and how to design slides that communicate clearly. It includes practical steps and settings for Microsoft 365.
 
@@ -2147,7 +2147,7 @@ Remove blank rows, fix inconsistent labels and make sure numbers are stored as n
 
 ### Build a summary sheet
 
-Create a separate sheet, named something like “Deck data”, that contains only the summarised figures each slide needs. For example:
+Create a separate sheet, named something like “Deck data”, that contains only the summarized figures each slide needs. For example:
 
 | Slide | Data needed | Source |
 | Revenue trend | Revenue by quarter, last eight quarters | Sales table, PivotTable by quarter |
@@ -2159,7 +2159,7 @@ This approach has three benefits. The charts are built from small, clean ranges.
 
 ### Use PivotTables and simple formulas
 
-PivotTables are the quickest way to summarise transactional data by period, category or region. For specific figures, SUMIFS, AVERAGEIFS and COUNTIFS are reliable. Our guide to [Excel pivot tables for business reports](/blog/excel-pivot-tables-for-business-reports) explains how to set them up.
+PivotTables are the quickest way to summarize transactional data by period, category or region. For specific figures, SUMIFS, AVERAGEIFS and COUNTIFS are reliable. Our guide to [Excel pivot tables for business reports](/blog/excel-pivot-tables-for-business-reports) explains how to set them up.
 
 ### Round for presentation
 
@@ -2212,8 +2212,8 @@ A chart that works on a spreadsheet often fails on a slide. Spreadsheets are rea
 
 - **Remove clutter.** Delete gridlines, borders, chart titles inside the plot and unnecessary legends.
 - **Enlarge text.** Axis labels and data labels should be at least 14 to 16 points on a slide.
-- **Reduce series.** Show no more than three or four lines or colours. Grey out the rest or split into separate charts.
-- **Use one highlight colour.** Put the item you are discussing in your brand colour and everything else in grey.
+- **Reduce series.** Show no more than three or four lines or colors. Gray out the rest or split into separate charts.
+- **Use one highlight color.** Put the item you are discussing in your brand color and everything else in gray.
 - **Label directly.** Place labels at the end of lines or on bars instead of in a legend.
 - **Write an action headline.** Replace “Revenue by channel” with “Online now generates half of all revenue”.
 
@@ -2252,7 +2252,7 @@ Read only the slide headlines in order. If they tell the story on their own, the
 For a report produced every week or month, manual copying becomes a burden. A few approaches reduce the effort:
 
 - **Linked charts,** described above, refresh from the workbook in a few clicks.
-- **Power Query** can automate the cleaning and summarising in Excel, so the deck data sheet updates when new exports arrive. Our guide on how to [automate monthly reports with Power Query](/blog/automate-monthly-reports-power-query) explains the setup.
+- **Power Query** can automate the cleaning and summarizing in Excel, so the deck data sheet updates when new exports arrive. Our guide on how to [automate monthly reports with Power Query](/blog/automate-monthly-reports-power-query) explains the setup.
 - **Power BI** can replace the slide deck for recurring reporting, with an export to PowerPoint when needed.
 
 Whichever method you use, keep the structure and template fixed so that each update only requires new figures and new headlines.
@@ -2260,7 +2260,7 @@ Whichever method you use, keep the structure and template fixed so that each upd
 ## A checklist for Excel data to PowerPoint
 
 1. Have you written the main message before choosing any charts?
-2. Is the data cleaned and summarised on a single deck data sheet?
+2. Is the data cleaned and summarized on a single deck data sheet?
 3. Is each chart the right type for the point it makes?
 4. Have you chosen picture, embed or link deliberately for each chart?
 5. Are gridlines, legends and clutter removed, and labels large enough?
@@ -2272,13 +2272,13 @@ Whichever method you use, keep the structure and template fixed so that each upd
 
 To turn Excel data into a PowerPoint presentation that works, start with the message, prepare a clean summary sheet, choose the right chart for each point, move charts in the way that suits how often the data changes, and redesign them for the slide. The spreadsheet holds the evidence; the presentation tells the story.
 
-If you would like a team to do this for you, our [Raw Data to Boardroom Deck service](/raw-data-to-boardroom-deck) turns spreadsheets and exports into clear, designed presentations. We have delivered more than 750 presentation and data projects, rated 4.9 from over 410 client reviews, and most projects are delivered within 48 to 72 hours. [Request a free quote](/get-a-quote?service=Data%20to%20deck) or [book a free 30-minute consultation](/book) to discuss your data.`,faq:["How do I turn Excel data into a PowerPoint presentation? | Decide the main message, summarise the data on a clean sheet in Excel, build the right chart for each point, move it to PowerPoint as a picture, embedded chart or linked chart, and redesign it for the slide.","Should I link or embed Excel charts in PowerPoint? | Link charts for recurring internal reports so they refresh from the workbook. Embed when you need occasional edits without updates, and paste as a picture for external decks.","How do I update a linked Excel chart in PowerPoint? | Select the chart and choose Refresh Data on the Chart Design tab, or use File, Info, Edit Links to Files to update all links at once.","Why does my Excel chart look bad in PowerPoint? | Spreadsheet charts are designed to be read up close. Remove gridlines and legends, enlarge labels, reduce the number of series and add a headline that states the conclusion.","Can I paste an Excel table into PowerPoint? | Yes, but only the rows and columns the audience needs. Paste it as a native PowerPoint table so it matches the design, and move larger tables to an appendix.","Can someone turn our spreadsheet into a presentation for us? | Yes. A data to deck service can analyse your Excel data, find the key messages and design a finished PowerPoint presentation."]},{slug:"excel-pivot-tables-for-business-reports",t:"Excel pivot tables for business reports: a practical guide",c:"Excel",d:"2027-01-05",art:"tools",svc:"Excel",img:"/work/xl-aldermoss-college.webp",alt:"Excel report with pivot tables designed for Aldermoss College",s:"Use Excel pivot tables for reports that are accurate and easy to refresh: data setup, grouping, Show Values As, calculated fields, slicers and GETPIVOTDATA.",key:["Pivot tables are only as reliable as the table behind them, so start with one clean, named Excel table.","Show Values As turns raw totals into the comparisons reports need, such as share of total and change on last year.","Tabular layout, consistent number formats and sorted rows make a pivot table read like a finished report.","GETPIVOTDATA lets you build a formatted report page that still refreshes from the pivot table.","Save the layout once and the monthly report becomes a refresh rather than a rebuild."],body:`Pivot tables are the fastest way to turn thousands of rows of transactions into a summary a manager can read. Yet many business reports built with them are slow to update, hard to read and quietly wrong because a range did not include the latest rows. Using Excel pivot tables for reports well is less about knowing every option and more about setting them up in a way that survives the next month.
+If you would like a team to do this for you, our [Raw Data to Boardroom Deck service](/raw-data-to-boardroom-deck) turns spreadsheets and exports into clear, designed presentations. We have delivered more than 750 presentation and data projects, rated 4.9 from over 410 client reviews, and most projects are delivered within 48 to 72 hours. [Request a free quote](/get-a-quote?service=Data%20to%20deck) or [book a free 30-minute consultation](/book) to discuss your data.`,faq:["How do I turn Excel data into a PowerPoint presentation? | Decide the main message, summarize the data on a clean sheet in Excel, build the right chart for each point, move it to PowerPoint as a picture, embedded chart or linked chart, and redesign it for the slide.","Should I link or embed Excel charts in PowerPoint? | Link charts for recurring internal reports so they refresh from the workbook. Embed when you need occasional edits without updates, and paste as a picture for external decks.","How do I update a linked Excel chart in PowerPoint? | Select the chart and choose Refresh Data on the Chart Design tab, or use File, Info, Edit Links to Files to update all links at once.","Why does my Excel chart look bad in PowerPoint? | Spreadsheet charts are designed to be read up close. Remove gridlines and legends, enlarge labels, reduce the number of series and add a headline that states the conclusion.","Can I paste an Excel table into PowerPoint? | Yes, but only the rows and columns the audience needs. Paste it as a native PowerPoint table so it matches the design, and move larger tables to an appendix.","Can someone turn our spreadsheet into a presentation for us? | Yes. A data to deck service can analyze your Excel data, find the key messages and design a finished PowerPoint presentation."]},{slug:"excel-pivot-tables-for-business-reports",t:"Excel pivot tables for business reports: a practical guide",c:"Excel",d:"2026-12-21",art:"tools",svc:"Excel",img:"/work/xl-aldermoss-college.webp",alt:"Excel report with pivot tables designed for Aldermoss College",s:"Use Excel pivot tables for reports that are accurate and easy to refresh: data setup, grouping, Show Values As, calculated fields, slicers and GETPIVOTDATA.",key:["Pivot tables are only as reliable as the table behind them, so start with one clean, named Excel table.","Show Values As turns raw totals into the comparisons reports need, such as share of total and change on last year.","Tabular layout, consistent number formats and sorted rows make a pivot table read like a finished report.","GETPIVOTDATA lets you build a formatted report page that still refreshes from the pivot table.","Save the layout once and the monthly report becomes a refresh rather than a rebuild."],body:`Pivot tables are the fastest way to turn thousands of rows of transactions into a summary a manager can read. Yet many business reports built with them are slow to update, hard to read and quietly wrong because a range did not include the latest rows. Using Excel pivot tables for reports well is less about knowing every option and more about setting them up in a way that survives the next month.
 
 This guide covers the full workflow: preparing the source data, building the first pivot table, turning totals into meaningful comparisons, formatting the output as a proper report and keeping it accurate as new data arrives. The menu paths refer to Microsoft 365 for Windows; Excel 2019 and 2021 are very similar.
 
 ## Why Excel pivot tables suit business reports
 
-A pivot table summarises a table of records by any combination of fields without a single formula. Drag Region to Rows, Month to Columns and Revenue to Values, and you have a cross-tab that would take dozens of SUMIFS formulas to write by hand. Change your mind and the same pivot table shows Product by Quarter instead.
+A pivot table summarizes a table of records by any combination of fields without a single formula. Drag Region to Rows, Month to Columns and Revenue to Values, and you have a cross-tab that would take dozens of SUMIFS formulas to write by hand. Change your mind and the same pivot table shows Product by Quarter instead.
 
 When you use Excel pivot tables for reports, three strengths stand out:
 
@@ -2298,7 +2298,7 @@ Check the data types as well. Dates must be real dates, not text, or grouping by
 
 > Add helper columns in the source table rather than in the pivot table. A Financial Year column, a Region Group column or a Size Band column, calculated with a formula in the table, gives you new ways to slice the report without complicated pivot settings.
 
-For example, a UK financial year starting in April can be calculated with =IF(MONTH([@Date])>=4, YEAR([@Date]), YEAR([@Date])-1) and labelled as you prefer.
+For example, a fiscal year starting in April can be calculated with =IF(MONTH([@Date])>=4, YEAR([@Date]), YEAR([@Date])-1) and labeled as you prefer.
 
 ## Build your first report pivot table
 
@@ -2396,7 +2396,7 @@ When a report is shared widely, also check what the pivot cache contains. A pivo
 
 Used well, Excel pivot tables for reports give you speed and consistency without a forest of formulas. Start with one clean, named table, use Show Values As and calculated fields for comparisons, switch to tabular layout and plain headings, connect slicers across the report and use GETPIVOTDATA when the page needs a fixed design. Then the monthly report becomes a refresh rather than a rebuild.
 
-If you would like your recurring reports built this way, our [Excel data analysis and dashboard service](/data-analysis-excel) handles the data preparation, the pivot tables and the final design. Most projects are delivered within 48 to 72 hours, with three rounds of revisions included. [Request a free quote](/get-a-quote?service=Excel) or [book a free 30-minute consultation](/book) to talk through your reports.`,faq:["Why is my pivot table not showing the new data? | Pivot tables do not update automatically. Choose Data, then Refresh All, and make sure the source is an Excel table so that new rows are included in the range.","How do I show percentages in a pivot table? | Open Value Field Settings for the value, go to the Show Values As tab and choose an option such as % of Grand Total, % of Column Total or % Difference From.","How do I count unique values in a pivot table? | Tick Add this data to the Data Model when creating the pivot table. Distinct Count then appears as a calculation option in Value Field Settings.","What is GETPIVOTDATA used for? | It pulls a specific value from a pivot table by naming the field and item, so a formatted report page keeps showing the correct figure even when the pivot table changes shape.","How do I stop pivot table column widths changing on refresh? | Open PivotTable Analyze, then Options, and on the Layout and Format tab untick Autofit column widths on update.","Are pivot tables better than formulas for reports? | Pivot tables are faster and more consistent for summaries by category and period. Formulas give more control over layout, so many good reports use pivot tables for calculation and formulas for presentation."]},{slug:"power-bi-dashboard-examples-by-department",t:"Power BI dashboard examples by department",c:"Power BI",d:"2027-01-05",art:"visuals",svc:"Power BI",img:"/work/bi-haldenmere-hospital.webp",alt:"Power BI hospital performance dashboard designed for Haldenmere Hospital",s:"Practical Power BI dashboard examples for finance, sales, marketing, operations, HR and service teams: the measures, visuals and layout each one needs.",key:["Every good dashboard starts from the decisions a department makes, not from the data it holds.","Each department needs a small set of headline measures, each compared with a target or prior period.","The same data model can serve several departments if dimensions such as date, region and product are shared.","Drill-through pages keep summary pages clean while still giving managers the detail they need.","Row-level security lets one report serve many teams without separate copies."],body:`Most people who search for Power BI dashboard examples are looking for inspiration: a layout to copy, a set of measures to start from, or proof that a dashboard can be clearer than the spreadsheet it replaces. The difficulty is that a generic template rarely fits. A finance director and a warehouse manager look at the business through very different questions.
+If you would like your recurring reports built this way, our [Excel data analysis and dashboard service](/data-analysis-excel) handles the data preparation, the pivot tables and the final design. Most projects are delivered within 48 to 72 hours, with three rounds of revisions included. [Request a free quote](/get-a-quote?service=Excel) or [book a free 30-minute consultation](/book) to talk through your reports.`,faq:["Why is my pivot table not showing the new data? | Pivot tables do not update automatically. Choose Data, then Refresh All, and make sure the source is an Excel table so that new rows are included in the range.","How do I show percentages in a pivot table? | Open Value Field Settings for the value, go to the Show Values As tab and choose an option such as % of Grand Total, % of Column Total or % Difference From.","How do I count unique values in a pivot table? | Tick Add this data to the Data Model when creating the pivot table. Distinct Count then appears as a calculation option in Value Field Settings.","What is GETPIVOTDATA used for? | It pulls a specific value from a pivot table by naming the field and item, so a formatted report page keeps showing the correct figure even when the pivot table changes shape.","How do I stop pivot table column widths changing on refresh? | Open PivotTable Analyze, then Options, and on the Layout and Format tab untick Autofit column widths on update.","Are pivot tables better than formulas for reports? | Pivot tables are faster and more consistent for summaries by category and period. Formulas give more control over layout, so many good reports use pivot tables for calculation and formulas for presentation."]},{slug:"power-bi-dashboard-examples-by-department",t:"Power BI dashboard examples by department",c:"Power BI",d:"2026-12-21",art:"visuals",svc:"Power BI",img:"/work/bi-haldenmere-hospital.webp",alt:"Power BI hospital performance dashboard designed for Haldenmere Hospital",s:"Practical Power BI dashboard examples for finance, sales, marketing, operations, HR and service teams: the measures, visuals and layout each one needs.",key:["Every good dashboard starts from the decisions a department makes, not from the data it holds.","Each department needs a small set of headline measures, each compared with a target or prior period.","The same data model can serve several departments if dimensions such as date, region and product are shared.","Drill-through pages keep summary pages clean while still giving managers the detail they need.","Row-level security lets one report serve many teams without separate copies."],body:`Most people who search for Power BI dashboard examples are looking for inspiration: a layout to copy, a set of measures to start from, or proof that a dashboard can be clearer than the spreadsheet it replaces. The difficulty is that a generic template rarely fits. A finance director and a warehouse manager look at the business through very different questions.
 
 This guide gives practical Power BI dashboard examples by department. For each one you will find the questions it should answer, the measures to include, the visuals that work best and the mistakes to avoid. Use them as a starting brief for your own reports, whether you build them yourself or ask a specialist.
 
@@ -2408,7 +2408,7 @@ Before looking at individual departments, it helps to agree a common structure. 
 2. **Trend and breakdown.** One chart showing how the main measure is moving over time and one showing where the result comes from, by region, product or team.
 3. **Detail on demand.** A table or drill-through page for managers who need to investigate, kept off the summary page.
 
-The same principles apply throughout: one clear question per visual, consistent colours for good and bad, and every figure in context. Our article on [Power BI visuals executives actually read](/blog/power-bi-visuals-executives-read) covers the design side in more depth.
+The same principles apply throughout: one clear question per visual, consistent colors for good and bad, and every figure in context. Our article on [Power BI visuals executives actually read](/blog/power-bi-visuals-executives-read) covers the design side in more depth.
 
 > All measures and figures in this article are examples. Your own measures should come from the decisions your team makes each week.
 
@@ -2421,7 +2421,7 @@ Finance teams need accuracy above all. Their dashboard must reconcile with the a
 | Measure | Compared with | Suggested visual |
 | Revenue | Budget and prior year | Card with variance |
 | Gross margin % | Budget | Card and monthly line |
-| Operating costs | Budget by cost centre | Variance bar chart |
+| Operating costs | Budget by cost center | Variance bar chart |
 | Cash balance | Forecast | Line with forecast band |
 | Debtor days | Target | Card with trend indicator |
 
@@ -2447,7 +2447,7 @@ Row-level security is valuable here. Each regional manager sees their own region
 
 ## Marketing dashboard example
 
-Marketing dashboards often fail because they report activity rather than outcomes. Impressions and clicks matter only if they lead to enquiries and revenue.
+Marketing dashboards often fail because they report activity rather than outcomes. Impressions and clicks matter only if they lead to inquiries and revenue.
 
 **Questions it should answer:** Which channels produce qualified leads at a sensible cost? Is the cost per lead rising? How much revenue can be traced to marketing activity?
 
@@ -2468,7 +2468,7 @@ Operations teams make decisions daily, sometimes hourly. Their dashboard must be
 
 **Questions it should answer:** Are we meeting delivery or production targets? Where are the bottlenecks? Which orders, lines or sites need attention today?
 
-- **Headline cards:** on-time delivery rate, units produced or shipped, backlog, defect or return rate, utilisation.
+- **Headline cards:** on-time delivery rate, units produced or shipped, backlog, defect or return rate, utilization.
 - **Trend:** daily on-time rate over the last thirty days, with the target as a reference line.
 - **Breakdown:** performance by site, line, carrier or shift.
 - **Exceptions table:** late or at-risk orders, sorted by urgency, with conditional formatting.
@@ -2494,7 +2494,7 @@ If you would like help designing a set of departmental reports from one shared m
 
 ## Customer service and healthcare examples
 
-Service-focused teams, from contact centres to hospitals, share a common need: they must balance volume, speed and quality.
+Service-focused teams, from contact centers to hospitals, share a common need: they must balance volume, speed and quality.
 
 ### Customer service
 
@@ -2516,12 +2516,12 @@ In both cases, a heatmap of volume by hour and weekday is one of the most useful
 
 ## Executive dashboard: bringing departments together
 
-Once departmental dashboards exist, leadership often asks for a single page that summarises them all. This works well when the departments share a common data model.
+Once departmental dashboards exist, leadership often asks for a single page that summarizes them all. This works well when the departments share a common data model.
 
 A good executive dashboard has:
 
 1. one row of six to eight cards drawn from the departmental measures;
-2. each card coloured by status against target, with a consistent rule for what counts as on track;
+2. each card colored by status against target, with a consistent rule for what counts as on track;
 3. one trend chart for the measure that matters most this quarter;
 4. a short written commentary, which can be added with a text box or a smart narrative visual;
 5. links or drill-through to each departmental report.
@@ -2543,7 +2543,7 @@ This approach means a change to the product hierarchy is made once and appears e
 
 - **Too many visuals.** More than eight or nine visuals on a page usually means the page is trying to answer too many questions.
 - **No comparison.** A figure without a target, prior period or benchmark tells the reader nothing about whether it is good.
-- **Inconsistent colours.** If green means on target on one page and simply means marketing on another, readers will misread both. See [dashboard colour best practice](/blog/dashboard-colour-best-practice).
+- **Inconsistent colors.** If green means on target on one page and simply means marketing on another, readers will misread both. See [dashboard color best practice](/blog/dashboard-colour-best-practice).
 - **Detail on the summary page.** Long tables belong on drill-through pages.
 - **Copying a template without adapting it.** A template is a starting point; the measures must reflect your decisions.
 
@@ -2551,7 +2551,7 @@ This approach means a change to the product hierarchy is made once and appears e
 
 These Power BI dashboard examples show that each department needs its own questions, measures and visuals, but they can all share one data model and one design language. Start with the department whose decisions would benefit most from faster, more reliable figures, build a clean model, and extend it to other teams once the first report is trusted.
 
-If you would like us to design a dashboard for one department or a full set on a shared model, we can help. We have delivered more than 750 presentation and data projects and are rated 4.9 from over 410 client reviews. [Request a free quote](/get-a-quote?service=Power%20BI), [book a free 30-minute consultation](/book), or browse our [Power BI dashboards and reports page](/data-analysis-power-bi) to see how we work.`,faq:["What should a Power BI dashboard include? | A small set of headline measures compared with targets, one trend chart, one breakdown chart and a route to more detail. Every visual should answer a specific question the reader has.","How many visuals should a Power BI dashboard page have? | As a guide, six to eight visuals is usually enough. If a page needs more, split it or move detail to a drill-through page.","Can one Power BI report serve several departments? | Yes. A shared data model with row-level security and separate pages or reports for each department lets teams see their own figures from one trusted source.","Where can I find Power BI dashboard templates? | Microsoft and the Power BI community publish sample reports, but they should be adapted to your own measures and definitions. A template is a starting point, not a finished report.","Which department should get a Power BI dashboard first? | Usually the team that spends the most time preparing reports by hand or whose decisions depend on timely figures, often finance or sales.","Is Power BI suitable for sensitive HR data? | It can be, provided row-level security is set up correctly, small groups are aggregated and access is limited to the right people."]},{slug:"quarterly-business-review-presentation",t:"How to create a quarterly business review presentation",c:"Data",d:"2027-01-04",art:"pitch",svc:"Data to deck",img:"/work/dd-skylorne-airways.webp",alt:"Quarterly review deck built from airline data for Skylorne Airways",s:"Build a quarterly business review presentation that people use: a clear structure, the right metrics, honest analysis and actions for the next quarter.",key:["A quarterly business review should look back briefly and spend most of its time on what happens next.","Agree the metrics and the template once, then reuse them every quarter.","Compare every result with the target and the previous quarter, and explain the main drivers.","Client-facing QBRs should focus on the value delivered to the client, not on your own activity.","End with a short list of actions, owners and dates for the coming quarter."],body:`Quarterly business reviews have a reputation for being long, slide-heavy meetings where each team reads out its numbers and nothing changes afterwards. The problem is rarely the data. It is that the deck is built as a record of the quarter rather than as a tool for deciding what to do in the next one.
+If you would like us to design a dashboard for one department or a full set on a shared model, we can help. We have delivered more than 750 presentation and data projects and are rated 4.9 from over 410 client reviews. [Request a free quote](/get-a-quote?service=Power%20BI), [book a free 30-minute consultation](/book), or browse our [Power BI dashboards and reports page](/data-analysis-power-bi) to see how we work.`,faq:["What should a Power BI dashboard include? | A small set of headline measures compared with targets, one trend chart, one breakdown chart and a route to more detail. Every visual should answer a specific question the reader has.","How many visuals should a Power BI dashboard page have? | As a guide, six to eight visuals is usually enough. If a page needs more, split it or move detail to a drill-through page.","Can one Power BI report serve several departments? | Yes. A shared data model with row-level security and separate pages or reports for each department lets teams see their own figures from one trusted source.","Where can I find Power BI dashboard templates? | Microsoft and the Power BI community publish sample reports, but they should be adapted to your own measures and definitions. A template is a starting point, not a finished report.","Which department should get a Power BI dashboard first? | Usually the team that spends the most time preparing reports by hand or whose decisions depend on timely figures, often finance or sales.","Is Power BI suitable for sensitive HR data? | It can be, provided row-level security is set up correctly, small groups are aggregated and access is limited to the right people."]},{slug:"quarterly-business-review-presentation",t:"How to create a quarterly business review presentation",c:"Data",d:"2026-12-20",art:"pitch",svc:"Data to deck",img:"/work/dd-skylorne-airways.webp",alt:"Quarterly review deck built from airline data for Skylorne Airways",s:"Build a quarterly business review presentation that people use: a clear structure, the right metrics, honest analysis and actions for the next quarter.",key:["A quarterly business review should look back briefly and spend most of its time on what happens next.","Agree the metrics and the template once, then reuse them every quarter.","Compare every result with the target and the previous quarter, and explain the main drivers.","Client-facing QBRs should focus on the value delivered to the client, not on your own activity.","End with a short list of actions, owners and dates for the coming quarter."],body:`Quarterly business reviews have a reputation for being long, slide-heavy meetings where each team reads out its numbers and nothing changes afterwards. The problem is rarely the data. It is that the deck is built as a record of the quarter rather than as a tool for deciding what to do in the next one.
 
 This guide explains how to create a quarterly business review presentation that is short, consistent and useful, whether it is an internal review for a leadership team or a client-facing QBR for an account. It includes a slide-by-slide structure, the metrics to include, examples and a checklist.
 
@@ -2563,7 +2563,7 @@ A quarterly business review, often shortened to QBR, has three purposes:
 - **Understand the reasons** behind the results, good and bad.
 - **Agree priorities and actions** for the next quarter.
 
-The common mistake is to spend ninety per cent of the time on the first purpose. A better balance is roughly a third on what happened, a third on why, and a third on what happens next.
+The common mistake is to spend ninety percent of the time on the first purpose. A better balance is roughly a third on what happened, a third on why, and a third on what happens next.
 
 ::bars Suggested share of QBR meeting time (illustrative) | Results 30 | Drivers and insight 30 | Next quarter 40*
 
@@ -2647,7 +2647,7 @@ For each significant variance, aim to answer:
 3. **Was it expected?** Whether it was a known risk or a surprise.
 4. **What does it mean for next quarter?** Whether it will continue, reverse or need action.
 
-As an example, a fall in conversion rate might be explained by a change in lead source: more enquiries came through a new channel that converts at a lower rate. That is a very different conclusion from “the sales team performed worse”, and it leads to a different action.
+As an example, a fall in conversion rate might be explained by a change in lead source: more inquiries came through a new channel that converts at a lower rate. That is a very different conclusion from “the sales team performed worse”, and it leads to a different action.
 
 If the quarter was difficult, be direct. Our guide on how to [present bad results to leadership](/blog/present-bad-results-to-leadership) covers how to explain shortfalls without losing credibility.
 
@@ -2680,7 +2680,7 @@ Creating a quarterly business review presentation from scratch every three month
 - **Fix the structure.** Keep the same sections in the same order every quarter.
 - **Link the data.** Connect charts to a source workbook or dashboard so they refresh with new figures.
 - **Use placeholder headlines.** Leave a marked space for the key message on each slide so it is never forgotten.
-- **Keep a style guide.** Fonts, colours and chart styles should be consistent across all teams contributing slides.
+- **Keep a style guide.** Fonts, colors and chart styles should be consistent across all teams contributing slides.
 
 If several teams contribute to one QBR, a shared template is essential. Our guide to building a [PowerPoint template your team will use](/blog/powerpoint-template-for-teams) explains how to make one that people actually follow.
 
@@ -2706,15 +2706,15 @@ If several teams contribute to one QBR, a shared template is essential. Our guid
 
 A strong quarterly business review presentation looks back briefly, explains the results honestly and spends most of its time on the next quarter. Agree the metrics once, build a reusable template, compare every figure with a target and finish with clear actions and owners.
 
-If you would like a QBR deck built from your raw data, our [Raw Data to Boardroom Deck service](/raw-data-to-boardroom-deck) handles the analysis, the story and the design in one team. Most projects are delivered within 48 to 72 hours with three rounds of revisions included. [Request a free quote](/get-a-quote?service=Data%20to%20deck) or [book a free 30-minute consultation](/book) to plan your next quarterly review.`,faq:["What is a quarterly business review presentation? | It is a deck used at the end of each quarter to review performance against goals, explain the results and agree priorities and actions for the next quarter.","How long should a QBR presentation be? | Twelve to eighteen main slides is a good range for most reviews, with detailed tables and analysis moved to an appendix.","What metrics should be in a QBR? | Four to six headline metrics agreed in advance, such as revenue, margin, customer numbers, service levels or cost per unit, each compared with target and the previous quarter.","How is a client QBR different from an internal QBR? | A client QBR focuses on the value and outcomes delivered to the client and on shared goals, while an internal QBR focuses on performance against your own plan and resourcing.","How do I make QBR preparation faster? | Build a reusable template with a fixed structure and link the charts to a source workbook or dashboard, so you only need to refresh the data and write the headlines each quarter.","Can you build a QBR deck from our raw data? | Yes. A data to deck service can analyse your exports or spreadsheets and produce a finished quarterly review presentation with clear charts and headlines."]},{slug:"redesign-old-powerpoint-presentation",t:"How to redesign an old PowerPoint presentation",c:"Presentations",d:"2027-01-04",art:"visuals",svc:"PowerPoint",img:"/work/ba-02-caremelle-health.webp",alt:"Redesigned healthcare presentation slides for Caremelle Health",s:"How to redesign a PowerPoint presentation step by step: audit the content, fix the story, rebuild the slide master, modernise charts and test the deck.",key:["Audit the content before touching the design: most old decks need fewer slides, not prettier ones.","Rebuild the slide master first so every slide inherits the same fonts, colours and layouts.","Give each slide one message and write it as the title.","Replace bullet walls, clip art and default charts with clear layouts, consistent icons and simplified, native charts.","Test the redesigned deck on another computer and in presenter view before it goes live."],body:`Most organisations have at least one deck that everyone uses and nobody likes. It started as a good presentation several years ago, then gained slides from different people, three versions of the logo, fonts that do not match and charts pasted in as pictures. It still contains useful material, but it no longer represents the business well.
+If you would like a QBR deck built from your raw data, our [Raw Data to Boardroom Deck service](/raw-data-to-boardroom-deck) handles the analysis, the story and the design in one team. Most projects are delivered within 48 to 72 hours with three rounds of revisions included. [Request a free quote](/get-a-quote?service=Data%20to%20deck) or [book a free 30-minute consultation](/book) to plan your next quarterly review.`,faq:["What is a quarterly business review presentation? | It is a deck used at the end of each quarter to review performance against goals, explain the results and agree priorities and actions for the next quarter.","How long should a QBR presentation be? | Twelve to eighteen main slides is a good range for most reviews, with detailed tables and analysis moved to an appendix.","What metrics should be in a QBR? | Four to six headline metrics agreed in advance, such as revenue, margin, customer numbers, service levels or cost per unit, each compared with target and the previous quarter.","How is a client QBR different from an internal QBR? | A client QBR focuses on the value and outcomes delivered to the client and on shared goals, while an internal QBR focuses on performance against your own plan and resourcing.","How do I make QBR preparation faster? | Build a reusable template with a fixed structure and link the charts to a source workbook or dashboard, so you only need to refresh the data and write the headlines each quarter.","Can you build a QBR deck from our raw data? | Yes. A data to deck service can analyze your exports or spreadsheets and produce a finished quarterly review presentation with clear charts and headlines."]},{slug:"redesign-old-powerpoint-presentation",t:"How to redesign an old PowerPoint presentation",c:"Presentations",d:"2026-12-20",art:"visuals",svc:"PowerPoint",img:"/work/ba-02-caremelle-health.webp",alt:"Redesigned healthcare presentation slides for Caremelle Health",s:"How to redesign a PowerPoint presentation step by step: audit the content, fix the story, rebuild the slide master, modernize charts and test the deck.",key:["Audit the content before touching the design: most old decks need fewer slides, not prettier ones.","Rebuild the slide master first so every slide inherits the same fonts, colors and layouts.","Give each slide one message and write it as the title.","Replace bullet walls, clip art and default charts with clear layouts, consistent icons and simplified, native charts.","Test the redesigned deck on another computer and in presenter view before it goes live."],body:`Most organizations have at least one deck that everyone uses and nobody likes. It started as a good presentation several years ago, then gained slides from different people, three versions of the logo, fonts that do not match and charts pasted in as pictures. It still contains useful material, but it no longer represents the business well.
 
 The good news is that you rarely need to start from a blank file. This guide shows how to redesign a PowerPoint presentation in a structured way: decide what to keep, fix the story, rebuild the foundations, then restyle each slide. The same approach works for sales decks, company profiles, training material and board packs.
 
 ## Signs your deck needs a redesign
 
-Not every old deck needs a full overhaul, and the decision to redesign a PowerPoint presentation should be based on how it is used. A redesign is worth the effort when you recognise several of these signs:
+Not every old deck needs a full overhaul, and the decision to redesign a PowerPoint presentation should be based on how it is used. A redesign is worth the effort when you recognize several of these signs:
 
-- Fonts, colours and logo versions change from slide to slide.
+- Fonts, colors and logo versions change from slide to slide.
 - Slides are full of bullet points and read like a document.
 - Charts are blurry screenshots that nobody can update.
 - The deck is a 4:3 shape and shows black bars on modern screens.
@@ -2759,7 +2759,7 @@ This is the step that makes a PowerPoint redesign last. Instead of formatting ea
 Open **View > Slide Master** and work through these settings:
 
 - **Slide size.** Switch to 16:9 under **Design > Slide Size** if the deck is still 4:3. Choose to ensure fit, then check each slide.
-- **Theme colours.** Under **Slide Master > Colors > Customize Colors**, set your brand colours as the theme so they appear in every colour picker and chart.
+- **Theme colors.** Under **Slide Master > Colors > Customize Colors**, set your brand colors as the theme so they appear in every color picker and chart.
 - **Theme fonts.** Under **Fonts > Customize Fonts**, set one heading font and one body font. Use fonts that are installed on every computer that will open the deck.
 - **Layouts.** Create a small set of named layouts: title, section divider, title and content, two columns, chart, image with text and closing slide. Delete layouts you will not use.
 - **Placeholders.** Position title and content placeholders consistently so text does not jump between slides.
@@ -2779,13 +2779,13 @@ A slide with eight bullets is usually three ideas hiding in a list. Group the po
 
 ::pair Avoid: Eight bullet points in 14-point text that the presenter reads aloud. | Prefer: Three short columns with a heading and one sentence each, with detail in the speaker notes.
 
-### Modernise charts
+### Modernize charts
 
-Rebuild pasted chart images as native PowerPoint charts so they can be updated. Remove gridlines, 3D effects and legends where direct labels will do. Highlight the one bar or line the title talks about, and grey out the rest. Our guide to [choosing the right chart](/blog/choose-the-right-chart) explains which chart suits which question.
+Rebuild pasted chart images as native PowerPoint charts so they can be updated. Remove gridlines, 3D effects and legends where direct labels will do. Highlight the one bar or line the title talks about, and gray out the rest. Our guide to [choosing the right chart](/blog/choose-the-right-chart) explains which chart suits which question.
 
 ### Update images and icons
 
-Replace clip art and low-resolution photos with consistent, high-quality images. Use one icon style throughout, either line or solid, in your theme colours. Check you have the right to use every image.
+Replace clip art and low-resolution photos with consistent, high-quality images. Use one icon style throughout, either line or solid, in your theme colors. Check you have the right to use every image.
 
 ### Create breathing space
 
@@ -2793,7 +2793,7 @@ Increase margins, reduce the amount of text and align everything to a grid. Use 
 
 ### Keep the brand consistent
 
-Use only theme colours and fonts. If you see a colour that is not in the theme, change it. If a slide needs a special design, add it as a layout in the master rather than creating it as a one-off.
+Use only theme colors and fonts. If you see a color that is not in the theme, change it. If a slide needs a special design, add it as a layout in the master rather than creating it as a one-off.
 
 This is the stage where most teams run out of time. Our [PowerPoint presentation design team](/powerpoint-presentation) handles this slide-by-slide work every day. If you would rather hand it over, [request a free quote](/get-a-quote?service=PowerPoint) and we will reply within a few hours with a scope and timeline for your redesign.
 
@@ -2840,9 +2840,9 @@ We redesign presentations as part of our [PowerPoint presentation design service
 
 To redesign a PowerPoint presentation well, work from the inside out: audit the content, fix the story, rebuild the slide master, then restyle each slide and clean up the file. The result is a shorter, clearer deck that looks consistent and is easy for everyone to update.
 
-If you would like us to take on the work, send your current deck and any brand guidelines and [request a free quote](/get-a-quote?service=PowerPoint). If you would like to talk through the options first, [book a free 30-minute consultation](/book).`,faq:["How do I redesign a PowerPoint presentation quickly? | Start by removing slides you do not need, then set fonts, colours and layouts in the slide master and reset every slide to the new layouts. This fixes most consistency problems at once.","Should I redesign an old deck or start from scratch? | Redesign when the content is still mostly useful. Start again when the purpose, audience or message has changed so much that little of the old deck applies.","How do I change an old 4:3 presentation to 16:9? | Go to Design, then Slide Size, choose Widescreen 16:9 and select Ensure Fit. Then check each slide, because images and text boxes may need repositioning.","How do I make all slides use the same fonts and colours? | Set theme fonts and theme colours in the slide master, then use only those options. Select all slides and use Reset to apply the master layouts.","How many slides should be removed in a redesign? | There is no fixed figure, but most legacy decks contain duplicate, outdated or overly detailed slides. An audit often reduces the deck by a quarter or more.","Can someone redesign my presentation for me? | Yes. Hashtarg redesigns presentations including content, story and design, and delivers most projects within 48 to 72 hours with three rounds of revisions."]},{slug:"power-bi-dashboard-cost",t:"How much does a Power BI dashboard cost?",c:"Power BI",d:"2027-01-03",art:"pitch",svc:"Power BI",img:"/work/bi-kestrelrow-bank.webp",alt:"Power BI dashboard designed for Kestrelrow Bank",s:"What drives Power BI dashboard cost: data sources, cleaning, modelling, DAX, design, security and licences, with broad market ranges and a checklist to cut it.",key:["The main cost of a Power BI dashboard is preparing and modelling the data, not drawing the charts.","The number and quality of data sources is the single biggest driver of price.","Licences are a separate, ongoing cost from the build itself.","A clear brief with agreed definitions can reduce the cost of a build considerably.","Compare quotes on scope, documentation and support, not only on the headline figure."],body:`Ask five providers what a Power BI dashboard costs and you may receive five very different answers, from a modest fixed fee to a figure that looks like a small software project. Neither is necessarily wrong. The price depends far more on your data than on the number of charts you want.
+If you would like us to take on the work, send your current deck and any brand guidelines and [request a free quote](/get-a-quote?service=PowerPoint). If you would like to talk through the options first, [book a free 30-minute consultation](/book).`,faq:["How do I redesign a PowerPoint presentation quickly? | Start by removing slides you do not need, then set fonts, colors and layouts in the slide master and reset every slide to the new layouts. This fixes most consistency problems at once.","Should I redesign an old deck or start from scratch? | Redesign when the content is still mostly useful. Start again when the purpose, audience or message has changed so much that little of the old deck applies.","How do I change an old 4:3 presentation to 16:9? | Go to Design, then Slide Size, choose Widescreen 16:9 and select Ensure Fit. Then check each slide, because images and text boxes may need repositioning.","How do I make all slides use the same fonts and colors? | Set theme fonts and theme colors in the slide master, then use only those options. Select all slides and use Reset to apply the master layouts.","How many slides should be removed in a redesign? | There is no fixed figure, but most legacy decks contain duplicate, outdated or overly detailed slides. An audit often reduces the deck by a quarter or more.","Can someone redesign my presentation for me? | Yes. Hashtarg redesigns presentations including content, story and design, and delivers most projects within 48 to 72 hours with three rounds of revisions."]},{slug:"power-bi-dashboard-cost",t:"How much does a Power BI dashboard cost?",c:"Power BI",d:"2026-12-19",art:"pitch",svc:"Power BI",img:"/work/bi-kestrelrow-bank.webp",alt:"Power BI dashboard designed for Kestrelrow Bank",s:"What drives Power BI dashboard cost: data sources, cleaning, modeling, DAX, design, security and licenses, with broad market ranges and a checklist to cut it.",key:["The main cost of a Power BI dashboard is preparing and modeling the data, not drawing the charts.","The number and quality of data sources is the single biggest driver of price.","Licenses are a separate, ongoing cost from the build itself.","A clear brief with agreed definitions can reduce the cost of a build considerably.","Compare quotes on scope, documentation and support, not only on the headline figure."],body:`Ask five providers what a Power BI dashboard costs and you may receive five very different answers, from a modest fixed fee to a figure that looks like a small software project. Neither is necessarily wrong. The price depends far more on your data than on the number of charts you want.
 
-This guide explains what actually drives Power BI dashboard cost, gives broad market ranges so you know what to expect, separates the build cost from licence costs, and shows how to prepare a brief that brings the price down without cutting quality. By the end you should be able to compare quotes sensibly and know which questions to ask.
+This guide explains what actually drives Power BI dashboard cost, gives broad market ranges so you know what to expect, separates the build cost from license costs, and shows how to prepare a brief that brings the price down without cutting quality. By the end you should be able to compare quotes sensibly and know which questions to ask.
 
 ## Why Power BI dashboard cost varies so much
 
@@ -2850,10 +2850,10 @@ A finished dashboard looks like a page of charts, so it is natural to assume tha
 
 1. **Connecting to data.** Getting reliable access to your accounting system, CRM, spreadsheets or database.
 2. **Preparing the data.** Cleaning, combining and reshaping it in Power Query so it can be trusted.
-3. **Modelling.** Building a data model with fact and dimension tables, relationships and a date table, then writing DAX measures for every figure the business needs.
+3. **Modeling.** Building a data model with fact and dimension tables, relationships and a date table, then writing DAX measures for every figure the business needs.
 4. **Designing the report.** Laying out pages, choosing visuals, adding filters, drill-through and tooltips, and making it readable.
 
-::bars Typical share of effort in a dashboard build (illustrative) | Connecting 15 | Preparing data 35* | Modelling and DAX 30 | Report design 20
+::bars Typical share of effort in a dashboard build (illustrative) | Connecting 15 | Preparing data 35* | Modeling and DAX 30 | Report design 20
 
 The proportions above are illustrative, but the pattern is common. When the data is clean and already in one place, the build is quick. When figures come from six spreadsheets with different layouts, most of the budget goes on making them agree.
 
@@ -2901,16 +2901,16 @@ The ranges below are broad and general. They reflect what businesses commonly en
 
 > If a quote looks very low, check whether it includes data preparation, testing against your existing figures and documentation. If it looks very high, check whether it includes work you do not need yet.
 
-## Build cost versus licence cost
+## Build cost versus license cost
 
-The build is a one-off cost. Licences are ongoing and are paid to Microsoft or your licensing partner, not to the person who builds the dashboard.
+The build is a one-off cost. Licenses are ongoing and are paid to Microsoft or your licensing partner, not to the person who builds the dashboard.
 
 - **Power BI Desktop** is free. Anyone can download it and build reports on their own computer.
-- **Sharing in the Power BI service** usually requires paid licences for the people who publish and view reports, such as Power BI Pro or Premium Per User. Pro is included in some Microsoft 365 plans, so check what your organisation already has.
-- **Capacity-based options**, such as Microsoft Fabric capacity, are designed for larger organisations and can allow reports to be shared with many viewers without each needing an individual paid licence, depending on the capacity size and terms.
+- **Sharing in the Power BI service** usually requires paid licenses for the people who publish and view reports, such as Power BI Pro or Premium Per User. Pro is included in some Microsoft 365 plans, so check what your organization already has.
+- **Capacity-based options**, such as Microsoft Fabric capacity, are designed for larger organizations and can allow reports to be shared with many viewers without each needing an individual paid license, depending on the capacity size and terms.
 - **Embedding** reports into your own application or portal uses a different licensing route again.
 
-Microsoft updates its licence names and prices from time to time, so confirm current terms before you finalise a budget. The important point is to decide early who will view the dashboard, because that decision drives the licence cost more than anything in the build.
+Microsoft updates its license names and prices from time to time, so confirm current terms before you finalize a budget. The important point is to decide early who will view the dashboard, because that decision drives the license cost more than anything in the build.
 
 If you are still deciding whether Power BI is the right platform at all, our comparison of [Power BI vs Excel](/blog/power-bi-vs-excel) covers the trade-offs.
 
@@ -2918,7 +2918,7 @@ If you are still deciding whether Power BI is the right platform at all, our com
 
 The following example is illustrative and does not describe a real client. It shows how scope affects effort.
 
-A distribution company wants a monthly sales dashboard. The first version of the brief asks for everything: sales, margin, stock, debtors, delivery performance and staff utilisation, across eight pages, from seven sources.
+A distribution company wants a monthly sales dashboard. The first version of the brief asks for everything: sales, margin, stock, debtors, delivery performance and staff utilization, across eight pages, from seven sources.
 
 After a scoping conversation, the company agrees to start with sales and margin only. That reduces the sources to two: the accounting system and a targets spreadsheet. The report becomes three pages: a summary, a regional view and a product view. Debtors and stock are planned as a second phase once the model is proven.
 
@@ -2938,7 +2938,7 @@ If you would like a figure for your own dashboard, [request a free quote](/get-a
 The most effective savings come from preparation on your side, not from cutting corners on the build.
 
 1. **Write down the questions.** List the five to ten questions the dashboard must answer. Every visual should serve one of them.
-2. **Agree the definitions.** Decide in advance what counts as revenue, when an order is recognised, and how returns are treated. Disagreements found during the build are expensive.
+2. **Agree the definitions.** Decide in advance what counts as revenue, when an order is recognized, and how returns are treated. Disagreements found during the build are expensive.
 3. **Provide sample data early.** A real extract, even an anonymised one, lets the provider assess quality and quote accurately.
 4. **Supply known totals.** Give the figures from last month's report so the new measures can be checked against them.
 5. **Start with one audience.** Build for the most important readers first, then extend.
@@ -2984,15 +2984,15 @@ Good answers are specific. Vague answers often signal that the provider will bui
 A few costs are easy to overlook in the first budget.
 
 - **Internal time.** Someone needs to provide data access, answer questions and review drafts.
-- **Licences for viewers.** Especially if the audience grows after launch.
+- **Licenses for viewers.** Especially if the audience grows after launch.
 - **Changes to source systems.** A new accounting package or CRM can mean rebuilding connections.
 - **New requests.** A successful dashboard always attracts requests for more. Plan a small budget for the second phase.
 
 ## Next steps
 
-Power BI dashboard cost is driven mainly by the number and quality of your data sources, the complexity of the measures, the number of audiences and the security required. The charts themselves are usually the smallest part. Licences are a separate, ongoing cost that depends on who views the report. A focused, phased brief with agreed definitions is the most reliable way to control the price.
+Power BI dashboard cost is driven mainly by the number and quality of your data sources, the complexity of the measures, the number of audiences and the security required. The charts themselves are usually the smallest part. Licenses are a separate, ongoing cost that depends on who views the report. A focused, phased brief with agreed definitions is the most reliable way to control the price.
 
-If you would like a clear figure for your own project, send us a short description and a sample of your data. We will look at your sources, suggest a sensible first phase and give you a fixed quote. [Request a free quote](/get-a-quote?service=Power%20BI), [book a free 30-minute consultation](/book), or see more about our [Power BI dashboards and reports service](/data-analysis-power-bi).`,faq:["How much does a simple Power BI dashboard cost? | A single-page dashboard built from one or two clean sources is at the lower end of the market, often in the hundreds to low thousands depending on the provider and region. The quality of your data has the biggest effect on the final figure.","Is Power BI itself free? | Power BI Desktop is free for building reports. Sharing reports through the Power BI service usually requires paid licences such as Pro or Premium Per User, or a capacity-based option for larger organisations.","Why do Power BI quotes vary so much? | Providers make different assumptions about data preparation, testing, security and documentation. Ask each one to list exactly what is included so you can compare like with like.","How can I reduce the cost of a Power BI dashboard? | Agree definitions in advance, provide sample data and known totals, start with one audience and phase the remaining requests. These steps reduce rework, which is the main source of extra cost.","Do I own the Power BI file after the project? | You should. Make sure the quote states that you will receive the PBIX file and full access to the data model and measures.","Are ongoing costs involved after the build? | Usually licences for those who publish and view the report, plus optional support for changes and new pages. Refresh itself runs automatically once it is set up."]},{slug:"what-is-a-client-portal",t:"What is a client portal, and when do you need one?",c:"Web portals",d:"2027-01-03",art:"story",svc:"Web portals",img:"/work/wp-halden-capital.webp",alt:"Investor client portal designed for Halden Capital",s:"What is a client portal? A plain-English guide to secure client logins, the features that matter, the signs you need one and how to plan it so clients use it.",key:["A client portal is a secure, branded website where each client logs in to see and act on their own information.","The clearest sign you need one is repeated email traffic for documents, updates and status questions.","Security, permissions and an audit trail are as important as the features clients see.","Off-the-shelf portals suit standard needs; custom portals suit specific processes, data and branding.","Start with the three or four tasks clients do most often, then extend."],body:`Every business that works closely with clients eventually faces the same problem. Documents are sent by email and lost in inboxes. Clients ask for updates that someone has to compile by hand. Reports are attached as spreadsheets, the wrong version is forwarded, and confidential information travels further than it should. A client portal is designed to solve exactly this.
+If you would like a clear figure for your own project, send us a short description and a sample of your data. We will look at your sources, suggest a sensible first phase and give you a fixed quote. [Request a free quote](/get-a-quote?service=Power%20BI), [book a free 30-minute consultation](/book), or see more about our [Power BI dashboards and reports service](/data-analysis-power-bi).`,faq:["How much does a simple Power BI dashboard cost? | A single-page dashboard built from one or two clean sources is at the lower end of the market, often in the hundreds to low thousands depending on the provider and region. The quality of your data has the biggest effect on the final figure.","Is Power BI itself free? | Power BI Desktop is free for building reports. Sharing reports through the Power BI service usually requires paid licenses such as Pro or Premium Per User, or a capacity-based option for larger organizations.","Why do Power BI quotes vary so much? | Providers make different assumptions about data preparation, testing, security and documentation. Ask each one to list exactly what is included so you can compare like with like.","How can I reduce the cost of a Power BI dashboard? | Agree definitions in advance, provide sample data and known totals, start with one audience and phase the remaining requests. These steps reduce rework, which is the main source of extra cost.","Do I own the Power BI file after the project? | You should. Make sure the quote states that you will receive the PBIX file and full access to the data model and measures.","Are ongoing costs involved after the build? | Usually licenses for those who publish and view the report, plus optional support for changes and new pages. Refresh itself runs automatically once it is set up."]},{slug:"what-is-a-client-portal",t:"What is a client portal, and when do you need one?",c:"Web portals",d:"2026-12-19",art:"story",svc:"Web portals",img:"/work/wp-halden-capital.webp",alt:"Investor client portal designed for Halden Capital",s:"What is a client portal? A plain-English guide to secure client logins, the features that matter, the signs you need one and how to plan it so clients use it.",key:["A client portal is a secure, branded website where each client logs in to see and act on their own information.","The clearest sign you need one is repeated email traffic for documents, updates and status questions.","Security, permissions and an audit trail are as important as the features clients see.","Off-the-shelf portals suit standard needs; custom portals suit specific processes, data and branding.","Start with the three or four tasks clients do most often, then extend."],body:`Every business that works closely with clients eventually faces the same problem. Documents are sent by email and lost in inboxes. Clients ask for updates that someone has to compile by hand. Reports are attached as spreadsheets, the wrong version is forwarded, and confidential information travels further than it should. A client portal is designed to solve exactly this.
 
 So what is a client portal, in practical terms, and how do you know whether your business needs one? This guide explains what a client portal does, the features that matter, the signs that it is time to build one, the choice between off-the-shelf and custom, and how to plan a portal that clients will actually use.
 
@@ -3003,11 +3003,11 @@ A client portal is a secure, private area of a website where each client logs in
 The defining features are:
 
 - **Individual sign-in.** Each user has their own account, protected by a password, single sign-on or a secure link, ideally with multi-factor authentication.
-- **Personalised content.** Each client sees only their own projects, documents, data and messages.
+- **Personalized content.** Each client sees only their own projects, documents, data and messages.
 - **Two-way interaction.** Clients can do things, not just read: upload files, approve work, submit forms or pay invoices.
 - **Your brand.** The portal looks and feels like part of your business, often on your own domain.
 
-> A client portal is not the same as a shared folder. A shared folder stores files; a portal organises information around each client and the tasks they need to complete.
+> A client portal is not the same as a shared folder. A shared folder stores files; a portal organizes information around each client and the tasks they need to complete.
 
 ## What does a client portal do? Common features
 
@@ -3068,7 +3068,7 @@ A client portal holds information that clients have trusted you with, so securit
 - **Data isolation.** Every query and file request must check that the user is entitled to that client's data.
 - **Encryption.** Use HTTPS throughout and encrypt stored files and sensitive data.
 - **Audit trail.** Record who viewed, downloaded, uploaded or approved what, and when.
-- **Data protection compliance.** Consider where data is hosted, how long it is kept and how clients can request access or deletion under the regulations that apply to you, such as UK GDPR.
+- **Data protection compliance.** Consider where data is hosted, how long it is kept and how clients can request access or deletion under the regulations that apply to you, such as GDPR in Europe or state privacy laws such as the CCPA in the United States.
 - **Regular updates and testing.** Keep software patched and test access rules whenever features change.
 
 ::pair Avoid: Emailing a monthly report with a password sent in the next email. | Prefer: Publishing the report to each client's portal area, with sign-in, permissions and a record of access.
@@ -3128,13 +3128,13 @@ This can be built directly into the portal, or delivered by embedding Power BI r
 
 So, what is a client portal? It is a secure, branded place where each client logs in to see their own information and complete tasks with you. You probably need one if your team spends hours each week on status updates, sending documents, compiling reports and chasing information, or if sensitive files regularly travel by email. Off-the-shelf tools suit standard needs; a custom portal suits specific processes, several data sources and a strong brand. Whichever route you choose, start with the tasks clients do most often.
 
-We design and build custom client portals, including secure document sharing, workflows and embedded dashboards, with one team handling the data, the design and the build. [Request a free quote](/get-a-quote?service=Web%20portals), [book a free 30-minute consultation](/book) to talk through your requirements, or see more on our [custom web portals page](/custom-web-portals).`,faq:["What is a client portal? | A client portal is a secure, private website where each client logs in to view their own information and complete tasks, such as downloading documents, checking status, approving work or making requests.","What is the difference between a client portal and a shared folder? | A shared folder only stores files. A client portal organises information around each client, controls access by user, and lets clients take actions such as approvals, forms and payments.","Are client portals secure? | A well-built portal is far more secure than email, using strong authentication, per-user permissions, encryption and an audit trail. Security must be designed in and tested regularly.","Should I buy client portal software or build a custom portal? | Buy off-the-shelf if your process matches the product and standard branding is acceptable. Build custom if you need data from several systems, a specific workflow or a fully branded experience.","How do I get clients to use a portal? | Start with the tasks they do most often, make the first sign-in simple, and send portal links instead of email attachments once it is live. Clients use portals that save them time.","Can a client portal include dashboards? | Yes. Reports can be built into the portal or delivered by embedding Power BI with row-level security, so each client sees an up-to-date view of their own figures."]},{slug:"kpi-dashboard-in-excel",t:"How to create a KPI dashboard in Excel that leaders actually use",c:"Excel",d:"2027-01-02",art:"tools",svc:"Excel",img:"/work/xl-thornquay-insurance.webp",alt:"Excel KPI dashboard designed for Thornquay Insurance",s:"Create a KPI dashboard in Excel step by step: pick the right measures, define targets and thresholds, build the formulas and design a page leaders read fast.",key:["A KPI dashboard tracks a small number of agreed measures against targets, not every metric available.","Write a definition, owner, target and threshold for every KPI before you build the formulas.","Keep data, calculations and the dashboard on separate sheets, driven by one reporting period cell.","Show status with restrained colour and clear comparisons, not a wall of traffic lights.","Plan the monthly refresh from the start so the dashboard stays trusted."],body:`Many organisations have a spreadsheet called 'KPIs' that nobody looks at. It usually holds forty measures, no targets and three different definitions of the same figure. A KPI dashboard in Excel should be the opposite: a single page that shows a handful of agreed measures, tells the reader which ones are on track and points to where action is needed.
+We design and build custom client portals, including secure document sharing, workflows and embedded dashboards, with one team handling the data, the design and the build. [Request a free quote](/get-a-quote?service=Web%20portals), [book a free 30-minute consultation](/book) to talk through your requirements, or see more on our [custom web portals page](/custom-web-portals).`,faq:["What is a client portal? | A client portal is a secure, private website where each client logs in to view their own information and complete tasks, such as downloading documents, checking status, approving work or making requests.","What is the difference between a client portal and a shared folder? | A shared folder only stores files. A client portal organizes information around each client, controls access by user, and lets clients take actions such as approvals, forms and payments.","Are client portals secure? | A well-built portal is far more secure than email, using strong authentication, per-user permissions, encryption and an audit trail. Security must be designed in and tested regularly.","Should I buy client portal software or build a custom portal? | Buy off-the-shelf if your process matches the product and standard branding is acceptable. Build custom if you need data from several systems, a specific workflow or a fully branded experience.","How do I get clients to use a portal? | Start with the tasks they do most often, make the first sign-in simple, and send portal links instead of email attachments once it is live. Clients use portals that save them time.","Can a client portal include dashboards? | Yes. Reports can be built into the portal or delivered by embedding Power BI with row-level security, so each client sees an up-to-date view of their own figures."]},{slug:"kpi-dashboard-in-excel",t:"How to create a KPI dashboard in Excel that leaders actually use",c:"Excel",d:"2026-12-18",art:"tools",svc:"Excel",img:"/work/xl-thornquay-insurance.webp",alt:"Excel KPI dashboard designed for Thornquay Insurance",s:"Create a KPI dashboard in Excel step by step: pick the right measures, define targets and thresholds, build the formulas and design a page leaders read fast.",key:["A KPI dashboard tracks a small number of agreed measures against targets, not every metric available.","Write a definition, owner, target and threshold for every KPI before you build the formulas.","Keep data, calculations and the dashboard on separate sheets, driven by one reporting period cell.","Show status with restrained color and clear comparisons, not a wall of traffic lights.","Plan the monthly refresh from the start so the dashboard stays trusted."],body:`Many organizations have a spreadsheet called 'KPIs' that nobody looks at. It usually holds forty measures, no targets and three different definitions of the same figure. A KPI dashboard in Excel should be the opposite: a single page that shows a handful of agreed measures, tells the reader which ones are on track and points to where action is needed.
 
 This guide explains how to choose and define the KPIs, how to structure the workbook, which formulas to use and how to design the page so that a director can read it in under a minute. The method works in any department, from finance and operations to sales, customer service and HR.
 
 ## What a KPI dashboard in Excel is, and what it is not
 
-A key performance indicator is a measure tied to an objective, with a target and an owner. Revenue is a metric. 'Revenue growth of 8 per cent against last year, owned by the sales director' is a KPI. The difference matters because a dashboard of metrics invites the reader to admire numbers, while a dashboard of KPIs asks whether the business is where it intended to be.
+A key performance indicator is a measure tied to an objective, with a target and an owner. Revenue is a metric. 'Revenue growth of 8 percent against last year, owned by the sales director' is a KPI. The difference matters because a dashboard of metrics invites the reader to admire numbers, while a dashboard of KPIs asks whether the business is where it intended to be.
 
 A KPI dashboard is therefore not an exploration tool. It should not need many filters or a dozen tabs. Its job is to answer three questions every period:
 
@@ -3152,8 +3152,8 @@ Balance the set across different types of measure so the dashboard does not tell
 
 | Type | What it shows | Examples |
 | Outcome | The result the business wants | Revenue, profit, retention rate |
-| Driver | The activity that leads to the result | New enquiries, conversion rate, average order value |
-| Efficiency | How well resources are used | Cost per sale, utilisation, days to invoice |
+| Driver | The activity that leads to the result | New inquiries, conversion rate, average order value |
+| Efficiency | How well resources are used | Cost per sale, utilization, days to invoice |
 | Quality | Whether the work is done well | Error rate, complaint rate, first-contact resolution |
 | Health | Risk to future performance | Staff turnover, overdue debt, pipeline cover |
 
@@ -3220,9 +3220,9 @@ If you would rather hand this over, [request a free quote](/get-a-quote?service=
 
 ## Show status without a wall of traffic lights
 
-Status is where a KPI dashboard in Excel most often goes wrong. Red, amber and green circles are the most common KPI visual and one of the least helpful when overused. Twelve coloured circles tell the reader that some things are good and some are bad, but not by how much or in which direction they are moving. Use colour as a signal and let numbers and small charts do the explaining.
+Status is where a KPI dashboard in Excel most often goes wrong. Red, amber and green circles are the most common KPI visual and one of the least helpful when overused. Twelve colored circles tell the reader that some things are good and some are bad, but not by how much or in which direction they are moving. Use color as a signal and let numbers and small charts do the explaining.
 
-::pair Avoid: A grid of red, amber and green circles with no figures next to them. | Prefer: Each KPI card showing the actual, the target, the variance and a small trend line, with colour only on the variance.
+::pair Avoid: A grid of red, amber and green circles with no figures next to them. | Prefer: Each KPI card showing the actual, the target, the variance and a small trend line, with color only on the variance.
 
 Practical options in Excel:
 
@@ -3231,7 +3231,7 @@ Practical options in Excel:
 - **Bullet-style bars** built from a clustered bar chart: one bar for the actual and a thin marker for the target. These show progress against target more precisely than a gauge.
 - **Arrows** using a custom number format such as [Color10]▲0.0%;[Red]▼0.0% so that the direction is visible without extra icons.
 
-Avoid speedometer gauges. They take a lot of space to show a single number, and doughnut-based gauges in Excel are fiddly to maintain. Our article on [dashboard colour best practice](/blog/dashboard-colour-best-practice) explains how to keep the palette calm so that the problem areas stand out.
+Avoid speedometer gauges. They take a lot of space to show a single number, and doughnut-based gauges in Excel are fiddly to maintain. Our article on [dashboard color best practice](/blog/dashboard-colour-best-practice) explains how to keep the palette calm so that the problem areas stand out.
 
 ## Lay out the KPI dashboard in Excel
 
@@ -3244,7 +3244,7 @@ The layout should follow the order in which leaders think: overall position firs
 
 ::bars Example: share of the page by element (illustrative) | KPI cards 50* | Supporting charts 30 | Summary text 12 | Title and notes 8
 
-Build the cards from cells rather than text boxes. A card can be a block of merged-looking cells using **Centre Across Selection**, with a light fill and the figures linked to Calc. Cells refresh reliably; text boxes linked to cells can be lost when sheets are copied.
+Build the cards from cells rather than text boxes. A card can be a block of merged-looking cells using **Center Across Selection**, with a light fill and the figures linked to Calc. Cells refresh reliably; text boxes linked to cells can be lost when sheets are copied.
 
 Hide gridlines and headings under **View > Show**, set the zoom so the page fits a laptop screen, and set a print area with **Page Layout > Print Area** so the dashboard prints on one landscape page. Many leaders still read KPI packs on paper or as a PDF in a board pack.
 
@@ -3265,7 +3265,7 @@ Review the KPI set itself once or twice a year. Businesses change, and a measure
 
 A KPI dashboard in Excel works when it shows a small set of clearly defined measures, compares each with a target, makes the direction of travel obvious and updates without manual effort. Most of the value comes from the thinking before the build: choosing the measures, agreeing the definitions and setting sensible thresholds.
 
-If you would like help with any part of it, from defining the KPIs to building the finished dashboard, our [Excel dashboard service](/data-analysis-excel) brings the analysis and the design together. Most projects are delivered within 48 to 72 hours, with three rounds of revisions included. [Request a free quote](/get-a-quote?service=Excel) or [book a free 30-minute consultation](/book) to discuss your KPIs.`,faq:["How many KPIs should a dashboard have? | Usually between six and twelve. Fewer measures make it easier for leaders to see where to focus, and anything else can sit in a supporting report.","What is the difference between a KPI and a metric? | A metric is any measure. A KPI is a measure tied to an objective, with a defined target, threshold and owner, so it shows whether the business is where it intended to be.",'How do I show red, amber and green status in Excel? | Calculate a status column with an IF or LET formula based on the variance to target, then apply conditional formatting rules that use a formula such as =$F5="Off track" to colour the result.',"Can a KPI dashboard in Excel update automatically? | Yes. Load the source data through Power Query, drive every formula from one reporting period cell and use Data, then Refresh All each month.","Should I use gauges on a KPI dashboard? | Usually not. Gauges use a lot of space for one number. A card with the actual, target, variance and a small sparkline tells the reader more in less space.","Is Excel or Power BI better for KPI dashboards? | Excel works well for monthly KPI packs with modest data and a small audience. Power BI suits larger data, frequent refreshes and sharing with many people online."]},{slug:"what-to-include-in-a-board-presentation",t:"What to include in a board presentation: a practical guide",c:"Data",d:"2027-01-02",art:"story",svc:"Data to deck",img:"/work/dd-hopewrenn-trust.webp",alt:"Board presentation built from raw data for Hopewrenn Trust, a charity",s:"What to include in a board presentation: the sections directors expect, how to frame decisions, which data to show and what belongs in the appendix.",key:["A board presentation exists to support decisions and oversight, not to report activity.","Open with a one-slide summary that states the position and the decisions required.","Show performance against plan, key risks and cash in a consistent format every meeting.","Each decision needs options, a recommendation, the cost and the risk on one or two slides.","Send the deck in advance and keep supporting detail in an appendix."],body:`Board meetings are short, expensive and important. Directors and trustees often read the pack on the train the night before, and they arrive with limited time and a responsibility to challenge. A board presentation that reads like an operational update wastes that time. One that is clear about performance, risk and the decisions required makes the meeting productive.
+If you would like help with any part of it, from defining the KPIs to building the finished dashboard, our [Excel dashboard service](/data-analysis-excel) brings the analysis and the design together. Most projects are delivered within 48 to 72 hours, with three rounds of revisions included. [Request a free quote](/get-a-quote?service=Excel) or [book a free 30-minute consultation](/book) to discuss your KPIs.`,faq:["How many KPIs should a dashboard have? | Usually between six and twelve. Fewer measures make it easier for leaders to see where to focus, and anything else can sit in a supporting report.","What is the difference between a KPI and a metric? | A metric is any measure. A KPI is a measure tied to an objective, with a defined target, threshold and owner, so it shows whether the business is where it intended to be.",'How do I show red, amber and green status in Excel? | Calculate a status column with an IF or LET formula based on the variance to target, then apply conditional formatting rules that use a formula such as =$F5="Off track" to color the result.',"Can a KPI dashboard in Excel update automatically? | Yes. Load the source data through Power Query, drive every formula from one reporting period cell and use Data, then Refresh All each month.","Should I use gauges on a KPI dashboard? | Usually not. Gauges use a lot of space for one number. A card with the actual, target, variance and a small sparkline tells the reader more in less space.","Is Excel or Power BI better for KPI dashboards? | Excel works well for monthly KPI packs with modest data and a small audience. Power BI suits larger data, frequent refreshes and sharing with many people online."]},{slug:"what-to-include-in-a-board-presentation",t:"What to include in a board presentation: a practical guide",c:"Data",d:"2026-12-18",art:"story",svc:"Data to deck",img:"/work/dd-hopewrenn-trust.webp",alt:"Board presentation built from raw data for Hopewrenn Trust, a charity",s:"What to include in a board presentation: the sections directors expect, how to frame decisions, which data to show and what belongs in the appendix.",key:["A board presentation exists to support decisions and oversight, not to report activity.","Open with a one-slide summary that states the position and the decisions required.","Show performance against plan, key risks and cash in a consistent format every meeting.","Each decision needs options, a recommendation, the cost and the risk on one or two slides.","Send the deck in advance and keep supporting detail in an appendix."],body:`Board meetings are short, expensive and important. Directors and trustees often read the pack on the train the night before, and they arrive with limited time and a responsibility to challenge. A board presentation that reads like an operational update wastes that time. One that is clear about performance, risk and the decisions required makes the meeting productive.
 
 This guide sets out what to include in a board presentation, in what order, and how to present the data so that a board can understand the position quickly and decide with confidence. It applies to company boards, charity trustees, advisory boards and investment committees.
 
@@ -3279,11 +3279,11 @@ A board is responsible for direction, oversight and accountability. It is not th
 
 Everything you include should serve one of these three purposes. A list of projects completed this quarter, a slide of team photographs or a detailed marketing calendar usually does not, and belongs in a management report rather than the board pack.
 
-> A good test for any slide: if a director read only this slide, would they know what it means for the organisation and whether they need to act?
+> A good test for any slide: if a director read only this slide, would they know what it means for the organization and whether they need to act?
 
 ## What to include in a board presentation: the core sections
 
-Most effective board presentations follow a similar structure. The exact headings vary, but the order below works for the majority of organisations.
+Most effective board presentations follow a similar structure. The exact headings vary, but the order below works for the majority of organizations.
 
 1. **Executive summary.** One slide with the headline position and the decisions required.
 2. **Performance against plan.** Financial and operational results compared with budget and last year.
@@ -3331,7 +3331,7 @@ For each indicator, show:
 - The direction of travel since the last meeting.
 - A simple status, such as on track, at risk or off track.
 
-Avoid status colours as the only signal. Add a word or symbol so the scorecard still works when printed in black and white, and when read by someone with colour blindness.
+Avoid status colors as the only signal. Add a word or symbol so the scorecard still works when printed in black and white, and when read by someone with color blindness.
 
 ::pair Avoid: A new set of charts every quarter, chosen to suit the story. | Prefer: The same scorecard every meeting, so changes are visible and comparable.
 
@@ -3381,7 +3381,7 @@ Label appendix slides clearly and reference them from the main slides, for examp
 
 ## How long should a board presentation be?
 
-There is no single correct length, but a useful guide is that the main presentation should be readable in fifteen to twenty minutes. For most organisations that means roughly ten to twenty main slides, plus an appendix.
+There is no single correct length, but a useful guide is that the main presentation should be readable in fifteen to twenty minutes. For most organizations that means roughly ten to twenty main slides, plus an appendix.
 
 ::bars Typical share of the main board deck by section (illustrative) | Summary 10 | Performance 25* | KPIs 15 | Cash 10 | Risks 15 | Decisions 25
 
@@ -3394,7 +3394,7 @@ Board packs are often read on tablets or printed, so design for both.
 - **Use action headlines.** Each slide title should state the conclusion, such as “Cash reserves remain above the six-month policy level”.
 - **Keep charts simple.** Sorted bars for comparisons, lines for trends, bridges for change. Our article on [how to choose the right chart](/blog/choose-the-right-chart) explains which to use.
 - **Number every slide** so directors can refer to them in discussion.
-- **Use one highlight colour** and grey for context, so the important figure stands out.
+- **Use one highlight color** and gray for context, so the important figure stands out.
 - **Check legibility at print size.** Text below about 12 points is hard to read on paper.
 
 ## Preparing and sending the board pack
@@ -3411,7 +3411,7 @@ The presentation is only part of good board reporting. The process matters too.
 
 When you decide what to include in a board presentation, focus on what helps the board inform itself, gain assurance and make decisions. Lead with a clear summary, show performance and cash against plan, keep a consistent KPI scorecard, be honest about risks and give each decision its own structured section. Move the detail to the appendix.
 
-If you would like help turning your data into a board presentation that directors will read, our [Raw Data to Boardroom Deck service](/raw-data-to-boardroom-deck) combines analysis, storytelling and design in one team. We have delivered more than 750 presentation and data projects and are rated 4.9 from over 410 client reviews. [Request a free quote](/get-a-quote?service=Data%20to%20deck) or [book a free 30-minute consultation](/book) to discuss your next board meeting.`,faq:["What should be included in a board presentation? | An executive summary, performance against plan, a KPI scorecard, the cash position and forecast, key risks, a strategic update and clearly structured decisions, with supporting detail in an appendix.","How many slides should a board presentation have? | Most main board presentations work well with ten to twenty slides that can be read in fifteen to twenty minutes, plus an appendix for detailed information.","How do you present a decision to a board? | State the question, explain why it is needed now, show two or three options including doing nothing, give a recommendation with costs and risks, and keep the analysis in the appendix.","When should the board pack be sent? | Typically five to seven days before the meeting, so directors have time to read it and prepare questions. The meeting can then focus on discussion rather than presentation.","Should a board presentation use the same format every time? | Yes, for recurring sections such as the KPI scorecard and financial performance. A consistent format makes trends easier to spot and saves directors time.","What is the difference between a board presentation and a management report? | A management report covers operational detail for the executive team. A board presentation focuses on performance, risk and decisions at the level the board is responsible for."]},{slug:"freelancer-vs-agency-presentation-design",t:"Freelancer vs agency: who should design your presentation?",c:"Presentations",d:"2027-01-01",art:"story",svc:"PowerPoint",img:"/photos/collaboration.webp",alt:"Colleagues collaborating on a presentation around a laptop",s:"Presentation design agency vs freelancer: compare cost, speed, skills, risk and quality to decide who should design your next deck, with a practical checklist.",key:["A freelancer suits small, well-defined design jobs where the content is already final.","An agency suits decks that need analysis, writing and design together, or that carry high stakes and fixed deadlines.","The real comparison is total cost and risk, not the hourly or per-slide rate.","Check portfolios, revision terms, file ownership and cover for holidays or illness before choosing.","A short paid test or a clear quote based on your own content is the safest way to decide."],body:`You have a deck to produce, a deadline, and two broad options: hire an individual freelance designer, or hand the work to a specialist agency. Both can produce excellent slides, and both can go badly wrong. The difficulty is that the choice is often made on price alone, which is rarely the factor that decides whether the project succeeds.
+If you would like help turning your data into a board presentation that directors will read, our [Raw Data to Boardroom Deck service](/raw-data-to-boardroom-deck) combines analysis, storytelling and design in one team. We have delivered more than 750 presentation and data projects and are rated 4.9 from over 410 client reviews. [Request a free quote](/get-a-quote?service=Data%20to%20deck) or [book a free 30-minute consultation](/book) to discuss your next board meeting.`,faq:["What should be included in a board presentation? | An executive summary, performance against plan, a KPI scorecard, the cash position and forecast, key risks, a strategic update and clearly structured decisions, with supporting detail in an appendix.","How many slides should a board presentation have? | Most main board presentations work well with ten to twenty slides that can be read in fifteen to twenty minutes, plus an appendix for detailed information.","How do you present a decision to a board? | State the question, explain why it is needed now, show two or three options including doing nothing, give a recommendation with costs and risks, and keep the analysis in the appendix.","When should the board pack be sent? | Typically five to seven days before the meeting, so directors have time to read it and prepare questions. The meeting can then focus on discussion rather than presentation.","Should a board presentation use the same format every time? | Yes, for recurring sections such as the KPI scorecard and financial performance. A consistent format makes trends easier to spot and saves directors time.","What is the difference between a board presentation and a management report? | A management report covers operational detail for the executive team. A board presentation focuses on performance, risk and decisions at the level the board is responsible for."]},{slug:"freelancer-vs-agency-presentation-design",t:"Freelancer vs agency: who should design your presentation?",c:"Presentations",d:"2026-12-17",art:"story",svc:"PowerPoint",img:"/photos/collaboration.webp",alt:"Colleagues collaborating on a presentation around a laptop",s:"Presentation design agency vs freelancer: compare cost, speed, skills, risk and quality to decide who should design your next deck, with a practical checklist.",key:["A freelancer suits small, well-defined design jobs where the content is already final.","An agency suits decks that need analysis, writing and design together, or that carry high stakes and fixed deadlines.","The real comparison is total cost and risk, not the hourly or per-slide rate.","Check portfolios, revision terms, file ownership and cover for holidays or illness before choosing.","A short paid test or a clear quote based on your own content is the safest way to decide."],body:`You have a deck to produce, a deadline, and two broad options: hire an individual freelance designer, or hand the work to a specialist agency. Both can produce excellent slides, and both can go badly wrong. The difficulty is that the choice is often made on price alone, which is rarely the factor that decides whether the project succeeds.
 
 This guide compares the presentation design agency vs freelancer decision on the points that matter in practice: the type of work involved, cost, speed, quality control, risk and ongoing support. By the end you will know which option fits your project and what to check before you sign off a brief.
 
@@ -3424,7 +3424,7 @@ Before comparing providers, be clear about what the work actually involves. Pres
 | New deck from a document or data | Structure, writing, charts and design | An agency or a very experienced freelancer |
 | Template or deck system for a team | Slide masters, layouts, guidance, testing | An agency, or a freelancer with template expertise |
 
-If your content is final and you simply need it to look professional, the skills required are mostly visual. If the content is not yet a story, or the numbers are still in a spreadsheet, you need someone who can analyse, write and design. That combination is harder to find in one person.
+If your content is final and you simply need it to look professional, the skills required are mostly visual. If the content is not yet a story, or the numbers are still in a spreadsheet, you need someone who can analyze, write and design. That combination is harder to find in one person.
 
 ## The case for a freelancer
 
@@ -3451,7 +3451,7 @@ The trade-offs are that an agency may cost more per slide, and you may deal with
 
 ## Presentation design agency vs freelancer: a side-by-side comparison
 
-The table below summarises the usual differences. Individual providers vary, so treat it as a general guide rather than a rule.
+The table below summarizes the usual differences. Individual providers vary, so treat it as a general guide rather than a rule.
 
 | Factor | Freelancer | Agency |
 | Typical price per slide | Lower to mid | Mid to higher |
@@ -3495,7 +3495,7 @@ In these conditions you are buying visual design, and a talented individual can 
 An agency is usually the better choice when one or more of these apply:
 
 1. The content needs structuring, writing or cutting down.
-2. The deck depends on data that still needs analysing or charting.
+2. The deck depends on data that still needs analyzing or charting.
 3. The audience is senior or external, such as investors, a board or a major client.
 4. The deadline is tight or fixed to an event.
 5. You need a template or several related decks, not a single file.
@@ -3544,7 +3544,7 @@ Ask what happens if the designer is unavailable close to the deadline. For a fre
 
 ## A middle route: test before you commit
 
-If you are unsure, run a small test. Ask your shortlisted provider to redesign three representative slides from your deck: one text slide, one chart and one diagram. You will learn how they interpret a brief, how quickly they respond and how well they handle data. For larger programmes, this is a small investment that can prevent an expensive mistake.
+If you are unsure, run a small test. Ask your shortlisted provider to redesign three representative slides from your deck: one text slide, one chart and one diagram. You will learn how they interpret a brief, how quickly they respond and how well they handle data. For larger programs, this is a small investment that can prevent an expensive mistake.
 
 It also helps to look at how each provider handles a redesign of existing material, which is the most common job. Our guide on [how to redesign an old PowerPoint presentation](/blog/redesign-old-powerpoint-presentation) shows what a thorough redesign should include.
 
@@ -3556,7 +3556,7 @@ Hashtarg is a specialist data and presentation team. One team does the analysis,
 
 The presentation design agency vs freelancer question has a simple answer once the job is clear. Choose a freelancer for contained visual work on final content. Choose an agency when the deck needs analysis, writing and design together, when the stakes are high or when the deadline cannot move. In both cases, compare what is included rather than the headline rate, and check portfolio relevance, revisions, file ownership and continuity.
 
-If you would like a second opinion on your project, [request a free quote](/get-a-quote?service=PowerPoint) with your draft attached, or [book a free 30-minute consultation](/book) and we will help you work out the right scope, whoever you choose.`,faq:["Is a presentation design agency more expensive than a freelancer? | Usually the rate per slide is higher, but agencies often include writing, analysis and quality checks. Once your own time and the risk of rework are counted, the total cost can be similar or lower.","When is a freelancer the best choice for presentation design? | When your content is final, the deck is short, the deadline is comfortable and you have seen similar work from that freelancer.","When should I use an agency for my presentation? | When the deck needs structuring, writing or data analysis, when the audience is senior or external, or when the deadline is tight and cannot move.","What should I check before hiring a presentation designer? | Check relevant portfolio examples, the number of revision rounds, delivery dates, file ownership, editable charts and confidentiality arrangements.","Can I test a presentation designer before a large project? | Yes. Ask for a redesign of three representative slides, such as a text slide, a chart and a diagram, to judge quality, speed and communication.","Will I own the editable files after the project? | You should. Confirm in writing that you will receive editable PowerPoint files, native charts and any template or master slides."]},{slug:"web-portal-vs-power-bi",t:"Web portal vs Power BI: which is right for your team?",c:"Web portals",d:"2027-01-01",art:"tools",svc:"Web portals",img:"/work/wp-norvane-logistics.webp",alt:"Custom logistics web portal designed for Norvane Logistics",s:"Web portal vs Power BI compared: reading data versus acting on it, internal versus external users, licences, branding and when to embed reports in a portal.",key:["Power BI is built for reading and exploring data; a web portal is built for doing things with it.","If users need to submit, upload, approve or update records, a portal is usually the right tool.","Internal analysis for licensed Microsoft 365 users usually suits Power BI better.","External users such as clients or suppliers often fit a portal better, for branding and access reasons.","Many teams combine both by embedding Power BI reports inside a custom portal."],body:`When a team outgrows spreadsheets, two options tend to come up. One person suggests Power BI, because the problem looks like reporting. Another suggests a custom web portal, because people need somewhere to log in and see their information. Both can display charts and tables, both can control who sees what, and both can be accessed in a browser. So which do you need?
+If you would like a second opinion on your project, [request a free quote](/get-a-quote?service=PowerPoint) with your draft attached, or [book a free 30-minute consultation](/book) and we will help you work out the right scope, whoever you choose.`,faq:["Is a presentation design agency more expensive than a freelancer? | Usually the rate per slide is higher, but agencies often include writing, analysis and quality checks. Once your own time and the risk of rework are counted, the total cost can be similar or lower.","When is a freelancer the best choice for presentation design? | When your content is final, the deck is short, the deadline is comfortable and you have seen similar work from that freelancer.","When should I use an agency for my presentation? | When the deck needs structuring, writing or data analysis, when the audience is senior or external, or when the deadline is tight and cannot move.","What should I check before hiring a presentation designer? | Check relevant portfolio examples, the number of revision rounds, delivery dates, file ownership, editable charts and confidentiality arrangements.","Can I test a presentation designer before a large project? | Yes. Ask for a redesign of three representative slides, such as a text slide, a chart and a diagram, to judge quality, speed and communication.","Will I own the editable files after the project? | You should. Confirm in writing that you will receive editable PowerPoint files, native charts and any template or master slides."]},{slug:"web-portal-vs-power-bi",t:"Web portal vs Power BI: which is right for your team?",c:"Web portals",d:"2026-12-17",art:"tools",svc:"Web portals",img:"/work/wp-norvane-logistics.webp",alt:"Custom logistics web portal designed for Norvane Logistics",s:"Web portal vs Power BI compared: reading data versus acting on it, internal versus external users, licenses, branding and when to embed reports in a portal.",key:["Power BI is built for reading and exploring data; a web portal is built for doing things with it.","If users need to submit, upload, approve or update records, a portal is usually the right tool.","Internal analysis for licensed Microsoft 365 users usually suits Power BI better.","External users such as clients or suppliers often fit a portal better, for branding and access reasons.","Many teams combine both by embedding Power BI reports inside a custom portal."],body:`When a team outgrows spreadsheets, two options tend to come up. One person suggests Power BI, because the problem looks like reporting. Another suggests a custom web portal, because people need somewhere to log in and see their information. Both can display charts and tables, both can control who sees what, and both can be accessed in a browser. So which do you need?
 
 The web portal vs Power BI decision depends on one central question: do your users mainly need to read and explore data, or do they need to act on it? This guide explains the difference, compares the two on the factors that matter, and shows when combining them is the best answer.
 
@@ -3568,21 +3568,21 @@ The web portal vs Power BI decision depends on one central question: do your use
 
 ::pair Avoid: Choosing on whether the tool can show charts. Both can. | Prefer: Choosing on what users must do after they look at the data.
 
-A simple test is to list the verbs your users need. If they are mainly see, compare, filter and analyse, think Power BI. If they include submit, upload, approve, book, edit or pay, think portal.
+A simple test is to list the verbs your users need. If they are mainly see, compare, filter and analyze, think Power BI. If they include submit, upload, approve, book, edit or pay, think portal.
 
 ## Side-by-side comparison
 
-The table below summarises the typical strengths of each. Individual projects vary, but these patterns hold in most cases.
+The table below summarizes the typical strengths of each. Individual projects vary, but these patterns hold in most cases.
 
 | Factor | Power BI | Custom web portal |
-| Main purpose | Analyse and report on data | Run a process and share information |
+| Main purpose | Analyze and report on data | Run a process and share information |
 | Data direction | Read only for most users | Read and write |
 | Typical users | Internal staff and managers | Clients, suppliers, partners, field staff, or staff |
 | Interactivity | Filtering, drill-through, cross-highlighting | Forms, uploads, workflows, notifications |
 | Branding | Themes within the Power BI interface | Fully your own design and domain |
-| Sign-in | Microsoft organisational accounts | Any method you choose, such as email, single sign-on or magic links |
+| Sign-in | Microsoft organizational accounts | Any method you choose, such as email, single sign-on or magic links |
 | Speed to first version | Fast, if the data is ready | Longer, as it is a software build |
-| Ongoing costs | Licences per user or capacity | Hosting, maintenance and support |
+| Ongoing costs | Licenses per user or capacity | Hosting, maintenance and support |
 | Best for analysts | Yes; self-service exploration | Only for the views you design |
 
 ## When Power BI is the right choice
@@ -3595,7 +3595,7 @@ Power BI is usually the better option when:
 - **Analysts need to explore**, build new views or answer ad hoc questions without a developer.
 - **Speed matters.** A good Power BI report can be delivered much faster than a custom application.
 
-Power BI Desktop is free for building reports, and sharing within an organisation usually uses Power BI Pro or Premium Per User licences, or capacity such as Microsoft Fabric. For internal reporting that is often the most cost-effective route. Our guide to [Power BI dashboard cost](/blog/power-bi-dashboard-cost) explains what a build involves, and our [Power BI dashboards and reports service](/data-analysis-power-bi) covers the full process.
+Power BI Desktop is free for building reports, and sharing within an organization usually uses Power BI Pro or Premium Per User licenses, or capacity such as Microsoft Fabric. For internal reporting that is often the most cost-effective route. Our guide to [Power BI dashboard cost](/blog/power-bi-dashboard-cost) explains what a build involves, and our [Power BI dashboards and reports service](/data-analysis-power-bi) covers the full process.
 
 ### Where Power BI struggles
 
@@ -3608,7 +3608,7 @@ Power BI Desktop is free for building reports, and sharing within an organisatio
 
 A web portal is usually the better option when:
 
-- **Users are outside your organisation**, such as clients checking orders, investors viewing statements or suppliers confirming deliveries.
+- **Users are outside your organization**, such as clients checking orders, investors viewing statements or suppliers confirming deliveries.
 - **Users need to act.** They submit forms, upload files, approve requests or update records.
 - **The experience must carry your brand**, on your own domain, with your own design.
 - **Access rules are complex**, for example a client who can see some projects but not others, with different permissions for different contacts.
@@ -3632,9 +3632,9 @@ Answer these for the specific problem you are trying to solve.
 2. **What must they do?** Reading and exploring points to Power BI. Submitting, uploading and approving points to a portal.
 3. **How important is your brand?** If the experience must feel entirely like your company, a portal gives full control.
 4. **How often will the views change?** Frequently changing analysis suits Power BI. Stable, process-driven screens suit a portal.
-5. **How many users, and what licences do they have?** Large external audiences can make per-user licensing impractical; a portal or an embedded approach may be better.
+5. **How many users, and what licenses do they have?** Large external audiences can make per-user licensing impractical; a portal or an embedded approach may be better.
 
-::bars Example scoring for a client reporting project (illustrative) | External users 9* | Need to act 7 | Brand importance 8 | Frequent new views 3 | Licence fit 4
+::bars Example scoring for a client reporting project (illustrative) | External users 9* | Need to act 7 | Brand importance 8 | Frequent new views 3 | License fit 4
 
 In this illustrative example, the high scores for external users, actions and branding point to a portal, while the analysis needs are modest.
 
@@ -3642,7 +3642,7 @@ In this illustrative example, the high scores for external users, actions and br
 
 Many teams find that the answer is both. A custom portal handles sign-in, branding, documents, forms and workflows, while Power BI provides the analytical pages inside it.
 
-Microsoft supports this through Power BI Embedded and the embed-for-your-customers approach, in which the portal authenticates users itself and displays Power BI reports using capacity paid for by the organisation, so each external user does not need their own Power BI licence. Row-level security can then be applied so each client sees only their own data.
+Microsoft supports this through Power BI Embedded and the embed-for-your-customers approach, in which the portal authenticates users itself and displays Power BI reports using capacity paid for by the organization, so each external user does not need their own Power BI license. Row-level security can then be applied so each client sees only their own data.
 
 This approach works well when:
 
@@ -3669,7 +3669,7 @@ These examples are illustrative. The data behind either option has the biggest e
 
 - **Building a portal for internal reporting.** If directors only need to read figures, Power BI is usually faster and more flexible.
 - **Forcing Power BI to collect data.** If users need to type and submit information regularly, a proper form or portal avoids fragile workarounds.
-- **Ignoring licences for external users.** Plan how clients will sign in and be licensed before committing to a design.
+- **Ignoring licenses for external users.** Plan how clients will sign in and be licensed before committing to a design.
 - **Starting with technology rather than tasks.** Write down what each user needs to do first.
 - **Trying to deliver everything at once.** Launch with the most valuable tasks and extend from there.
 
@@ -3677,7 +3677,7 @@ These examples are illustrative. The data behind either option has the biggest e
 
 The web portal vs Power BI choice comes down to what users must do. Power BI is ideal for internal teams who need to read, compare and explore data. A custom web portal is ideal when users, especially external ones, need to act: submit, upload, approve and communicate, in a branded experience. When you need both, embedding Power BI reports in a portal combines the strengths of each.
 
-If you are unsure which route fits your team, we can help you decide. We build both Power BI reports and custom portals, so our advice is not tied to one tool. [Book a free 30-minute consultation](/book), [request a free quote](/get-a-quote?service=Web%20portals), or explore our [custom web portals](/custom-web-portals) and [Power BI dashboards](/data-analysis-power-bi) pages.`,faq:["What is the difference between a web portal and Power BI? | Power BI is a reporting tool for reading and exploring data. A web portal is an application where users can also act, for example by submitting forms, uploading files or approving requests.","Can clients log in to Power BI? | They can, through guest access or by embedding reports in your own application, but licensing, sign-in and branding need planning. For large external audiences, embedding in a portal is often the better approach.","Can I put Power BI reports inside a web portal? | Yes. Power BI Embedded lets a portal display reports to its own users, with row-level security so each user sees only their own data.","Is a web portal more expensive than Power BI? | Usually, because a portal is a custom software build with design, development, hosting and maintenance. Power BI provides much of that as part of the platform.","Can users enter data in Power BI? | Power BI is designed for reading data. Data entry is possible with add-ons such as Power Apps, but if it is a core requirement a form or portal is usually more reliable.","Which is better for internal management reporting? | Power BI, in most cases. It is faster to build, easier to change and lets analysts explore data without development work."]},{slug:"power-bi-vs-excel",t:"Power BI vs Excel: which does your business need?",c:"Power BI",d:"2026-12-31",art:"tools",svc:"Power BI",img:"/work/bi-tandriq-saas.webp",alt:"Power BI report designed for Tandriq, a SaaS company",s:"Power BI vs Excel compared on data size, refresh, sharing, security and cost, with a simple test to decide which tool fits your reporting today and next year.",key:["Excel is the better tool for modelling, ad hoc analysis and small, personal reports.","Power BI is the better tool when many people need the same refreshed figures with controlled access.","Both tools share Power Query, so work done in Excel is rarely wasted when you move to Power BI.","Most growing businesses end up using both: Excel for thinking, Power BI for publishing.","The deciding factors are audience size, refresh frequency, data volume and security needs, not features."],body:`Almost every business that reports on its numbers reaches the same point. The monthly Excel workbook has grown to a dozen tabs, three people maintain it, nobody is quite sure which version went to the board, and someone suggests moving to Power BI. Someone else replies that Excel works perfectly well. Both are partly right.
+If you are unsure which route fits your team, we can help you decide. We build both Power BI reports and custom portals, so our advice is not tied to one tool. [Book a free 30-minute consultation](/book), [request a free quote](/get-a-quote?service=Web%20portals), or explore our [custom web portals](/custom-web-portals) and [Power BI dashboards](/data-analysis-power-bi) pages.`,faq:["What is the difference between a web portal and Power BI? | Power BI is a reporting tool for reading and exploring data. A web portal is an application where users can also act, for example by submitting forms, uploading files or approving requests.","Can clients log in to Power BI? | They can, through guest access or by embedding reports in your own application, but licensing, sign-in and branding need planning. For large external audiences, embedding in a portal is often the better approach.","Can I put Power BI reports inside a web portal? | Yes. Power BI Embedded lets a portal display reports to its own users, with row-level security so each user sees only their own data.","Is a web portal more expensive than Power BI? | Usually, because a portal is a custom software build with design, development, hosting and maintenance. Power BI provides much of that as part of the platform.","Can users enter data in Power BI? | Power BI is designed for reading data. Data entry is possible with add-ons such as Power Apps, but if it is a core requirement a form or portal is usually more reliable.","Which is better for internal management reporting? | Power BI, in most cases. It is faster to build, easier to change and lets analysts explore data without development work."]},{slug:"power-bi-vs-excel",t:"Power BI vs Excel: which does your business need?",c:"Power BI",d:"2026-12-16",art:"tools",svc:"Power BI",img:"/work/bi-tandriq-saas.webp",alt:"Power BI report designed for Tandriq, a SaaS company",s:"Power BI vs Excel compared on data size, refresh, sharing, security and cost, with a simple test to decide which tool fits your reporting today and next year.",key:["Excel is the better tool for modeling, ad hoc analysis and small, personal reports.","Power BI is the better tool when many people need the same refreshed figures with controlled access.","Both tools share Power Query, so work done in Excel is rarely wasted when you move to Power BI.","Most growing businesses end up using both: Excel for thinking, Power BI for publishing.","The deciding factors are audience size, refresh frequency, data volume and security needs, not features."],body:`Almost every business that reports on its numbers reaches the same point. The monthly Excel workbook has grown to a dozen tabs, three people maintain it, nobody is quite sure which version went to the board, and someone suggests moving to Power BI. Someone else replies that Excel works perfectly well. Both are partly right.
 
 The Power BI vs Excel question is not about which tool is better. It is about which tool suits the job you are asking it to do, for the people who will read the result. This guide sets out the real differences, gives you a simple test to apply to your own reporting, and explains how the two tools work together, so you can make the decision with confidence rather than on instinct.
 
@@ -3687,7 +3687,7 @@ Use **Excel** when one person or a small team needs to explore data, build a mod
 
 Use **Power BI** when the same figures need to reach many people, refresh automatically, stay consistent across departments and be protected so that each reader sees only what they should. Power BI is built for publishing trusted numbers at scale, not for free-form calculation.
 
-If your situation sits somewhere between the two, you are in good company. Most organisations that adopt Power BI keep Excel for budgeting, forecasting and quick questions, and use Power BI for the reports that everyone relies on.
+If your situation sits somewhere between the two, you are in good company. Most organizations that adopt Power BI keep Excel for budgeting, forecasting and quick questions, and use Power BI for the reports that everyone relies on.
 
 ## What each tool was designed to do
 
@@ -3699,7 +3699,7 @@ Excel is a grid in which any cell can hold a value or a formula. That freedom is
 
 The same freedom becomes a weakness when a workbook is shared widely. Formulas can be overwritten, ranges can drift, and copies multiply by email. Excel can connect to data sources and refresh, but it was not designed to be the single source of truth for fifty readers.
 
-### Power BI: a publishing and modelling platform
+### Power BI: a publishing and modeling platform
 
 Power BI separates the data from the report. Data is loaded and shaped with Power Query, stored in a compressed data model, and calculated with measures written in DAX. Reports sit on top of that model and are published to the Power BI service, where they refresh on a schedule and are shared with controlled permissions.
 
@@ -3710,13 +3710,13 @@ That structure makes Power BI less flexible for one-off calculation but far more
 The table below compares the two tools on the points that usually matter most to a business. It describes typical use, not every edge case.
 
 | Factor | Excel | Power BI |
-| Best for | Analysis, modelling, scenarios | Shared, refreshed dashboards |
+| Best for | Analysis, modeling, scenarios | Shared, refreshed dashboards |
 | Data volume | Comfortable up to hundreds of thousands of rows on a sheet; more with the Data Model | Millions of rows in a compressed model |
 | Refresh | Manual, or scripted with Power Query and some automation | Scheduled refresh in the Power BI service |
 | Sharing | Files by email, SharePoint or Teams | Workspaces, apps and links with permissions |
 | Security | File-level passwords and permissions | Row-level security so each reader sees their own data |
 | Interactivity | Slicers and pivot charts | Cross-filtering, drill-through, tooltips, bookmarks |
-| Learning curve | Familiar to most staff | Desktop is approachable; good modelling and DAX take practice |
+| Learning curve | Familiar to most staff | Desktop is approachable; good modeling and DAX take practice |
 | Mobile viewing | Limited | Dedicated mobile layout and app |
 
 ## Five questions to decide between Power BI and Excel
@@ -3729,7 +3729,7 @@ Rather than comparing features in the abstract, answer these five questions abou
 4. **Do different readers need different views?** If regional managers should see only their region, row-level security in Power BI handles this cleanly. In Excel it usually means maintaining separate files.
 5. **Does it combine several sources?** Joining an accounting export, a CRM extract and a spreadsheet of targets every month is exactly what Power Query and a data model are designed for.
 
-If you answered in favour of Power BI on three or more questions, it is probably time to move that report. If you answered mostly in favour of Excel, improving the workbook is likely the better investment.
+If you answered in favor of Power BI on three or more questions, it is probably time to move that report. If you answered mostly in favor of Excel, improving the workbook is likely the better investment.
 
 ::bars Example scoring for a monthly sales report (illustrative) | Readers 8* | Refresh 7 | Data volume 5 | Separate views 9* | Sources 6
 
@@ -3738,7 +3738,7 @@ If you answered in favour of Power BI on three or more questions, it is probably
 It is worth being clear about the jobs Excel does better, because moving them into Power BI often makes life harder rather than easier.
 
 - **Budgeting and forecasting.** Entering assumptions and seeing the effect immediately is natural in a grid. Power BI is a reporting tool, not a data-entry tool.
-- **What-if modelling.** Scenario tables, goal seek and sensitivity analysis are quicker to build and explain in Excel.
+- **What-if modeling.** Scenario tables, goal seek and sensitivity analysis are quicker to build and explain in Excel.
 - **One-off investigations.** If a director asks why margins dipped in March, a pivot table answers it in minutes.
 - **Small, stable reports.** A single-page summary for a small team that changes once a month rarely justifies a new platform.
 - **Working files for accountants.** Reconciliations and journals benefit from visible, auditable cell-by-cell logic.
@@ -3763,7 +3763,7 @@ If that sounds familiar, our [Power BI dashboard service](/data-analysis-power-b
 
 Cost is often the first objection in any Power BI vs Excel discussion, and it is usually smaller than people expect.
 
-Power BI Desktop, the application in which reports are built, is free to download. Sharing reports through the Power BI service generally requires each author and reader to have a paid licence such as Power BI Pro or Premium Per User, or for the organisation to use a capacity-based option such as Microsoft Fabric capacity, which allows broader distribution. Many organisations already have Pro included in their Microsoft 365 plan. Licensing changes from time to time, so check the current terms with Microsoft or your licensing partner before you budget.
+Power BI Desktop, the application in which reports are built, is free to download. Sharing reports through the Power BI service generally requires each author and reader to have a paid license such as Power BI Pro or Premium Per User, or for the organization to use a capacity-based option such as Microsoft Fabric capacity, which allows broader distribution. Many organizations already have Pro included in their Microsoft 365 plan. Licensing changes from time to time, so check the current terms with Microsoft or your licensing partner before you budget.
 
 Excel is usually already paid for as part of Microsoft 365. Its hidden cost is staff time: the hours spent each month refreshing, reconciling and distributing files, and the occasional cost of a decision made on an out-of-date version.
 
@@ -3773,13 +3773,13 @@ The more useful Power BI vs Excel comparison is therefore total effort. A simple
 | Monthly preparation | 10 hours | 1 hour of checks |
 | Set-up effort | Already built | One-off build project |
 | Version errors | Occasional | Rare, single source |
-| Licences | Existing Microsoft 365 | Pro or similar for those who share and view |
+| Licenses | Existing Microsoft 365 | Pro or similar for those who share and view |
 
 For a fuller breakdown of what drives the cost of a build, see [how much a Power BI dashboard costs](/blog/power-bi-dashboard-cost).
 
 ## How Excel and Power BI work together
 
-The choice is rarely either one or the other. The two tools share more than most people realise.
+The choice is rarely either one or the other. The two tools share more than most people realize.
 
 ### The same Power Query engine
 
@@ -3789,11 +3789,11 @@ Power Query in Excel and Power Query in Power BI use the same language, called M
 
 Power BI connects directly to Excel workbooks, including files stored in SharePoint or OneDrive. Targets, budgets and mapping tables that the finance team maintains in Excel can feed straight into a Power BI model. Our guide on [connecting Excel to Power BI](/blog/connect-excel-to-power-bi) explains how to set this up so that refresh keeps working.
 
-### Analyse in Excel
+### Analyze in Excel
 
-Power BI also works in the other direction. With the right licence, users can connect Excel to a published Power BI semantic model and build pivot tables on top of it. Analysts keep the familiar grid while using the same governed measures as everyone else.
+Power BI also works in the other direction. With the right license, users can connect Excel to a published Power BI semantic model and build pivot tables on top of it. Analysts keep the familiar grid while using the same governed measures as everyone else.
 
-::pair Avoid: Rebuilding every Excel report in Power BI at once. | Prefer: Moving the most widely read, most frequently refreshed report first, and keeping Excel for modelling.
+::pair Avoid: Rebuilding every Excel report in Power BI at once. | Prefer: Moving the most widely read, most frequently refreshed report first, and keeping Excel for modeling.
 
 ## A practical migration path
 
@@ -3815,15 +3815,15 @@ A few patterns appear again and again.
 
 - **Treating Power BI as a prettier Excel.** Copying a busy spreadsheet layout onto a Power BI page produces a slow, crowded report. Start from the questions the reader needs answered.
 - **Skipping the data model.** Loading one large flat table and writing complicated DAX to compensate leads to slow reports and fragile measures.
-- **Ignoring licences until launch.** Decide early who will view the report and how they will be licensed.
+- **Ignoring licenses until launch.** Decide early who will view the report and how they will be licensed.
 - **Expecting Power BI to replace planning.** Budgets and forecasts still need a place where people can type numbers.
 - **Abandoning Excel skills.** The analysts who understand your workbooks are the best people to define the measures in Power BI.
 
 ## Next steps
 
-The Power BI vs Excel decision comes down to audience, refresh, volume, security and sources. Excel remains the best tool for thinking, modelling and small reports. Power BI is the better tool once many people depend on the same figures every week. Most businesses benefit from both, with Power Query linking them.
+The Power BI vs Excel decision comes down to audience, refresh, volume, security and sources. Excel remains the best tool for thinking, modeling and small reports. Power BI is the better tool once many people depend on the same figures every week. Most businesses benefit from both, with Power Query linking them.
 
-If you are unsure where your reporting sits, we can review it with you. Our team has delivered more than 750 presentation and data projects, and one team handles the analysis, the story and the design. [Book a free 30-minute consultation](/book) to talk it through, or [request a free quote](/get-a-quote?service=Power%20BI) for your first Power BI report. You can also see examples of our work on the [Power BI dashboards and reports page](/data-analysis-power-bi).`,faq:["Is Power BI better than Excel? | Neither is better in general. Excel is better for modelling and one-off analysis, while Power BI is better for shared, regularly refreshed reports with many readers and controlled access.","Can Power BI replace Excel completely? | Rarely. Most businesses keep Excel for budgeting, forecasting and quick analysis, and use Power BI to publish the reports that many people rely on.","Is Power BI free? | Power BI Desktop is free to download and use for building reports. Sharing reports with others through the Power BI service usually requires paid licences such as Pro or Premium Per User, or a capacity option.","Do I need to learn DAX to use Power BI? | Basic reports need very little DAX. Reliable business reporting usually needs a set of well-written measures, which is where most of the skill lies.","Can Power BI use my existing Excel files? | Yes. Power BI connects directly to Excel workbooks, including files in SharePoint and OneDrive, and the Power Query steps you built in Excel can usually be reused.","How long does it take to move a report from Excel to Power BI? | It depends on the number of sources and how clean they are. A single, well-defined report with tidy data can often be rebuilt quickly, while messy sources take longer to prepare."]},{slug:"sales-dashboard-in-excel",t:"How to build a sales dashboard in Excel: a step-by-step guide",c:"Excel",d:"2026-12-31",art:"visuals",svc:"Excel",img:"/work/xl-saffrelle-kitchens.webp",alt:"Excel sales dashboard designed for Saffrelle Kitchens restaurants",s:"Build a sales dashboard in Excel that answers real questions: clean data, SUMIFS and XLOOKUP measures, clear charts, slicers and a one-click monthly refresh.",key:["Decide the five or six questions the dashboard must answer before you build anything.","Keep raw sales data in one Excel table and do every calculation on a separate sheet.","Use SUMIFS, XLOOKUP and LET for the headline figures and PivotTables with slicers for exploration.","Compare every number with a target or the previous period so the reader knows whether it is good.","Design for a five-second read: headline figures at the top, trends in the middle, detail at the bottom."],body:`Most sales teams already have the numbers. What they lack is a single view that shows, in a few seconds, whether the month is on track, which products and regions are driving the result, and where attention is needed. A sales dashboard in Excel can do that without new software, but only if it is planned around the questions people actually ask.
+If you are unsure where your reporting sits, we can review it with you. Our team has delivered more than 750 presentation and data projects, and one team handles the analysis, the story and the design. [Book a free 30-minute consultation](/book) to talk it through, or [request a free quote](/get-a-quote?service=Power%20BI) for your first Power BI report. You can also see examples of our work on the [Power BI dashboards and reports page](/data-analysis-power-bi).`,faq:["Is Power BI better than Excel? | Neither is better in general. Excel is better for modeling and one-off analysis, while Power BI is better for shared, regularly refreshed reports with many readers and controlled access.","Can Power BI replace Excel completely? | Rarely. Most businesses keep Excel for budgeting, forecasting and quick analysis, and use Power BI to publish the reports that many people rely on.","Is Power BI free? | Power BI Desktop is free to download and use for building reports. Sharing reports with others through the Power BI service usually requires paid licenses such as Pro or Premium Per User, or a capacity option.","Do I need to learn DAX to use Power BI? | Basic reports need very little DAX. Reliable business reporting usually needs a set of well-written measures, which is where most of the skill lies.","Can Power BI use my existing Excel files? | Yes. Power BI connects directly to Excel workbooks, including files in SharePoint and OneDrive, and the Power Query steps you built in Excel can usually be reused.","How long does it take to move a report from Excel to Power BI? | It depends on the number of sources and how clean they are. A single, well-defined report with tidy data can often be rebuilt quickly, while messy sources take longer to prepare."]},{slug:"sales-dashboard-in-excel",t:"How to build a sales dashboard in Excel: a step-by-step guide",c:"Excel",d:"2026-12-16",art:"visuals",svc:"Excel",img:"/work/xl-saffrelle-kitchens.webp",alt:"Excel sales dashboard designed for Saffrelle Kitchens restaurants",s:"Build a sales dashboard in Excel that answers real questions: clean data, SUMIFS and XLOOKUP measures, clear charts, slicers and a one-click monthly refresh.",key:["Decide the five or six questions the dashboard must answer before you build anything.","Keep raw sales data in one Excel table and do every calculation on a separate sheet.","Use SUMIFS, XLOOKUP and LET for the headline figures and PivotTables with slicers for exploration.","Compare every number with a target or the previous period so the reader knows whether it is good.","Design for a five-second read: headline figures at the top, trends in the middle, detail at the bottom."],body:`Most sales teams already have the numbers. What they lack is a single view that shows, in a few seconds, whether the month is on track, which products and regions are driving the result, and where attention is needed. A sales dashboard in Excel can do that without new software, but only if it is planned around the questions people actually ask.
 
 This guide walks through the full process we use when building dashboards for clients: agreeing what the dashboard is for, preparing the data, writing the formulas, choosing the charts, adding filters and making the whole thing refresh with one click. Every step works in Microsoft 365 and most of it works in Excel 2019 and 2021.
 
@@ -3925,14 +3925,14 @@ The charts in a sales dashboard in Excel should be the plainest ones that answer
 
 - **Revenue over time:** a column chart for actual revenue with a line for target. Use **Insert > Combo Chart** and set the target series to a line.
 - **Region, product or sales person:** horizontal bars sorted from largest to smallest.
-- **Mix of revenue:** a 100 per cent stacked bar if there are only a few categories; otherwise a sorted bar chart.
+- **Mix of revenue:** a 100 percent stacked bar if there are only a few categories; otherwise a sorted bar chart.
 - **Trend inside a table:** sparklines from **Insert > Sparklines > Line**, placed next to each product row.
 
 ::bars Example: where a sales manager looks first (illustrative) | Headline cards 90* | Trend chart 70 | Region bars 55 | Detail table 30
 
-Remove chart borders, gridlines and 3D effects. Label the bars directly rather than relying on a legend, and use one strong colour for the item the title talks about with grey for the rest.
+Remove chart borders, gridlines and 3D effects. Label the bars directly rather than relying on a legend, and use one strong color for the item the title talks about with gray for the rest.
 
-::pair Avoid: Twelve colourful pie charts, one for each month. | Prefer: One line chart of monthly revenue against target, with the current month highlighted.
+::pair Avoid: Twelve colorful pie charts, one for each month. | Prefer: One line chart of monthly revenue against target, with the current month highlighted.
 
 ## Design the sales dashboard in Excel for a five-second read
 
@@ -3942,7 +3942,7 @@ The reader should know whether the month is good or bad within five seconds. A f
 - Use conditional formatting sparingly. **Home > Conditional Formatting > Icon Sets** can add arrows, but too many icons become noise.
 - Keep a consistent number format: thousands with a 'k' suffix for cards, full values in tables. A custom format such as #,##0,"k" divides by a thousand for display only.
 - Align cards and charts to the same grid. Hold **Alt** while dragging a chart to snap it to cell edges.
-- Limit the palette to one brand colour, one accent and greys. Our article on [dashboard colour best practice](/blog/dashboard-colour-best-practice) has a simple system.
+- Limit the palette to one brand color, one accent and greys. Our article on [dashboard color best practice](/blog/dashboard-colour-best-practice) has a simple system.
 
 Add a small note in the corner showing the data source and the date of the last refresh. A formula such as ="Data to "&TEXT(MAX(Sales[Date]),"d mmm yyyy") updates automatically and answers the most common question in any sales meeting: how current is this?
 
@@ -3960,7 +3960,7 @@ Finally, protect the work. Lock the formula cells, then use **Review > Protect S
 - **Hard-coded numbers.** Typing a figure into a card instead of calculating it creates errors the next month.
 - **Too many charts.** If people need a walkthrough before they can read the page, it has too much on it.
 - **Mixed date logic.** Make sure every measure uses the same definition of the month, ideally driven by one SelMonth cell.
-- **Merged cells.** They break sorting and copying. Use **Format Cells > Alignment > Centre Across Selection** instead.
+- **Merged cells.** They break sorting and copying. Use **Format Cells > Alignment > Center Across Selection** instead.
 
 ### A quick checklist before you share it
 
@@ -3976,7 +3976,7 @@ If the answer to all five is yes, the dashboard is ready for the monthly sales m
 
 A good sales dashboard in Excel is planned around a few questions, built on one clean table, calculated with auditable formulas such as SUMIFS, XLOOKUP and GETPIVOTDATA, and designed so the main message is visible at a glance. Once it refreshes in one click, it becomes the version of the truth the whole team works from.
 
-If you would like a dashboard built for your own sales data, our [Excel data analysis and dashboard service](/data-analysis-excel) handles the cleaning, the calculations and the design in one go. Most projects are delivered within 48 to 72 hours, with three rounds of revisions included. [Request a free quote](/get-a-quote?service=Excel) or [book a free 30-minute consultation](/book) to talk it through.`,faq:["What should a sales dashboard in Excel include? | The headline figures for revenue, orders, average order value and margin, each compared with target or last year, plus a monthly trend and sorted breakdowns by region, product or sales person.","Do I need Power BI to build a sales dashboard? | No. Excel handles most sales dashboards well with tables, PivotTables, slicers and Power Query. Power BI becomes useful when data is very large, comes from many systems or needs to be shared with many users online.","Which Excel formulas are most useful for sales dashboards? | SUMIFS and COUNTIFS for totals by period and category, XLOOKUP for targets and reference data, LET for readable calculations and GETPIVOTDATA for pulling values from PivotTables.","How do I make my Excel sales dashboard update automatically? | Load the sales export through Power Query, keep it in a named table and build every chart from that table. Each month, replace the source file and choose Data, then Refresh All.","How do I make one slicer filter several charts? | Select the slicer, choose Report Connections on the Slicer tab and tick every PivotTable that should respond. All PivotTables must be built from the same data source.","How long does it take to build a sales dashboard in Excel? | A simple version can be built in a day if the data is clean. Most of the time usually goes into preparing the data and agreeing which questions the dashboard should answer."]},{slug:"powerpoint-presentation-design-cost",t:"How much does PowerPoint presentation design cost?",c:"Presentations",d:"2026-12-30",art:"pitch",svc:"PowerPoint",img:"/work/pp-fennimark-group.webp",alt:"PowerPoint presentation slides designed for Fennimark Group, a finance company",s:"PowerPoint presentation design cost depends on slide count, content work, charts and deadlines. See typical price ranges and how to get an accurate quote.",key:["PowerPoint presentation design cost is driven mainly by slide count, the amount of content work and the complexity of charts and diagrams.","Per-slide pricing suits simple redesigns, while project pricing suits decks that need writing, data analysis or a new template.","Tight deadlines, extra revision rounds and animation usually add to the price.","A clear brief with final content is the most reliable way to reduce the cost without reducing the quality.","Compare quotes by what is included, not by the headline figure."],body:`Ask five designers what a presentation costs and you will hear five different answers, often without an explanation of what sits behind the number. That makes it difficult to set a budget, compare quotes fairly or know whether a low price will turn into extra charges later.
+If you would like a dashboard built for your own sales data, our [Excel data analysis and dashboard service](/data-analysis-excel) handles the cleaning, the calculations and the design in one go. Most projects are delivered within 48 to 72 hours, with three rounds of revisions included. [Request a free quote](/get-a-quote?service=Excel) or [book a free 30-minute consultation](/book) to talk it through.`,faq:["What should a sales dashboard in Excel include? | The headline figures for revenue, orders, average order value and margin, each compared with target or last year, plus a monthly trend and sorted breakdowns by region, product or sales person.","Do I need Power BI to build a sales dashboard? | No. Excel handles most sales dashboards well with tables, PivotTables, slicers and Power Query. Power BI becomes useful when data is very large, comes from many systems or needs to be shared with many users online.","Which Excel formulas are most useful for sales dashboards? | SUMIFS and COUNTIFS for totals by period and category, XLOOKUP for targets and reference data, LET for readable calculations and GETPIVOTDATA for pulling values from PivotTables.","How do I make my Excel sales dashboard update automatically? | Load the sales export through Power Query, keep it in a named table and build every chart from that table. Each month, replace the source file and choose Data, then Refresh All.","How do I make one slicer filter several charts? | Select the slicer, choose Report Connections on the Slicer tab and tick every PivotTable that should respond. All PivotTables must be built from the same data source.","How long does it take to build a sales dashboard in Excel? | A simple version can be built in a day if the data is clean. Most of the time usually goes into preparing the data and agreeing which questions the dashboard should answer."]},{slug:"powerpoint-presentation-design-cost",t:"How much does PowerPoint presentation design cost?",c:"Presentations",d:"2026-12-15",art:"pitch",svc:"PowerPoint",img:"/work/pp-fennimark-group.webp",alt:"PowerPoint presentation slides designed for Fennimark Group, a finance company",s:"PowerPoint presentation design cost depends on slide count, content work, charts and deadlines. See typical price ranges and how to get an accurate quote.",key:["PowerPoint presentation design cost is driven mainly by slide count, the amount of content work and the complexity of charts and diagrams.","Per-slide pricing suits simple redesigns, while project pricing suits decks that need writing, data analysis or a new template.","Tight deadlines, extra revision rounds and animation usually add to the price.","A clear brief with final content is the most reliable way to reduce the cost without reducing the quality.","Compare quotes by what is included, not by the headline figure."],body:`Ask five designers what a presentation costs and you will hear five different answers, often without an explanation of what sits behind the number. That makes it difficult to set a budget, compare quotes fairly or know whether a low price will turn into extra charges later.
 
 This guide explains what drives PowerPoint presentation design cost, gives broad market ranges you can use for planning, and shows how to prepare a brief that gets you an accurate quote first time. The figures here are general ranges seen across the market, not fixed prices, and they vary by country, provider and project.
 
@@ -3985,8 +3985,8 @@ This guide explains what drives PowerPoint presentation design cost, gives broad
 A finished deck looks like a set of slides, but the price covers several kinds of work. Understanding them is the quickest way to make sense of any quote.
 
 - **Content structure.** Deciding what goes on each slide, in what order, and what can be cut. On a messy draft this can take longer than the design itself.
-- **Visual design.** Layout, typography, colour, icons and images, applied consistently across every slide.
-- **Data visualisation.** Turning tables and spreadsheets into charts that make one clear point each.
+- **Visual design.** Layout, typography, color, icons and images, applied consistently across every slide.
+- **Data visualization.** Turning tables and spreadsheets into charts that make one clear point each.
 - **Diagrams and custom graphics.** Process flows, timelines, org charts, maps and illustrations.
 - **Template building.** Slide masters and layouts so your team can produce new slides that match.
 - **Revisions and project management.** Rounds of feedback, file preparation and handover.
@@ -4009,7 +4009,7 @@ This is the factor clients most often underestimate. If the designer has to rest
 
 ### 4. Template or one-off deck
 
-A one-off deck can be built directly. A reusable template needs slide masters, named layouts, colour and font themes and placeholder behaviour that survives other people editing it. That engineering takes time and is usually quoted separately. See [how to create a PowerPoint template your team will use](/blog/powerpoint-template-for-teams) for what a good template includes.
+A one-off deck can be built directly. A reusable template needs slide masters, named layouts, color and font themes and placeholder behavior that survives other people editing it. That engineering takes time and is usually quoted separately. See [how to create a PowerPoint template your team will use](/blog/powerpoint-template-for-teams) for what a good template includes.
 
 ### 5. Deadline
 
@@ -4042,7 +4042,7 @@ Both models are legitimate. The right one depends on how predictable your projec
 
 Per-slide pricing is easy to compare and works well when you already know exactly what each slide should say. Project pricing is better when the scope includes thinking as well as making, because it puts a single figure on the outcome rather than on the number of pages. On our [PowerPoint design service](/powerpoint-presentation), for example, decks that need writing or data work are quoted as a single project figure. If a provider offers a project price, ask what assumptions it is based on, such as the maximum slide count and the number of revision rounds.
 
-If you would rather skip the comparison work, [request a free quote](/get-a-quote?service=PowerPoint) with your draft attached and we will reply within a few hours with a clear, itemised figure.
+If you would rather skip the comparison work, [request a free quote](/get-a-quote?service=PowerPoint) with your draft attached and we will reply within a few hours with a clear, itemized figure.
 
 ## How much should a pitch deck, sales deck or board pack cost?
 
@@ -4058,7 +4058,7 @@ Usually 10 to 20 slides plus a set of optional slides for different audiences. B
 
 ### Board and investor reporting
 
-Heavy on data. The cost depends on how many charts are needed and whether the numbers arrive analysed or raw. If someone has to build the analysis first, that is often the largest part of the job.
+Heavy on data. The cost depends on how many charts are needed and whether the numbers arrive analyzed or raw. If someone has to build the analysis first, that is often the largest part of the job.
 
 ### Company profiles and training decks
 
@@ -4069,8 +4069,8 @@ Often longer, with repeating layouts. A good template brings the cost per slide 
 A low headline price is only good value if it covers what you need, and extras added later can change the real PowerPoint presentation design cost considerably. Before accepting a quote, check these points.
 
 1. **Revision limits.** How many rounds are included, and what does an extra round cost?
-2. **Stock images and icons.** Are licences included, or will they be charged separately?
-3. **Fonts.** Will the deck use fonts that everyone in your organisation has, or will it break on other computers?
+2. **Stock images and icons.** Are licenses included, or will they be charged separately?
+3. **Fonts.** Will the deck use fonts that everyone in your organization has, or will it break on other computers?
 4. **Editable charts.** Are charts native PowerPoint charts you can update, or flattened images?
 5. **Source files.** Do you receive the editable .pptx, any template file and the image assets?
 6. **Turnaround.** Is the quoted date guaranteed, and is there a fee for faster delivery?
@@ -4082,7 +4082,7 @@ A quote that answers all seven questions clearly is far easier to compare than o
 
 Most of the savings on PowerPoint presentation design cost come from preparation, not negotiation.
 
-- **Finalise the content first.** Get internal sign-off on the text and the numbers before the designer starts. Changes to approved design are the most expensive changes.
+- **Finalize the content first.** Get internal sign-off on the text and the numbers before the designer starts. Changes to approved design are the most expensive changes.
 - **Write a short brief.** Audience, purpose, the one thing they should remember, deadline and brand guidelines. Our guide on [how to brief a presentation designer](/blog/how-to-brief-a-presentation-designer) gives a ready-made structure.
 - **Cut slides that do not earn their place.** Move detail into an appendix or a handout.
 - **Provide clean data.** Send the spreadsheet behind each chart, with the figures you want shown clearly marked.
@@ -4114,7 +4114,7 @@ We have delivered more than 750 presentation and data projects and are rated 4.9
 
 PowerPoint presentation design cost comes down to a handful of factors: how many slides you need, how complex they are, how ready your content is, whether you need a reusable template and how soon you need it. Broad market ranges help with budgeting, but they cannot replace a quote based on your own material.
 
-To get an accurate figure, gather your draft slides or document, any data, your brand guidelines and your deadline. Then [request a free quote for PowerPoint design](/get-a-quote?service=PowerPoint) and we will reply within a few hours. If you would like to talk through the scope first, [book a free 30-minute consultation](/book).`,faq:["How much does PowerPoint presentation design cost per slide? | Broad market rates range from around $10 per slide for simple budget redesigns to $150 or more per slide for custom design with charts and diagrams. The figure depends on complexity, content readiness and the provider.","Is it cheaper to pay per slide or per project? | Per-slide pricing is usually cheaper for straightforward redesigns of finished content. A project price is often better value when the work includes writing, data analysis or a template.","Why do presentation design quotes vary so much? | Quotes include different amounts of work, such as content restructuring, chart building, revision rounds and source files. Compare what each quote includes rather than the total alone.","How can I reduce the cost of a presentation design project? | Finalise and approve your content before design starts, send clean data and a short brief, and give consolidated feedback from one person. Allowing a few extra days also avoids rush fees.","Does a PowerPoint template cost more than a one-off deck? | Usually, yes. A template needs slide masters, layouts and theme settings that work when other people edit them, which takes more time than designing a single deck.","How long does a professional presentation design take? | It depends on scope, but many standard decks can be completed within a few working days. Hashtarg delivers most projects within 48 to 72 hours."]},{slug:"present-financial-data-to-non-finance-people",t:"How to present financial data to non-finance people",c:"Data",d:"2026-12-30",art:"visuals",svc:"Data to deck",img:"/work/dd-thornquay-insurance.webp",alt:"Boardroom deck built from insurance data for Thornquay Insurance",s:"Learn how to present financial data to non-finance people: plain language, one message per slide, the right charts and a structure that leads to decisions.",key:["Start with the decision the audience has to make, not with the accounts.","Translate every financial term into what it means for the business in plain words.","Show one number per slide and compare it with something the audience already knows.","Use bridges, sorted bars and simple trend lines instead of dense tables.","Keep the full detail in an appendix so the main story stays short."],body:`Most finance teams know their numbers far better than anyone else in the room. The difficulty is not accuracy. It is that a profit and loss summary, a cash flow forecast or a variance report is written in a language that sales directors, operations managers, trustees and department heads do not use every day. When those people cannot follow the figures, they either switch off or make decisions without them.
+To get an accurate figure, gather your draft slides or document, any data, your brand guidelines and your deadline. Then [request a free quote for PowerPoint design](/get-a-quote?service=PowerPoint) and we will reply within a few hours. If you would like to talk through the scope first, [book a free 30-minute consultation](/book).`,faq:["How much does PowerPoint presentation design cost per slide? | Broad market rates range from around $10 per slide for simple budget redesigns to $150 or more per slide for custom design with charts and diagrams. The figure depends on complexity, content readiness and the provider.","Is it cheaper to pay per slide or per project? | Per-slide pricing is usually cheaper for straightforward redesigns of finished content. A project price is often better value when the work includes writing, data analysis or a template.","Why do presentation design quotes vary so much? | Quotes include different amounts of work, such as content restructuring, chart building, revision rounds and source files. Compare what each quote includes rather than the total alone.","How can I reduce the cost of a presentation design project? | Finalize and approve your content before design starts, send clean data and a short brief, and give consolidated feedback from one person. Allowing a few extra days also avoids rush fees.","Does a PowerPoint template cost more than a one-off deck? | Usually, yes. A template needs slide masters, layouts and theme settings that work when other people edit them, which takes more time than designing a single deck.","How long does a professional presentation design take? | It depends on scope, but many standard decks can be completed within a few working days. Hashtarg delivers most projects within 48 to 72 hours."]},{slug:"present-financial-data-to-non-finance-people",t:"How to present financial data to non-finance people",c:"Data",d:"2026-12-15",art:"visuals",svc:"Data to deck",img:"/work/dd-thornquay-insurance.webp",alt:"Boardroom deck built from insurance data for Thornquay Insurance",s:"Learn how to present financial data to non-finance people: plain language, one message per slide, the right charts and a structure that leads to decisions.",key:["Start with the decision the audience has to make, not with the accounts.","Translate every financial term into what it means for the business in plain words.","Show one number per slide and compare it with something the audience already knows.","Use bridges, sorted bars and simple trend lines instead of dense tables.","Keep the full detail in an appendix so the main story stays short."],body:`Most finance teams know their numbers far better than anyone else in the room. The difficulty is not accuracy. It is that a profit and loss summary, a cash flow forecast or a variance report is written in a language that sales directors, operations managers, trustees and department heads do not use every day. When those people cannot follow the figures, they either switch off or make decisions without them.
 
 This guide explains how to present financial data to non-finance people so that they understand it, trust it and act on it. It covers the structure of the presentation, the words to use, the charts that work and the mistakes that make good numbers feel confusing.
 
@@ -4198,7 +4198,7 @@ Use a line chart for cash, revenue or headcount over time. Add the budget or tar
 
 If the audience genuinely needs exact values, such as budget holders checking their own lines, use a clean table with right-aligned numbers, consistent decimals and the important row in bold. Keep it to the rows that matter for this meeting.
 
-### Use comparisons and context the audience recognises
+### Use comparisons and context the audience recognizes
 
 A number becomes meaningful when it is compared with something. The most useful comparisons for non-finance people are:
 
@@ -4230,13 +4230,13 @@ If you have the figures but not the time to shape them into a clear story, you c
 
 Good design is not decoration. On financial slides it decides whether people see the right number first.
 
-- **Use colour for meaning only.** One highlight colour for the figure you are discussing and grey for everything else. Avoid using red and green as the only difference, because some people cannot distinguish them.
+- **Use color for meaning only.** One highlight color for the figure you are discussing and gray for everything else. Avoid using red and green as the only difference, because some people cannot distinguish them.
 - **Put negative numbers in brackets or with a minus sign consistently**, and explain the convention once.
 - **Label directly.** Put values and labels next to bars and lines rather than in a separate legend.
 - **Keep the same scale** when comparing charts side by side, or the audience will draw the wrong conclusion.
 - **Write units in the headline or axis**, such as thousands or millions, so nobody has to guess.
 
-Our article on [dashboard colour best practice](/blog/dashboard-colour-best-practice) explains how to choose a restrained palette that works in print and on screen.
+Our article on [dashboard color best practice](/blog/dashboard-colour-best-practice) explains how to choose a restrained palette that works in print and on screen.
 
 ## How to handle questions about the numbers
 
@@ -4267,7 +4267,7 @@ Run through these points before the meeting:
 2. Does every slide headline say what the number means?
 3. Is every figure compared with a plan, last year or a unit cost?
 4. Have you replaced or explained every technical term?
-5. Are the charts sorted, labelled and consistent in scale?
+5. Are the charts sorted, labeled and consistent in scale?
 6. Is the detailed data in the appendix rather than in the main story?
 7. Is the decision you need clearly written on the final slide?
 
@@ -4295,21 +4295,21 @@ Write down what the reader should be able to answer after looking at the chart. 
 
 People judge length very accurately, which is why bars are the safest choice for comparison. Horizontal bars leave room for long labels. Sort them by value and highlight only the one the text discusses.
 
-::bars Example: enquiries by channel | Referral 128* | Search 96 | Social 61 | Events 34
+::bars Example: inquiries by channel | Referral 128* | Search 96 | Social 61 | Events 34
 
 Always start the axis of a bar chart at zero. The length of the bar is the message, and a shortened axis changes it.
 
 ## Showing change: use a line
 
-A line tells the reader that the points are connected in time. Keep it to four lines or fewer. When there are more, show one in a strong colour and the rest in light grey, or split them into a row of small charts that share the same scale.
+A line tells the reader that the points are connected in time. Keep it to four lines or fewer. When there are more, show one in a strong color and the rest in light gray, or split them into a row of small charts that share the same scale.
 
-> A line chart does not have to start at zero, but the axis should always be labelled so that a small movement is not mistaken for a large one.
+> A line chart does not have to start at zero, but the axis should always be labeled so that a small movement is not mistaken for a large one.
 
 ## Showing parts of a whole
 
 Pie charts work when there are two or three clearly different parts. Beyond that, the reader is comparing angles, which is difficult to do well.
 
-::pair Avoid: A pie chart with nine slices and a legend. | Prefer: A sorted bar chart with nine labelled bars.
+::pair Avoid: A pie chart with nine slices and a legend. | Prefer: A sorted bar chart with nine labeled bars.
 
 ## When a table is the better chart
 
@@ -4344,7 +4344,7 @@ Then select the range and press **Ctrl + T** to turn it into an Excel table. For
 | Problem | Function | Result |
 | Extra spaces | =TRIM(A2) | Removes leading, trailing and repeated spaces |
 | Hidden characters | =CLEAN(A2) | Removes non-printing characters |
-| Inconsistent capitals | =PROPER(A2) | Capitalises each word |
+| Inconsistent capitals | =PROPER(A2) | Capitalizes each word |
 
 > Data copied from a web page may contain non-breaking spaces, which TRIM does not remove. Use =TRIM(SUBSTITUTE(A2, CHAR(160), " ")) instead.
 
@@ -4411,7 +4411,7 @@ Reports are read more carefully when they lead to something. Close with a short 
 
 ## Keep the layout fixed
 
-Use the same positions, colours and measures each month. Familiarity lets readers go straight to what is different, which is the purpose of the report.
+Use the same positions, colors and measures each month. Familiarity lets readers go straight to what is different, which is the purpose of the report.
 
 Our [Power BI service](/data-analysis-power-bi) can turn this structure into a report that updates from your live data.`,faq:["How long should a monthly management report be? | One page is enough for most teams, with supporting detail in an appendix or an interactive report for the people who need it.","How many KPIs should a monthly report include? | Three to five headline measures. More than that makes it difficult for the reader to see what matters most."]},{slug:"how-to-brief-a-presentation-designer",t:"How to brief a presentation designer",c:"Presentations",d:"2026-12-21",art:"pitch",svc:"PowerPoint",img:"/photos/team-planning.webp",alt:"Team planning a presentation with notes on a wall",s:"A clear brief saves revisions, time and cost. These are the seven points to prepare before you hand over a presentation, with a template to copy.",key:["Describe the audience and the decision before the design.","Mark content as final, draft or missing.","Agree on one person who gives the feedback."],body:`When a presentation needs several rounds of changes, the cause is usually found at the beginning. Something important was known to the client and not to the designer. A brief does not need to be long, but it should answer the questions below.
 
@@ -4435,7 +4435,7 @@ Mark each part as final, draft or missing. Design work based on draft figures of
 
 ## 5. What are the brand requirements?
 
-Send the logo in a vector format, the brand colours, the fonts and any existing template. If there are no guidelines, share two or three presentations you like and explain what you like about each.
+Send the logo in a vector format, the brand colors, the fonts and any existing template. If there are no guidelines, share two or three presentations you like and explain what you like about each.
 
 ::image /photos/wireframes.webp | Agreeing the structure before the design keeps later changes small.
 
@@ -4516,7 +4516,7 @@ Limit the first page to between three and five cards. More than that, and nothin
 
 ## 2. The line chart
 
-For anything measured over time, a line chart is the clearest option. Use one strong colour for the current year and a light neutral for the comparison. Remove data labels except at the points that matter.
+For anything measured over time, a line chart is the clearest option. Use one strong color for the current year and a light neutral for the comparison. Remove data labels except at the points that matter.
 
 ## 3. The sorted bar chart
 
@@ -4532,7 +4532,7 @@ When performance is judged against a plan, show the difference rather than the t
 
 ## 5. The matrix with conditional formatting
 
-Some readers want the table, and they should have it. A matrix with light conditional formatting gives them the figures and still directs attention to the exceptions. Format only one column, otherwise the colour loses its meaning.
+Some readers want the table, and they should have it. A matrix with light conditional formatting gives them the figures and still directs attention to the exceptions. Format only one column, otherwise the color loses its meaning.
 
 > Place the cards at the top, the trend in the middle and the breakdown below. Readers scan from top to bottom, so the page should move from summary to detail.
 
@@ -4546,7 +4546,7 @@ Some readers want the table, and they should have it. A matrix with light condit
 
 Write down the three questions the report must answer, then give each one a visual. Anything else can move to a second page, reached through drill-through.
 
-Our [Power BI service](/data-analysis-power-bi) includes this planning stage before any report is built.`,faq:["How many visuals should a Power BI page contain? | Between five and eight is a practical limit for an executive page. Fewer visuals also help the report load faster.","Should an executive dashboard include slicers? | Yes, but only a few. Period and business unit are usually enough, and the default view should be useful before anything is selected."]},{slug:"tell-a-story-with-a-spreadsheet",t:"How to tell a story with a spreadsheet",c:"Excel",d:"2026-10-01",art:"story",svc:"Excel",img:"/photos/graph-paper.webp",alt:"Hand-drawn line chart on paper beside a ruler and pens",s:"A spreadsheet holds the facts, but readers need the message. Follow these five steps to turn an Excel workbook into a report people understand.",key:["Separate raw data, calculations and the report into different sheets.","State the conclusion first and support it with one chart.","Use a single highlight colour to direct attention."],body:`Most spreadsheets are built in the order the work was done: data first, formulas next, and the answer somewhere below row 200. The reader has to repeat the analysis to find the conclusion. A good workbook does the opposite.
+Our [Power BI service](/data-analysis-power-bi) includes this planning stage before any report is built.`,faq:["How many visuals should a Power BI page contain? | Between five and eight is a practical limit for an executive page. Fewer visuals also help the report load faster.","Should an executive dashboard include slicers? | Yes, but only a few. Period and business unit are usually enough, and the default view should be useful before anything is selected."]},{slug:"tell-a-story-with-a-spreadsheet",t:"How to tell a story with a spreadsheet",c:"Excel",d:"2026-10-01",art:"story",svc:"Excel",img:"/photos/graph-paper.webp",alt:"Hand-drawn line chart on paper beside a ruler and pens",s:"A spreadsheet holds the facts, but readers need the message. Follow these five steps to turn an Excel workbook into a report people understand.",key:["Separate raw data, calculations and the report into different sheets.","State the conclusion first and support it with one chart.","Use a single highlight color to direct attention."],body:`Most spreadsheets are built in the order the work was done: data first, formulas next, and the answer somewhere below row 200. The reader has to repeat the analysis to find the conclusion. A good workbook does the opposite.
 
 ## Step 1: Clean before you calculate
 
@@ -4575,9 +4575,9 @@ One well-chosen chart is more persuasive than six average ones. In the example b
 
 ::bars August set the record at $412k | Apr 241 | May 236 | Jun 288 | Jul 305 | Aug 412*
 
-Remove gridlines, borders and legends that do not help the reader. In Excel, select the chart, delete those elements and set every series except one to a neutral grey.
+Remove gridlines, borders and legends that do not help the reader. In Excel, select the chart, delete those elements and set every series except one to a neutral gray.
 
-> Colour is an instruction to look. When everything is coloured, the reader receives no instruction at all.
+> Color is an instruction to look. When everything is colored, the reader receives no instruction at all.
 
 ## Step 5: Explain the cause and the next step
 
@@ -4627,7 +4627,7 @@ The chart above uses sample data, but the principle applies to any deck: one mes
 ## Keep the design quiet and consistent
 
 - Use one typeface in two weights.
-- Use one brand colour for emphasis and neutrals for everything else.
+- Use one brand color for emphasis and neutrals for everything else.
 - Align every slide to the same grid, so nothing moves unexpectedly.
 - Use photographs of your product or customers instead of stock images.
 
@@ -4658,7 +4658,7 @@ We design [investor and pitch presentations](/powerpoint-presentation) from firs
 - Several people write and edit the same presentation.
 - The content changes often, such as training material or weekly updates.
 - Viewers need a link rather than a file.
-- Your organisation already works in Google Workspace.
+- Your organization already works in Google Workspace.
 
 Version history and comments are simple to use, and everyone always sees the current version.
 
@@ -4681,19 +4681,19 @@ Google Slides opens PowerPoint files, and exports to the same format. Simple sli
 
 Choose according to who will edit the file after it is delivered. If that is a team, choose Google Slides. If it is one presenter who needs full control, choose PowerPoint.
 
-We design in both. See our [Google Slides](/google-slides-presentation) and [PowerPoint](/powerpoint-presentation) services, or [request a quotation](/get-a-quote).`,faq:["Can Google Slides open PowerPoint files? | Yes. You can upload a .pptx file to Google Drive and open it in Google Slides. Check fonts, animation and charts afterwards, because these are the elements most likely to change.","Is Google Slides suitable for professional presentations? | Yes. With a well-built template and consistent layouts, it is suitable for proposals, training and corporate presentations."]},{slug:"dashboard-colour-best-practice",t:"Dashboard colour: less is always more",c:"Design",d:"2026-07-01",art:"colour",svc:"Power BI",img:"/photos/laptop-dashboard.webp",alt:"Dashboard with charts on a laptop",s:"Colour can explain a dashboard or confuse it. Apply these practical rules to choose a palette that is clear, accessible and consistent.",key:["Begin in grey and add colour only where it carries meaning.","Use one colour per meaning across every page.","Never rely on colour alone to show good or bad."],body:`Open a typical dashboard and count the colours. There are often ten or more, and most of them mean nothing. Each one asks the reader to stop and wonder whether it matters.
+We design in both. See our [Google Slides](/google-slides-presentation) and [PowerPoint](/powerpoint-presentation) services, or [request a quotation](/get-a-quote).`,faq:["Can Google Slides open PowerPoint files? | Yes. You can upload a .pptx file to Google Drive and open it in Google Slides. Check fonts, animation and charts afterwards, because these are the elements most likely to change.","Is Google Slides suitable for professional presentations? | Yes. With a well-built template and consistent layouts, it is suitable for proposals, training and corporate presentations."]},{slug:"dashboard-colour-best-practice",t:"Dashboard color: less is always more",c:"Design",d:"2026-07-01",art:"colour",svc:"Power BI",img:"/photos/laptop-dashboard.webp",alt:"Dashboard with charts on a laptop",s:"Color can explain a dashboard or confuse it. Apply these practical rules to choose a palette that is clear, accessible and consistent.",key:["Begin in gray and add color only where it carries meaning.","Use one color per meaning across every page.","Never rely on color alone to show good or bad."],body:`Open a typical dashboard and count the colors. There are often ten or more, and most of them mean nothing. Each one asks the reader to stop and wonder whether it matters.
 
-## Begin with grey
+## Begin with gray
 
-Build the whole dashboard in neutral tones first. If it cannot be understood in grey, the problem is the layout or the choice of chart, and colour will not solve it. Then add a single accent colour to the most important element on each chart.
+Build the whole dashboard in neutral tones first. If it cannot be understood in gray, the problem is the layout or the choice of chart, and color will not solve it. Then add a single accent color to the most important element on each chart.
 
 ::bars Orders by channel | Email 82 | Search 96 | Partners 61 | Direct 148*
 
 The highlighted bar is seen first, without a legend or an explanation.
 
-## Give every colour one meaning
+## Give every color one meaning
 
-If amber represents your company on the first page, it should not represent a region on the second. Write down the meaning of each colour before building.
+If amber represents your company on the first page, it should not represent a region on the second. Write down the meaning of each color before building.
 
 | Role | Use | How many |
 | Neutral | Text, axes and comparison data | Two or three greys |
@@ -4704,23 +4704,23 @@ If amber represents your company on the first page, it should not represent a re
 ## Match the palette to the data
 
 - **Ordered values**, such as low to high, need one hue that moves from light to dark.
-- **Values around a midpoint**, such as profit and loss, need two hues with a neutral centre.
+- **Values around a midpoint**, such as profit and loss, need two hues with a neutral center.
 - **Separate categories** need distinct hues of similar strength.
 
-A rainbow scale suits none of these, because the order of its colours is not obvious to the eye.
+A rainbow scale suits none of these, because the order of its colors is not obvious to the eye.
 
 ## Design for every reader
 
-Red and green are the most common pair in business reports, and also the pair most often confused by people with a colour vision deficiency, which affects roughly one man in twelve.
+Red and green are the most common pair in business reports, and also the pair most often confused by people with a color vision deficiency, which affects roughly one man in twelve.
 
-::pair Avoid: A red figure and a green figure with no other difference. | Prefer: An arrow, a plus or minus sign and a colour together.
+::pair Avoid: A red figure and a green figure with no other difference. | Prefer: An arrow, a plus or minus sign and a color together.
 
 Check contrast as well. The widely used WCAG guideline asks for a ratio of at least 4.5 to 1 for normal text and 3 to 1 for large text and chart elements.
 
-> Print the dashboard in black and white. If the message survives, the colour is doing its proper job of support.
+> Print the dashboard in black and white. If the message survives, the color is doing its proper job of support.
 
 ## Save the palette as a theme
 
-In Power BI, store your colours in a theme file and apply it to every report. In Excel, define them under Page Layout, Colors. The next dashboard will then be consistent without additional effort.
+In Power BI, store your colors in a theme file and apply it to every report. In Excel, define them under Page Layout, Colors. The next dashboard will then be consistent without additional effort.
 
-If you would like your reports reviewed and redesigned, [schedule a consultation](/book) with our team.`,faq:["How many colours should a dashboard use? | One accent colour with a small set of greys is enough for most dashboards. Add status colours only when the report tracks targets or alerts.","Which colours are safe for colour-blind readers? | Blue and orange are a dependable pair. Whichever colours you choose, add labels, icons or signs so that the meaning never depends on colour alone."]}];export{e as default};
+If you would like your reports reviewed and redesigned, [schedule a consultation](/book) with our team.`,faq:["How many colors should a dashboard use? | One accent color with a small set of greys is enough for most dashboards. Add status colors only when the report tracks targets or alerts.","Which colors are safe for color-blind readers? | Blue and orange are a dependable pair. Whichever colors you choose, add labels, icons or signs so that the meaning never depends on color alone."]}];export{e as default};

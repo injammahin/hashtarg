@@ -11,6 +11,7 @@ use Laravel\Sanctum\Http\Middleware\EnsureFrontendRequestsAreStateful;
 // Public, so it needs no session and sets no cookies.
 Route::withoutMiddleware(EnsureFrontendRequestsAreStateful::class)->group(function () {
     Route::get('content', [ContentController::class, 'index'])->middleware('cache.headers:public;max_age=0;must_revalidate;etag');
+    Route::get('content/posts/{slug}', [ContentController::class, 'post'])->where('slug', '[a-z0-9-]+')->middleware('cache.headers:public;max_age=0;must_revalidate;etag');
     Route::get('availability', [BookingController::class, 'availability'])->middleware('throttle:60,1');
     Route::post('bookings', [BookingController::class, 'store'])->middleware('throttle:leads');
     Route::post('quotes', [QuoteController::class, 'store'])->middleware('throttle:leads');

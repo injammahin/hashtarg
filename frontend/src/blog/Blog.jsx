@@ -5,15 +5,15 @@ import Icon from '../components/Icon'
 import Ribbons from '../components/Ribbons'
 import { Rise, Reveal, Btn } from '../components/ui'
 import { CTA, Inline, fill } from '../components/Convert'
-import { useContent, src, small, fullPosts } from '../content/content'
+import { useContent, src, small, fullPosts, loadPost } from '../content/content'
 import { parse, inline, slugOf, minutes, month, faqs, SITE } from '../content/md'
 import Art from './Art'
-import { subsOf } from '../content/seo'
+import { topicsFor, workFor } from '../content/seo'
 import './blog.css'
 
 const ease = [.16, 1, .3, 1]
 const to = p => `/blog/${slugOf(p)}`
-const Cover = ({ p, eager }) => <span className="cov">{p.img ? <img src={src(p.img)} srcSet={/^\/photos\//.test(p.img) ? `${small(p.img)} 700w, ${src(p.img)} 1400w` : undefined} sizes={eager ? '(max-width: 1320px) 94vw, 1224px' : '(max-width: 640px) 92vw, (max-width: 960px) 46vw, 400px'} alt={p.alt || ''} loading={eager ? 'eager' : 'lazy'} decoding="async" /> : <Art k={p.art} seed={p.t} />}</span>
+const Cover = ({ p, eager }) => <span className="cov">{p.img ? <img src={src(p.img)} srcSet={/^\/(photos|work)\//.test(p.img) ? `${small(p.img)} 700w, ${src(p.img)} 1400w` : undefined} sizes={eager ? '(max-width: 1320px) 94vw, 1224px' : '(max-width: 640px) 92vw, (max-width: 960px) 46vw, 400px'} alt={p.alt || ''} loading={eager ? 'eager' : 'lazy'} decoding="async" /> : <Art k={p.art} seed={p.t} />}</span>
 const Meta = ({ p, date }) => <span className="bmeta"><b>{p.c}</b>{date && <time dateTime={p.d}>{month(p.d)}</time>}<span>{fill(useContent().blogPage.minutes, { n: minutes(p) })}</span></span>
 
 export function Blog() {
@@ -75,15 +75,25 @@ function Share({ p }) {
 
 export function Post() {
   const { slug } = useParams(), { posts, blogPage: t } = useContent(), p = posts.find(x => slugOf(x) === slug)
-  useEffect(() => { if (p && !p.body) fullPosts() }, [p])
+  useEffect(() => { if (p && !p.body) loadPost(slugOf(p)).catch(() => fullPosts()) }, [p]) // the server's copy, or the original text when it cannot be reached
   return p ? <Article key={slug} p={p} /> : <section className="wrap sec nopost"><h1>{t.missing}</h1><p>{t.missingText}</p><Btn to="/blog" kind="amber">{t.missingBtn}</Btn></section>
 }
+
+// Two portfolio projects inside the article, linking to the service that delivers this kind of work.
+const Showcase = ({ s, shots, t, say }) => (
+  <figure className="pshow">
+    <div>{shots.map(w => <Link key={w.img + w.t} to={s.path}><img src={src(w.img)} srcSet={small(w.img) !== src(w.img) ? `${small(w.img)} 720w, ${src(w.img)} 1300w` : undefined} sizes="(max-width: 760px) 92vw, 380px" width="1300" height="1040" alt={`${w.t}, ${w.d}`} loading="lazy" decoding="async" /><span><b>{w.t}</b><small>{w.d}</small></span></Link>)}</div>
+    <figcaption><span><small>{t.showcase}</small>{say(t.showcaseText)}</span><Link to={s.path}>{say(t.showcaseBtn)} <Icon n="arrow" s={16} /></Link></figcaption>
+  </figure>
+)
 
 function Article({ p }) {
   const c = useContent(), { posts, services, site, labels, blogPage: t } = c, body = useRef(null), { scrollYProgress } = useScroll({ target: body, offset: ['start 30%', 'end 70%'] })
   const blocks = useMemo(() => parse(p.body), [p.body]), heads = useMemo(() => blocks.filter(b => b.k === 'h2'), [blocks]), fq = faqs(p)
   const mid = blocks.indexOf(heads[Math.min(3, heads.length - 1)]) // the invitation sits before the fourth section
-  const s = subsOf(c).find(x => x.reads?.includes(slugOf(p))) || services.find(x => x.cat === p.svc) || services[0] // the most specific service page for this article
+  const tops = topicsFor(p, c), s = tops[0] || services[0] // the most specific service page for this article
+  const shots = workFor(s, c.work).slice(0, 2), show = blocks.indexOf(heads[Math.min(1, heads.length - 1)]) // portfolio examples before the second section
+  const say = x => x.replaceAll('{service}', s.label || s.cat)
   const rest = [...posts.filter(x => x !== p && x.c === p.c), ...posts.filter(x => x !== p && x.c !== p.c)].slice(0, 3)
   return (
     <div className="blog">
@@ -98,8 +108,9 @@ function Article({ p }) {
           <div className="pl"><Toc heads={heads} /></div>
           <article className="prose">
             {p.key?.length > 0 && <section className="keyp"><h2>{t.key}</h2><ul>{p.key.map(x => <li key={x}><Icon n="check" s={18} />{x}</li>)}</ul></section>}
-            {blocks.map((b, i) => <Fragment key={i}>{i === mid && <Inline s={s} />}<Block b={b} /></Fragment>)}
+            {blocks.map((b, i) => <Fragment key={i}>{i === mid && <Inline s={s} />}{i === show && i !== mid && shots.length > 0 && <Showcase s={s} shots={shots} t={t} say={say} />}<Block b={b} /></Fragment>)}
             {fq.length > 0 && <section className="faq"><h2>{t.faq}</h2>{fq.map(x => <details key={x.q}><summary>{x.q}<Icon n="plus" s={18} /></summary><p>{x.a}</p></details>)}</section>}
+            {tops.length > 0 && <section className="tops"><h2>{t.tops}</h2><p>{t.topsText}</p><div>{tops.map((x, k) => <Link key={x.path} to={x.path}><span className="tile"><Icon n={x.icon} s={22} /></span><span><small>{x.sub ? x.parent.cat : x.cat}</small><b>{x.sub ? x.title : x.heading || x.title}</b></span><Icon n="arrow" s={18} /></Link>)}</div></section>}
             <footer><span>{t.byline}</span><Share p={p} /></footer>
           </article>
           <div className="pr"><div className="offer"><span className="tile big"><Icon n={s.icon} s={34} /></span><h2>{s.title}</h2><p>{s.text}</p><Btn to={`/get-a-quote?service=${encodeURIComponent(s.cat)}`} kind="amber">{site.quote}</Btn><Link className="more" to={s.path}>{t.service}</Link></div></div>

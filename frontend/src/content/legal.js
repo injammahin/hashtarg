@@ -6,7 +6,7 @@ export default {
 
 ## Information we collect
 
-- **Details you send us:** your name, email address, company, phone number and the project information you enter in a quotation, enquiry or booking form.
+- **Details you send us:** your name, email address, company, phone number and the project information you enter in a quotation, inquiry or booking form.
 - **Project files:** presentations, documents, data and brand material that you share so that we can carry out the work.
 - **How you reached us:** the page from which you sent a form, the first page you visited, the website that referred you and any campaign tags in the link.
 - **Usage statistics:** if analytics is active on this website, and only after you accept it, information about the pages visited and the type of device used.
@@ -15,7 +15,7 @@ We do not ask for payment card details on this website.
 
 ## How we use it
 
-- To reply to your enquiry, prepare a quotation and arrange a consultation.
+- To reply to your inquiry, prepare a quotation and arrange a consultation.
 - To carry out the work you have ordered and to support you afterwards.
 - To keep business records that the law requires.
 - To understand which pages and campaigns are useful, and to improve the website.
@@ -40,7 +40,7 @@ The website uses browser storage that is necessary for it to work, for example t
 
 ## How long we keep it
 
-We keep enquiries and project records only for as long as they are needed for the purposes above or required by law. You may ask us to delete your project files after delivery.
+We keep inquiries and project records only for as long as they are needed for the purposes above or required by law. You may ask us to delete your project files after delivery.
 
 ## Your rights
 
@@ -92,7 +92,7 @@ You may cancel a project in writing at any time. Work completed up to that date 
 
 ## Ownership
 
-After full payment, you own the final files made for you. Drafts and unused concepts remain ours. Fonts, stock images, icons and software may be covered by the licence of their owner, and we will tell you when a licence is needed.
+After full payment, you own the final files made for you. Drafts and unused concepts remain ours. Fonts, stock images, icons and software may be covered by the license of their owner, and we will tell you when a license is needed.
 
 ## Portfolio use
 

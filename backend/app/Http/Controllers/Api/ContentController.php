@@ -12,14 +12,40 @@ class ContentController extends Controller
 {
     public function __construct(private SiteContent $content) {}
 
-    /** Everything the public website shows. Articles dated in the future are drafts: they appear on their date. */
-    public function index(): JsonResponse
+    /**
+     * Everything the public website shows. Articles dated in the future are drafts: they appear on their date.
+     * Article texts are left out (w holds the word count for the reading time) and load with each article,
+     * which keeps every page light. ?full=1 includes them, for the build step that writes the static pages.
+     */
+    public function index(Request $request): JsonResponse
     {
         $all = $this->content->all();
-        $today = now()->toDateString();
-        $all['posts'] = array_values(array_filter($all['posts'], fn ($p) => $p['d'] <= $today));
+        $full = $request->boolean('full');
+        // On the left of +, the emptied fields win over the article's own.
+        $all['posts'] = array_map(fn ($p) => $full ? $p : ['body' => '', 'key' => [], 'faq' => [], 'w' => $this->words($p)] + $p, $this->published($all['posts']));
 
         return response()->json($all);
+    }
+
+    /** One published article with its full text. */
+    public function post(string $slug): JsonResponse
+    {
+        $post = collect($this->published($this->content->all()['posts']))->firstWhere('slug', $slug);
+        abort_unless($post, 404);
+
+        return response()->json($post);
+    }
+
+    private function published(array $posts): array
+    {
+        $today = now()->toDateString();
+
+        return array_values(array_filter($posts, fn ($p) => $p['d'] <= $today));
+    }
+
+    private function words(array $p): int
+    {
+        return count(preg_split('/\s+/', trim(implode(' ', [$p['s'], $p['body'], ...($p['faq'] ?: [])]))));
     }
 
     /** Everything, scheduled articles included, for the admin panel. */

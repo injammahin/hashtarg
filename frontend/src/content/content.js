@@ -13,8 +13,11 @@ let remote = known(read(R)), cur = {}, state = 'wait'
 // Parts that did not change keep their identity, so unsaved edits elsewhere in the admin panel are left alone.
 // On the public pages, articles dated in the future are drafts and stay hidden until their date. The admin panel sees them all.
 const due = l => { if (location.pathname.startsWith('/admin')) return l; const today = new Date().toLocaleDateString('en-CA'), on = l.filter(p => p.d <= today); setPublished(on.map(p => p.slug)); return on }
+// Article texts load one at a time, when the article is opened (got), and are added to the list.
+const got = {}
+try { const e = document.getElementById('post-data'), p = e && JSON.parse(e.textContent); if (p?.slug) got[p.slug] = p } catch { /* no article on this page */ } // written into each article page by the build
 const build = () => Object.fromEntries(Object.entries(defaults).map(([k, d]) => {
-  const x = remote[k], v0 = !x ? d : Array.isArray(d) ? x : { ...d, ...x }, v = k === 'posts' ? due(v0) : v0
+  const x = remote[k], v0 = !x ? d : Array.isArray(d) ? x : { ...d, ...x }, v = k === 'posts' ? due(v0).map(p => got[p.slug] ? { ...p, ...got[p.slug] } : p) : v0
   return [k, cur[k] && JSON.stringify(cur[k]) === JSON.stringify(v) ? cur[k] : v]
 }))
 const emit = () => { cur = build(); subs.forEach(f => f()) }
@@ -36,6 +39,9 @@ const watch = f => { subs.add(f); return () => subs.delete(f) }
 export const useContent = () => useSyncExternalStore(watch, () => cur)
 export const useStatus = () => useSyncExternalStore(watch, () => state) // wait, ok or fail
 export const current = k => cur[k]
+
+const asked = {}
+export const loadPost = slug => asked[slug] ??= api('content/posts/' + slug, { timeout: 10000 }).then(p => { got[slug] = p; emit() }).catch(e => { delete asked[slug]; throw e })
 
 // The original articles with their full text, for the admin panel and for an article page while the server cannot be reached.
 let full

@@ -1,8 +1,8 @@
 // Small article parser, shared by the blog pages and the build step that writes static HTML for search engines.
 export const slugify = s => (s || '').toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
 export const slugOf = p => p.slug || slugify(p.t)
-export const minutes = p => Math.max(1, Math.round([p.s, p.body, ...(p.faq || [])].join(' ').split(/\s+/).length / 200))
-export const month = d => { const t = new Date(d + 'T12:00:00'); return isNaN(t) ? '' : t.toLocaleDateString('en-GB', { month: 'long', year: 'numeric' }) }
+export const minutes = p => Math.max(1, Math.round((p.body ? [p.s, p.body, ...(p.faq || [])].join(' ').split(/\s+/).length : p.w || 0) / 200)) // w: word count sent while the text is not loaded
+export const month = d => { const t = new Date(d + 'T12:00:00'); return isNaN(t) ? '' : t.toLocaleDateString('en-US', { month: 'long', year: 'numeric' }) }
 export const faqs = p => (p.faq || []).map(x => { const i = x.indexOf('|'); return i < 0 ? null : { q: x.slice(0, i).trim(), a: x.slice(i + 1).trim() } }).filter(Boolean)
 
 const cells = l => l.replace(/^\||\|$/g, '').split('|').map(x => x.trim())
@@ -40,7 +40,7 @@ export const SITE = 'https://hashtarg.com'
 export const schema = p => {
   const url = `${SITE}/blog/${slugOf(p)}/`, f = faqs(p), org = { '@type': 'Organization', name: 'Hashtarg', url: SITE, logo: { '@type': 'ImageObject', url: SITE + '/logo.png' } }
   return { '@context': 'https://schema.org', '@graph': [
-    { '@type': 'BlogPosting', headline: p.t, description: p.s, datePublished: p.d, ...(/^\//.test(p.img || '') ? { image: SITE + p.img } : {}), articleSection: p.c, mainEntityOfPage: url, inLanguage: 'en', author: org, publisher: org },
+    { '@type': 'BlogPosting', headline: p.t, description: p.s, datePublished: p.d, ...(/^\//.test(p.img || '') ? { image: SITE + p.img } : {}), articleSection: p.c, mainEntityOfPage: url, inLanguage: 'en-US', author: org, publisher: org },
     { '@type': 'BreadcrumbList', itemListElement: [['Home', '/'], ['Blog', '/blog/'], [p.t, `/blog/${slugOf(p)}/`]].map(([name, u], i) => ({ '@type': 'ListItem', position: i + 1, name, item: SITE + u })) },
     ...(f.length ? [{ '@type': 'FAQPage', mainEntity: f.map(x => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: x.a } })) }] : []),
   ] }

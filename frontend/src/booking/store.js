@@ -60,7 +60,7 @@ export const useData = (fn, initial) => useLoad(fn, initial)[0]
 export const localTz = Intl.DateTimeFormat().resolvedOptions().timeZone || 'UTC'
 export const key = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`
 export const fromKey = k => { const [y, m, d] = k.split('-').map(Number); return new Date(y, m - 1, d) }
-export const fmtDate = (iso, tz) => new Date(iso).toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: tz })
+export const fmtDate = (iso, tz) => new Date(iso).toLocaleDateString('en-US', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: tz })
 export const fmtTime = (iso, tz) => new Date(iso).toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit', timeZone: tz })
 export const tzName = tz => tz.replace(/_/g, ' ').replace('/', ' / ')
 

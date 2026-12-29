@@ -87,8 +87,8 @@ export function Compare({ w }) {
   const [x, setX] = useState(50), { labels: t } = useContent()
   return (
     <motion.div className="ba" style={{ '--x': x + '%' }} initial={{ opacity: 0, scale: .97 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: .5, ease }}>
-      <img src={src(w.img)} width="1300" height="1040" alt={`${w.t} after the work, ${w.d}`} />
-      <img className="ba-old" src={src(w.before)} width="1300" height="1040" alt={`${w.t} before the work`} />
+      <img src={src(w.img)} srcSet={`${small(w.img)} 720w, ${src(w.img)} 1000w`} sizes="(max-width: 760px) 92vw, 760px" width="1300" height="1040" alt={`${w.t} after the work, ${w.d}`} loading="lazy" decoding="async" />
+      <img className="ba-old" src={src(w.before)} srcSet={`${small(w.before)} 720w, ${src(w.before)} 1000w`} sizes="(max-width: 760px) 92vw, 760px" width="1300" height="1040" alt={`${w.t} before the work`} loading="lazy" decoding="async" />
       <i className="ba-line" aria-hidden="true" />
       <span className={`ba-tag${x < 18 ? ' off' : ''}`}>{t.before}</span><span className={`ba-tag r${x > 82 ? ' off' : ''}`}>{t.after}</span>
       <input type="range" min="0" max="100" value={x} onChange={e => setX(+e.target.value)} onKeyDown={e => e.stopPropagation()} aria-label={t.compare} />

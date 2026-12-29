@@ -20,7 +20,7 @@ export default [
       'Do you sign an NDA? | Yes. We are happy to sign your non-disclosure agreement before you share confidential information.',
       'Can you design a teaser deck too? | Yes. Many founders send a short teaser first and keep the full deck for the meeting. We can create both from the same content.',
       'How much does pitch deck design cost? | It depends on the number of slides, how complete your content is and the deadline. You receive a clear quotation before work begins.'),
-    about: `A pitch deck has one job: to earn the next meeting. Investors see hundreds of decks every month and often decide within the first few slides whether to read on. A clear story, credible numbers and a confident design show that your team is organised and serious. Our pitch deck design service brings together the three things that matter: the narrative, the data and the slides.
+    about: `A pitch deck has one job: to earn the next meeting. Investors see hundreds of decks every month and often decide within the first few slides whether to read on. A clear story, credible numbers and a confident design show that your team is organized and serious. Our pitch deck design service brings together the three things that matter: the narrative, the data and the slides.
 
 We work with founders at every stage, from pre-seed startups preparing their first round to growing companies raising a Series A or B. Whether you have a rough draft, a set of notes or a finished deck that needs a professional finish, we turn it into a presentation investors understand quickly and remember after the meeting.
 
@@ -46,7 +46,7 @@ Numbers are where many decks lose investors. Dense spreadsheets pasted onto slid
 
 ## Design that matches your brand and your stage
 
-A pitch deck should feel like your company. We design within your brand guidelines, or create a clean visual style if you do not have one yet. Typography, colour, icons and layouts are chosen for clarity first. Slides stay readable on a laptop screen, a projector and a phone, because many investors first open your deck on their phone.
+A pitch deck should feel like your company. We design within your brand guidelines, or create a clean visual style if you do not have one yet. Typography, color, icons and layouts are chosen for clarity first. Slides stay readable on a laptop screen, a projector and a phone, because many investors first open your deck on their phone.
 
 ## Our pitch deck design process
 
@@ -100,7 +100,7 @@ Read our guide on [how to structure a sales presentation](/blog/sales-presentati
 
 ## Proof slides that close the gap
 
-Buyers believe evidence more than claims. We turn your results into clear visuals: before and after figures, return on investment, time saved and growth achieved. As a [data and presentation agency](/raw-data-to-boardroom-deck), we can also analyse your raw sales or customer data to find the strongest proof points.
+Buyers believe evidence more than claims. We turn your results into clear visuals: before and after figures, return on investment, time saved and growth achieved. As a [data and presentation agency](/raw-data-to-boardroom-deck), we can also analyze your raw sales or customer data to find the strongest proof points.
 
 ## A deck your whole team can use
 
@@ -137,7 +137,7 @@ Send us your current sales presentation and tell us what you sell and who you se
       'What should a company profile include? | Usually your story, mission, services, key figures, selected projects, clients, team and contact details. We advise on what to include for your audience.',
       'Do you create a PDF version as well? | Yes. You receive an editable PowerPoint file and a high-quality PDF suitable for email, download and print.',
       'Can you write or improve the content? | Yes. We restructure and tighten your existing text so it reads clearly. If something important is missing, we tell you.',
-      'Can the profile follow our brand guidelines? | Yes. We design within your logo, colours and fonts, or create a clean style if you do not have guidelines.',
+      'Can the profile follow our brand guidelines? | Yes. We design within your logo, colors and fonts, or create a clean style if you do not have guidelines.',
       'How long should a company profile be? | Most profiles are 10 to 25 pages. We can also create a shorter version for quick introductions.',
       'Can we update it ourselves later? | Yes. The layouts are built so your team can update figures, projects and team members without design skills.'),
     about: `Your company profile is often the first document a potential client, partner or investor sees. It should explain who you are, what you do and why you can be trusted, in a few minutes of reading. A well-designed company profile builds confidence before the first meeting. A weak one suggests a company that is less established than it really is.
@@ -169,7 +169,7 @@ Clients judge quality by presentation. We design your profile with consistent la
 A company profile is used in many ways, so we design it to adapt:
 
 1. **Full profile:** the complete presentation for meetings and tenders.
-2. **PDF version:** optimised for email and website download.
+2. **PDF version:** optimized for email and website download.
 3. **Short version:** a one-page or two-page summary for quick introductions.
 4. **Reusable layouts:** pages your team can update as projects and people change.
 
@@ -199,7 +199,7 @@ Send us your current profile, brochure or website text, and tell us who will rea
     deliver: ['Excel workbook with the dashboard', 'Cleaned and structured data tabs', 'Slicers and filters for quick views', 'Documented formulas and steps', 'Short video or written guide', 'Three rounds of revisions'],
     time: 'Most Excel dashboards are delivered within 3 to 7 working days, depending on the data.', price: '',
     faq: faq(
-      'What is an Excel dashboard? | A single sheet that summarises your key figures with charts, tables and filters, so you can see performance at a glance instead of searching through raw data.',
+      'What is an Excel dashboard? | A single sheet that summarizes your key figures with charts, tables and filters, so you can see performance at a glance instead of searching through raw data.',
       'Can you work with messy data? | Yes. We clean duplicates, gaps and inconsistent entries first, and structure the data so the dashboard stays reliable.',
       'Will I be able to update it myself? | Yes. We design the workbook so new data can be added each month with a simple, documented process.',
       'Which version of Excel do I need? | Microsoft 365 or Excel 2019 and later work best. Tell us your version and we will build for it.',
@@ -227,7 +227,7 @@ A dashboard is only as reliable as the data behind it. Before designing, we chec
 
 ## Designed to be read in seconds
 
-We design every dashboard for quick reading. The most important figures sit at the top, charts are chosen for the question they answer, and colour highlights only what needs attention. Slicers let users filter by period, region or product with one click. The layout fits a laptop screen and prints cleanly on one page for meetings.
+We design every dashboard for quick reading. The most important figures sit at the top, charts are chosen for the question they answer, and color highlights only what needs attention. Slicers let users filter by period, region or product with one click. The layout fits a laptop screen and prints cleanly on one page for meetings.
 
 ## Easy to update every month
 
@@ -263,18 +263,18 @@ Explore our full [Excel data analysis](/data-analysis-excel) service, or [reques
       'Can you redesign only some of the slides? | Yes. We can redesign a selection of key slides or the whole deck, depending on your budget and deadline.',
       'Will the file stay editable? | Yes. You receive a fully editable PowerPoint file with master slides, so future changes are easy.',
       'Can you convert a Word document or PDF into a presentation? | Yes. We can turn reports and documents into presentation slides as part of a redesign.'),
-    about: `Many organisations already have presentations with valuable content: company introductions, training decks, sales presentations and reports. Over time, these files collect inconsistent fonts, crowded slides, old logos and charts that no one can read from the back of the room. A professional PowerPoint redesign keeps your message and gives it a clear, modern and consistent form.
+    about: `Many organizations already have presentations with valuable content: company introductions, training decks, sales presentations and reports. Over time, these files collect inconsistent fonts, crowded slides, old logos and charts that no one can read from the back of the room. A professional PowerPoint redesign keeps your message and gives it a clear, modern and consistent form.
 
-Redesign is often the fastest way to improve how your organisation presents itself. You already have the content. We bring the structure, design and clarity, so your audience understands and remembers the message.
+Redesign is often the fastest way to improve how your organization presents itself. You already have the content. We bring the structure, design and clarity, so your audience understands and remembers the message.
 
 ## Signs your presentation needs a redesign
 
 You may need a redesign if any of these sound familiar:
 
 - Slides are full of text and the audience reads instead of listening.
-- Fonts, colours and layouts change from slide to slide.
+- Fonts, colors and layouts change from slide to slide.
 - Charts are copied from Excel and hard to read.
-- The deck still uses an old logo or brand colours.
+- The deck still uses an old logo or brand colors.
 - Each team member has their own version of the same presentation.
 - The presentation looks dated next to your competitors.
 
@@ -288,7 +288,7 @@ A redesign is not decoration. We start by reviewing the structure and the messag
 2. **Reduce text:** long paragraphs become short points, diagrams or visuals.
 3. **Split crowded slides:** dense slides become two or three readable ones.
 4. **Rebuild charts:** data is redrawn as clear, editable charts that highlight the insight.
-5. **Apply consistent design:** layouts, typography, colours and icons follow your brand.
+5. **Apply consistent design:** layouts, typography, colors and icons follow your brand.
 6. **Rebuild the master slides:** so future slides stay consistent.
 
 Your key content and message stay the same. Where we suggest bigger changes, such as a new order of sections, we explain why and you decide.
@@ -318,18 +318,18 @@ Explore our full [PowerPoint presentation design](/powerpoint-presentation) serv
     cover: 'ba-03-brindlework', match: 'education, academy, human resources, corporate, college', reads: ['powerpoint-template-for-teams', 'google-slides-template-for-your-brand', 'common-powerpoint-design-mistakes'],
     points: ['Master slides built on your brand', 'Title, section and content layouts', 'Chart and table styles', 'Icon and image style', 'Placeholders that keep alignment', 'Usage guide for the team'],
     fit: ['Company-wide presentation standards', 'Sales and marketing teams', 'Consultancies and agencies', 'Training and education', 'Internal reports and updates', 'Rebrands and new identities'],
-    deliver: ['Custom .potx template file', 'Example presentation using the template', '20 to 40 ready-made layouts', 'Theme colours and fonts set up', 'Icon and chart library', 'Short guide for your team'],
+    deliver: ['Custom .potx template file', 'Example presentation using the template', '20 to 40 ready-made layouts', 'Theme colors and fonts set up', 'Icon and chart library', 'Short guide for your team'],
     time: 'Most templates are delivered within 5 to 7 working days, depending on the number of layouts.', price: '',
     faq: faq(
-      'What is included in a custom PowerPoint template? | Master slides, a set of layouts for titles, sections, content, charts, tables, images and quotes, plus theme colours, fonts and an example presentation.',
-      'Will the template work for everyone in my company? | Yes. We set up theme colours, fonts and placeholders correctly, so the template works on any computer with PowerPoint.',
-      'Can you use our existing brand guidelines? | Yes. We design the template from your logo, colours and fonts. If you do not have guidelines, we create a clean style for you.',
+      'What is included in a custom PowerPoint template? | Master slides, a set of layouts for titles, sections, content, charts, tables, images and quotes, plus theme colors, fonts and an example presentation.',
+      'Will the template work for everyone in my company? | Yes. We set up theme colors, fonts and placeholders correctly, so the template works on any computer with PowerPoint.',
+      'Can you use our existing brand guidelines? | Yes. We design the template from your logo, colors and fonts. If you do not have guidelines, we create a clean style for you.',
       'Can you also make a Google Slides template? | Yes. We can design a matching Google Slides theme so teams using both tools stay consistent.',
       'Can you convert our existing presentations to the new template? | Yes. We can move existing decks into the new template as an additional service.',
       'How many layouts do we need? | Most teams need 20 to 40 layouts. We recommend the right number after learning how your team presents.'),
-    about: `When every team member builds slides in their own way, presentations quickly become inconsistent. Fonts change, logos are stretched, colours drift away from the brand and charts look different in every deck. A custom PowerPoint template solves this. It gives your whole organisation one professional starting point, so every presentation looks consistent without depending on design skills.
+    about: `When every team member builds slides in their own way, presentations quickly become inconsistent. Fonts change, logos are stretched, colors drift away from the brand and charts look different in every deck. A custom PowerPoint template solves this. It gives your whole organization one professional starting point, so every presentation looks consistent without depending on design skills.
 
-We design custom PowerPoint templates for companies, consultancies, agencies, schools and public organisations. Each template is built properly with master slides and layouts, not just a background image, so it is easy to use and hard to break.
+We design custom PowerPoint templates for companies, consultancies, agencies, schools and public organizations. Each template is built properly with master slides and layouts, not just a background image, so it is easy to use and hard to break.
 
 ## What a professional template includes
 
@@ -339,11 +339,11 @@ A good template anticipates the slides your team creates most often. A typical t
 - **Section dividers** to structure longer presentations.
 - **Content layouts** for text, bullet points and two or three columns.
 - **Image layouts** with placeholders that crop pictures correctly.
-- **Chart and table styles** that use your brand colours automatically.
-- **Diagrams** for processes, timelines, comparisons and organisation charts.
+- **Chart and table styles** that use your brand colors automatically.
+- **Diagrams** for processes, timelines, comparisons and organization charts.
 - **Quote, team and contact slides.**
 
-We also set up theme colours and fonts, so any new chart, shape or table automatically follows your brand.
+We also set up theme colors and fonts, so any new chart, shape or table automatically follows your brand.
 
 ## Built correctly, so it stays consistent
 
@@ -387,7 +387,7 @@ Many clients combine a new template with a [redesign of their key presentations]
       'Can you deliver close to the event date? | Yes. We work to event deadlines. Tell us the date when you request a quote.'),
     about: `A conference presentation has to work in a very different setting from a meeting room. The screen is large, the room is full and the audience sees each slide for only a few seconds. Slides must support the speaker, not compete with them. Our conference presentation design service creates bold, clear and memorable slides for keynotes, industry events and company conferences.
 
-We design for professional speakers, executives, academics, event organisers and companies presenting at trade shows. Whether you are giving a 15-minute talk or opening a major event, your slides will look as confident as you sound.
+We design for professional speakers, executives, academics, event organizers and companies presenting at trade shows. Whether you are giving a 15-minute talk or opening a major event, your slides will look as confident as you sound.
 
 ## Designed for the stage
 
@@ -395,7 +395,7 @@ Slides that work on a laptop often fail on a stage. We design specifically for l
 
 - **Fewer words:** one idea per slide, with short headlines that the audience can read instantly.
 - **Large visuals:** full-screen images, bold numbers and simple diagrams that are visible from the back row.
-- **High contrast:** colours and type sizes chosen for projectors and LED walls.
+- **High contrast:** colors and type sizes chosen for projectors and LED walls.
 - **Clear charts:** data simplified to the one point that matters, as explained in our guide to [choosing the right chart](/blog/choose-the-right-chart).
 - **Rhythm:** a visual pace that matches the talk, with moments of emphasis and pause.
 
@@ -463,7 +463,7 @@ A financial dashboard must be correct to the penny. We start by reconciling the 
 
 ## Clear for finance and non-finance readers
 
-Financial reports often lose readers who are not accountants. We design for everyone at the table: plain labels, simple charts, consistent colours for good and bad variances, and short notes that explain what changed. Our article on [presenting financial data to non-finance people](/blog/present-financial-data-to-non-finance-people) shows the principles we follow.
+Financial reports often lose readers who are not accountants. We design for everyone at the table: plain labels, simple charts, consistent colors for good and bad variances, and short notes that explain what changed. Our article on [presenting financial data to non-finance people](/blog/present-financial-data-to-non-finance-people) shows the principles we follow.
 
 ## Power BI or Excel
 
@@ -549,7 +549,7 @@ See real estate examples, including before and after redesigns, in our [portfoli
     text: 'Clear, accurate and trustworthy presentations for clinics, hospitals and healthcare companies. Complex medical and performance data explained simply, for patients, partners and boards.',
     seoT: 'Healthcare Presentation Design Services | Hashtarg', seoD: 'Healthcare presentation design for clinics, hospitals, pharma and health tech. Clear medical data, patient information and board presentations.',
     cover: 'ba-02-caremelle-health', match: 'health, hospital, clinic, dental, care', reads: ['present-survey-results', 'power-bi-dashboard-examples-by-department', 'choose-the-right-chart'],
-    points: ['Complex information made simple', 'Clinical and performance data visuals', 'Patient-friendly explanations', 'Accessible colours and type', 'Medical diagrams and icons', 'Brand-consistent design'],
+    points: ['Complex information made simple', 'Clinical and performance data visuals', 'Patient-friendly explanations', 'Accessible colors and type', 'Medical diagrams and icons', 'Brand-consistent design'],
     fit: ['Clinic and practice introductions', 'Board and performance reports', 'Health tech investor decks', 'Medical conferences', 'Staff training', 'Patient education materials'],
     deliver: ['Editable PowerPoint presentation', 'PDF version for sharing', 'Data charts and medical diagrams', 'Accessible design checks', 'Speaker notes on request', 'Three rounds of revisions'],
     time: 'Most healthcare presentations are delivered within 3 to 7 working days, depending on length and data.', price: '',
@@ -558,9 +558,9 @@ See real estate examples, including before and after redesigns, in our [portfoli
       'Can you present clinical or research data? | Yes. We turn study results, outcomes and performance figures into clear charts while keeping the data accurate.',
       'Do you check medical accuracy? | You remain responsible for medical content. We keep your wording and figures accurate and flag anything that seems unclear for your review.',
       'Can you design patient-friendly materials? | Yes. We simplify complex information with plain language, diagrams and accessible design for patients and families.',
-      'Do you design for accessibility? | Yes. We use readable type sizes, strong contrast and colour combinations that work for colour-blind readers.',
+      'Do you design for accessibility? | Yes. We use readable type sizes, strong contrast and color combinations that work for color-blind readers.',
       'Who do you work with in healthcare? | Clinics, dental practices, hospitals, care providers, pharmaceutical and medical device companies, and health technology startups.'),
-    about: `Healthcare organisations communicate complex information to many different audiences: patients, clinicians, boards, regulators, investors and partners. Each audience needs clarity and accuracy, and each must be able to trust what it sees. Our healthcare presentation design service turns complex medical and performance information into clear, professional presentations.
+    about: `Healthcare organizations communicate complex information to many different audiences: patients, clinicians, boards, regulators, investors and partners. Each audience needs clarity and accuracy, and each must be able to trust what it sees. Our healthcare presentation design service turns complex medical and performance information into clear, professional presentations.
 
 We design presentations for clinics, dental practices, hospitals, care providers, pharmaceutical and medical device companies, and health technology startups. Whether you are presenting results to a board, introducing a clinic to partners or explaining a treatment to patients, we make the message easy to follow.
 
@@ -577,11 +577,11 @@ Our article on [presenting survey results](/blog/present-survey-results) explain
 
 ## Accurate data, presented responsibly
 
-Healthcare decisions depend on correct information. We keep your figures and wording accurate, label every chart clearly and avoid visuals that exaggerate results. Because Hashtarg is also a [data analysis team](/raw-data-to-boardroom-deck), we can analyse raw performance data and present the findings. For ongoing reporting, we also build [Power BI dashboards](/data-analysis-power-bi) for healthcare teams. See examples in our guide to [Power BI dashboards by department](/blog/power-bi-dashboard-examples-by-department).
+Healthcare decisions depend on correct information. We keep your figures and wording accurate, label every chart clearly and avoid visuals that exaggerate results. Because Hashtarg is also a [data analysis team](/raw-data-to-boardroom-deck), we can analyze raw performance data and present the findings. For ongoing reporting, we also build [Power BI dashboards](/data-analysis-power-bi) for healthcare teams. See examples in our guide to [Power BI dashboards by department](/blog/power-bi-dashboard-examples-by-department).
 
 ## Designed for trust and accessibility
 
-Trust is essential in healthcare. We use calm, professional design, consistent colours and readable typography. Every presentation is checked for accessibility: large enough text, strong contrast and colour combinations that work for colour-blind readers. Patient materials use plain language and simple visuals.
+Trust is essential in healthcare. We use calm, professional design, consistent colors and readable typography. Every presentation is checked for accessibility: large enough text, strong contrast and color combinations that work for color-blind readers. Patient materials use plain language and simple visuals.
 
 ## Healthcare presentations we design
 

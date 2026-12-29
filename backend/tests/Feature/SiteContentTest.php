@@ -78,6 +78,18 @@ class SiteContentTest extends TestCase
         $this->putJson('/api/admin/content/subs', ['data' => $subs])->assertUnprocessable();
     }
 
+    public function test_public_content_is_light_and_articles_load_one_by_one(): void
+    {
+        $post = SiteContent::original()['posts'][0];
+        $listed = collect($this->getJson('/api/content')->assertOk()->json('posts'))->firstWhere('slug', $post['slug']);
+        $this->assertSame('', $listed['body']);
+        $this->assertGreaterThan(100, $listed['w']);
+
+        $this->getJson('/api/content/posts/'.$post['slug'])->assertOk()->assertJsonPath('body', $post['body']);
+        $this->assertSame($post['body'], collect($this->getJson('/api/content?full=1')->json('posts'))->firstWhere('slug', $post['slug'])['body']);
+        $this->getJson('/api/content/posts/no-such-article')->assertNotFound();
+    }
+
     public function test_seeding_again_keeps_edits(): void
     {
         $this->signIn();
