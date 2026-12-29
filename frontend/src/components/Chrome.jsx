@@ -77,11 +77,11 @@ export function Footer() {
       <div className="fgrid">
         <div><Logo name={site.copyright} /><p>{site.footer}</p></div>
         <div><h3>{site.footServices}</h3>{services.map(s => <Link key={s.path} to={s.path}>{s.title}</Link>)}</div>
-        {subs.length > 0 && <div><h3>{t.specialTag}</h3>{subs.map(s => <Link key={s.path} to={s.path}>{s.title}</Link>)}</div>}
         <div><h3>{site.footCompany}</h3>{footLinks(site).map(([l, h]) => <Link key={h} to={h}>{l}</Link>)}</div>
         <div><h3>{site.footContact}</h3><a href={`mailto:${site.email}`}>{site.email}</a><Link to="/get-a-quote">{site.quote}</Link><Link to="/book">{site.book}</Link>
           <div className="soc">{social.filter(x => site[x[2]]).map(([i, l, h]) => <a key={l} className="sq" href={site[h]} target="_blank" rel="noreferrer" aria-label={l}><Brand i={i} /></a>)}</div></div>
       </div>
+      {subs.length > 0 && <nav className="fspec" aria-label={t.specialTag}><h3>{t.specialTag}</h3><div>{subs.map(s => <Link key={s.path} to={s.path}>{s.title}</Link>)}</div></nav>}
       <div className="fbot"><p>© {new Date().getFullYear()} {site.copyright}</p><nav aria-label="Legal"><Link to="/privacy-policy">{site.privacyLink}</Link><Link to="/terms-and-conditions">{site.termsLink}</Link></nav></div>
     </div></footer>
   )
