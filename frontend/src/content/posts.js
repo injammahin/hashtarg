@@ -22,7 +22,7 @@ The figures below reflect the market rates we see when founders compare quotes. 
 | Specialist presentation studio | $1,500 to $8,000 | 3 to 10 days | Seed and Series A decks that need story and data work |
 | US branding agency | $10,000 to $30,000+ | 4 to 8 weeks | Late-stage companies that also need a brand |
 
-::bars Average spend by round | Pre-seed 1800 | Seed 3500 | Series A 6500* | Series B 12000
+::bars Average spend by round (illustrative) | Pre-seed 1800 | Seed 3500 | Series A 6500* | Series B 12000
 
 ## What drives the price of a pitch deck
 
@@ -112,7 +112,7 @@ At seed, investors bet on the team and the market. At Series A, they bet on evid
 
 ## The metrics US investors check first
 
-::bars What investors review first | Revenue growth 92* | Retention 85 | Unit economics 74 | Market size 51 | Team 68
+::bars What investors review first (illustrative) | Revenue growth 92* | Retention 85 | Unit economics 74 | Market size 51 | Team 68
 
 | Metric | Why it matters |
 | ARR and month-over-month growth | Shows the business is scaling |
@@ -193,7 +193,7 @@ For public companies, everything in the deck must be consistent with filings mad
 
 A pitch deck focuses on a forward story: the problem, your solution, why now, market size, traction, business model, competition, team and the funding ask. See our [Series A pitch deck guide](/blog/series-a-pitch-deck) for the full slide order.
 
-::bars Typical slide count | Pitch deck 16 | Investor presentation 34*
+::bars Typical slide count (illustrative) | Pitch deck 16 | Investor presentation 34*
 
 ## Design differences that matter
 
@@ -254,7 +254,7 @@ See our guide on [what to include in a board presentation](/blog/what-to-include
 | Customers | Retention, churn, net promoter score |
 | People | Headcount, hiring against plan, attrition |
 
-::bars Where board meeting time should go | Reporting 25 | Discussion 45* | Decisions 30
+::bars Where board meeting time should go (illustrative) | Reporting 25 | Discussion 45* | Decisions 30
 
 ## Write an executive summary directors actually read
 
@@ -315,7 +315,7 @@ This guide covers how to design an earnings presentation that analysts can read 
 | Growth | Show percentage change beside the figure |
 | Footnotes | Numbered, consistent, on the slide they refer to |
 
-::bars Analyst attention by slide | Highlights 95* | Financial summary 88 | Guidance 90 | Segments 72 | Strategy 46
+::bars Analyst attention by slide (illustrative) | Highlights 95* | Financial summary 88 | Guidance 90 | Segments 72 | Strategy 46
 
 ## Make the highlights slide work hard
 
@@ -368,7 +368,7 @@ A weak SKO deck, with every speaker using a different template and every slide f
 7. **Awards and recognition**
 8. **Closing:** the one message everyone should remember
 
-::bars What attendees remember most | Recognition 82* | Customer stories 74 | Strategy 61 | Product updates 48 | Policy slides 12
+::bars What attendees remember most (illustrative) | Recognition 82* | Customer stories 74 | Strategy 61 | Product updates 48 | Policy slides 12
 
 ## Design rules for big screens
 
@@ -436,7 +436,7 @@ Online, your slides are often shown in a small window beside a speaker video and
 5. **Offer (3 minutes):** one call to action
 6. **Q&A (10 minutes)**
 
-::bars Viewer retention during a 45-minute webinar | Minute 5 92 | Minute 15 81 | Minute 25 72* | Minute 35 64 | Minute 45 55
+::bars Viewer retention during a 45-minute webinar (illustrative) | Minute 5 92 | Minute 15 81 | Minute 25 72* | Minute 35 64 | Minute 45 55
 
 ## Design rules for webinar slides
 
@@ -511,7 +511,7 @@ A capability statement is a short, one or two-page document that summarizes your
 - **Print-friendly** colors and contrast
 - **PDF and editable source** so you can tailor it quickly
 
-::bars Time a buyer spends on a first read (seconds) | Company data 8 | Core competencies 20* | Past performance 15 | Differentiators 10
+::bars Time a buyer spends on a first read (seconds) (illustrative) | Company data 8 | Core competencies 20* | Past performance 15 | Differentiators 10
 
 ## Tailor it to each opportunity
 
@@ -548,7 +548,7 @@ Here is how to decide whether to outsource, how to choose a partner and how to m
 - Brand consistency across teams is a problem
 - Deadlines regularly cause late nights
 
-::bars Hours a week professionals spend on slides | Analyst 6 | Consultant 8* | Sales manager 5 | Executive 3
+::bars Hours a week professionals spend on slides (illustrative) | Analyst 6 | Consultant 8* | Sales manager 5 | Executive 3
 
 ## Your options
 
@@ -649,7 +649,7 @@ Our guide to [creating a Google Slides template for your brand](/blog/google-sli
 
 For slide-by-slide guidance, read [how many slides a pitch deck needs](/blog/how-many-slides-pitch-deck).
 
-::bars Typical startup deck length | Pre-seed 12 | Seed 15* | Series A 18
+::bars Typical startup deck length (illustrative) | Pre-seed 12 | Seed 15* | Series A 18
 
 ## Use linked charts for traction
 
@@ -713,7 +713,7 @@ Here is what a strong real estate syndication investor deck includes and how to 
 | Cash-on-cash | Annual cash flow as a share of equity |
 | Preferred return | The return paid to investors before the sponsor shares profits |
 
-::bars Projected cash flow by year | Year 1 6 | Year 2 7 | Year 3 8 | Year 4 8 | Year 5 sale 41*
+::bars Projected cash flow by year (illustrative) | Year 1 6 | Year 2 7 | Year 3 8 | Year 4 8 | Year 5 sale 41*
 
 Always state the assumptions behind projections: rent growth, exit cap rate, financing terms and expenses. Our guide to [presenting financial data to non-finance people](/blog/present-financial-data-to-non-finance-people) helps make these numbers easy to follow.
 
@@ -789,7 +789,7 @@ Small counts can identify individuals, for example "2 patients aged 90+ in one z
 
 ## Useful healthcare dashboards
 
-::bars Most requested healthcare dashboards | Patient flow 88* | Revenue cycle 81 | Staffing 70 | Quality 66 | Supply costs 49
+::bars Most requested healthcare dashboards (illustrative) | Patient flow 88* | Revenue cycle 81 | Staffing 70 | Quality 66 | Supply costs 49
 
 | Dashboard | Key measures |
 | Patient flow | Admissions, length of stay, bed occupancy, wait times |
@@ -824,7 +824,7 @@ Hashtarg builds Power BI and Excel dashboards and presentations for healthcare p
 
 ## Typical project prices
 
-::bars Typical project cost (USD, thousands) | Single dashboard 3 | Department reporting 8* | Company-wide BI 25 | Ongoing support (monthly) 2
+::bars Typical project cost (USD, thousands) (illustrative) | Single dashboard 3 | Department reporting 8* | Company-wide BI 25 | Ongoing support (monthly) 2
 
 | Project | Typical scope | Typical cost |
 | Single dashboard | One data source, 2 to 4 pages | $1,500 to $5,000 |
@@ -893,7 +893,7 @@ Prices change regularly, so check both vendors' current pricing pages before dec
 
 ## Cost
 
-::bars Relative license cost per user (indexed) | Power BI Pro 100 | Tableau Creator 500* | Tableau Viewer 100
+::bars Relative license cost per user (indexed) (illustrative) | Power BI Pro 100 | Tableau Creator 500* | Tableau Viewer 100
 
 For a 20-person business where everyone needs to view dashboards, license cost alone can differ by thousands of dollars a year. Power BI's lower entry price and inclusion in some Microsoft 365 plans make it attractive for smaller organizations.
 
@@ -976,7 +976,7 @@ Your chart of accounts may have hundreds of lines. Create a mapping table that g
 
 ## Step 6: Design the dashboard
 
-::bars Most used small business finance KPIs | Revenue trend 95* | Gross margin 82 | Cash balance 88 | Accounts receivable 70 | Expenses by category 64
+::bars Most used small business finance KPIs (illustrative) | Revenue trend 95* | Gross margin 82 | Cash balance 88 | Accounts receivable 70 | Expenses by category 64
 
 Keep the summary page simple: four to six KPI cards, a revenue and margin trend, cash position and an accounts receivable aging chart. Put details on drill-through pages.
 
@@ -1032,7 +1032,7 @@ Driver-based models let investors test assumptions and let you answer "what if" 
 
 People are usually the largest cost. List each planned hire with role, start month and fully loaded cost, including payroll taxes and benefits, which in the US commonly add a meaningful percentage on top of base salary.
 
-::bars Typical early-stage spend split | People 65* | Marketing 15 | Software and tools 8 | Rent and other 12
+::bars Typical early-stage spend split (illustrative) | People 65* | Marketing 15 | Software and tools 8 | Rent and other 12
 
 ## Show runway clearly
 
@@ -1110,7 +1110,7 @@ The 13-week cash flow forecast is a widely used planning tool. For each week, li
 3. Expected payments to suppliers, staff and tax authorities
 4. Closing cash
 
-::bars Closing cash by week (USD, thousands) | Week 1 84 | Week 4 71 | Week 7 52 | Week 10 38* | Week 13 45
+::bars Closing cash by week (USD, thousands) (illustrative) | Week 1 84 | Week 4 71 | Week 7 52 | Week 10 38* | Week 13 45
 
 Highlight any week where closing cash falls below your minimum safe balance.
 
@@ -1165,7 +1165,7 @@ Donors and foundations want evidence of impact, transparency about money and con
 
 ## Show impact with clear numbers
 
-::bars People served by program | Youth education 1240* | Family support 860 | Food access 2100 | Health outreach 540
+::bars People served by program (illustrative) | Youth education 1240* | Family support 860 | Food access 2100 | Health outreach 540
 
 Choose metrics that show change, not just volume. "86% of students improved reading scores" is stronger than "We ran 300 classes". Our guide on [presenting survey results](/blog/present-survey-results) helps with outcome data.
 
@@ -1234,7 +1234,7 @@ At a keynote, people watch the speaker first. The slides should add emotion, evi
 - **Big numbers** for key data points, one per slide.
 - **Minimal animation:** simple builds that reveal points as you speak.
 
-::bars Recommended minimum text size (pt) | Headline 54* | Key number 96 | Body 32 | Caption 24
+::bars Recommended minimum text size (pt) (illustrative) | Headline 54* | Key number 96 | Body 32 | Caption 24
 
 ## Visual storytelling
 
@@ -1277,7 +1277,7 @@ Here is what a client portal for accounting firms should do and how to decide be
 - **Professional image:** a branded portal signals a modern firm
 - **Less admin:** automatic reminders replace manual chasing
 
-::bars Time spent chasing client documents during tax season | Email only 100* | Generic file sharing 70 | Client portal 35
+::bars Time spent chasing client documents during tax season (illustrative) | Email only 100* | Generic file sharing 70 | Client portal 35
 
 ## Core features
 
