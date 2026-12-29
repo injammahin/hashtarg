@@ -136,7 +136,7 @@ class SiteContent
                 'data.*.price' => ['nullable', 'string', 'max:80'],
                 'data.*.cover' => ['nullable', ...$image],
                 'data.*.match' => ['nullable', 'string', 'max:255'],
-                'data.*.reads' => ['nullable', 'array', 'list', 'max:6'], 'data.*.reads.*' => ['required', 'string', 'max:120'],
+                'data.*.reads' => ['nullable', 'array', 'list', 'max:10'], 'data.*.reads.*' => ['required', 'string', 'max:120'],
                 'data.*.faq' => ['nullable', 'array', 'list', 'max:20'], 'data.*.faq.*' => [...$line, 'regex:/\S\s*\|\s*\S/'],
                 'data.*.seoT' => ['nullable', 'string', 'max:160'],
                 'data.*.seoD' => ['nullable', 'string', 'max:400'],

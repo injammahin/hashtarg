@@ -1,4 +1,1181 @@
-const e=[{slug:"common-powerpoint-design-mistakes",t:"Common PowerPoint design mistakes and how to fix them",c:"Presentations",d:"2026-12-29",art:"rule",svc:"PowerPoint",img:"/work/ba-01-marrowfield-thistle-before.webp",alt:"Original slides of a real estate presentation before redesign",s:"The PowerPoint design mistakes that make slides hard to read, from text walls to cluttered charts, with practical fixes you can apply in minutes.",key:["Most PowerPoint design mistakes come from putting the document on the slide instead of the message.","Topic titles waste the most valuable space; write headlines that state the point.","Inconsistent fonts, colors and alignment make a deck look untrustworthy.","Charts need a single highlighted message, readable labels and no decoration.","Fixing the template and Slide Master prevents many mistakes from recurring."],body:`Most presentations are not bad because their authors lack taste. They are bad because of a small number of predictable PowerPoint design mistakes, repeated slide after slide: too much text, vague titles, cluttered charts, inconsistent formatting and effects that distract rather than help. Each one is easy to make under deadline pressure, and each one quietly reduces how much the audience understands and trusts.
+const e=[{slug:"pitch-deck-design-cost-usa",t:"How much does pitch deck design cost in the US? A 2027 pricing guide",c:"Presentations",d:"2026-12-29",art:"pitch",svc:"PowerPoint",img:"/work/pp-nuvarelo.webp",alt:"Startup pitch deck slides designed for an investor meeting",s:"What US founders pay for pitch deck design in 2027, from freelancers to agencies, what drives the price and how to get an investor-ready deck without overpaying.",key:["Most US startups pay between $1,500 and $8,000 for a professionally designed pitch deck.","Price depends on slide count, how much story and data work is needed, and how many revision rounds you get.","Freelancers are cheapest, US agencies the most expensive; specialist offshore studios sit in the middle with similar quality.","The cheapest deck is the one that does not need redesigning before your next round.","Ask for a fixed quote that lists slides, revisions, file formats and the delivery date."],body:`If you are raising a pre-seed, seed or Series A round in the United States, your pitch deck is often the first thing an investor sees before they ever hear your voice. That makes pitch deck design one of the few early expenses that directly affects whether you get a meeting. But prices vary wildly, from $200 on a marketplace to $25,000 at a Silicon Valley branding agency.
+
+This guide explains what pitch deck design really costs in the US in 2027, what you get at each price level and how to choose the right option for your stage.
+
+## Typical pitch deck design prices in the US
+
+The figures below reflect the market rates we see when founders compare quotes. They assume a deck of 12 to 20 slides.
+
+| Provider | Typical price | Turnaround | Best for |
+| Marketplace freelancer | $200 to $1,000 | 3 to 10 days | Simple refresh of an existing deck |
+| Experienced freelancer | $1,000 to $4,000 | 1 to 2 weeks | Seed decks with clear content |
+| Specialist presentation studio | $1,500 to $8,000 | 3 to 10 days | Seed and Series A decks that need story and data work |
+| US branding agency | $10,000 to $30,000+ | 4 to 8 weeks | Late-stage companies that also need a brand |
+
+::bars Average spend by round | Pre-seed 1800 | Seed 3500 | Series A 6500* | Series B 12000
+
+## What drives the price of a pitch deck
+
+### 1. Story and content work
+
+The biggest variable is not the design but the thinking. A designer who only formats your existing slides costs less than a team that restructures the narrative, rewrites headlines and decides what to cut. If your deck has no clear problem, solution, traction and ask sequence, budget for story work. It is usually where the value is.
+
+### 2. Data and charts
+
+Traction charts, market sizing (TAM, SAM, SOM), unit economics and financial projections take time to build well. Founders often underestimate this. A clean revenue chart with one highlighted message persuades far more than a screenshot of a spreadsheet.
+
+### 3. Slide count and versions
+
+Many founders need more than one deck: a short teaser deck to email, a full presentation deck for the meeting and an appendix for due diligence. Each version adds cost, though less than starting from zero.
+
+### 4. Revisions and speed
+
+Unlimited revisions and 48-hour delivery cost more. A fixed number of rounds with a clear brief is usually faster and cheaper overall.
+
+## Freelancer, agency or specialist studio?
+
+::pair Avoid: Choosing on price alone and paying twice when investors give the same feedback. | Prefer: Choosing a team that has designed decks for funded startups and can show before and after work.
+
+A **freelancer** is a good fit if your story is strong and you mainly need polish. A **US agency** makes sense when you are also building a brand identity and have the budget and time. A **specialist presentation studio** focuses only on decks, so you get investor-level design and story work at a lower price than an agency, often with faster delivery.
+
+> The question is not "How much does a pitch deck cost?" but "How much does a weak deck cost me in missed meetings?"
+
+## What a professional pitch deck should include
+
+Whatever you pay, the deliverable should include:
+
+- A clear narrative: problem, solution, market, product, traction, business model, competition, team and the ask
+- Slide headlines that state the point, not just the topic
+- Native, editable charts rather than pasted images
+- A matching template so you can update numbers yourself
+- PowerPoint, Google Slides and PDF versions
+- A teaser version suitable for email
+
+For structure, see our guide on [how many slides a pitch deck needs](/blog/how-many-slides-pitch-deck) and [how to make a pitch deck investors remember](/blog/pitch-deck-investors-remember).
+
+## How to get a better deck for less
+
+1. **Write the content first.** A short brief with your story, numbers and audience saves hours of back and forth.
+2. **Share your best competitor or reference decks.** Examples are faster than descriptions.
+3. **Agree a fixed scope.** Slides, versions, revisions, file formats and a delivery date in writing.
+4. **Invest in the template.** A good master template lets you update the deck between investor meetings without paying again.
+
+::image /work/pp-nuvarelo.webp | A startup investor deck with a clear traction story and native charts
+
+## Is a pitch deck worth paying for?
+
+For most founders, yes. Investors review a large number of decks and decide quickly whether to take a meeting. A professional deck will not save a weak business, but it makes sure a strong business is understood in the first few minutes.
+
+Hashtarg designs investor decks for startups across the United States, UK, Canada and Australia, with fixed quotes and fast delivery. See our [pitch deck design service](/powerpoint-presentation/pitch-deck-design) or [request a quote](/get-a-quote?service=PowerPoint) and we will reply within one business day.`,faq:["How much does a pitch deck cost in the US? | Most startups pay between $1,500 and $8,000 for a professionally designed 12 to 20 slide deck. Freelancers can be cheaper and US branding agencies often charge $10,000 or more.","How long does pitch deck design take? | A specialist studio usually delivers a first draft in 3 to 5 business days and a final deck within 10 days, depending on how much story and data work is needed.","Should I design my pitch deck myself? | If your budget is very tight, a clean template and a strong story can work for a first round. Once you are pitching institutional investors, professional design usually pays for itself.","Do I get an editable file? | You should. Always ask for editable PowerPoint or Google Slides files with native charts, not only a PDF."]},{slug:"series-a-pitch-deck",t:"Series A pitch deck: what investors expect to see in 2027",c:"Presentations",d:"2026-12-29",art:"pitch",svc:"PowerPoint",img:"/work/pp-fennimark-group.webp",alt:"Series A investor presentation with traction and growth charts",s:"The slides, metrics and story US venture investors expect in a Series A pitch deck, with a proven slide order and the mistakes that cost founders meetings.",key:["A Series A deck must prove repeatable growth, not just an idea.","Investors look for revenue growth, retention, unit economics and a clear use of funds.","Lead with traction early; do not make investors wait until slide 10.","Every chart should make one point, stated in the slide headline.","Prepare a short send-ahead deck and a fuller presentation deck."],body:`A seed deck sells a vision. A Series A pitch deck has to prove that the vision is working and that more capital will make it work faster. US venture investors in 2027 are more selective than they were a few years ago: they want efficient growth, strong retention and a credible path to the next round.
+
+Here is what a Series A pitch deck needs to show, in the order that works best in practice.
+
+## What changes between seed and Series A
+
+::pair Avoid: A seed-style deck full of vision slides and market size claims. | Prefer: A metrics-led deck that proves product-market fit with real customer data.
+
+At seed, investors bet on the team and the market. At Series A, they bet on evidence: paying customers, growth that repeats month after month and economics that improve as you scale. Your deck should be built around that evidence.
+
+## The Series A pitch deck slide order
+
+1. **Title and one-line positioning.** What you do, for whom, in one sentence.
+2. **Traction headline.** Your strongest number on slide two, for example annual recurring revenue (ARR) and growth rate.
+3. **Problem.** The pain, who has it and what it costs them.
+4. **Solution and product.** How it works, ideally with real screenshots.
+5. **Why now.** The market shift that makes this the right moment.
+6. **Market size.** A bottom-up TAM, SAM and SOM, not a top-down guess.
+7. **Business model.** Pricing, contract size and how you make money.
+8. **Growth metrics.** Revenue, customer growth, net revenue retention and churn.
+9. **Unit economics.** Customer acquisition cost (CAC), lifetime value (LTV), payback period and gross margin.
+10. **Go-to-market.** Which channels work and how you will scale them.
+11. **Competition.** An honest map and your lasting advantage.
+12. **Team.** The people who will build the next stage, plus key hires planned.
+13. **Financial plan.** Projections for 24 to 36 months with clear assumptions.
+14. **The ask and use of funds.** Amount, runway and the milestones it buys.
+
+## The metrics US investors check first
+
+::bars What investors review first | Revenue growth 92* | Retention 85 | Unit economics 74 | Market size 51 | Team 68
+
+| Metric | Why it matters |
+| ARR and month-over-month growth | Shows the business is scaling |
+| Net revenue retention | Shows customers stay and expand |
+| Gross margin | Shows the model can become profitable |
+| CAC payback | Shows growth is efficient |
+| Burn multiple | Shows how much cash each dollar of new revenue costs |
+
+If a metric is weak, do not hide it. Explain it and show the trend. Investors will find it in due diligence anyway, and early honesty builds trust. Our guide on [presenting bad results](/blog/present-bad-results-to-leadership) covers how to frame difficult numbers.
+
+## Design rules for a Series A deck
+
+- **Headlines that state the point.** "Revenue grew 3.2x in 12 months" beats "Revenue".
+- **One message per chart.** Highlight the bar or line that matters and grey out the rest.
+- **Real product, not mockups.** Screenshots of a live product show maturity.
+- **Consistent numbers.** The ARR on slide 2 must match the ARR on slide 8 and in the data room.
+- **Readable on a phone.** Many investors first open your deck on a phone, so use large text and simple charts.
+
+::image /work/pp-fennimark-group.webp | Growth slides with one highlighted message per chart
+
+## Send-ahead deck vs presentation deck
+
+You need two versions. The **send-ahead deck** is read without you, so it needs more context in the text. The **presentation deck** supports you in the meeting, so it can be lighter and more visual. Keep detailed financials and cohort analysis in an appendix.
+
+> Investors often decide whether to take a meeting from the send-ahead deck alone. Treat it as your first pitch, not a summary.
+
+## Common Series A deck mistakes
+
+- Burying traction on slide 10
+- Top-down market sizing ("1% of a $50B market")
+- Charts copied from spreadsheets with tiny labels
+- A use-of-funds slide with no milestones
+- Too many slides; 15 to 20 is plenty for the main deck
+
+## Get your Series A deck ready
+
+Hashtarg turns your metrics, product and story into an investor-ready Series A deck with native charts, a teaser version and an editable template. See our [pitch deck design service](/powerpoint-presentation/pitch-deck-design), browse the [portfolio](/portfolio) or [request a quote](/get-a-quote?service=PowerPoint).`,faq:["How many slides should a Series A pitch deck have? | Most strong Series A decks have 15 to 20 main slides plus an appendix with detailed financials, cohort data and customer case studies.","What metrics matter most for a Series A? | Revenue growth, net revenue retention, gross margin and the efficiency of growth, measured by CAC payback or burn multiple.","Should I include financial projections? | Yes. Show 24 to 36 months of projections with clear assumptions, and keep the detailed model in the appendix or data room."]},{slug:"investor-presentation-vs-pitch-deck",t:"Investor presentation vs pitch deck: what is the difference?",c:"Presentations",d:"2026-12-29",art:"story",svc:"PowerPoint",img:"/work/pp-dockwren-logistics.webp",alt:"Corporate investor presentation slides with financial results",s:"Pitch decks raise private capital; investor presentations update shareholders and lenders. Learn the differences in audience, content, length and design.",key:["A pitch deck asks for investment; an investor presentation reports on an investment already made or being considered by public or institutional investors.","Pitch decks are short and story-led; investor presentations are longer, data-heavy and often regulated.","Public company investor presentations in the US must align with SEC disclosure rules.","Both need clear headlines, consistent numbers and one message per chart.","Many companies need both and should share one visual system."],body:`Founders and finance teams often use "pitch deck" and "investor presentation" as if they mean the same thing. They do not. Both are made for investors, but they have different jobs, different audiences and different rules. Using the wrong format is one of the most common reasons a deck feels off to the people reading it.
+
+## The short answer
+
+::pair Avoid: Reusing a fundraising pitch deck for a quarterly shareholder update. | Prefer: A pitch deck to raise capital, and a separate investor presentation to report and retain it.
+
+A **pitch deck** is a persuasive document used to raise money, usually from angels or venture capital firms. An **investor presentation** is an informative document used to update existing or potential investors, lenders and analysts on performance and strategy, common for public companies, private equity-backed businesses and companies with debt.
+
+## Side-by-side comparison
+
+| | Pitch deck | Investor presentation |
+| Goal | Raise a round | Inform, update and maintain confidence |
+| Audience | Angels, VCs | Shareholders, analysts, lenders, boards |
+| Length | 12 to 20 slides | 20 to 50 slides plus appendix |
+| Tone | Story-led and persuasive | Factual and balanced |
+| Content | Vision, traction, the ask | Results, guidance, strategy, risks |
+| Regulation | Light | Heavy for public companies |
+| Frequency | Per round | Quarterly or annually |
+
+## What goes into an investor presentation
+
+A typical US investor presentation includes:
+
+- A forward-looking statements disclaimer
+- Company overview and investment thesis
+- Financial highlights for the period
+- Segment performance and key metrics
+- Balance sheet, cash flow and capital allocation
+- Strategy, guidance and outlook
+- Non-GAAP reconciliations in the appendix where needed
+
+For public companies, everything in the deck must be consistent with filings made with the Securities and Exchange Commission (SEC), and non-GAAP measures need reconciliation to the nearest GAAP measure. That is a legal requirement, not a design choice, so always involve your legal and finance teams.
+
+## What goes into a pitch deck
+
+A pitch deck focuses on a forward story: the problem, your solution, why now, market size, traction, business model, competition, team and the funding ask. See our [Series A pitch deck guide](/blog/series-a-pitch-deck) for the full slide order.
+
+::bars Typical slide count | Pitch deck 16 | Investor presentation 34*
+
+## Design differences that matter
+
+### Pitch decks
+
+Pitch decks can be bolder: large headlines, strong product imagery and fewer numbers per slide. Each slide should make one argument.
+
+### Investor presentations
+
+Investor presentations carry more data, so the design must manage density. Use a strict grid, consistent chart styles, clear period labels (Q3 FY2026 vs Q3 FY2025) and a footnote system. Analysts compare your slides across quarters, so consistency between versions is more important than novelty.
+
+> In an investor presentation, consistency is credibility. A chart that changes style every quarter makes analysts look harder at the numbers.
+
+::image /work/pp-dockwren-logistics.webp | An investor presentation with consistent financial charts
+
+## Can one deck do both jobs?
+
+Rarely. But both should share one visual system: the same template, fonts, colors and chart styles. That way your brand looks consistent whether an investor sees your fundraising deck or your annual results.
+
+## Need help with either?
+
+Hashtarg designs [pitch decks](/powerpoint-presentation/pitch-deck-design) for fundraising and data-heavy investor presentations for finance teams, with templates your team can update every quarter. Our [raw data to boardroom deck](/raw-data-to-boardroom-deck) service turns your financial data into finished slides. [Request a quote](/get-a-quote?service=PowerPoint) to get started.`,faq:["Is an investor deck the same as a pitch deck? | Not exactly. A pitch deck is used to raise capital. An investor presentation is used to update shareholders, lenders and analysts on results and strategy.","How long should an investor presentation be? | Most run 20 to 50 slides, with detailed financials, reconciliations and definitions in an appendix.","Do public company investor presentations have legal requirements? | Yes. In the US they must be consistent with SEC filings, include appropriate disclaimers and reconcile non-GAAP measures. Always involve legal and finance teams."]},{slug:"board-deck-quarterly-board-meeting",t:"How to prepare a board deck for a quarterly board meeting",c:"Data to deck",d:"2026-12-29",art:"story",svc:"Data to deck",img:"/photos/boardroom.webp",alt:"Executives reviewing a quarterly board presentation in a boardroom",s:"A practical guide for CEOs and CFOs on building a quarterly board deck: the structure US boards expect, the metrics to include and how to save time every quarter.",key:["Send the board deck 3 to 5 days before the meeting so directors arrive prepared.","Open with an executive summary: what went well, what did not and the decisions needed.","Use the same metrics and chart styles every quarter so trends are easy to read.","Spend meeting time on discussion and decisions, not on reading slides.","A reusable template and automated data cut preparation time each quarter."],body:`A quarterly board meeting is one of the most important hours in a company's calendar, yet many CEOs and CFOs still build the board deck from scratch every quarter, late at night, the week before. The result is a long deck that reports everything and asks for nothing.
+
+A strong board deck does the opposite: it gives directors a clear picture quickly and focuses the meeting on the decisions that matter. Here is how to build one.
+
+## What a board deck is for
+
+::pair Avoid: A 60-slide report that walks through every department. | Prefer: A focused deck that shows performance, risks and the decisions the board must make.
+
+Directors are not there to be told everything. They are there to advise, challenge and approve. Your deck should make that easy.
+
+## The quarterly board deck structure
+
+1. **Executive summary.** One page: headline results, key wins, key misses and decisions requested.
+2. **Key metrics dashboard.** The same 8 to 12 metrics every quarter, against plan and prior year.
+3. **Financial review.** Revenue, margins, cash, burn and runway, with variance explanations.
+4. **Strategic priorities.** Progress against the annual plan, using clear status markers.
+5. **Department updates.** Short, one page each, only what directors need to know.
+6. **Risks and issues.** What could go wrong and what you are doing about it.
+7. **Decisions and approvals.** Budget changes, hires, policies, financing.
+8. **Appendix.** Detailed financials, pipeline, cohort data and anything for reference.
+
+See our guide on [what to include in a board presentation](/blog/what-to-include-in-a-board-presentation) for more detail on each section.
+
+## The metrics boards want to see
+
+| Area | Typical metrics |
+| Growth | Revenue, bookings, new customers |
+| Efficiency | Gross margin, CAC payback, operating expenses |
+| Cash | Cash balance, burn, runway in months |
+| Customers | Retention, churn, net promoter score |
+| People | Headcount, hiring against plan, attrition |
+
+::bars Where board meeting time should go | Reporting 25 | Discussion 45* | Decisions 30
+
+## Write an executive summary directors actually read
+
+Your [executive summary slide](/blog/executive-summary-slide) is the most important page in the deck. Many directors read it first and sometimes only. Use three short sections:
+
+- **Performance:** "Q3 revenue was $4.8M, 6% above plan, driven by enterprise renewals."
+- **Concerns:** "Gross margin fell 2 points due to higher hosting costs; a fix is in progress."
+- **Asks:** "Approve the $600K hiring plan for Q4."
+
+> If a director reads only one slide, they should still know how the quarter went and what you need from them.
+
+## Design for comparison
+
+Boards look at trends. Use the same chart types, colors and order every quarter. Always show actual vs plan vs prior period. Use status indicators with a symbol and a label, not color alone, so the deck prints clearly in black and white.
+
+::image /photos/boardroom.webp | Board members reviewing a consistent quarterly metrics dashboard
+
+## Save hours every quarter
+
+- **Build a master template once** with fixed layouts for each section.
+- **Connect your data.** Link charts to an Excel model or Power BI report so numbers update automatically. Our guide to [automating monthly reports with Power Query](/blog/automate-monthly-reports-power-query) shows how.
+- **Freeze the metric set.** Change it only once a year, with board agreement.
+- **Send early.** Three to five days before the meeting.
+
+## Let us build your board pack
+
+Hashtarg's [raw data to boardroom deck](/raw-data-to-boardroom-deck) service turns your financial exports into a finished, board-ready deck and a reusable template. Many US CEOs and CFOs use us every quarter. [Request a quote](/get-a-quote?service=Data%20to%20deck) or [schedule a consultation](/book).`,faq:["How long should a board deck be? | Most quarterly board decks have 15 to 30 main slides, with detailed financials and reference data in an appendix.","When should the board deck be sent? | Send it 3 to 5 days before the meeting so directors can read it and come prepared with questions.","Who prepares the board deck? | Usually the CEO and CFO, with input from department heads. Many companies use an outside designer or analyst to build the template and charts."]},{slug:"investor-relations-earnings-presentation",t:"Earnings presentation design: a guide for investor relations teams",c:"Presentations",d:"2026-12-29",art:"visuals",svc:"PowerPoint",img:"/work/bi-kestrelrow-bank.webp",alt:"Financial results charts for a quarterly earnings presentation",s:"How US investor relations teams design clear, compliant quarterly earnings presentations, from slide structure and chart standards to faster production each quarter.",key:["An earnings deck must be accurate, consistent with filings and fast to produce on a tight schedule.","Lead with the quarter in one slide, then performance, segments, cash and guidance.","Standardized chart styles and period labels let analysts compare quarters at a glance.","Non-GAAP measures need reconciliation in the appendix.","A locked template and linked data save days every quarter."],body:`Earnings season leaves investor relations (IR) teams little room for error. The earnings presentation is published alongside the press release, read by analysts and investors within minutes and archived on the IR website for years. It has to be accurate, consistent and clear, and it usually has to be produced in a few days.
+
+This guide covers how to design an earnings presentation that analysts can read quickly and your team can produce reliably every quarter.
+
+## The standard earnings presentation structure
+
+1. **Cover and safe harbor statement** covering forward-looking statements
+2. **Quarter highlights:** the headline results on one slide
+3. **Financial summary:** revenue, gross margin, operating income, EPS, against prior periods
+4. **Segment performance:** each business unit or region
+5. **Key operating metrics:** the KPIs your investors track
+6. **Cash flow and balance sheet:** free cash flow, liquidity, capital allocation
+7. **Strategic progress:** product, customers and market updates
+8. **Guidance and outlook**
+9. **Appendix:** non-GAAP reconciliations, definitions and supplementary data
+
+## Design standards analysts appreciate
+
+::pair Avoid: New chart styles each quarter and inconsistent period labels. | Prefer: One chart library, fixed colors for each period and clear labels such as Q4 FY2026.
+
+| Element | Standard |
+| Period colors | Current period in the accent color, prior periods in grey |
+| Labels | Fiscal quarter and year on every chart |
+| Numbers | Same units and decimals throughout |
+| Growth | Show percentage change beside the figure |
+| Footnotes | Numbered, consistent, on the slide they refer to |
+
+::bars Analyst attention by slide | Highlights 95* | Financial summary 88 | Guidance 90 | Segments 72 | Strategy 46
+
+## Make the highlights slide work hard
+
+The highlights slide is often quoted, screenshotted and shared. Keep it to four to six figures with growth rates, and one sentence of context. Our guide on [presenting financial data to non-finance people](/blog/present-financial-data-to-non-finance-people) has more techniques for clear numbers.
+
+## Compliance is part of the design
+
+For US public companies, the earnings presentation must be consistent with the earnings release and SEC filings. Non-GAAP measures such as adjusted EBITDA need reconciliation to the most comparable GAAP measure. Build space for footnotes and reconciliations into the template from the start, so legal review does not break the layout.
+
+> Design the template around the disclosures, not the other way around. It saves a stressful final night every quarter.
+
+::image /work/bi-kestrelrow-bank.webp | Financial performance charts with consistent period colors
+
+## Produce it faster every quarter
+
+- **Lock a master template** with all standard slides.
+- **Link charts to the financial model** so updated numbers flow through.
+- **Use a checklist** for numbers that must match the press release.
+- **Keep a changes log** so reviewers only check what moved.
+
+## Support for IR and finance teams
+
+Hashtarg builds earnings and investor presentation templates for finance and IR teams, and can turn quarterly data into finished slides on tight deadlines. See our [PowerPoint presentation service](/powerpoint-presentation) and [financial dashboard design](/data-analysis-power-bi/financial-dashboard-design), or [request a quote](/get-a-quote?service=PowerPoint).`,faq:["What should an earnings presentation include? | A safe harbor statement, quarter highlights, financial summary, segment results, key metrics, cash flow, strategy, guidance and an appendix with non-GAAP reconciliations.","How long is a typical earnings presentation? | Most range from 15 to 30 slides plus an appendix.","Can the earnings deck be automated? | Partly. Linking charts to the financial model and using a locked template removes most manual formatting, while commentary and review remain human tasks."]},{slug:"sales-kickoff-presentation",t:"Sales kickoff (SKO) presentation: how to plan and design it",c:"Presentations",d:"2026-12-29",art:"story",svc:"PowerPoint",img:"/photos/stage.webp",alt:"Speaker presenting on stage at a company sales kickoff event",s:"Plan and design a sales kickoff presentation that energizes your team: agenda, story, slide design and a consistent template for every SKO speaker.",key:["A sales kickoff sets the year's targets, strategy and energy in one event.","Every speaker should use one template and tell one connected story.","Big-screen slides need large text, few words and strong visuals.","Celebrate wins with real names and numbers; recognition drives energy.","Plan the deck 6 to 8 weeks before the event."],body:`The sales kickoff (SKO) is the moment a sales organization resets for the year. Leaders share results, set targets, launch new products and, ideally, send the team home motivated. For many US companies, January and February are SKO season, and the presentation is the backbone of the event.
+
+A weak SKO deck, with every speaker using a different template and every slide full of bullet points, drains energy fast. Here is how to plan and design a sales kickoff presentation that works.
+
+## What a sales kickoff presentation needs to do
+
+- Recognize last year's results and top performers
+- Explain the strategy and targets for the new year
+- Launch new products, pricing or territories
+- Train reps on messaging and plays
+- Build energy and alignment across the team
+
+## A proven SKO agenda
+
+1. **Opening keynote** from the CEO or CRO: the story of the year ahead
+2. **Year in review:** results, wins and lessons
+3. **Strategy and targets:** where growth will come from
+4. **Product launches** and roadmap highlights
+5. **Customer stories:** real proof from real accounts
+6. **Enablement sessions:** messaging, plays and objection handling
+7. **Awards and recognition**
+8. **Closing:** the one message everyone should remember
+
+::bars What attendees remember most | Recognition 82* | Customer stories 74 | Strategy 61 | Product updates 48 | Policy slides 12
+
+## Design rules for big screens
+
+::pair Avoid: Bullet-heavy slides that the room cannot read from the back. | Prefer: One idea per slide, large headlines and strong imagery.
+
+- **Minimum 28pt text.** Anything smaller disappears on a stage screen.
+- **16:9 format,** or match the venue's screen ratio if it is ultra-wide.
+- **High contrast.** Dark backgrounds often work better in dim event rooms.
+- **One number per slide** for big results, shown large.
+- **Video and photos** of real customers and team members.
+
+Our guide to the [10-20-30 rule](/blog/10-20-30-rule-presentations) is a useful discipline for stage presentations.
+
+## One template for every speaker
+
+The biggest visual problem at most SKOs is inconsistency. Ten speakers bring ten different styles. Solve it with an SKO master template that includes:
+
+- Title, section and closing slides with the event theme
+- Layouts for results, quotes, product launches and awards
+- A chart style for targets and performance
+- Clear guidance on fonts and how much text to use
+
+> Send the template and a short style guide to every speaker at least four weeks before the event.
+
+::image /photos/stage.webp | A sales kickoff keynote with one clear message on screen
+
+## Turn data into a story
+
+Sales results are full of numbers. Choose the few that tell the story: total bookings against target, growth in key segments and the biggest wins. Our article on [turning Excel data into PowerPoint](/blog/turn-excel-data-into-powerpoint) explains how to make charts that land.
+
+## Timeline for SKO planning
+
+| Weeks before | Task |
+| 8 | Agree theme, agenda and speakers |
+| 6 | Design the master template |
+| 4 | Speakers submit drafts |
+| 2 | Design and review of all decks |
+| 1 | Final rehearsal on the real screen |
+
+## Get your SKO deck designed
+
+Hashtarg designs SKO keynotes and speaker templates for US sales teams, with fast turnaround for every speaker's deck. See our [sales presentation design](/powerpoint-presentation/sales-presentation-design) and [conference presentation design](/powerpoint-presentation/conference-presentation-design) services, or [request a quote](/get-a-quote?service=PowerPoint).`,faq:["What is a sales kickoff? | A sales kickoff (SKO) is an annual or semi-annual event where sales teams review results, learn the strategy and targets for the coming period and receive training and recognition.","When should we start designing the SKO deck? | Start 6 to 8 weeks before the event: agree the agenda first, then build a master template for all speakers.","How many slides should an SKO keynote have? | It depends on time, but around one slide per minute is a sensible upper limit. Strong keynotes often use fewer, more visual slides."]},{slug:"webinar-presentation-design",t:"Webinar presentation design: slides that turn viewers into leads",c:"Presentations",d:"2026-12-29",art:"visuals",svc:"PowerPoint",img:"/photos/laptop-report.webp",alt:"Webinar presentation slides on a laptop screen",s:"How to design webinar slides that keep viewers watching and convert them into leads: structure, visual pacing, screen-share rules and a strong call to action.",key:["Webinar viewers are one click from leaving, so change the visual every 30 to 60 seconds.","Design for a small video window: large text, high contrast and simple charts.","Teach something useful first; pitch briefly at the end.","One clear call to action converts better than several.","Repurpose the deck into a PDF, blog post and social clips."],body:`Webinars remain one of the most effective B2B lead generation channels in the US. A good webinar attracts registrations, educates prospects and fills the sales pipeline. But online audiences are easily distracted, and a slow, text-heavy deck sends them to their inbox within minutes.
+
+Here is how to design webinar slides that hold attention and turn viewers into leads.
+
+## Why webinar slides need different design
+
+::pair Avoid: Your in-person sales deck shared on screen without changes. | Prefer: A deck built for a small video window, with more slides and less text on each.
+
+Online, your slides are often shown in a small window beside a speaker video and a chat panel. Viewers are multitasking. Each slide competes with email, notifications and other tabs. That changes the design rules.
+
+## The webinar structure that converts
+
+1. **Hook (2 minutes):** the problem and what viewers will learn
+2. **Credibility (1 minute):** who you are and why you are worth listening to
+3. **Teaching (25 to 35 minutes):** three to five practical points, with examples
+4. **Proof (5 minutes):** a short case study with results
+5. **Offer (3 minutes):** one call to action
+6. **Q&A (10 minutes)**
+
+::bars Viewer retention during a 45-minute webinar | Minute 5 92 | Minute 15 81 | Minute 25 72* | Minute 35 64 | Minute 45 55
+
+## Design rules for webinar slides
+
+- **Change the visual often.** A new slide or build every 30 to 60 seconds keeps eyes on screen.
+- **Text at 32pt or larger.** It must be readable in a small window.
+- **One idea per slide.** Split dense slides into several.
+- **High contrast** colors that survive video compression.
+- **Simple charts** with a highlighted message. See [how to choose the right chart](/blog/choose-the-right-chart).
+- **Slide numbers or a progress marker** so viewers know where they are.
+
+> If a viewer can read your slide on a phone, it will work in any webinar platform.
+
+## Make the call to action clear
+
+Pick one action: book a demo, download a template or request a quote. Show it on the offer slide, in the final slide and in the follow-up email. Add a short URL or QR code so viewers can act immediately.
+
+::image /photos/laptop-report.webp | Clear, large-text webinar slides designed for screen sharing
+
+## Repurpose the webinar deck
+
+A well-designed webinar deck can become:
+
+- A downloadable PDF guide for leads who missed the live session
+- A blog article built from the teaching points
+- Short social videos and carousel posts
+- Slides for your sales team's follow-up calls
+
+## Get webinar slides designed
+
+Hashtarg designs webinar and online event decks for US B2B marketing teams in [PowerPoint](/powerpoint-presentation) and [Google Slides](/google-slides-presentation), built for screen sharing and lead generation. [Request a quote](/get-a-quote?service=PowerPoint) and tell us your event date.`,faq:["How many slides should a 45-minute webinar have? | Usually 40 to 70, because webinar slides should change every 30 to 60 seconds to hold attention online.","What font size works for webinar slides? | Use at least 28 to 32pt for body text so slides are readable in a small video window or on a phone.","Should webinar slides be in PowerPoint or Google Slides? | Either works. Choose the tool your presenters know best and test screen sharing on your webinar platform before the event."]},{slug:"government-capability-statement",t:"Capability statement for government contractors: design and content guide",c:"Presentations",d:"2026-12-29",art:"rule",svc:"PowerPoint",img:"/work/pp-stavelock-build.webp",alt:"One-page capability statement design for a government contractor",s:"What to include in a capability statement for US federal, state and local government contracts, with layout tips, required codes and common mistakes.",key:["A capability statement is a one-page summary of your company for government buyers.","Include core competencies, past performance, differentiators and company data such as UEI, CAGE code and NAICS codes.","Tailor it to each agency and opportunity.","Clean, scannable design matters; contracting officers read many of them.","Keep an editable version so you can update it for every bid."],body:`If you sell to US federal, state or local government, a capability statement is often the first document a contracting officer or prime contractor sees. It is usually a single page, and it has to explain who you are, what you do and why you are qualified, in less than a minute of reading.
+
+This guide explains what to include in a government capability statement and how to design it so it stands out.
+
+## What is a capability statement?
+
+A capability statement is a short, one or two-page document that summarizes your company's qualifications for government work. It is used at industry days, in emails to contracting officers, in responses to sources sought notices and in teaming discussions with prime contractors.
+
+## The five core sections
+
+1. **Core competencies:** what you do, in clear, keyword-rich bullet points matched to the agency's needs
+2. **Past performance:** relevant contracts and clients, with brief results
+3. **Differentiators:** why you rather than the other qualified firms
+4. **Company data:** the identifiers buyers need
+5. **Contact information:** a named contact with phone and email
+
+## Company data to include
+
+| Item | What it is |
+| UEI | Unique Entity ID from SAM.gov registration |
+| CAGE code | Commercial and Government Entity code |
+| NAICS codes | Industry codes for the work you perform |
+| PSC codes | Product and service codes where relevant |
+| Certifications | Such as small business, 8(a), WOSB, SDVOSB or HUBZone, if you hold them |
+| Contract vehicles | GSA schedules or other vehicles you hold |
+
+> Only list certifications and set-aside statuses you currently hold and can verify. Buyers check.
+
+## Design for fast scanning
+
+::pair Avoid: Dense paragraphs, tiny fonts and a generic stock photo. | Prefer: A clear grid, short bullets, strong headings and your logo and brand colors.
+
+- **One page** for most uses, with a second page only when necessary
+- **Clear hierarchy** so each section is found in seconds
+- **Brand consistency** with your website and proposals
+- **Print-friendly** colors and contrast
+- **PDF and editable source** so you can tailor it quickly
+
+::bars Time a buyer spends on a first read (seconds) | Company data 8 | Core competencies 20* | Past performance 15 | Differentiators 10
+
+## Tailor it to each opportunity
+
+The most effective capability statements are adapted for each agency. Reorder competencies to match the solicitation, highlight the most relevant past performance and use the agency's own language from its published requirements.
+
+::image /work/pp-stavelock-build.webp | A clean, structured layout that makes company information easy to scan
+
+## Common mistakes
+
+- Listing every service you have ever offered
+- Missing UEI, CAGE or NAICS codes
+- Generic differentiators such as "quality service"
+- Outdated contact details
+- No editable version, so updates take days
+
+## Get a professional capability statement
+
+Hashtarg designs capability statements, company profiles and proposal templates for US contractors, delivered as print-ready PDFs and editable files. See our [company profile design service](/powerpoint-presentation/company-profile-design) or [request a quote](/get-a-quote?service=PowerPoint).`,faq:["How long should a capability statement be? | One page is standard. A second page can be added for detailed past performance, but most buyers prefer one.","What codes should a capability statement include? | Your UEI from SAM.gov, CAGE code, relevant NAICS codes and, where useful, PSC codes and any contract vehicles you hold.","Should I create a different capability statement for each agency? | Ideally yes. Keep a master version and tailor the competencies and past performance to each agency and opportunity."]},{slug:"outsource-powerpoint-design",t:"How to outsource PowerPoint design: a hiring guide for US companies",c:"Presentations",d:"2026-12-29",art:"tools",svc:"PowerPoint",img:"/photos/collaboration.webp",alt:"Team working with an outsourced presentation design partner",s:"A practical guide to outsourcing PowerPoint design: when it makes sense, freelancer vs agency vs studio, costs, briefs, security and how to avoid common pitfalls.",key:["Outsourcing makes sense when decks are frequent, high-stakes or eat senior staff time.","Choose between freelancers, US agencies and specialist presentation studios based on volume, budget and speed.","A clear brief and a master template cut cost and revisions.","Ask about confidentiality, NDAs and file security before sharing data.","Start with a small paid test project."],body:`Many US companies spend expensive internal hours formatting slides. Sales managers, consultants, analysts and executives lose evenings aligning boxes and fixing charts. Outsourcing PowerPoint design moves that work to specialists, often for less than the internal cost.
+
+Here is how to decide whether to outsource, how to choose a partner and how to make the relationship work.
+
+## When outsourcing PowerPoint design makes sense
+
+- You produce decks every week, such as sales proposals, client reports or board packs
+- High-stakes presentations: fundraising, major pitches, conferences
+- Your team lacks design skills or time
+- Brand consistency across teams is a problem
+- Deadlines regularly cause late nights
+
+::bars Hours a week professionals spend on slides | Analyst 6 | Consultant 8* | Sales manager 5 | Executive 3
+
+## Your options
+
+| Option | Strengths | Watch out for |
+| Freelancer | Low cost, flexible | Availability, capacity, consistency |
+| US design agency | Strategy, brand work | High rates, slower turnaround |
+| Specialist presentation studio | Deck expertise, speed, value | Choose one with a strong portfolio |
+| In-house designer | Always available | Salary and limited capacity |
+
+A specialist presentation studio, including offshore studios serving US clients, often combines agency-level quality with lower rates and overnight turnaround thanks to time zone differences: you send the brief at the end of your day and wake up to a draft.
+
+::pair Avoid: Picking the cheapest marketplace seller for a board or investor deck. | Prefer: A paid test project with two or three shortlisted providers.
+
+## How to brief a presentation designer
+
+A good brief halves the cost. Include:
+
+1. Purpose and audience of the deck
+2. The content, even rough, in PowerPoint, Word or notes
+3. Your brand guidelines or existing template
+4. Examples you like
+5. Deadline and file formats
+6. Who gives feedback and approves
+
+Read our full guide on [how to brief a presentation designer](/blog/how-to-brief-a-presentation-designer).
+
+## Security and confidentiality
+
+Decks often contain financials, customer names and strategy. Before sharing:
+
+- Sign a non-disclosure agreement (NDA)
+- Ask how files are stored, shared and deleted
+- Use secure file sharing, not personal email attachments
+- Limit access to the people who need it
+
+> A professional provider will raise confidentiality before you do.
+
+::image /photos/collaboration.webp | Working with a presentation partner through clear briefs and feedback rounds
+
+## Pricing models
+
+- **Per slide:** simple for small jobs
+- **Per project:** best for pitch decks and templates
+- **Monthly retainer:** best for regular work, with priority turnaround
+
+See our article on [PowerPoint presentation design cost](/blog/powerpoint-presentation-design-cost) for typical rates, and our comparison of [freelancers vs agencies](/blog/freelancer-vs-agency-presentation-design).
+
+## Start with a template
+
+If you outsource regularly, invest first in a [custom PowerPoint template](/powerpoint-presentation/template-design). It makes every future deck faster and cheaper, whether your team or your designer builds it.
+
+## Work with Hashtarg
+
+Hashtarg is a specialist presentation and data studio serving US, UK, Canadian and Australian companies, with fixed quotes, NDAs on request and fast turnaround. Explore our [PowerPoint service](/powerpoint-presentation) or [request a quote](/get-a-quote?service=PowerPoint).`,faq:["Is it safe to outsource PowerPoint design? | Yes, if you choose a provider that signs an NDA, uses secure file sharing and limits access to your files.","How much does outsourced PowerPoint design cost? | Rates vary by provider and complexity. Specialist studios typically offer fixed project quotes or retainers that cost less than equivalent internal time.","How fast can an outsourced designer deliver? | Many studios deliver standard decks in 2 to 5 business days, and urgent work within 24 to 48 hours."]},{slug:"google-slides-pitch-deck-startups",t:"Google Slides pitch deck for startups: design tips and best practice",c:"Google Slides",d:"2026-12-29",art:"pitch",svc:"Google Slides",img:"/work/gs-pennyfinch.webp",alt:"Startup pitch deck designed in Google Slides",s:"How to build a professional pitch deck in Google Slides: when to use it, design tips, sharing with investors, version control and moving from PowerPoint.",key:["Google Slides is ideal for startups that collaborate in real time and share decks by link.","A custom theme with fixed layouts keeps the deck professional as the team edits.","Use linked Google Sheets charts so traction numbers stay current.","Share a view-only link or PDF with investors, never an editable file.","Test fonts and charts after converting from PowerPoint."],body:`Many US startups run on Google Workspace, so it is natural to build the pitch deck in Google Slides. It is free, collaborative and easy to share by link. But many Google Slides pitch decks look homemade because they rely on default themes and manual formatting.
+
+Here is how to build a Google Slides pitch deck that looks as professional as any designed in PowerPoint.
+
+## Why startups choose Google Slides
+
+- **Real-time collaboration** between founders, advisors and designers
+- **Easy sharing** by link, with view tracking through some tools
+- **Linked Google Sheets charts** that update with your data
+- **No licenses** to manage
+
+::pair Avoid: The default "Simple Light" theme with manually styled slides. | Prefer: A custom theme with branded layouts, fonts and colors.
+
+## Start with a custom theme
+
+Open **Slide > Edit theme** and build your master and layouts:
+
+- Title, section, content, chart, team and closing layouts
+- Your brand fonts (from Google Fonts) and colors
+- Placeholder positions for consistent alignment
+
+Our guide to [creating a Google Slides template for your brand](/blog/google-slides-template-for-your-brand) walks through each step.
+
+## The pitch deck slides to include
+
+1. Title and one-line positioning
+2. Problem
+3. Solution
+4. Market size
+5. Product
+6. Traction
+7. Business model
+8. Go-to-market
+9. Competition
+10. Team
+11. Financials
+12. The ask
+
+For slide-by-slide guidance, read [how many slides a pitch deck needs](/blog/how-many-slides-pitch-deck).
+
+::bars Typical startup deck length | Pre-seed 12 | Seed 15* | Series A 18
+
+## Use linked charts for traction
+
+Build your traction charts in Google Sheets and insert them with **Insert > Chart > From Sheets**. When your numbers change, click **Update** on the chart. Style the chart in Sheets first: remove gridlines, highlight the latest period and add clear labels.
+
+> Never paste a screenshot of a chart. It blurs on large screens and cannot be updated.
+
+::image /work/gs-pennyfinch.webp | A branded Google Slides deck with clean layouts and charts
+
+## Sharing the deck with investors
+
+- Share a **view-only link** or a **PDF**, never edit access
+- Turn off comments and suggestions on the shared version
+- Use a clear file name: "CompanyName Seed Deck 2027"
+- Keep a separate internal working copy
+
+## Moving from PowerPoint to Google Slides
+
+If a designer created your deck in PowerPoint, check after import:
+
+- Fonts: replace any that Google Slides does not support
+- Charts: rebuild PowerPoint charts as Sheets charts if you want live data
+- Animations and transitions: simplify them
+- Alignment: check every slide for shifted text boxes
+
+Read [Google Slides vs PowerPoint](/blog/google-slides-vs-powerpoint) to decide which tool suits your team.
+
+## Get a professional Google Slides deck
+
+Hashtarg designs pitch decks and themes natively in [Google Slides](/google-slides-presentation), so your team can keep editing without breaking the design. See our [pitch deck design service](/powerpoint-presentation/pitch-deck-design) or [request a quote](/get-a-quote?service=Google%20Slides).`,faq:["Is Google Slides good enough for a pitch deck? | Yes. With a custom theme, consistent layouts and clean charts, a Google Slides pitch deck can look as professional as one made in PowerPoint.","How should I send my Google Slides pitch deck to investors? | Send a view-only link or a PDF. Never share an editable version.","Can a designer work directly in Google Slides? | Yes. Professional designers can build native Google Slides themes and decks that your team can edit safely."]},{slug:"real-estate-syndication-investor-deck",t:"Real estate syndication investor deck: what to include",c:"Presentations",d:"2026-12-29",art:"pitch",svc:"PowerPoint",img:"/work/dd-keystellan-homes.webp",alt:"Real estate investment deck with property returns and charts",s:"How sponsors build a real estate syndication investor deck: deal summary, returns, business plan, waterfall, sponsor track record and design that builds investor trust.",key:["A syndication deck must explain the deal, the returns and the risks clearly to passive investors.","Lead with a one-page deal summary: property, strategy, raise, hold period and target returns.","Show returns as IRR, equity multiple and cash-on-cash, with assumptions.","A clear waterfall and sponsor track record build trust.","Work with securities counsel; the deck is part of a regulated offering."],body:`In US multifamily, industrial and other commercial real estate, syndication lets sponsors raise equity from passive investors to buy larger properties. The investor deck is the sponsor's main sales tool. It needs to explain the opportunity, show credible numbers and build enough trust that investors commit capital.
+
+Here is what a strong real estate syndication investor deck includes and how to design it.
+
+## The syndication deck structure
+
+1. **Cover** with property photo, name and location
+2. **Deal summary:** property, strategy, total raise, minimum investment, hold period, target returns
+3. **Investment highlights:** the three to five reasons this deal is attractive
+4. **Property overview:** units or square footage, year built, occupancy, amenities
+5. **Market overview:** population, job and rent growth, supply pipeline
+6. **Business plan:** value-add strategy, capital expenditure budget, timeline
+7. **Financial projections:** rent roll, NOI growth, cash flow
+8. **Returns:** IRR, equity multiple, cash-on-cash, preferred return
+9. **Capital stack and waterfall**
+10. **Sponsor team and track record**
+11. **Risks and mitigation**
+12. **How to invest:** next steps and timeline
+
+## Present returns clearly
+
+| Metric | What investors want to understand |
+| Projected IRR | Annualized total return over the hold |
+| Equity multiple | Total cash returned per dollar invested |
+| Cash-on-cash | Annual cash flow as a share of equity |
+| Preferred return | The return paid to investors before the sponsor shares profits |
+
+::bars Projected cash flow by year | Year 1 6 | Year 2 7 | Year 3 8 | Year 4 8 | Year 5 sale 41*
+
+Always state the assumptions behind projections: rent growth, exit cap rate, financing terms and expenses. Our guide to [presenting financial data to non-finance people](/blog/present-financial-data-to-non-finance-people) helps make these numbers easy to follow.
+
+## Explain the waterfall visually
+
+Many passive investors find distribution waterfalls confusing. A simple step diagram that shows how cash flows, from preferred return to profit split tiers, removes questions and speeds up commitments.
+
+::pair Avoid: A dense legal paragraph describing the waterfall. | Prefer: A clear step diagram with a worked example per $100,000 invested.
+
+## Build trust with the sponsor slide
+
+Show the team, assets under management, completed deals and realized returns. Be specific and verifiable. Real photos of properties you have improved, with before and after numbers, are more persuasive than stock images.
+
+::image /work/dd-keystellan-homes.webp | Property data and returns presented clearly for passive investors
+
+## Compliance matters
+
+Syndications are securities offerings, usually under SEC Regulation D (Rule 506(b) or 506(c)). What you can say, to whom and how you can advertise depends on the exemption. Include appropriate disclaimers and have your securities attorney review the deck before it is shared.
+
+> Design makes the deck persuasive. Legal review makes it safe. You need both.
+
+## Design tips for real estate decks
+
+- High-quality property photography and maps
+- Consistent number formats and labeled assumptions
+- A clean one-page deal summary investors can forward
+- A PDF version optimized for email and investor portals
+
+## Get your investor deck designed
+
+Hashtarg designs real estate investor decks, offering memorandums and property marketing presentations for sponsors and developers. See our [real estate presentation design](/powerpoint-presentation/real-estate-presentation-design) service or [request a quote](/get-a-quote?service=PowerPoint).`,faq:["What should a real estate syndication deck include? | A deal summary, investment highlights, property and market overview, business plan, financial projections, returns, waterfall, sponsor track record, risks and how to invest.","Which return metrics should I show? | Projected IRR, equity multiple, cash-on-cash return and the preferred return, each with the assumptions behind them.","Does a syndication deck need legal review? | Yes. Syndications are securities offerings, usually under Regulation D, so a securities attorney should review the deck and disclaimers."]},{slug:"hipaa-healthcare-dashboards",t:"Healthcare dashboards and HIPAA: what to know before you build",c:"Power BI",d:"2026-12-29",art:"tools",svc:"Power BI",img:"/work/bi-haldenmere-hospital.webp",alt:"Hospital operations dashboard built in Power BI",s:"How US healthcare organizations build useful Power BI and Excel dashboards while protecting patient data under HIPAA: de-identification, access control and safe sharing.",key:["Dashboards that use protected health information (PHI) must follow HIPAA privacy and security rules.","Use the minimum necessary data; many dashboards work with aggregated or de-identified data.","Row-level security, workspace permissions and a business associate agreement are essential.","Never use public sharing features for data containing PHI.","Suppress small counts that could identify patients."],body:`Healthcare organizations in the US sit on rich data: admissions, wait times, readmissions, revenue cycle and staffing. Dashboards in Power BI or Excel can turn that data into faster decisions. But when the data includes protected health information (PHI), every dashboard must also comply with HIPAA.
+
+This article explains, in practical terms, what to consider before building healthcare dashboards. It is general guidance, not legal advice, so always involve your privacy and compliance officers.
+
+## What counts as PHI in a dashboard
+
+PHI is health information that can identify an individual, such as names, dates of service, medical record numbers, addresses and many other identifiers. A dashboard that lets a user drill down to a single patient's visit usually contains PHI.
+
+::pair Avoid: Importing full patient-level tables "just in case". | Prefer: Bringing in only the fields each dashboard really needs.
+
+## Five principles for HIPAA-aware dashboards
+
+### 1. Minimum necessary
+
+Use the least data required for the purpose. An executive operations dashboard rarely needs patient names. Aggregate before loading where possible.
+
+### 2. De-identify when you can
+
+HIPAA allows de-identification through the Safe Harbor method (removing specified identifiers) or Expert Determination. De-identified data reduces risk and widens who can see the dashboard.
+
+### 3. Control access
+
+- Use workspace roles and app audiences in Power BI
+- Apply row-level security so each department or clinic sees only its own data
+- Use your organization's identity system and multi-factor authentication
+
+### 4. Share safely
+
+Never use public "publish to web" features or uncontrolled file sharing for dashboards that contain PHI. Share through secured workspaces and apps. Check that your cloud services are covered by a business associate agreement (BAA) with the vendor.
+
+### 5. Suppress small numbers
+
+Small counts can identify individuals, for example "2 patients aged 90+ in one zip code". Many organizations suppress or group counts below a threshold.
+
+> Good design and good privacy work together. A focused, aggregated dashboard is usually easier to read as well as safer.
+
+## Useful healthcare dashboards
+
+::bars Most requested healthcare dashboards | Patient flow 88* | Revenue cycle 81 | Staffing 70 | Quality 66 | Supply costs 49
+
+| Dashboard | Key measures |
+| Patient flow | Admissions, length of stay, bed occupancy, wait times |
+| Revenue cycle | Claims, denials, days in accounts receivable |
+| Staffing | Overtime, vacancies, nurse-to-patient ratios |
+| Quality | Readmissions, infection rates, patient satisfaction |
+
+::image /work/bi-haldenmere-hospital.webp | A hospital operations dashboard designed for fast daily decisions
+
+## Design for clinical and executive users
+
+Clinicians and managers need answers in seconds. Use clear KPI cards, trend lines and status indicators with labels, not color alone. Our guide on [dashboard color best practice](/blog/dashboard-colour-best-practice) explains accessible color choices.
+
+## Work with a team that understands healthcare
+
+Hashtarg builds Power BI and Excel dashboards and presentations for healthcare providers and health technology companies, designed around privacy and real workflows. See our [healthcare presentation design](/powerpoint-presentation/healthcare-presentation-design) and [Power BI service](/data-analysis-power-bi), or [schedule a consultation](/book).`,faq:["Can Power BI be used with patient data under HIPAA? | Microsoft includes Power BI in its HIPAA business associate agreement for eligible services. Your organization must still configure access, security and sharing correctly.","Do healthcare dashboards always contain PHI? | No. Many operational and executive dashboards can use aggregated or de-identified data, which reduces privacy risk.","Is this article legal advice? | No. It is general guidance. Always involve your privacy, compliance and legal teams when handling PHI."]},{slug:"power-bi-consultant-cost",t:"How much does a Power BI consultant cost? US pricing for small businesses",c:"Power BI",d:"2026-12-29",art:"tools",svc:"Power BI",img:"/work/bi-tandriq-saas.webp",alt:"Power BI sales dashboard built by a consultant",s:"What US small and mid-size businesses pay for Power BI consultants and dashboards in 2027: hourly rates, project prices, licensing costs and how to keep budgets under control.",key:["US Power BI consultants typically charge $75 to $200+ per hour, depending on experience and location.","A single dashboard project often costs $1,500 to $10,000; a full reporting solution more.","Data preparation, not visuals, is usually the largest part of the cost.","Licensing is separate: Power BI Pro is priced per user per month.","A clear scope and clean data sources reduce cost most."],body:`Power BI is one of the most popular business intelligence tools for US small and mid-size businesses. It is affordable to license, but many teams need help to connect data, build a reliable model and design dashboards people actually use. That raises the question: what does a Power BI consultant cost?
+
+## Typical Power BI consultant rates in the US
+
+| Provider | Typical rate |
+| Freelancer (marketplace) | $30 to $80 per hour |
+| Experienced independent consultant | $80 to $175 per hour |
+| US consulting firm | $150 to $250+ per hour |
+| Specialist studio with fixed pricing | Fixed project quote |
+
+## Typical project prices
+
+::bars Typical project cost (USD, thousands) | Single dashboard 3 | Department reporting 8* | Company-wide BI 25 | Ongoing support (monthly) 2
+
+| Project | Typical scope | Typical cost |
+| Single dashboard | One data source, 2 to 4 pages | $1,500 to $5,000 |
+| Department reporting | Several sources, data model, 5 to 10 pages | $5,000 to $15,000 |
+| Company-wide BI | Multiple departments, governance, training | $20,000+ |
+| Monthly support | Changes, new reports, maintenance | $1,000 to $4,000 per month |
+
+These are market ranges, not quotes. Your price depends on your data, scope and timeline.
+
+## What drives the cost
+
+### Data preparation
+
+Most of the effort goes into getting data ready: connecting to sources, cleaning, transforming and modeling. Messy Excel files, multiple systems and inconsistent definitions add time. See our guide on [cleaning data in Excel](/blog/clean-data-in-excel).
+
+### Number of sources
+
+A dashboard from one accounting export is quick. Combining a CRM, accounting system, spreadsheets and a database takes longer.
+
+### Complexity of calculations
+
+Simple totals are fast. Complex DAX measures, such as rolling averages, cohort analysis or currency conversion, take more time.
+
+### Design and usability
+
+A dashboard that managers actually use needs thoughtful layout, clear visuals and good performance. See [Power BI visuals executives read](/blog/power-bi-visuals-executives-read).
+
+## Do not forget licensing
+
+Power BI licensing is separate from consulting. Microsoft prices Power BI Pro and Premium Per User per user per month, and larger organizations may use capacity-based Microsoft Fabric licensing. Check Microsoft's current pricing page before budgeting, as prices change.
+
+::pair Avoid: An hourly contract with no defined scope. | Prefer: A fixed-price quote with pages, data sources, measures, revisions and handover listed.
+
+## How to reduce your Power BI costs
+
+1. **Define the questions** the dashboard must answer
+2. **Gather sample data** before the project starts
+3. **Start with one high-value dashboard,** then expand
+4. **Ask for documentation and training** so your team can maintain it
+5. **Prefer fixed pricing** for clear scopes
+
+::image /work/bi-tandriq-saas.webp | A SaaS performance dashboard built in Power BI
+
+## Get a fixed Power BI quote
+
+Hashtarg builds Power BI dashboards for US businesses with fixed quotes, clear scope and fast delivery. See our [Power BI service](/data-analysis-power-bi), [financial dashboard design](/data-analysis-power-bi/financial-dashboard-design) and [Power BI dashboard cost guide](/blog/power-bi-dashboard-cost), or [request a quote](/get-a-quote?service=Power%20BI).`,faq:["How much does a Power BI consultant charge per hour in the US? | Typically $80 to $175 per hour for experienced independent consultants, and $150 to $250 or more at consulting firms. Marketplace freelancers can be cheaper.","How much does a Power BI dashboard cost? | A single dashboard often costs $1,500 to $5,000, depending on data sources, data quality and complexity.","Is Power BI licensing included in the consultant price? | No. Power BI licenses are purchased from Microsoft separately, usually per user per month."]},{slug:"power-bi-vs-tableau",t:"Power BI vs Tableau: which is better for small and mid-size businesses?",c:"Power BI",d:"2026-12-29",art:"tools",svc:"Power BI",img:"/work/bi-corvanta-freight.webp",alt:"Business intelligence dashboard comparing logistics performance",s:"A practical comparison of Power BI and Tableau for US small and mid-size businesses: cost, ease of use, Microsoft integration, visuals and which to choose.",key:["Power BI usually costs less per user and integrates tightly with Microsoft 365, Excel and Teams.","Tableau is strong for visual exploration and is popular with dedicated analytics teams.","For most small and mid-size businesses on Microsoft 365, Power BI is the practical choice.","Both can produce excellent dashboards; data quality and design matter more than the tool.","Choose based on your existing stack, budget and the people who will maintain it."],body:`Power BI and Tableau are the two most widely used business intelligence tools in the US. Both can connect to your data and produce interactive dashboards. But they differ in cost, ecosystem and how teams use them. For small and mid-size businesses, the choice affects budget, adoption and who can maintain the reports.
+
+## Quick comparison
+
+| | Power BI | Tableau |
+| Owner | Microsoft | Salesforce |
+| Pricing | Lower per-user pricing | Higher per-user pricing |
+| Best fit | Microsoft 365 organizations | Analytics teams, Salesforce users |
+| Learning curve | Familiar to Excel users | Intuitive for visual exploration |
+| Data preparation | Power Query built in | Tableau Prep available |
+| Sharing | Power BI Service, Teams | Tableau Cloud or Server |
+
+Prices change regularly, so check both vendors' current pricing pages before deciding.
+
+## Cost
+
+::bars Relative license cost per user (indexed) | Power BI Pro 100 | Tableau Creator 500* | Tableau Viewer 100
+
+For a 20-person business where everyone needs to view dashboards, license cost alone can differ by thousands of dollars a year. Power BI's lower entry price and inclusion in some Microsoft 365 plans make it attractive for smaller organizations.
+
+## Ease of use
+
+Excel users often find Power BI familiar: Power Query and DAX resemble Excel tools. Tableau's drag-and-drop interface is excellent for exploring data visually and is loved by many analysts. In practice, both require training to build good models and dashboards.
+
+::pair Avoid: Choosing a tool because a single demo looked impressive. | Prefer: Choosing based on your data sources, users, budget and who will maintain it.
+
+## Integration
+
+- **Power BI** works naturally with Excel, SharePoint, Teams, Azure and Microsoft Fabric.
+- **Tableau** integrates strongly with Salesforce and offers broad connectors to databases and cloud platforms.
+
+If your company already uses Microsoft 365, Power BI usually fits with less effort. Read [how to connect Excel to Power BI](/blog/connect-excel-to-power-bi) for a typical first setup.
+
+## Visual quality
+
+Both can produce beautiful, clear dashboards. Tableau has long been praised for flexible visual exploration; Power BI has closed much of the gap and offers custom visuals. In our experience, dashboard quality depends far more on design and data modeling than on the tool.
+
+> A well-designed Power BI dashboard beats a cluttered Tableau dashboard, and the reverse is also true.
+
+::image /work/bi-corvanta-freight.webp | A logistics performance dashboard with clear KPI cards and trends
+
+## Which should you choose?
+
+Choose **Power BI** if you use Microsoft 365, need many viewers on a budget and have Excel-skilled staff. Choose **Tableau** if you have a dedicated analytics team, rely on Salesforce or already have Tableau expertise.
+
+For a deeper look at Excel-based options, read [Power BI vs Excel](/blog/power-bi-vs-excel).
+
+## Need help deciding or building?
+
+Hashtarg builds Power BI dashboards for US small and mid-size businesses and can review your data and goals before you commit. See our [Power BI service](/data-analysis-power-bi) or [schedule a consultation](/book).`,faq:["Is Power BI cheaper than Tableau? | Generally yes. Power BI has lower per-user pricing, which matters most when many people need to view dashboards. Check current vendor pricing for exact figures.","Is Power BI or Tableau easier to learn? | Excel users often find Power BI familiar, while Tableau is very intuitive for visual exploration. Both need training to build reliable dashboards.","Which is better for small businesses? | For most small and mid-size businesses already using Microsoft 365, Power BI is the more practical and affordable choice."]},{slug:"quickbooks-to-power-bi-dashboard",t:"QuickBooks to Power BI: build a financial dashboard step by step",c:"Power BI",d:"2026-12-29",art:"tools",svc:"Power BI",img:"/work/bi-ferrostadt-components.webp",alt:"Financial dashboard built from accounting data in Power BI",s:"How US small businesses turn QuickBooks data into a Power BI financial dashboard: getting the data out, cleaning it, building the model and the KPIs to track.",key:["QuickBooks reports are a common starting point for small business financial dashboards.","Export reports or use a reliable connector, then clean the data with Power Query.","Map your chart of accounts into clear reporting categories.","Track revenue, gross margin, operating expenses, cash and accounts receivable.","Automate refreshes so the dashboard stays current without manual work."],body:`QuickBooks is the accounting system of choice for many US small businesses. It produces standard reports, but owners and managers often want more: trends over time, comparisons with budget, drill-downs by customer or class and a single page that shows financial health at a glance. Power BI can deliver that.
+
+Here is a practical step-by-step approach to building a Power BI financial dashboard from QuickBooks data.
+
+## Step 1: Decide what the dashboard must answer
+
+Start with questions, not charts:
+
+- Are we growing, and where?
+- Are margins improving or slipping?
+- How much cash do we have and how long will it last?
+- Who owes us money and for how long?
+
+## Step 2: Get the data out of QuickBooks
+
+There are several routes, and the right one depends on your QuickBooks edition and budget:
+
+| Method | Pros | Cons |
+| Export reports to Excel | Free, simple | Manual each period |
+| Third-party connector | Automated refresh | Subscription cost |
+| Accounting data warehouse | Scalable | More setup |
+
+For many small businesses, a structured Excel export of the transaction detail and the profit and loss by month is a good start, saved to OneDrive or SharePoint so Power BI can refresh it.
+
+::pair Avoid: Copying numbers into a spreadsheet by hand each month. | Prefer: A repeatable export saved to a fixed location that Power BI refreshes.
+
+## Step 3: Clean and shape with Power Query
+
+Use Power Query to remove header rows, unpivot months into rows, set data types and combine files. Our guide on [automating monthly reports with Power Query](/blog/automate-monthly-reports-power-query) covers these steps.
+
+## Step 4: Map the chart of accounts
+
+Your chart of accounts may have hundreds of lines. Create a mapping table that groups accounts into reporting categories such as revenue, cost of goods sold, payroll, marketing and overheads. This makes the dashboard readable and consistent.
+
+## Step 5: Build the model and measures
+
+- A date table for time comparisons
+- Measures for revenue, gross margin, operating expenses and net income
+- Year-over-year and month-over-month changes
+- Budget vs actual, if you track a budget
+
+## Step 6: Design the dashboard
+
+::bars Most used small business finance KPIs | Revenue trend 95* | Gross margin 82 | Cash balance 88 | Accounts receivable 70 | Expenses by category 64
+
+Keep the summary page simple: four to six KPI cards, a revenue and margin trend, cash position and an accounts receivable aging chart. Put details on drill-through pages.
+
+::image /work/bi-ferrostadt-components.webp | A financial dashboard with KPI cards, trends and cash position
+
+> Owners should see the health of the business in ten seconds and find the details in one click.
+
+## Step 7: Automate and share
+
+Publish to the Power BI Service, schedule refreshes and share through a workspace or app with the right people. Review accuracy with your accountant against QuickBooks reports before relying on it.
+
+## Prefer Excel?
+
+If Power BI feels like too much, an Excel dashboard can work well for smaller teams. See [budget vs actual reporting in Excel](/blog/budget-vs-actual-report-excel).
+
+## Let us build it for you
+
+Hashtarg builds financial dashboards from QuickBooks, Xero and other accounting data for US small businesses. See our [financial dashboard design service](/data-analysis-power-bi/financial-dashboard-design) or [request a quote](/get-a-quote?service=Power%20BI).`,faq:["Can Power BI connect to QuickBooks? | Yes, through exported reports, third-party connectors or a data warehouse. The best option depends on your QuickBooks edition, budget and how often you need updates.","What should a small business financial dashboard show? | Revenue trends, gross margin, operating expenses, cash balance and runway, and accounts receivable aging, ideally compared with budget and the prior year.","How often should the dashboard refresh? | Daily or weekly refreshes suit most small businesses, with a full review after each month-end close."]},{slug:"startup-financial-model-excel",t:"Startup financial model in Excel: a guide for fundraising founders",c:"Excel",d:"2026-12-29",art:"tools",svc:"Excel",img:"/work/xl-kinetrova-fitness.webp",alt:"Startup financial model built in Excel with projections",s:"How to build a startup financial model in Excel that investors trust: structure, revenue drivers, hiring plan, cash runway and how to present it in your pitch deck.",key:["A good startup model is driver-based: revenue and costs come from clear assumptions.","Separate inputs, calculations and outputs on different sheets.","Model 3 to 5 years monthly for the first 24 months, then annually.","Show cash runway and how the raise extends it.","Present the model as two or three clear charts in the pitch deck."],body:`Investors rarely expect a startup's projections to be exactly right. They do expect them to be logical, consistent and grounded in assumptions that make sense. A clear financial model in Excel shows that founders understand how their business works and what the money will achieve.
+
+Here is how to build a startup financial model that stands up in US investor conversations.
+
+## The structure of a good model
+
+1. **Inputs:** every assumption in one place, clearly labeled
+2. **Revenue build:** customers, pricing, conversion and churn
+3. **Headcount plan:** roles, start dates, salaries and benefits
+4. **Operating expenses:** marketing, software, rent and other costs
+5. **Financial statements:** profit and loss, cash flow and a simple balance sheet
+6. **Outputs:** key metrics, charts and a summary for the deck
+
+::pair Avoid: Hard-coded numbers typed into formulas across the model. | Prefer: One inputs sheet that drives every calculation.
+
+## Build revenue from drivers
+
+Instead of typing "$2M revenue in year 2", build revenue from the drivers that create it:
+
+| Business model | Key drivers |
+| SaaS | New customers, average contract value, churn, expansion |
+| Marketplace | Transactions, average order value, take rate |
+| E-commerce | Traffic, conversion rate, average order value, repeat rate |
+| Services | Billable staff, utilization, rates |
+
+Driver-based models let investors test assumptions and let you answer "what if" questions in the meeting.
+
+## Plan headcount carefully
+
+People are usually the largest cost. List each planned hire with role, start month and fully loaded cost, including payroll taxes and benefits, which in the US commonly add a meaningful percentage on top of base salary.
+
+::bars Typical early-stage spend split | People 65* | Marketing 15 | Software and tools 8 | Rent and other 12
+
+## Show runway clearly
+
+The cash flow forecast must show the month you run out of cash without the raise, and how far the raise extends runway. Most investors want a raise to fund 18 to 24 months of runway to reach the next milestone.
+
+> Your model should answer one question above all: what will this round achieve, and when will you need the next one?
+
+## Keep it clean and checkable
+
+- Consistent colors: inputs in blue, formulas in black
+- No hidden sheets or circular references
+- Monthly for the first 24 months, annual after that
+- Checks that the balance sheet balances and cash ties out
+
+Our guide on [telling a story with a spreadsheet](/blog/tell-a-story-with-a-spreadsheet) explains how to make models easier to read.
+
+::image /work/xl-kinetrova-fitness.webp | A clear Excel model with separate inputs, calculations and outputs
+
+## Turn the model into pitch deck slides
+
+Do not paste the model into your deck. Instead, show:
+
+1. A revenue chart with the main drivers
+2. A simple profit and loss summary for three to five years
+3. Use of funds and runway
+
+Read our [Series A pitch deck guide](/blog/series-a-pitch-deck) for where these slides fit.
+
+## Get help with your model and deck
+
+Hashtarg builds investor-ready Excel models and turns them into clear pitch deck slides. See our [Excel data analysis service](/data-analysis-excel) and [pitch deck design](/powerpoint-presentation/pitch-deck-design), or [request a quote](/get-a-quote?service=Excel).`,faq:["How many years should a startup financial model cover? | Typically 3 to 5 years, monthly for the first 24 months and annually after that.","Should I build my model in Excel or Google Sheets? | Either works. Excel is the most common format investors and analysts expect, and it handles larger models well.","Do investors believe startup projections? | They focus less on the exact numbers and more on whether the assumptions are logical, consistent and grounded in current performance."]},{slug:"excel-cash-flow-dashboard",t:"Excel cash flow dashboard for small businesses: a step-by-step guide",c:"Excel",d:"2026-12-29",art:"visuals",svc:"Excel",img:"/work/xl-saffrelle-kitchens.webp",alt:"Cash flow dashboard built in Excel for a small business",s:"Build a cash flow dashboard in Excel that shows cash in, cash out, runway and a 13-week forecast, so small business owners see problems before they happen.",key:["Cash flow, not profit, decides whether a small business survives a difficult month.","A 13-week cash flow forecast is a practical planning tool for owners.","Track opening cash, inflows, outflows, closing cash and runway.","Use Excel tables, Power Query and simple charts for a refreshable dashboard.","Review weekly and act on early warnings."],body:`Many profitable small businesses still run into trouble because cash arrives later than expected or bills land at the wrong time. A cash flow dashboard in Excel gives owners a clear view of where cash stands today and where it is heading over the next few months.
+
+Here is how to build one, step by step.
+
+## Why cash flow needs its own dashboard
+
+::pair Avoid: Judging the business by the profit and loss alone. | Prefer: Watching cash weekly alongside profit.
+
+Profit shows whether the business earns money over time. Cash flow shows whether it can pay its bills this week. Both matter, but cash problems arrive faster.
+
+## What the dashboard should show
+
+| Element | Purpose |
+| Current cash balance | Where you stand today |
+| Cash in vs cash out | Weekly or monthly movement |
+| 13-week forecast | Upcoming shortfalls |
+| Runway | Months of cash at current burn |
+| Accounts receivable aging | Who owes you and how late |
+| Largest upcoming payments | Payroll, taxes, rent, suppliers |
+
+## Step 1: Set up the data
+
+Create Excel tables for:
+
+- Bank transactions exported from your bank or accounting system
+- Open invoices (accounts receivable)
+- Bills due (accounts payable)
+- Recurring payments such as payroll, rent and loan repayments
+
+Use Power Query to import and clean exports automatically. See [how to clean data in Excel](/blog/clean-data-in-excel).
+
+## Step 2: Build a 13-week cash forecast
+
+The 13-week cash flow forecast is a widely used planning tool. For each week, list:
+
+1. Opening cash
+2. Expected receipts from customers
+3. Expected payments to suppliers, staff and tax authorities
+4. Closing cash
+
+::bars Closing cash by week (USD, thousands) | Week 1 84 | Week 4 71 | Week 7 52 | Week 10 38* | Week 13 45
+
+Highlight any week where closing cash falls below your minimum safe balance.
+
+## Step 3: Design the dashboard sheet
+
+- Four KPI cards: cash today, 30-day net flow, runway, overdue receivables
+- A line or column chart of the 13-week forecast with the minimum balance as a reference line
+- A receivables aging bar chart
+- A table of the next ten largest payments
+
+Keep it to one screen. Our guide on [KPI dashboards in Excel](/blog/kpi-dashboard-in-excel) covers layout and formatting.
+
+> A good cash dashboard does not just show the problem. It shows it early enough to act.
+
+::image /work/xl-saffrelle-kitchens.webp | A one-page Excel dashboard with KPI cards and a forecast chart
+
+## Step 4: Review and act weekly
+
+Update the data every week, compare actuals with the forecast and adjust. If a shortfall appears, act early: chase overdue invoices, reschedule payments or arrange a credit line.
+
+## Make it easier with automation
+
+Save bank and accounting exports to a fixed folder and let Power Query refresh everything with one click. For more automation, a Power BI version can refresh on a schedule.
+
+## Get a cash flow dashboard built
+
+Hashtarg builds Excel dashboards and forecasts for US small businesses, ready to refresh with your own data. See our [Excel dashboard design service](/data-analysis-excel/dashboard-design) or [request a quote](/get-a-quote?service=Excel).`,faq:["What is a 13-week cash flow forecast? | A week-by-week projection of cash receipts and payments over the next quarter, used to spot shortfalls and plan ahead.","Can I build a cash flow dashboard in Excel? | Yes. Excel tables, Power Query and simple charts are enough for most small businesses, and the dashboard can refresh with new exports.","How often should I update my cash flow dashboard? | Weekly is ideal for most small businesses, with a fuller review at each month end."]},{slug:"nonprofit-annual-report-presentation",t:"Nonprofit annual report presentation: show impact to donors and boards",c:"Presentations",d:"2026-12-29",art:"story",svc:"PowerPoint",img:"/work/pp-clearjug-foundation.webp",alt:"Nonprofit annual report presentation showing program impact",s:"How US nonprofits design annual report presentations that show impact, build donor trust and support fundraising, with structure, data tips and storytelling.",key:["Donors want to see impact, not only activity.","Combine clear numbers with real stories and photos.","Show financial transparency: where the money came from and where it went.","Design one master deck and adapt it for board, donor and event audiences.","End with a specific ask: give, volunteer or partner."],body:`For US nonprofits, the annual report is more than a compliance task. It is one of the strongest fundraising tools of the year. Turned into a presentation, it can be used at board meetings, donor events, grant meetings and on the website. Done well, it shows donors exactly what their support achieved.
+
+## What donors want to see
+
+::pair Avoid: Long lists of activities and events. | Prefer: Clear outcomes: lives changed, problems solved and progress against goals.
+
+Donors and foundations want evidence of impact, transparency about money and confidence in the future. Your presentation should answer three questions: what did you achieve, how did you use the money and what comes next?
+
+## The annual report presentation structure
+
+1. **Letter or message** from the executive director or board chair
+2. **Year at a glance:** four to six headline impact numbers
+3. **Programs:** results for each program, with one story each
+4. **Stories:** beneficiaries, volunteers and partners in their own words
+5. **Financials:** revenue sources and expenses by category
+6. **Donors and partners:** thanks and recognition
+7. **Looking ahead:** goals for next year
+8. **The ask:** how to give, volunteer or partner
+
+## Show impact with clear numbers
+
+::bars People served by program | Youth education 1240* | Family support 860 | Food access 2100 | Health outreach 540
+
+Choose metrics that show change, not just volume. "86% of students improved reading scores" is stronger than "We ran 300 classes". Our guide on [presenting survey results](/blog/present-survey-results) helps with outcome data.
+
+## Be transparent about finances
+
+| Category | Share of expenses |
+| Programs | 78% |
+| Fundraising | 12% |
+| Management and general | 10% |
+
+A simple chart of revenue sources and expense categories builds trust. Make sure figures match your audited financial statements and IRS Form 990 where applicable.
+
+> One real story with a photo and a clear result is worth ten slides of statistics.
+
+::image /work/pp-clearjug-foundation.webp | A foundation presentation combining impact data with real stories
+
+## Adapt one deck for many audiences
+
+- **Board:** more financial and strategic detail
+- **Major donors:** impact stories and recognition
+- **Events:** short, visual and emotional
+- **Website and email:** a PDF version
+
+## Design tips
+
+- Real photos of your work, with permission from the people shown
+- Large impact numbers with short captions
+- Consistent brand colors and fonts
+- Accessible contrast and readable text sizes
+
+## Get your annual report designed
+
+Hashtarg designs annual report presentations, impact decks and donor presentations for nonprofits and foundations. See our [company profile design](/powerpoint-presentation/company-profile-design) and [PowerPoint service](/powerpoint-presentation), or [request a quote](/get-a-quote?service=PowerPoint).`,faq:["What should a nonprofit annual report include? | A leadership message, headline impact, program results, stories, financials, donor recognition, future goals and a clear call to action.","How do nonprofits show impact? | Use outcome metrics that show change, supported by real stories and photos, rather than only counting activities.","Should the financials match Form 990? | Yes. Figures should be consistent with your audited statements and IRS Form 990 where applicable."]},{slug:"conference-keynote-slide-design",t:"Conference keynote slide design: how to present on a big stage",c:"Presentations",d:"2026-12-29",art:"visuals",svc:"PowerPoint",img:"/work/pp-excelsior-touring.webp",alt:"Conference keynote slides designed for a large stage screen",s:"Design conference keynote slides that work on big screens: visual storytelling, text sizes, screen formats, video, speaker notes and technical checks before you go on stage.",key:["Keynote slides support the speaker; they should never be a script.","Check the venue screen format and resolution early.","Use one idea per slide, very large text and full-screen images.","Embed video and fonts so nothing breaks on the event laptop.","Rehearse with the real slides on the real screen."],body:`A conference keynote is a high-pressure moment. Hundreds or thousands of people, a huge screen, bright lights and a tight time slot. The slides have to work instantly and look professional, and they must never get in the way of the speaker.
+
+Here is how to design conference keynote slides that hold the room.
+
+## Slides support the speaker
+
+::pair Avoid: Slides full of text that the speaker reads aloud. | Prefer: Visual slides that reinforce one idea while the speaker tells the story.
+
+At a keynote, people watch the speaker first. The slides should add emotion, evidence or clarity, not compete for attention. If a slide makes sense without the speaker, it probably has too much on it.
+
+## Ask the organizer these questions early
+
+| Question | Why it matters |
+| Screen ratio | 16:9, or an ultra-wide LED wall |
+| Resolution | Image and video quality |
+| Presenting laptop | PowerPoint, Keynote or Google Slides version |
+| Fonts and video | What is supported and embedded |
+| Confidence monitor | Whether you will see notes |
+| Deadline | When slides must be submitted |
+
+## Design rules for big screens
+
+- **One idea per slide.** Change slides often instead of filling them.
+- **Huge text.** Headlines at 54pt or more and nothing under 32pt.
+- **Full-screen images** with high resolution.
+- **Dark backgrounds** often reduce glare in dim halls.
+- **Big numbers** for key data points, one per slide.
+- **Minimal animation:** simple builds that reveal points as you speak.
+
+::bars Recommended minimum text size (pt) | Headline 54* | Key number 96 | Body 32 | Caption 24
+
+## Visual storytelling
+
+Structure the keynote as a story: the challenge, the insight, the change and what it means for the audience. Use images, metaphors and real examples. Our guide on [storytelling with data](/blog/tell-a-story-with-a-spreadsheet) shows how to make numbers part of the story.
+
+> Design every slide to be understood in three seconds from the back row.
+
+::image /work/pp-excelsior-touring.webp | Bold keynote slides with large visuals and minimal text
+
+## Technical checks before the event
+
+1. Embed fonts or use standard fonts
+2. Embed videos and keep copies of the files
+3. Export a PDF backup
+4. Test on the event's laptop and screen if possible
+5. Bring the deck on a USB drive and in the cloud
+
+## Rehearse with the slides
+
+Rehearse with the final slides, ideally in the venue. Time each section and check that every transition happens where you expect it.
+
+## Get keynote slides designed
+
+Hashtarg designs conference keynotes, panel decks and event templates for speakers and companies across the US and worldwide. See our [conference presentation design service](/powerpoint-presentation/conference-presentation-design) or [request a quote](/get-a-quote?service=PowerPoint).`,faq:["How many slides should a 30-minute keynote have? | There is no fixed rule. Many strong keynotes use 30 to 60 simple slides, changing often to match the story.","What font size should keynote slides use? | Use at least 32pt for body text and 54pt or larger for headlines so slides are readable from the back of the room.","Should I use PowerPoint or Keynote for a conference? | Use whatever the event laptop supports and test it in advance. PowerPoint is the most widely supported at US conferences."]},{slug:"client-portal-for-cpa-firms",t:"Client portal for accounting and CPA firms: features and benefits",c:"Web portals",d:"2026-12-29",art:"tools",svc:"Web portals",img:"/work/wp-halden-capital.webp",alt:"Secure client portal for an accounting firm",s:"How a custom client portal helps US accounting and CPA firms share documents securely, collect information, show reports and save staff time during tax season.",key:["Client portals replace insecure email attachments with secure document exchange.","Core features: secure login, document upload, requests, reports and messages.","Security features such as multi-factor authentication and audit logs are essential.","A portal saves staff hours during tax season by reducing follow-up.","Custom portals can show clients live dashboards of their financials."],body:`Accounting and CPA firms exchange sensitive files with clients every day: tax documents, payroll records, bank statements and financial reports. Email attachments are insecure and hard to track, and every missing document means another follow-up call. A client portal solves both problems.
+
+Here is what a client portal for accounting firms should do and how to decide between an off-the-shelf tool and a custom build.
+
+## Why accounting firms need a client portal
+
+- **Security:** sensitive financial and tax data stays off email
+- **Organization:** every document is in one place, by client and year
+- **Speed:** clients upload what is needed without long email threads
+- **Professional image:** a branded portal signals a modern firm
+- **Less admin:** automatic reminders replace manual chasing
+
+::bars Time spent chasing client documents during tax season | Email only 100* | Generic file sharing 70 | Client portal 35
+
+## Core features
+
+| Feature | Benefit |
+| Secure login with multi-factor authentication | Protects client data |
+| Document upload and download | Replaces email attachments |
+| Document requests and checklists | Clients know what is needed |
+| Automatic reminders | Less chasing by staff |
+| E-signatures | Faster engagement letters and approvals |
+| Secure messaging | Conversations kept with the files |
+| Report and dashboard viewing | Clients see their numbers anytime |
+| Audit log | Records who accessed what and when |
+
+## Security requirements
+
+Accounting firms in the US handle data covered by regulations such as the FTC Safeguards Rule, and IRS guidance expects tax professionals to protect taxpayer information with a written security plan. Your portal should include encryption, multi-factor authentication, access controls and logging. Always review requirements with your compliance advisor.
+
+::pair Avoid: Sending tax documents and statements as email attachments. | Prefer: A secure portal with encryption, multi-factor authentication and access logs.
+
+## Off-the-shelf or custom?
+
+Off-the-shelf portals are quick to start and work well for standard needs. A **custom client portal** makes sense when you want:
+
+- Your own branding and domain
+- Integration with your practice management or accounting systems
+- Client dashboards that show live financial data
+- Workflows unique to your firm, such as advisory or CFO services
+
+Read [what is a client portal](/blog/what-is-a-client-portal) for an introduction, and [web portal vs Power BI](/blog/web-portal-vs-power-bi) to compare portal and dashboard approaches.
+
+> The best portal is the one your clients actually use. Keep it simple, fast and mobile friendly.
+
+::image /work/wp-halden-capital.webp | A secure, branded client portal for a financial services firm
+
+## Add value with client dashboards
+
+Firms offering advisory and outsourced CFO services can show clients live dashboards inside the portal: revenue, margins, cash and key ratios. It turns compliance work into an ongoing advisory relationship. See our [financial dashboard design service](/data-analysis-power-bi/financial-dashboard-design).
+
+## Build your firm's portal
+
+Hashtarg builds secure, custom client portals for accounting, finance and professional service firms, with document exchange, dashboards and your branding. See our [custom web portal service](/custom-web-portals) or [request a quote](/get-a-quote?service=Web%20portals).`,faq:["What is a client portal for accountants? | A secure website where clients log in to upload documents, view reports, sign forms and message their accounting firm.","Is a client portal more secure than email? | Yes. A properly built portal uses encryption, multi-factor authentication, access controls and audit logs, which email attachments do not provide.","Should a CPA firm build a custom portal? | Off-the-shelf tools suit standard needs. A custom portal is worth it for firms wanting their own branding, system integrations or client dashboards."]},{slug:"common-powerpoint-design-mistakes",t:"Common PowerPoint design mistakes and how to fix them",c:"Presentations",d:"2026-12-29",art:"rule",svc:"PowerPoint",img:"/work/ba-01-marrowfield-thistle-before.webp",alt:"Original slides of a real estate presentation before redesign",s:"The PowerPoint design mistakes that make slides hard to read, from text walls to cluttered charts, with practical fixes you can apply in minutes.",key:["Most PowerPoint design mistakes come from putting the document on the slide instead of the message.","Topic titles waste the most valuable space; write headlines that state the point.","Inconsistent fonts, colors and alignment make a deck look untrustworthy.","Charts need a single highlighted message, readable labels and no decoration.","Fixing the template and Slide Master prevents many mistakes from recurring."],body:`Most presentations are not bad because their authors lack taste. They are bad because of a small number of predictable PowerPoint design mistakes, repeated slide after slide: too much text, vague titles, cluttered charts, inconsistent formatting and effects that distract rather than help. Each one is easy to make under deadline pressure, and each one quietly reduces how much the audience understands and trusts.
 
 The good news is that these mistakes are just as easy to fix once you can see them. Below are the most common problems we find when redesigning business decks, why each one matters, and a practical fix for each that you can apply in your own slides today.
 
