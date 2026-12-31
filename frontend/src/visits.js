@@ -19,15 +19,31 @@ const secs = () => Math.round((seen + (shown ? Date.now() - shown : 0)) / 1000)
 const ping = () => { if (cur) beacon({ k: 'p', id: cur.id, p: cur.p, sec: secs(), sc: deep }) }
 const scroll = () => { const h = document.documentElement, max = h.scrollHeight - innerHeight; deep = Math.max(deep, max > 0 ? Math.min(100, Math.round(scrollY / max * 100)) : 100) }
 
-// Called on every page change.
-export async function view(p) {
-  if (off || mine() || p === last || p.startsWith('/admin')) return
-  ping(); last = p; seen = 0; shown = document.hidden ? 0 : Date.now(); deep = 0; cur = null
+// A visit is only counted once a person is clearly there: a tap, scroll wheel, mouse move or key press, or the page
+// staying open and visible for 10 seconds. Robots that load a page and leave at once are not counted.
+const HUMAN = 'hashtarg.h'
+let human = (() => { try { return sessionStorage.getItem(HUMAN) === '1' } catch { return false } })(), pend = ''
+const send = async p => {
   const v = visit()
   try {
     const r = await fetch(URL_, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify({ k: 'v', s: id(), p, f: v.from, tz: Intl.DateTimeFormat().resolvedOptions().timeZone, l: navigator.language, w: innerWidth }), keepalive: true })
     if (r.ok && last === p) cur = { id: (await r.json()).id, p }
   } catch { /* the log is optional */ }
+}
+const SIGNS = ['pointerdown', 'touchstart', 'wheel', 'keydown', 'mousemove']
+const real = () => {
+  if (human) return
+  human = true; try { sessionStorage.setItem(HUMAN, '1') } catch { /* storage blocked */ }
+  SIGNS.forEach(e => removeEventListener(e, real, true))
+  if (pend && pend === last) send(pend)
+  pend = ''
+}
+
+// Called on every page change.
+export function view(p) {
+  if (off || mine() || p === last || p.startsWith('/admin')) return
+  ping(); last = p; seen = 0; shown = document.hidden ? 0 : Date.now(); deep = 0; cur = null
+  if (human) send(p); else pend = p
 }
 
 // An action, such as a lead sent or a click on WhatsApp.
@@ -35,6 +51,10 @@ export const act = (n, x = '') => { if (!off && !mine() && !location.pathname.st
 
 export function startVisits() {
   if (off) return
+  if (!human) {
+    SIGNS.forEach(e => addEventListener(e, real, { capture: true, passive: true }))
+    const t = setInterval(() => { if (human) clearInterval(t); else if (secs() >= 10) real() }, 1000)
+  }
   addEventListener('scroll', scroll, { passive: true })
   document.addEventListener('visibilitychange', () => { if (document.hidden) { seen += shown ? Date.now() - shown : 0; shown = 0; ping() } else shown = Date.now() })
   addEventListener('pagehide', ping)
