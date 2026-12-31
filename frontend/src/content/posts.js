@@ -4,6 +4,7116 @@
 // ::pair Avoid: text | Prefer: text        two options side by side
 // ::image name-or-address | Caption        an image from /public/work or any address
 export default [
+{
+    slug: 'seis-eis-pitch-deck-uk', t: 'SEIS and EIS pitch deck: what UK angel investors expect to see', c: 'Presentations', d: '2026-12-31', art: 'pitch', svc: 'PowerPoint', img: '/photos/seis-eis-pitch-deck-uk.webp', alt: 'City of London skyline with modern office towers including the Gherkin under a clear sky',
+    s: 'How to build an SEIS and EIS pitch deck for UK angel investors: advance assurance, the use of funds slide, tax relief framing and the slides that win a meeting.',
+    key: ['UK angels often ask about SEIS or EIS eligibility in the first meeting, so answer it on a slide, not in a follow-up email.', 'Show advance assurance status clearly: applied, received or planned, with dates.', 'Tax relief is a reason to invest in a good company, not a reason to invest in any company, so lead with the business.', 'A clear use of funds slide in GBP shows investors the money goes on qualifying growth activity.', 'Keep claims about relief general and point investors to HMRC guidance and their own adviser.'],
+    body: `If you are raising a first round in the United Kingdom, your investors will almost certainly ask one question early: "Is it SEIS or EIS eligible?" The Seed Enterprise Investment Scheme (SEIS) and the Enterprise Investment Scheme (EIS) give UK taxpayers income tax relief and other benefits for investing in qualifying young companies, and many angel investors and angel networks will only look at deals that qualify.
+
+That makes your pitch deck slightly different from a US seed deck. The story still matters most, but UK investors want to see that you understand the schemes, that you have started the HMRC process and that the money will be spent on activity that keeps the shares qualifying.
+
+> This article is general information about presenting your raise, not tax or legal advice. Scheme rules change. Check current HMRC guidance and speak to an accountant or a tax adviser who works with SEIS and EIS companies before you make any claim to investors.
+
+## SEIS and EIS in one slide
+
+You do not need to teach investors the rules. Most experienced UK angels know them better than founders do. What they want is a quick, accurate summary of where your company stands. A simple table works well:
+
+| Item | What to show |
+| Scheme | SEIS, EIS or both (SEIS first, then EIS in the same round is common) |
+| Advance assurance | Applied, received or planned, with the date |
+| Amount under each scheme | The GBP amount you expect to raise under SEIS and under EIS |
+| Share class | Ordinary shares, with no preferential rights that could affect eligibility |
+| Adviser | The accountant or law firm helping with compliance |
+
+At the time of writing, HMRC guidance says a company can raise up to £250,000 in total under SEIS, and investors can claim 50% income tax relief on up to £200,000 a tax year. EIS limits are higher and were raised for shares issued from 6 April 2026. Do not put the full rulebook on your slide. Link to HMRC in your data room and let advisers do the detail.
+
+### Advance assurance: show the status, not a promise
+
+Advance assurance is an optional opinion from HMRC that your planned share issue is likely to qualify. It is not a guarantee, and it is not legally required, but many investors will not commit without it. On your deck:
+
+- Say whether you have applied and when you expect an answer
+- If you have it, say so in one line and keep the letter in the data room
+- Never imply that relief is guaranteed
+
+::pair Avoid: "Investors get 50% back from HMRC, guaranteed." | Prefer: "We have SEIS advance assurance from HMRC (received March 2027). Investors should take their own advice on relief."
+
+## The slide order UK angels respond to
+
+A strong SEIS or EIS deck follows the same logic as any good seed pitch, with two extra moments.
+
+1. **The problem**, told through one real customer situation
+2. **Your solution**, with a product screenshot or photo, not a feature list
+3. **Why now**, such as a regulatory change, a cost shift or new technology
+4. **Market**, sized bottom-up in GBP for the UK first, then international
+5. **Traction**, with real numbers: pilots, revenue, letters of intent or waitlists
+6. **Business model**, with pricing in GBP
+7. **Team**, with the experience that makes you the people to solve this
+8. **Competition**, honest and specific
+9. **The raise**, with SEIS and EIS status in one panel
+10. **Use of funds**, broken into hires, product and go-to-market
+
+For a deeper look at deck length, see [how many slides a pitch deck should have](/blog/how-many-slides-pitch-deck), and for the story side read [pitch decks investors remember](/blog/pitch-deck-investors-remember).
+
+::image /photos/seis-eis-pitch-deck-uk.webp | Many UK angel networks and syndicates screen for SEIS or EIS eligibility before the first meeting
+
+## The use of funds slide matters more than usual
+
+SEIS and EIS money must be used for a qualifying business activity, and HMRC sets deadlines for spending it. Investors look at your use of funds slide to check that you understand this. Keep it simple and in GBP:
+
+::bars Example use of a £250,000 SEIS round (illustrative) | Product and engineering 45 | Sales and marketing 30 | Operations and compliance 15 | Working capital 10
+
+Show the split as percentages and as GBP amounts, tie each block to a milestone ("two engineers to ship version 2 by Q3") and avoid vague lines like "general purposes".
+
+## Framing tax relief without overselling it
+
+Tax relief lowers the downside for an investor. It does not make a weak business strong. The best UK decks mention the schemes once, clearly, and spend the rest of the slides on the business. A few rules:
+
+- Put SEIS and EIS status on the raise slide, not the title slide
+- Use plain language such as "SEIS and EIS eligible, advance assurance received"
+- Do not calculate an investor's personal tax saving for them on the slide
+- Add a short footnote that investors should take independent advice
+
+> Investors who see relief on slide one and traction on slide twelve tend to read the deck in that order of importance. Put the business first.
+
+## Design details that build trust with UK investors
+
+- Use GBP throughout, with consistent formatting (£250k or £250,000, not both)
+- Use UK spelling in names and quotes from UK customers, but keep the deck consistent
+- Show Companies House details (company name and number) in the closing slide or the data room
+- Build charts natively in PowerPoint so investors can see you work with real data
+- Export a PDF for sending and keep an editable version for presenting
+
+If you are deciding how much to invest in design, our guide to [pitch deck design cost in the UK](/blog/pitch-deck-design-cost-uk) gives typical ranges in GBP.
+
+## Get an SEIS and EIS ready pitch deck
+
+Hashtarg designs investor decks for UK founders who are raising SEIS and EIS rounds. We structure the story, turn your traction into clear native charts and lay out the raise and use of funds so angels can say yes quickly. See our [pitch deck design service](/powerpoint-presentation/pitch-deck-design), browse the [portfolio](/portfolio) or [request a quote](/get-a-quote?service=PowerPoint) and we will reply within one business day.`,
+    faq: ['Do I need SEIS advance assurance before pitching? | It is not a legal requirement, but many UK angels will not invest without it. Pitch while you wait, and show the application status and date on your raise slide.', 'Can I raise SEIS and EIS in the same round? | Many companies raise SEIS first and then EIS, but the order and timing of share issues matter. Ask your accountant or tax adviser to plan it before you issue shares.', 'Should my deck explain how SEIS tax relief works? | Only briefly. Investors usually know the rules. State your status in one line and point them to HMRC guidance and their own adviser.', 'What currency should a UK pitch deck use? | Use GBP throughout for the raise, pricing and market size. If you also pitch to US investors, prepare a version with USD figures rather than mixing currencies.'],
+  },
+  {
+    slug: 'innovate-uk-competition-application-uk', t: 'Innovate UK funding application: how to present your project in 2027', c: 'Presentations', d: '2026-12-31', art: 'story', svc: 'PowerPoint', img: '/photos/innovate-uk-competition-application-uk.webp', alt: '3D printer building a prototype part in a busy engineering workshop',
+    s: 'How to present an Innovate UK funding application in 2027: answering scored questions, clear project visuals, Gantt charts, costs in GBP and interview panels.',
+    key: ['Innovate UK funding now runs mostly through themed competitions, so read each brief and scoring guidance first.', 'Assessors score written answers against set criteria, so every visual must support a specific question.', 'A clear project plan, work packages and risk table make a project feel fundable.', 'Costs in GBP must match the finance forms exactly, everywhere they appear.', 'If a competition includes an interview or pitch, build a short deck that mirrors the scored questions.'],
+    body: `Innovate UK is the UK's national innovation agency and one of the best known sources of grant funding for businesses developing new products, processes and services. For many UK startups and SMEs, a successful application can fund a prototype, a feasibility study or a demonstrator that private investors would not touch yet.
+
+The funding landscape has changed. Innovate UK paused its open, sector-agnostic Smart grants in 2025, and most funding now comes through themed competitions tied to specific sectors and challenges. That makes the presentation of your project more important, not less: there are fewer open calls, and each one is judged closely against its own brief.
+
+> Competitions, eligibility rules and scoring change often. Always read the current competition brief on the Innovation Funding Service and the guidance for applicants before you start. This article covers how to present your project clearly, not the rules of any specific competition.
+
+## How assessors read an application
+
+Most Innovate UK competitions are assessed by independent experts who score written answers to a set of questions. Typical areas include the need or challenge, the approach and innovation, the team, the market and route to commercialization, the project plan and risks, and value for money. Each competition sets its own questions, word limits and weightings.
+
+That has two consequences for presentation:
+
+- Assessors read many applications. Clear structure and plain English help them score you fairly.
+- Visuals only help if they answer the question in front of them. A beautiful image that does not support the score is wasted space.
+
+::pair Avoid: Long paragraphs that describe the technology in detail before stating the problem. | Prefer: One sentence on the problem, one on the innovation, then evidence, in the order the question asks for it.
+
+## Visuals that support a written application
+
+Where a competition allows appendices or images, these are the ones that carry the most weight:
+
+| Visual | Supports which question | What makes it work |
+| Project Gantt chart | Project plan and management | Work packages, milestones and decision points on one page |
+| Work package table | Approach and plan | Lead partner, tasks, outputs and costs in GBP for each package |
+| Risk register | Risks and mitigation | Likelihood, impact, owner and mitigation per risk |
+| Market sizing chart | Market and commercialization | Bottom-up numbers with sources |
+| Before and after diagram | Innovation | How your approach differs from current practice |
+
+Keep each appendix to the page limits in the brief. If the guidance says appendices must be a certain format or length, follow it exactly. Assessors may not read anything beyond the limit.
+
+For the plan itself, our step-by-step guide to a [Gantt chart in Excel](/blog/gantt-chart-in-excel) shows how to build a clean timeline you can paste into the application or a slide.
+
+## Costs and value for money
+
+Project costs are entered in the finance forms, and assessors compare them with the work you describe. Make sure every GBP figure in your text, tables and appendices matches the forms. A mismatch between a work package table and the finance summary is one of the easiest ways to lose trust.
+
+::bars Example split of project costs (illustrative) | Labour 55 | Materials 15 | Subcontractors 15 | Capital usage 5 | Other costs 10
+
+Show where the money goes and why each block is needed to reach the outputs you promise.
+
+::image /photos/innovate-uk-competition-application-uk.webp | Many Innovate UK projects fund prototypes, trials and demonstrators that move a product closer to market
+
+## When a competition includes an interview or pitch
+
+Some competitions and investment-linked programs include an interview or pitch stage after the written assessment. If yours does, the panel has usually read your application. They want to test it, not hear it again. Build a short deck of around 8 to 12 slides:
+
+1. The challenge in one slide, with one real example
+2. Your innovation and why it is better, shown visually
+3. Evidence so far: lab results, pilots, letters of support
+4. The project plan on one page, with the main milestones
+5. The team and partners, with the role each plays
+6. Market and route to market in GBP
+7. Top risks and how you will manage them
+8. What success looks like at the end of the project
+
+Rehearse the answers to hard questions, especially on market, team gaps and risks. Keep the slides clean so the panel focuses on you. Our guide to [presenting financial data to non-finance people](/blog/present-financial-data-to-non-finance-people) helps when you need to explain the numbers simply.
+
+## Common presentation mistakes in grant applications
+
+- Writing for a specialist when the assessor may come from a neighboring field
+- Using undefined acronyms, internal product names or jargon
+- Charts with no source, no units or no GBP labels
+- A Gantt chart so detailed it cannot be read at the page size
+- Claims about market size with no method or source
+- Ignoring the scoring guidance and writing the same pitch used for investors
+
+## Turn a complex project into a clear story
+
+Hashtarg helps UK businesses present technical projects clearly. We design project plans, work package tables, market charts and interview decks that make an application easy to read and score. See our [PowerPoint presentation design service](/powerpoint-presentation), our [pitch deck design](/powerpoint-presentation/pitch-deck-design) work, or [book a call](/book) to talk through your next application. We do not write or submit applications, and we always recommend checking the rules of each competition with Innovate UK.`,
+    faq: ['Are Innovate UK Smart grants still open? | Innovate UK paused Smart grants in 2025. Most funding now comes through themed competitions. Check the Innovation Funding Service for current open calls.', 'Can I include images and charts in an Innovate UK application? | It depends on the competition. Some allow appendices with set page limits. Read the competition guidance and follow its format rules exactly.', 'What is the most important part of the application? | Every scored question matters, so answer each one directly. Clear structure, evidence and a realistic project plan help assessors score you fairly.', 'Can Hashtarg write my grant application? | No. We help present your project with clear visuals, plans and interview decks. You or a specialist grant writer remain responsible for the application content.'],
+  },
+  {
+    slug: 'pitch-deck-design-cost-uk', t: 'Pitch deck design cost in the UK: typical 2027 prices in GBP', c: 'Presentations', d: '2026-12-31', art: 'pitch', svc: 'PowerPoint', img: '/photos/pitch-deck-design-cost-uk.webp', alt: 'Pile of British pound coins and pence pieces on a table',
+    s: 'Pitch deck design cost in the UK for 2027: typical GBP ranges for freelancers, agencies and specialists, what changes the price and how to get a fair quote.',
+    key: ['UK pitch deck design typically ranges from a few hundred pounds for a light refresh to several thousand for a full story and design build.', 'The biggest cost drivers are slide count, whether content needs writing, data charts and the number of revision rounds.', 'Per-slide pricing is common for redesigns; project pricing is common when strategy and copy are included.', 'Ask what is included: a master template, native charts, a PDF export and editable files.', 'A remote specialist can deliver London-agency quality at a lower total cost if the brief is clear.'],
+    body: `If you are raising money in the UK, a professional pitch deck can feel like an extra cost at exactly the wrong time. Founders searching for "pitch deck design cost UK" usually want one thing: a realistic GBP number and an idea of what they get for it.
+
+This guide gives typical ranges, explains what moves the price and shows how to get a quote you can compare fairly. All prices are typical ranges in GBP, not fixed rates, and every provider prices differently.
+
+## Typical pitch deck design prices in the UK
+
+| Provider type | Typical range (GBP) | Usually includes |
+| Online marketplace freelancer | £150 to £800 per deck | Design of your existing content, limited revisions |
+| Experienced freelance designer | £600 to £2,500 per deck | Design, simple charts, a few revision rounds |
+| Specialist presentation studio | £1,500 to £5,000 per deck | Story review, design system, native charts, template |
+| Full-service London agency | £4,000 to £12,000+ per project | Strategy, copywriting, design, investor narrative |
+
+Per-slide pricing is also common. Redesigning existing slides is often quoted per slide, typically somewhere between £30 and £150 per slide depending on complexity. Writing new content, building financial charts and creating custom illustrations all add to the price.
+
+::bars What usually drives cost (illustrative) | Copywriting and story 85 | Data and financial charts 70 | Custom graphics 60 | Slide count 50 | Revision rounds 40
+
+## What changes the price
+
+### 1. Content readiness
+
+If you hand over a finished story and the designer only lays it out, the job is quicker. If you need help with structure, headlines and narrative, expect a higher fee, because that is strategic work.
+
+### 2. Data and charts
+
+Traction, revenue, unit economics and use of funds slides need accurate charts. A designer who rebuilds charts natively in PowerPoint, linked to your numbers, takes longer than one who pastes screenshots, but the result is editable and trustworthy.
+
+### 3. Slide count
+
+Most seed decks are 10 to 15 core slides plus an appendix. See [how many slides a pitch deck should have](/blog/how-many-slides-pitch-deck). More slides mean more work, but a longer deck is rarely a better one.
+
+### 4. Turnaround
+
+Rush jobs over a weekend or within 48 hours often cost more.
+
+### 5. Templates and extras
+
+A reusable master template, a short version for email, a demo day version and an investor update template are all extras that can be bundled.
+
+::image /photos/pitch-deck-design-cost-uk.webp | Pitch deck pricing in the UK varies widely, so compare what is included, not just the headline figure
+
+### Per-slide vs project pricing
+
+::pair Avoid: Comparing quotes only by price per slide, when one includes story work and native charts and another does not. | Prefer: Comparing quotes by what you receive: story review, number of revisions, editable charts, master template and file formats.
+
+Per-slide pricing works well when you have a finished deck that only needs a visual upgrade. Project pricing works better when you need help with what to say, not only how it looks.
+
+## London agency, UK freelancer or remote specialist?
+
+London agencies bring strategy and polish, but their overheads are reflected in fees. UK freelancers can be excellent value, though availability and range vary. Remote specialist studios such as Hashtarg work with UK founders across time zones and often combine story, data and design skills in one team at a lower total cost.
+
+The right choice depends on your stage. For a first SEIS round, you rarely need a five-figure agency project. For a large Series A or a public company presentation, deeper strategy may be worth it. Our comparison of [freelancer vs agency for presentation design](/blog/freelancer-vs-agency-presentation-design) goes into more detail.
+
+## How to get a fair quote
+
+Send every provider the same short brief:
+
+1. Your current deck or outline, even if rough
+2. The round: pre-seed, seed, SEIS and EIS, or Series A, and the amount in GBP
+3. The audience: angels, VCs, a demo day or a specific fund
+4. Your brand files: logo, fonts and colors
+5. The data you want charted, as a spreadsheet
+6. Your deadline and the date of your first meeting
+
+Our guide to [how to brief a presentation designer](/blog/how-to-brief-a-presentation-designer) has a checklist you can copy. If you are raising under the schemes, also read our guide to the [SEIS and EIS pitch deck](/blog/seis-eis-pitch-deck-uk).
+
+> The cheapest deck is the one you only pay for once. A deck that needs rebuilding before your next round costs twice.
+
+## Questions to ask before you pay
+
+- Will you review the story, or only the design?
+- Are charts native and editable, or images?
+- How many revision rounds are included?
+- Do I get the editable PowerPoint or Google Slides file and the master template?
+- Who owns the final files and designs?
+- Is VAT included in the quote?
+
+### What you should receive at the end
+
+Whatever you pay, a professional UK pitch deck project should leave you with more than a single file. Expect the editable PowerPoint or Google Slides deck, a PDF export for email, the master template with your fonts and colors, the source data for each chart and any icons or illustrations created for you. If a provider will not hand over editable files, factor in the cost of coming back to them for every small change before your next meeting.
+
+## Get a UK pitch deck quote
+
+Hashtarg designs pitch decks for UK founders, from SEIS rounds to Series A. We review your story, build native charts from your numbers and deliver an editable deck with a reusable template. See our [pitch deck design service](/powerpoint-presentation/pitch-deck-design), view the [portfolio](/portfolio) or [request a quote](/get-a-quote?service=PowerPoint) and we will reply within one business day with a clear price.`,
+    faq: ['How much does a pitch deck cost in the UK? | Typical ranges run from a few hundred pounds for a simple redesign to several thousand pounds for a full story and design project. Specialist and agency fees vary widely.', 'Is it worth paying for a pitch deck designer? | For a fundraising round, usually yes. A clear story and accurate charts help investors understand your business quickly, and the deck often becomes the base for later rounds.', 'How long does pitch deck design take? | A redesign of an existing deck often takes 3 to 7 working days. A full story and design build usually takes 1 to 3 weeks, depending on feedback.', 'Do UK designers charge VAT on pitch decks? | VAT-registered UK suppliers usually add VAT. Check whether a quote is shown with or without VAT, and ask your accountant if you can reclaim it.'],
+  },
+  {
+    slug: 'making-tax-digital-spreadsheets-uk', t: 'Making Tax Digital with spreadsheets in the UK: what 2027 means for you', c: 'Excel', d: '2026-12-31', art: 'tools', svc: 'Excel', img: '/photos/making-tax-digital-spreadsheets-uk.webp', alt: 'Hands using a pink calculator over a pile of paper receipts and records',
+    s: 'Making Tax Digital for Income Tax with spreadsheets: who must join from April 2027 in the UK, how bridging software works and how to set up a clean Excel file.',
+    key: ['MTD for Income Tax applies from April 2026 above £50,000 qualifying income, from April 2027 above £30,000 and from April 2028 above £20,000.', 'You must keep digital records and send quarterly updates using compatible software.', 'Spreadsheets can still be used with bridging software, but the records must be digital and connected.', 'A clean spreadsheet structure makes quarterly updates and the year-end process much easier.', 'Check your position with HMRC guidance or an accountant; this is general information only.'],
+    body: `Making Tax Digital (MTD) for Income Tax is the biggest change to UK self assessment in years. Since April 2026, many sole traders and landlords with higher incomes have had to keep digital records and send quarterly updates to HMRC. From April 2027, the threshold drops, and many more people are brought in.
+
+If you run your business on a spreadsheet, the natural question is whether you can keep using it. The short answer is that spreadsheets can still play a part, but they need to be set up properly and connected to MTD-compatible software.
+
+> This is general information, not tax advice. Rules, thresholds and exemptions can change. Check the current guidance on GOV.UK, use HMRC's tools to see if and when you need to join, and speak to an accountant if you are unsure.
+
+## Who needs to use MTD for Income Tax, and when
+
+According to HMRC guidance, MTD for Income Tax applies to sole traders and landlords based on their qualifying income, which is gross income from self-employment and property before expenses:
+
+| From | Qualifying income above | Based on |
+| 6 April 2026 | £50,000 | 2024 to 2025 tax return |
+| 6 April 2027 | £30,000 | 2025 to 2026 tax return |
+| 6 April 2028 | £20,000 | 2026 to 2027 tax return |
+
+::bars MTD for Income Tax thresholds by start year (£000s) | April 2026 50 | April 2027 30 | April 2028 20
+
+Some people are exempt or can apply for an exemption. HMRC has a checker on GOV.UK to tell you if and when you need to sign up.
+
+## What MTD asks you to do
+
+In plain terms, people within MTD for Income Tax need to:
+
+1. Keep digital records of business income and expenses
+2. Send a quarterly update of income and expenses to HMRC using compatible software
+3. Submit a final declaration (tax return) by 31 January after the end of the tax year
+
+The quarterly updates are summaries, not a tax bill. You still pay tax as you do now, but HMRC sees your figures during the year.
+
+## Can you still use a spreadsheet?
+
+Yes, in many cases. HMRC guidance says that if you prefer to keep using spreadsheets, you can use bridging software, which reads your spreadsheet figures and sends them to HMRC. Some accounting software providers argue that full accounting software is simpler, and HMRC itself recommends it for many people, but a well-built spreadsheet with bridging software is an option.
+
+What matters:
+
+- **Digital records.** Each transaction is recorded digitally, not only on paper.
+- **Digital links.** Data moves between your records and the software digitally. Copying and retyping figures by hand between files breaks that chain.
+- **Compatible software.** The bridging tool must appear on HMRC's list of software that works with MTD for Income Tax.
+
+::pair Avoid: A spreadsheet where you type monthly totals copied from a notebook, then retype them into another file. | Prefer: One spreadsheet where each transaction is a row, with totals calculated by formulas and read directly by bridging software.
+
+::image /photos/making-tax-digital-spreadsheets-uk.webp | Paper receipts are fine to keep, but MTD needs each transaction recorded digitally
+
+## How to set up an MTD-friendly Excel record
+
+A clean structure makes quarterly updates quick. A simple layout that works for many sole traders:
+
+### 1. One transaction table
+
+Create one sheet called Transactions and format it as an Excel table (Home, Format as Table). Use columns such as Date, Description, Income or Expense, Category, Amount (GBP) and Notes. One row per transaction.
+
+### 2. Categories that match HMRC's
+
+Use a drop-down list (Data, Data Validation, List) with categories that match the expense categories used in your updates and tax return. Consistent categories prevent manual sorting at quarter end.
+
+### 3. Quarterly summary with formulas
+
+On a Summary sheet, use SUMIFS to total each category per quarter, for example:
+=SUMIFS(Transactions[Amount],Transactions[Category],A2,Transactions[Date],">="&$B$1,Transactions[Date],"<="&$C$1)
+
+Bridging software usually reads from a summary like this. Check your chosen tool's guidance for the exact layout it expects.
+
+### 4. Lock and back up
+
+Protect formula cells (Review, Protect Sheet) and keep a dated backup each quarter.
+
+If your records need a deeper clean first, our guide to [cleaning data in Excel](/blog/clean-data-in-excel) covers removing duplicates, fixing dates and standardizing categories. Our [budget vs actual report in Excel](/blog/budget-vs-actual-report-excel) guide shows how to turn the same data into a monthly view of how the business is doing.
+
+## Spreadsheet or accounting software?
+
+| Option | Works well when | Watch out for |
+| Spreadsheet plus bridging software | Few transactions, simple business, you like Excel | Errors in manual entry, keeping links digital |
+| Accounting software | Many transactions, bank feeds, VAT registered | Monthly subscription, learning curve |
+| Accountant manages it | You want it handled for you | Fees, sharing records on time |
+
+> MTD does not change what you owe. It changes how and how often you report it. A clean record helps you understand your business every quarter, not only every January.
+
+## Get a clean, MTD-ready spreadsheet
+
+Hashtarg builds tidy Excel workbooks for UK sole traders, landlords and small businesses: one transaction table, consistent categories, quarterly summaries and dashboards that show income, costs and profit at a glance. We do not give tax advice or file returns, but we can make your records clearer for you and your accountant. See our [Excel data analysis service](/data-analysis-excel) or [request a quote](/get-a-quote?service=Excel).`,
+    faq: ['When does MTD for Income Tax start for incomes over £30,000? | According to HMRC guidance, from 6 April 2027 for sole traders and landlords with qualifying income over £30,000, based on their 2025 to 2026 tax return.', 'Can I use Excel for Making Tax Digital? | In many cases, yes, with MTD-compatible bridging software that reads your spreadsheet and sends updates to HMRC. Records must be digital and linked.', 'What counts as qualifying income for MTD? | HMRC describes it as gross income from self-employment and property before expenses or allowances are deducted. Check GOV.UK for the full definition.', 'Does Hashtarg file my MTD updates? | No. We build and tidy spreadsheets and dashboards. Filing and tax advice should come from you, your software or a qualified accountant.'],
+  },
+  {
+    slug: 'power-bi-consultant-cost-uk', t: 'Power BI consultant cost in the UK: 2027 day rates and project prices', c: 'Power BI', d: '2026-12-31', art: 'tools', svc: 'Power BI', img: '/photos/power-bi-consultant-cost-uk.webp', alt: 'Laptop on a sofa showing a colorful analytics dashboard with charts and a map',
+    s: 'Power BI consultant cost in the UK for 2027: typical day rates in GBP, project prices for dashboards and data models, and how to scope work to keep costs down.',
+    key: ['UK Power BI contractors are commonly quoted by day; published contract job data suggests a median around £500 a day in late 2026.', 'Fixed-price projects suit well-defined dashboards; day rates suit ongoing or unclear work.', 'Data preparation and modeling, not chart building, usually takes most of the time.', 'Licensing (Power BI Pro, Premium Per User or Fabric capacity) is a separate cost from the consultant.', 'A tight brief with sample data and agreed KPIs can cut project cost noticeably.'],
+    body: `Power BI has become the default reporting tool for many UK businesses already on Microsoft 365. Sooner or later, most teams reach the point where Excel exports and manual reports are no longer enough, and someone asks how much a Power BI consultant would cost.
+
+This guide explains how UK Power BI work is usually priced, what typical ranges look like in GBP and how to scope a project so you pay for results, not time spent cleaning up a vague brief.
+
+## How UK Power BI consultants charge
+
+There are three common pricing models:
+
+| Model | How it works | Best for |
+| Day rate | You pay per day worked, often agreed in advance | Ongoing support, unclear scope, staff augmentation |
+| Fixed-price project | One price for a defined set of reports | A clear dashboard or a set of reports |
+| Retainer | A monthly fee for a set number of days or support hours | Continuous improvement and maintenance |
+
+Contract job data gives a useful benchmark. IT Jobs Watch, which tracks advertised UK IT contract rates, showed a median of around £500 a day for Power BI contract roles in the six months to December 2026, with many roles between roughly £400 and £600. London and senior architect roles often sit higher. These are advertised contract rates, not agency fees, and they change over time.
+
+## Typical project prices in GBP
+
+These are typical ranges for small and mid-sized UK businesses. Your price depends on data sources, complexity and how much cleaning is needed.
+
+| Project | Typical range (GBP) |
+| Single-page dashboard from one clean source | £800 to £2,500 |
+| Departmental report pack with 3 to 6 pages | £2,500 to £7,500 |
+| Finance dashboard from accounting software | £3,000 to £9,000 |
+| Multi-source data model with row-level security | £8,000 to £25,000+ |
+| Monthly support retainer | £500 to £3,000 a month |
+
+::bars Where Power BI project time usually goes (illustrative) | Data access and cleaning 40 | Data model and measures 30 | Report design 20 | Testing and handover 10
+
+As the chart suggests, the visual layer is the smaller part. Most of the effort is in getting reliable data and building a model that answers the right questions.
+
+::image /photos/power-bi-consultant-cost-uk.webp | The report is what users see, but the data model behind it is where most of the cost sits
+
+## What makes a Power BI project cost more
+
+- **Messy or scattered data.** Spreadsheets with different layouts, manual exports or missing keys take time to clean.
+- **Many data sources.** Each connector, such as an accounting system, a CRM or a SQL database, adds work.
+- **Security.** Row-level security, so managers only see their region or team, adds design and testing time.
+- **Refresh and gateway setup.** On-premises data needs a gateway; cloud sources may need API access.
+- **Unclear KPIs.** If nobody agrees what "revenue" or "active customer" means, the consultant waits, or builds twice.
+
+::pair Avoid: "We need a dashboard for the business, can you quote?" | Prefer: "We need a monthly sales dashboard for 6 regional managers, from Xero and a CRM export, showing revenue, margin and pipeline by region."
+
+### Licensing is separate
+
+The consultant's fee does not include Microsoft licensing. Depending on how you share reports, you might need Power BI Pro licenses, Premium Per User licenses or a Microsoft Fabric capacity. Prices change, so check Microsoft's current UK pricing and confirm with your IT team or Microsoft partner before you commit.
+
+## How to keep costs down
+
+1. **Agree the KPIs first.** Write down each metric and how it is calculated.
+2. **Send sample data early.** A real extract lets the consultant price accurately.
+3. **Start with one high-value dashboard.** Extend once people use it.
+4. **Sketch the layout.** A rough drawing of what managers want to see saves revision rounds.
+5. **Plan ownership.** Decide who will maintain the report after handover.
+
+If you are still deciding whether you need Power BI at all, read [Power BI vs Excel](/blog/power-bi-vs-excel). For examples to show your team, see [Power BI dashboard examples by department](/blog/power-bi-dashboard-examples-by-department). We also cover the US market in [Power BI consultant cost](/blog/power-bi-consultant-cost) if you work across both.
+
+> A good Power BI consultant asks a lot of questions before quoting. A quote with no questions is usually a guess.
+
+### A worked example
+
+Imagine a UK distribution business with 40 staff that wants a monthly sales and margin dashboard. Data comes from Xero and a stock system export, and six managers need to see their own region. A typical scope would include connecting both sources, building a date table and account mapping, writing the core measures, designing three report pages and setting up row-level security and a daily refresh. That kind of project often falls in the £3,000 to £7,500 range with a specialist, depending on how clean the data is. The same work done as open-ended day-rate time can cost more if the KPIs are still being debated halfway through.
+
+## Freelancer, agency or remote specialist?
+
+UK freelancers and contractors are a good fit for teams that can manage the work day to day. Agencies bring broader teams for larger programs. Remote specialists such as Hashtarg offer fixed-price dashboards with a clear scope and handover, which often suits SMEs that want a finished product rather than days of time.
+
+## Get a fixed-price Power BI quote
+
+Hashtarg builds Power BI dashboards and data models for UK businesses, from finance packs on Xero or Sage data to sales and operations reports. We agree the KPIs, clean the data, build the model and hand over a report your team can run. See our [Power BI service](/data-analysis-power-bi) and [financial dashboard design](/data-analysis-power-bi/financial-dashboard-design), or [request a quote](/get-a-quote?service=Power%20BI) for a clear price in GBP.`,
+    faq: ['What is the day rate for a Power BI consultant in the UK? | Advertised contract rates tracked by IT Jobs Watch showed a median around £500 a day in late 2026, with many roles between about £400 and £600. Senior and London roles are often higher.', 'How much does a Power BI dashboard cost in the UK? | A simple dashboard from one clean source often costs from about £800 to £2,500. Multi-source models with security cost more. These are typical ranges only.', 'Does the price include Power BI licenses? | Usually not. Licensing is paid to Microsoft or a reseller. Check current UK pricing for Power BI Pro, Premium Per User or Fabric capacity.', 'Can a consultant work with Xero or Sage data? | Yes. Data can come from exports, connectors or APIs. The method affects cost and how often the report refreshes.'],
+  },
+  {
+    slug: 'public-sector-tender-presentation-uk', t: 'Public sector tender presentation UK: how to win the interview stage', c: 'Presentations', d: '2026-12-31', art: 'story', svc: 'PowerPoint', img: '/photos/public-sector-tender-presentation-uk.webp', alt: 'Houses of Parliament in Westminster beside the River Thames under a cloudy sky',
+    s: 'How to prepare a public sector tender presentation in the UK: matching the evaluation criteria, social value, Procurement Act 2023 basics and a clear bid deck.',
+    key: ['A tender presentation is usually scored, so structure it around the published evaluation criteria and weightings.', 'Since 24 February 2025, new procurements in the UK run under the Procurement Act 2023, with Find a Tender as the central digital platform.', 'Social value often carries real weight; show specific, measurable commitments.', 'Never introduce new commitments in the presentation that contradict the written bid.', 'Rehearse with the people who will deliver the contract, not only the bid team.'],
+    body: `Many UK public sector contracts, from local councils to NHS bodies and central government departments, include a presentation or interview stage for shortlisted suppliers. It might be called a bid presentation, a clarification interview or a demonstration. Whatever the name, it is often scored, and it can decide a close competition.
+
+This guide covers how to prepare a public sector tender presentation that scores well, with practical structure, design and rehearsal advice for UK suppliers.
+
+> This is general guidance on presenting, not legal or procurement advice. Every procurement sets its own rules. Always follow the tender documents and the instructions from the contracting authority.
+
+## The rules have changed: Procurement Act 2023
+
+The Procurement Act 2023 came into force on 24 February 2025 for new procurements in England, Wales and Northern Ireland, replacing the previous regulations for procurements started from that date. Scotland has its own regime for devolved bodies. Under the new act, the enhanced Find a Tender service became the central digital platform where suppliers register and where notices are published.
+
+For your presentation, the practical points are:
+
+- Evaluation must follow the criteria and method set out in the tender documents
+- The authority will usually tell you how the presentation is scored and what it covers
+- Procurements that started before the date may still run under the old rules
+
+Read the invitation to tender carefully. If anything about the presentation is unclear, ask a clarification question through the portal before the deadline.
+
+## Build the deck around the scoring criteria
+
+Evaluators score what they are asked to score. The most common mistake is giving a generic company pitch instead of answering the published questions.
+
+| What the tender documents say | What your deck should do |
+| Presentation topics or questions | Use them as section titles, in the same order |
+| Evaluation criteria and weightings | Spend time in proportion to the weightings |
+| Time limit | Plan for less, to leave room for questions |
+| Format rules (slides allowed or not, page limits) | Follow them exactly |
+| Who will attend | Bring the named delivery lead and key staff |
+
+::bars Example split of a 30-minute slot by criteria weighting (illustrative) | Delivery approach 35 | Mobilization and risk 25 | Social value 20 | Team 10 | Questions 10
+
+## A structure that works for most bids
+
+1. **Understanding.** One slide restating the authority's challenge in their words, showing you listened.
+2. **Your approach.** How you will deliver, shown as a simple process diagram.
+3. **Mobilization plan.** The first 90 days, with milestones and named owners.
+4. **Team.** The people who will actually do the work, with relevant experience.
+5. **Risk and quality.** The top risks and how you manage them.
+6. **Social value.** Specific, measurable commitments.
+7. **Summary.** Three reasons to choose you, tied back to the criteria.
+
+::pair Avoid: Ten slides of company history, accreditations and logos of past clients. | Prefer: One slide of credentials, then every other slide answering a scored question.
+
+::image /photos/public-sector-tender-presentation-uk.webp | UK public bodies score bid presentations against published criteria, so structure matters as much as content
+
+## Social value: make it specific
+
+Social value is now a common part of UK public sector evaluation, often with a meaningful weighting. Evaluators want commitments they can measure and monitor, not generic statements.
+
+- "We will create 4 apprenticeships in the county during year one" is scoreable
+- "We are committed to our local community" is not
+- Show how you will report on each commitment and how often
+
+Check what the authority's social value priorities are and align with them.
+
+### Consistency with the written bid
+
+Your presentation should explain and bring to life the written submission. It should not change it. New prices, new staff or new commitments introduced only in the presentation can cause problems, and the authority may not be able to take them into account.
+
+- Use the same names, numbers and timelines as the written bid
+- Keep a copy of the submission open during preparation
+- If something has genuinely changed, ask the authority how to handle it
+
+> Evaluators often have your written answers in front of them. If the slides say something different, they notice.
+
+## Design and delivery tips
+
+- Use your client's language and keep acronyms to those in the tender
+- Put one message per slide, as a full sentence headline
+- Use large type, as the room or video call may be less than ideal
+- Bring a printed copy if the authority allows it
+- If the presentation is online, test the platform the authority will use
+- Rehearse the questions session, which often carries as much weight as the slides
+
+The structure is similar to a US government bid in some ways; see our [government capability statement](/blog/government-capability-statement) guide for a one-page summary you can adapt, and [RFP finalist presentation](/blog/rfp-finalist-presentation) for more on shortlist stage presenting.
+
+### Who should present
+
+Evaluators want to meet the delivery team. A bid manager who will disappear after award is less convincing than the account manager who will run the contract. Keep it to 2 to 4 people, give each a clear section and agree who answers which kind of question.
+
+## Get help with your next bid presentation
+
+Hashtarg designs tender presentations for UK suppliers working with councils, the NHS, universities and central government. We restructure your content around the evaluation criteria, design clear process and mobilization visuals and build a deck that matches your written bid. See our [sales presentation design service](/powerpoint-presentation/sales-presentation-design), our [PowerPoint design service](/powerpoint-presentation) or [request a quote](/get-a-quote?service=PowerPoint). Tight bid deadline? [Book a call](/book) and we will tell you what is possible.`,
+    faq: ['Is a tender presentation scored? | Often, yes. The tender documents usually say whether the presentation is scored, what it covers and how. Always follow the instructions from the contracting authority.', 'What changed under the Procurement Act 2023? | It came into force on 24 February 2025 for new procurements, with Find a Tender as the central digital platform. Procurements started earlier may still use the old rules.', 'Can I add new information in the presentation? | Be careful. The presentation should support the written bid. New commitments or prices may not be taken into account. Ask the authority if unsure.', 'How long should a bid presentation be? | Follow the time limit in the tender documents, and plan to finish early so there is time for questions, which are often scored too.'],
+  },
+  {
+    slug: 'gdpr-compliant-power-bi-dashboards-uk', t: 'UK GDPR and Power BI: building privacy-safe dashboards in 2027', c: 'Power BI', d: '2026-12-31', art: 'rule', svc: 'Power BI', img: '/photos/gdpr-compliant-power-bi-dashboards-uk.webp', alt: 'Corridor of server racks in a clean, well-lit data center',
+    s: 'How to build UK GDPR-friendly Power BI dashboards: data minimization, row-level security, sharing settings, sensitivity labels and practical design choices.',
+    key: ['UK GDPR and the Data Protection Act 2018 apply to personal data in dashboards just as they do in any other system.', 'Data minimization is the strongest design rule: only load the personal data the report truly needs.', 'Row-level security limits which records each user can see in a Power BI report.', 'Sharing settings, workspace access and export options matter as much as the data model.', 'Get advice from your data protection officer or a qualified adviser on your specific obligations.'],
+    body: `Power BI makes it easy to combine data from many systems and share it with the whole organization. That is exactly why privacy matters. If a dashboard contains names, email addresses, health details or staff records, it falls under UK data protection law in the same way as any other system that processes personal data.
+
+This guide covers practical design choices that help UK organizations build Power BI dashboards that respect UK GDPR, without making them useless for the people who need them.
+
+> This is general guidance on report design, not legal advice. Your obligations depend on your organization, data and purpose. Speak to your data protection officer, legal team or a qualified adviser, and see the Information Commissioner's Office (ICO) guidance.
+
+## The legal background in one paragraph
+
+In the UK, personal data is protected by the UK GDPR and the Data Protection Act 2018, overseen by the ICO. Core principles include lawfulness, purpose limitation, data minimization, accuracy, storage limitation, and integrity and confidentiality. A dashboard is just another way of processing data, so the same principles apply. Special category data, such as health information, needs extra care.
+
+## Four principles in practice
+
+### Principle 1: data minimization
+
+The simplest way to reduce risk is to keep personal data out of the report when it is not needed.
+
+::pair Avoid: Importing the full customer table, with names, emails, phone numbers and addresses, to build a regional sales chart. | Prefer: Importing customer ID, region and order value only, and joining to names only on a restricted drill-through page where truly needed.
+
+Practical steps in Power Query:
+
+- Remove columns you do not use (Home, Choose Columns)
+- Aggregate data before loading where individual rows are not needed
+- Replace names with IDs or pseudonymous keys for analysis
+- Filter out records outside the time period you need
+
+### Principle 2: control who sees what
+
+| Control | What it does | Where to set it |
+| Workspace roles | Who can view, edit or publish content | Power BI service, workspace access |
+| App audiences | Which groups see which reports in an app | Power BI app settings |
+| Row-level security (RLS) | Filters rows by user, such as region or team | Power BI Desktop, Modeling, Manage roles |
+| Object-level security | Hides tables or columns from some roles | Advanced, usually via external tools |
+| Sensitivity labels | Classifies and can protect exported content | Microsoft Purview, if licensed |
+
+Row-level security is the workhorse. A typical setup uses a user mapping table and a DAX filter such as [Manager Email] = USERPRINCIPALNAME(), so each manager sees only their own team. Test every role with "View as" in Power BI Desktop and in the service before sharing.
+
+::image /photos/gdpr-compliant-power-bi-dashboards-uk.webp | Where data is stored and who can reach it are as important as what the dashboard shows
+
+### Principle 3: limit sharing and export
+
+Many privacy incidents involve data leaving the report, not the report itself:
+
+- Restrict "Publish to web", which makes a report public; it should almost never be used with personal data
+- Review tenant settings for export to Excel, CSV and PowerPoint
+- Avoid sharing reports with large email groups when a smaller security group would do
+- Check who has Build permission on datasets, as they can create their own reports
+
+Your Power BI administrator controls many of these settings at tenant level.
+
+### Principle 4: storage and retention
+
+UK GDPR says personal data should not be kept longer than needed. In dashboards:
+
+- Keep historical detail only for the period your purpose requires
+- Use incremental refresh to manage large tables and archive old data in the source
+- Document where each dataset comes from and why it is kept
+
+## Design choices that reduce risk
+
+::bars Risk reduced by each design choice (illustrative) | Remove unused columns 80 | Aggregate data 70 | Row-level security 75 | Restrict export 60 | Smaller sharing groups 55
+
+- Show counts and rates, not lists of individuals, on overview pages
+- Suppress very small numbers that could identify individuals, for example in HR or health dashboards
+- Put any detail pages behind a separate, restricted report
+- Add a short note on each report saying what data it contains and who owns it
+
+> Most dashboards answer questions about groups, not individuals. Design for the group, and keep individual detail for the few who need it.
+
+### Document what you built
+
+Keep a short record for each report: the data sources, which personal data fields are included and why, who has access, how often it refreshes and who owns it. This helps if your organization needs to answer a subject access request, carry out a data protection impact assessment or review the report later. It also makes handover much easier when the person who built the dashboard moves on.
+
+## HR and health dashboards need extra care
+
+HR dashboards often include salary, absence and diversity data. Health and care dashboards may include special category data. In both cases, use aggregated views by default, apply minimum group sizes and involve your data protection officer early. Our guide to [HR dashboards in Power BI](/blog/hr-dashboard-power-bi) shows layouts that work well at the aggregated level. If your data spans UK and US operations, our [HIPAA healthcare dashboards](/blog/hipaa-healthcare-dashboards) article covers the separate US rules.
+
+## Get a privacy-aware Power BI build
+
+Hashtarg designs Power BI reports for UK organizations with data minimization, row-level security and clean sharing built in from the start. We work with your IT team and data protection officer and document every data source. See our [Power BI service](/data-analysis-power-bi), read [Power BI visuals executives read](/blog/power-bi-visuals-executives-read) for design ideas, or [request a quote](/get-a-quote?service=Power%20BI).`,
+    faq: ['Does UK GDPR apply to Power BI dashboards? | Yes, if the dashboard processes personal data. UK GDPR and the Data Protection Act 2018 apply to dashboards like any other system. Check ICO guidance and ask your DPO.', 'What is row-level security in Power BI? | A way to filter the rows each user can see, based on roles and rules such as region or team. It is set in Power BI Desktop and tested before sharing.', 'Should I use Publish to web with personal data? | Almost never. Publish to web makes a report public on the internet. Most organizations restrict it at tenant level.', 'Can Hashtarg act as our data protection adviser? | No. We design and build reports with privacy in mind, but your DPO or a qualified adviser should confirm your legal obligations.'],
+  },
+  {
+    slug: 'board-pack-presentation-uk', t: 'Board pack template UK: how to design a board pack directors read', c: 'Presentations', d: '2026-12-31', art: 'rule', svc: 'Data to deck', img: '/photos/board-pack-presentation-uk.webp', alt: 'Empty boardroom with an oval wooden table, leather chairs and floor-to-ceiling windows',
+    s: 'How to build a board pack in the UK that directors actually read: structure, executive summary, KPI dashboard, papers for decision and practical design rules.',
+    key: ['A good board pack is short, decision-led and sent early enough for directors to read it properly.', 'Start with a one-page summary that lists decisions needed and key risks.', 'Separate papers for decision from papers for information.', 'Use the same KPI dashboard every meeting so trends are easy to see.', 'Directors have legal duties, so clear, accurate information helps them do their job well.'],
+    body: `In UK companies, the board pack is the set of papers sent to directors before a board meeting. In many organizations, it has grown into a 150-page bundle of reports, spreadsheets and slide decks that nobody reads in full. The result is meetings spent on updates instead of decisions.
+
+This guide shows how to design a board pack that UK directors read, understand and use, for private companies, scale-ups, charities and public sector boards.
+
+## Why the board pack matters
+
+Directors of UK companies have legal duties under the Companies Act 2006, including the duty to promote the success of the company and to exercise reasonable care, skill and diligence. They can only meet those duties with good information. A clear board pack is not just good practice; it helps directors make informed decisions and shows how they did so.
+
+> This is general guidance on presenting board information, not legal or governance advice. Your company secretary, chair or legal adviser can confirm what your board needs.
+
+## A board pack structure that works
+
+| Section | Purpose | Typical length |
+| Agenda | Order, timings and the purpose of each item | 1 page |
+| Executive summary | Decisions needed, key messages, top risks | 1 to 2 pages |
+| Minutes and actions | Previous minutes and the status of actions | 2 to 4 pages |
+| CEO report | Strategy progress, key developments | 3 to 5 pages |
+| Finance report | Management accounts, cash and forecast | 4 to 8 pages |
+| KPI dashboard | The same core metrics every meeting | 1 to 2 pages |
+| Papers for decision | Each with a clear recommendation | 2 to 6 pages each |
+| Papers for information | Shorter, can go in an appendix | As needed |
+
+### Label every paper by purpose
+
+Directors read differently depending on what is asked of them. Put a cover box on each paper:
+
+- **Purpose:** for decision, for discussion or for information
+- **Recommendation:** what the board is asked to do, in one sentence
+- **Author and sponsor:** who wrote it and who presents it
+- **Key risks and implications:** financial, legal, people and reputation
+
+::pair Avoid: A 12-page paper that reveals the recommendation on the last page. | Prefer: A cover box with the recommendation first, then the reasoning and supporting detail.
+
+## The KPI dashboard: same layout every time
+
+The most useful page in many board packs is a single dashboard that tracks the same metrics in the same place every meeting. Consistency lets directors spot trends quickly.
+
+::bars Example KPI dashboard: share of directors' attention (illustrative) | Revenue vs budget 90 | Cash runway 85 | Gross margin 70 | Customer retention 65 | Headcount 40
+
+Show actual vs budget vs last year, use simple status colors with a legend and add a short comment under each chart explaining what changed and why. Our guides to [what to include in a board presentation](/blog/what-to-include-in-a-board-presentation) and [one-page monthly reports](/blog/one-page-monthly-report) go deeper on choosing metrics.
+
+::image /photos/board-pack-presentation-uk.webp | A board pack should make the meeting about decisions, not about reading reports together
+
+## Finance pages directors can read
+
+Management accounts are the heart of most board packs. Make them readable:
+
+1. Start with a summary: revenue, gross margin, EBITDA or net profit, cash, in GBP
+2. Show variances to budget with a brief explanation for each significant one
+3. Use a cash flow forecast chart rather than a table only
+4. Keep detailed ledgers and full tables in an appendix
+
+Not every director has a finance background. Our article on [presenting financial data to non-finance people](/blog/present-financial-data-to-non-finance-people) shows how to make numbers accessible.
+
+## Practical design rules for board packs
+
+- **Send it early.** Many boards aim to circulate papers around a week before the meeting.
+- **Number every page** and use a clickable contents page in the PDF.
+- **Write headlines that state the point**, not just the topic.
+- **Use one template** for all authors so the pack looks like one document.
+- **Limit length.** Set a page limit per paper and enforce it.
+- **Use a board portal** or secure sharing rather than email attachments where possible.
+
+> If a director has to hunt for the decision, the paper has not done its job.
+
+### PowerPoint, Word or a board portal?
+
+Many UK boards use a mix: Word for papers, Excel for management accounts and PowerPoint for the CEO report and dashboard. That is fine if the pack is assembled into one consistent PDF. A designed PowerPoint template for dashboards and summaries, with the same fonts and colors as the Word papers, makes the pack feel joined up. If your organization uses a board portal, check its preferred formats.
+
+### From spreadsheets to a board-ready pack
+
+The hardest part is often turning monthly data into clear pages, quickly, every month. A repeatable process helps:
+
+1. Keep the source data in one structured workbook or Power BI model
+2. Link charts so they update when the data changes
+3. Use a fixed slide or page template for the dashboard and finance summary
+4. Write commentary last, once the numbers are final
+
+## Get a board pack template that works every month
+
+Hashtarg designs board pack templates and monthly dashboards for UK companies, charities and public bodies. We turn management accounts and KPIs into clear, consistent pages and build a template your team can update each month. See our [raw data to boardroom deck service](/raw-data-to-boardroom-deck), our [PowerPoint template design](/powerpoint-presentation/template-design) or [request a quote](/get-a-quote?service=Data%20to%20deck).`,
+    faq: ['What should a board pack include? | Typically an agenda, an executive summary, minutes and actions, a CEO report, finance report, KPI dashboard and papers for decision and information. Your chair or company secretary sets the final structure.', 'How long should a board pack be? | As short as possible while giving directors what they need. Many boards set page limits per paper and move detail to an appendix.', 'When should board papers be sent out? | Many boards aim for around a week before the meeting so directors can read them properly. Follow your own governance rules.', 'Can a board pack be built in PowerPoint? | Yes, especially the dashboard and summary pages. Many UK boards combine PowerPoint, Word and Excel into one consistent PDF.'],
+  },
+  {
+    slug: 'management-accounts-excel-template-uk', t: 'Management accounts template in Excel: a UK guide for small businesses', c: 'Excel', d: '2026-12-31', art: 'tools', svc: 'Excel', img: '/photos/management-accounts-excel-template-uk.webp', alt: 'Financial report with charts next to a calculator, glasses and a pen on a desk',
+    s: 'How to build a management accounts template in Excel for a UK small business: monthly P&L, balance sheet, cash and KPIs in GBP, with budget variance and charts.',
+    key: ['Management accounts are internal monthly reports; they are not filed at Companies House, so you can design them for decisions.', 'A good pack covers profit and loss, balance sheet, cash flow and a handful of KPIs.', 'Compare actuals with budget and last year, and explain significant variances.', 'Keep raw data, calculations and presentation on separate sheets.', 'Work with your accountant so the numbers reconcile to your books.'],
+    body: `Statutory accounts tell you what happened last year. Management accounts tell you what is happening now. For a UK small business, a monthly management accounts pack is one of the most useful tools you can have: it shows whether you are on budget, how much cash you have and where the business is heading.
+
+Unlike the annual accounts filed with Companies House, management accounts are internal. There is no fixed format, which means you can design them around the decisions you need to make. Excel remains the most common tool to build them.
+
+> This is general guidance on building a report, not accounting advice. Your accountant or bookkeeper should confirm your numbers and treatments, such as accruals, prepayments and VAT.
+
+## What a management accounts pack includes
+
+| Section | What it shows | Key question it answers |
+| Summary page | Headline figures and KPIs | How did we do this month? |
+| Profit and loss | Income, costs and profit, month and year to date | Are we profitable? |
+| Budget variance | Actual vs budget, with explanations | Are we on plan? |
+| Balance sheet | Assets, liabilities and equity | Are we financially healthy? |
+| Cash flow | Cash in, out and closing balance | Can we pay our bills? |
+| Debtors and creditors | Who owes us, who we owe, by age | Are we collecting cash on time? |
+| KPIs | Gross margin, overheads, utilization or similar | What drives our results? |
+
+## How to structure the Excel workbook
+
+The most reliable approach is to separate data, calculation and presentation.
+
+### Sheet 1: Data
+
+Paste or connect the trial balance or transaction export from your accounting software (Xero, Sage, QuickBooks or FreeAgent all allow exports). Keep it raw and unedited. Format it as a table so it grows each month.
+
+### Sheet 2: Mapping
+
+Map each nominal code to a reporting line, for example "Sales", "Cost of sales", "Staff costs", "Premises". This lets you change the report layout without touching the data.
+
+### Sheet 3: Calculations
+
+Use SUMIFS to total each reporting line by month, based on the mapping:
+=SUMIFS(Data[Amount],Data[Line],$A5,Data[Month],C$3)
+
+Add budget and prior year columns alongside actuals.
+
+### Sheet 4: Report
+
+Build the presentation pages that link to the calculations. Use a consistent layout: month, year to date, budget, variance in GBP and variance percentage. Never type numbers directly into the report.
+
+::pair Avoid: One sheet where numbers are typed in, formatted and edited by hand each month. | Prefer: Separate data, mapping, calculation and report sheets, so a new month only needs a fresh data paste.
+
+::image /photos/management-accounts-excel-template-uk.webp | A clear monthly pack helps owners and directors spot problems while there is still time to act
+
+## Variance analysis that people read
+
+A table of variances with no explanation is not much use. For each significant variance, add one line of commentary: what happened, and whether it is a timing difference or a real change.
+
+::bars Example: where month-end variances often come from (illustrative) | Revenue timing 35 | Staff costs 25 | Marketing spend 15 | Cost of sales 15 | Other overheads 10
+
+Use conditional formatting carefully: a simple red or green indicator next to the variance is clearer than coloring the whole table. Our guide to the [budget vs actual report in Excel](/blog/budget-vs-actual-report-excel) walks through the formulas and layout step by step.
+
+### Add a one-page dashboard
+
+Most owners and directors look at the first page and stop. Make it count:
+
+- Revenue and gross margin for the month and year to date, with a trend line
+- Net profit vs budget
+- Closing cash balance and a 13-week or 12-month forecast line
+- Aged debtors over 60 days
+- Two or three operational KPIs
+
+For layout ideas, see our [KPI dashboard in Excel](/blog/kpi-dashboard-in-excel) and [Excel cash flow dashboard](/blog/excel-cash-flow-dashboard) articles.
+
+## UK details to get right
+
+- Show figures in GBP and state whether they include or exclude VAT (management accounts usually exclude it)
+- Align the year with your company's financial year, which may not match the 6 April to 5 April tax year
+- Include Corporation Tax provisions if your accountant advises it, so profit is not overstated
+- Note any one-off items, such as grants or R&D tax credits, separately
+
+> Management accounts are only as good as the books behind them. A tidy, reconciled ledger matters more than a clever template.
+
+### A monthly close routine
+
+Management accounts are most useful when they arrive quickly. A simple routine many small businesses follow: reconcile the bank and post the month's invoices and bills in the first few working days, export the trial balance, paste it into the Data sheet, check that the balance sheet balances and that profit agrees with the accounting software, then write the commentary. With a template in place, the report itself can take under an hour once the books are closed.
+
+## When to move beyond Excel
+
+Excel works well for many small businesses. As you grow, with more entities, more users and more data sources, a [Power BI finance dashboard](/data-analysis-power-bi/financial-dashboard-design) can automate the refresh and let directors drill into the numbers. Many businesses keep Excel for the monthly pack and add Power BI for live tracking.
+
+## Get a management accounts template built for you
+
+Hashtarg builds management accounts templates in Excel for UK small businesses and their accountants. We connect to your accounting exports, map your nominal codes, add budget and variance analysis and design a clear one-page summary. See our [Excel data analysis service](/data-analysis-excel) and [Excel dashboard design](/data-analysis-excel/dashboard-design), or [request a quote](/get-a-quote?service=Excel).`,
+    faq: ['What are management accounts? | Internal financial reports, usually monthly, showing profit and loss, balance sheet, cash and KPIs. They are not filed with Companies House and have no fixed format.', 'Can I do management accounts in Excel? | Yes. Many UK small businesses export data from Xero, Sage or QuickBooks into an Excel template with mapping, calculation and report sheets.', 'Are management accounts a legal requirement? | Generally not for small private companies, but lenders, investors and boards often ask for them. Check with your accountant.', 'Should management accounts include VAT? | They usually show figures excluding VAT, with VAT owed or reclaimable shown on the balance sheet. Confirm the treatment with your accountant.'],
+  },
+  {
+    slug: 'cash-flow-forecast-template-uk', t: 'Cash flow forecast template UK: build a 12-month forecast in Excel', c: 'Excel', d: '2026-12-31', art: 'tools', svc: 'Excel', img: '/photos/cash-flow-forecast-template-uk.webp', alt: 'Black piggy bank sitting on a pile of mixed coins on a white surface',
+    s: 'How to build a 12-month cash flow forecast template in Excel for a UK business: GBP layout, VAT and tax timing, Start Up Loans, lenders and a simple dashboard.',
+    key: ['A cash flow forecast shows when money comes in and goes out, month by month, so you can spot shortfalls early.', 'Start Up Loans applicants are asked for a 12-month cash flow forecast alongside a business plan.', 'Include VAT payments, PAYE, Corporation Tax and loan repayments at the months they are actually paid.', 'Keep assumptions on a separate sheet so you can change them and see the effect.', 'Update the forecast monthly with actuals to keep it useful.'],
+    body: `Profitable businesses still run out of cash. Customers pay late, a VAT bill lands in the same month as a big stock order, or a loan repayment starts sooner than expected. A cash flow forecast shows these pinch points before they happen.
+
+UK lenders and funders often ask for one too. The Start Up Loans program, run by the British Business Bank, asks applicants for a 12-month cash flow forecast alongside a business plan. Banks and investors usually expect one as well.
+
+This guide shows how to build a clear 12-month cash flow forecast in Excel, with UK details such as VAT, PAYE and Corporation Tax.
+
+> This is general guidance, not financial or tax advice. Payment dates and tax rules depend on your business. Check HMRC guidance and talk to your accountant.
+
+## The basic layout
+
+A cash flow forecast has months across the top and cash items down the side:
+
+| Row | What goes in it |
+| Opening balance | Cash at the start of the month (last month's closing balance) |
+| Cash in | Sales receipts, loans, grants, owner investment, VAT refunds |
+| Cash out | Suppliers, wages, rent, marketing, VAT, PAYE, loan repayments |
+| Net cash flow | Total cash in minus total cash out |
+| Closing balance | Opening balance plus net cash flow |
+
+The key word is cash. Record money when it arrives in or leaves the bank, not when you send an invoice. A sale invoiced in March with 30-day terms usually appears as cash in April.
+
+## Step-by-step in Excel
+
+### 1. Set up an assumptions sheet
+
+List your inputs: monthly sales, average payment terms, gross margin, wage costs, rent, VAT registration and the VAT quarter months. Name the key cells (Formulas, Define Name) so formulas are easy to read.
+
+### 2. Build the forecast sheet
+
+Put months in row 3, starting with your first trading month. In column A, list your cash in and cash out lines. Link each line to the assumptions, for example sales receipts for month two equal sales from month one if customers pay in 30 days.
+
+### 3. Add totals and balances
+
+- Total cash in: =SUM(C5:C9)
+- Total cash out: =SUM(C12:C24)
+- Net cash flow: =C10-C25
+- Closing balance: =C4+C26, and next month's opening balance links to this
+
+### 4. Highlight risk
+
+Use conditional formatting (Home, Conditional Formatting, Highlight Cells Rules, Less Than) to turn any closing balance below your safety buffer red.
+
+::pair Avoid: Typing numbers directly into the forecast grid each month. | Prefer: Linking the grid to an assumptions sheet so one change updates the whole forecast.
+
+::image /photos/cash-flow-forecast-template-uk.webp | A forecast shows whether the cash will be there when bills fall due, not just whether the business is profitable
+
+## UK timing details that catch people out
+
+- **VAT.** If you are VAT registered, VAT is usually paid quarterly (unless you use another scheme). Put it in the month it is paid, not the month it is charged.
+- **PAYE and National Insurance.** Employers usually pay HMRC monthly for PAYE and employer National Insurance.
+- **Corporation Tax.** For many smaller companies, Corporation Tax is due 9 months and 1 day after the end of the accounting period. Large companies pay in installments.
+- **Self assessment.** Sole traders may have payments on account in January and July.
+- **Loan repayments.** Start Up Loans guidance notes the first repayment should appear soon after drawdown, and your own minimum salary should be included as a cost.
+
+Always confirm the dates that apply to you with HMRC guidance or your accountant.
+
+## Make it visual
+
+A chart of the closing balance tells the story faster than any table.
+
+::bars Example closing cash balance by quarter (illustrative) | Q1 60 | Q2 35 | Q3 20 | Q4 45
+
+Build a line or column chart from the closing balance row (Insert, Recommended Charts) and add a horizontal line for your minimum cash buffer. For more chart choices, see [how to choose the right chart](/blog/choose-the-right-chart).
+
+## Scenarios: best case, expected, worst case
+
+Add a scenario selector on the assumptions sheet: a drop-down cell with Expected, Best and Worst, and use CHOOSE or XLOOKUP to pick the matching sales growth and payment terms. This is useful when talking to a lender, as it shows you have thought about risks. Our [XLOOKUP vs VLOOKUP](/blog/xlookup-vs-vlookup) guide explains the formula.
+
+> A forecast is not a promise. It is a tool to make decisions earlier. Update it every month with actual figures and roll it forward.
+
+### From forecast to dashboard
+
+Once the forecast works, a one-page view helps owners and lenders: closing cash by month, the lowest point in the next 12 months, months below the buffer and the biggest outgoings. Our [Excel cash flow dashboard](/blog/excel-cash-flow-dashboard) shows a layout you can copy, and the [startup financial model in Excel](/blog/startup-financial-model-excel) guide covers a fuller three-statement model.
+
+### Sharing the forecast with a lender
+
+When a bank, the Start Up Loans team or an investor reviews your forecast, they look for realistic assumptions, not optimistic ones. Explain how you arrived at your sales figures, show that costs include everything (including your own drawings or salary, insurance, software and tax) and make sure the forecast agrees with your business plan. A short notes section at the bottom of the sheet that lists your main assumptions makes the forecast easier to review and more credible.
+
+## Get a cash flow forecast built for your business
+
+Hashtarg builds cash flow forecast templates in Excel for UK startups and small businesses, with assumptions, scenarios, VAT and tax timing and a clean dashboard you can share with your bank, investors or the Start Up Loans team. See our [Excel data analysis service](/data-analysis-excel) or [request a quote](/get-a-quote?service=Excel). We do not give tax or lending advice, but we make your numbers clear.`,
+    faq: ['Do I need a cash flow forecast for a Start Up Loan? | According to Start Up Loans guidance, applicants are asked for a 12-month cash flow forecast alongside a business plan. You can use their template or your own.', 'What is the difference between profit and cash flow? | Profit counts income and costs when earned or incurred. Cash flow counts money when it enters or leaves the bank. A profitable business can still run short of cash.', 'Where does VAT go in a cash flow forecast? | Include VAT in the months you actually pay HMRC or receive a refund, usually quarterly. Check your VAT scheme and dates with HMRC guidance or your accountant.', 'How often should I update my forecast? | Monthly is common. Replace forecast figures with actuals, review assumptions and roll the forecast forward another month.'],
+  },
+  {
+    slug: 'how-to-choose-presentation-design-agency-uk', t: 'How to choose a presentation design agency in the UK (2027 guide)', c: 'Presentations', d: '2026-12-31', art: 'tools', svc: 'PowerPoint', img: '/photos/how-to-choose-presentation-design-agency-uk.webp', alt: 'Tower Bridge in London under a blue sky with white clouds',
+    s: 'How to choose a presentation design agency in the UK: what good agencies offer, typical GBP prices, questions to ask and when a remote specialist fits better.',
+    key: ['Look for an agency that improves the story and the data, not only the look of the slides.', 'Ask to see real before and after examples, not just finished templates.', 'Check that charts are native and editable and that you receive a master template.', 'Compare quotes on what is included, not only the headline price in GBP.', 'Remote specialists can match London quality and work in UK hours without London overheads.'],
+    body: `Searching for a presentation design agency in the UK brings up a long list: London studios, regional design firms, freelancers, marketplaces and international specialists. They all show beautiful slides. The hard part is knowing which one will deliver a deck that actually works for your audience, on time and at a fair price.
+
+This guide explains what to look for, what to ask and how to compare options, so you can choose a presentation design partner with confidence.
+
+## What a good presentation design agency does
+
+The best agencies do more than make slides look good. They help you decide what to say and how to show it.
+
+| Capability | Why it matters | How to check |
+| Story and structure | A clear argument wins decisions | Ask how they review content before designing |
+| Data visualization | Charts must be accurate and readable | Ask for examples with real financial or KPI data |
+| Brand and template design | Your team can reuse the work | Ask if a master template is included |
+| PowerPoint and Google Slides skills | Files must work in your tools | Ask which platforms they deliver in |
+| Speed and reliability | Pitches and board meetings have fixed dates | Ask about turnaround and rush options |
+
+::pair Avoid: Choosing an agency only from a portfolio of glossy cover slides. | Prefer: Asking for before and after examples, including dense data slides, so you can see how they solve real problems.
+
+## Types of presentation design providers in the UK
+
+### London and large city agencies
+
+Strong on strategy, brand and polish, often with copywriters and animators. Fees reflect office costs and team size. A good fit for large companies, major events and public company work.
+
+### Regional studios
+
+Often good value with a personal service. Range varies, so check data and template experience.
+
+### Freelancers
+
+Flexible and often affordable. Quality and availability vary widely, and one person may not cover story, data and design.
+
+### Remote specialist studios
+
+Teams like Hashtarg work with UK clients remotely, combining story, data and design skills, usually at lower overheads. Ask about working hours, communication and how they handle feedback.
+
+For a deeper comparison, read [freelancer vs agency for presentation design](/blog/freelancer-vs-agency-presentation-design).
+
+::image /photos/how-to-choose-presentation-design-agency-uk.webp | UK businesses can work with presentation designers in London, across the regions or remotely
+
+## Typical pricing in GBP
+
+Pricing varies by scope, but as a typical range:
+
+- Per-slide redesigns often range from about £30 to £150 a slide
+- A full 15 to 20 slide sales or pitch deck often costs from £1,500 to £5,000 with a specialist
+- Large agency projects with strategy and copywriting can run to £10,000 or more
+- Master PowerPoint templates are often priced as a separate project
+
+::bars Typical share of a presentation project budget (illustrative) | Story and content 30 | Slide design 35 | Charts and data 20 | Template and handover 15
+
+Our guide to [pitch deck design cost in the UK](/blog/pitch-deck-design-cost-uk) covers investor decks in more detail, and [PowerPoint presentation design cost](/blog/powerpoint-presentation-design-cost) explains what drives price in general.
+
+## Questions to ask before you choose
+
+1. Will you review and improve our story, or design what we send?
+2. Can we see before and after examples similar to our project?
+3. Are charts built natively and linked to data, or pasted as images?
+4. Do we receive editable files and a reusable master template?
+5. How many revision rounds are included, and what happens after?
+6. Who will work on our project, and how do we give feedback?
+7. What is your turnaround for a deck this size?
+8. Who owns the final designs and files?
+9. Is the quote in GBP, and does it include VAT?
+
+### Red flags
+
+- No questions about your audience or goal before quoting
+- Charts delivered as images that you cannot edit
+- Fonts that are not available on your company's computers
+- No master template, so every new slide breaks the design
+- Vague revision terms
+- No clear answer on who will actually do the work
+
+> A good agency asks more questions than it answers in the first call. That is how it learns what your deck needs to do.
+
+### Working with a remote agency from the UK
+
+Many UK companies now work with presentation designers they never meet in person. That works well when the process is clear: a kick-off call to agree the goal and audience, a shared folder for files, one named contact on each side and set review points, such as an outline, a first design of three key slides, then the full deck. Ask whether the agency works during UK business hours and how quickly they turn around feedback, especially in the final days before a pitch or board meeting.
+
+## How to brief an agency
+
+A clear brief gets you a better deck and a more accurate quote. Include your audience, the decision you want, your deadline, your current slides, your brand files and the data you want to show. Our article on [how to brief a presentation designer](/blog/how-to-brief-a-presentation-designer) has a full checklist.
+
+## Work with Hashtarg
+
+Hashtarg is a remote presentation and data design studio working with UK businesses, startups and public sector suppliers. We review your story, build native charts from your data and deliver editable PowerPoint or Google Slides files with a master template, during UK working hours. See our [PowerPoint presentation design service](/powerpoint-presentation), our [presentation redesign](/powerpoint-presentation/redesign) work and the [portfolio](/portfolio), or [request a quote](/get-a-quote?service=PowerPoint) for a clear price in GBP.`,
+    faq: ['How much does a presentation design agency cost in the UK? | Typical ranges run from about £30 to £150 per slide for redesigns and from about £1,500 to £5,000 for a full deck with a specialist. Larger agency projects can cost more.', 'Should I choose a London agency? | Not necessarily. London agencies are strong on strategy and brand, but regional and remote specialists can deliver similar quality at lower cost. Judge by examples and process.', 'Can a remote agency work in UK hours? | Many do. Ask about their working hours, response times and how they handle calls and feedback before you start.', 'What files should a presentation agency deliver? | Editable PowerPoint or Google Slides files, a PDF export, the master template and any custom graphics or icons used.'],
+  },
+  {
+    slug: 'client-portal-for-accountants-uk', t: 'Client portal for accountants in the UK: features, GDPR and costs', c: 'Web portals', d: '2026-12-31', art: 'tools', svc: 'Web portals', img: '/photos/client-portal-for-accountants-uk.webp', alt: 'Minimalist white desk with an open laptop, a pen holder and a notebook',
+    s: 'Client portal for accountants in the UK: features that save time, UK GDPR and security basics, MTD document flows, off-the-shelf vs custom builds and costs.',
+    key: ['A client portal replaces email attachments with one secure place for documents, requests, approvals and messages.', 'UK accounting firms handle sensitive personal data, so security and UK GDPR matter from day one.', 'MTD for Income Tax increases the flow of quarterly records, making a portal more valuable.', 'Off-the-shelf portals suit standard needs; a custom portal suits firms with unique workflows or branding.', 'Typical custom builds range from a few thousand to tens of thousands of pounds depending on scope.'],
+    body: `UK accountancy firms spend a surprising amount of time chasing documents. Bank statements by email, receipts on WhatsApp, payroll queries in a shared inbox and engagement letters printed, signed and scanned. A client portal brings all of that into one secure place.
+
+With Making Tax Digital for Income Tax bringing more sole traders and landlords into quarterly reporting from April 2026 and April 2027, many firms are looking again at how they collect records and communicate with clients. This guide covers what a client portal should do, the security and UK GDPR points to consider and how off-the-shelf and custom options compare.
+
+## What a client portal does for an accountancy firm
+
+| Feature | What it replaces | Time saved on |
+| Secure document upload | Email attachments, USB sticks, post | Chasing and filing documents |
+| Requests and checklists | Email reminders | Year-end and quarterly record collection |
+| E-signatures and approvals | Printed letters and scans | Engagement letters, accounts approval |
+| Secure messaging | Shared inbox threads | Finding the latest answer |
+| Status tracking | Phone calls asking "where is my return?" | Client updates |
+| Dashboards | Separate PDF reports | Sharing management information |
+
+::bars Where firms usually save the most time (illustrative) | Document chasing 85 | Approvals and signatures 65 | Status queries 55 | Report sharing 45
+
+## Security and UK GDPR
+
+Accountants hold financial and personal data, including bank details, National Insurance numbers and sometimes health or family information relevant to tax. Under UK GDPR and the Data Protection Act 2018, firms must protect that data with appropriate security.
+
+A portal should offer, as a minimum:
+
+- Encryption in transit and at rest
+- Multi-factor authentication for staff and clients
+- Role-based access so each client only sees their own files
+- Audit logs showing who accessed or downloaded what
+- Data hosted in a location your data protection policy allows, often the UK or EEA
+- Clear retention and deletion rules
+
+> This is general information, not legal or compliance advice. Check your obligations with your data protection lead, professional body and ICO guidance.
+
+::pair Avoid: Asking clients to email passports, bank statements and payslips as attachments. | Prefer: A portal with secure upload, multi-factor login and access controls, with an audit trail for each document.
+
+::image /photos/client-portal-for-accountants-uk.webp | A good portal makes it easier for clients to send records on time and harder for data to end up in the wrong inbox
+
+## Off-the-shelf or custom?
+
+Many practice management tools include a client portal, and for many small firms that is enough. A custom portal makes sense when:
+
+- You want your own brand and domain, not a supplier's
+- Your workflow is unusual, such as bookkeeping for a specific industry
+- You want to combine documents with live dashboards for clients
+- You need to integrate with several systems that the standard tools do not connect
+
+| Option | Typical cost | Strengths | Limits |
+| Portal in practice software | Included or per user a month | Quick to start, maintained by vendor | Limited branding and custom workflows |
+| Standalone portal product | Monthly subscription | Good features, quick setup | May not fit unique processes |
+| Custom portal | Typical builds from about £5,000 to £40,000+ | Fits your process, your brand, your data | Upfront cost and ongoing maintenance |
+
+For a broader explanation, see [what a client portal is](/blog/what-is-a-client-portal), [client portal vs CRM](/blog/client-portal-vs-crm) and our guide to [client portals for CPA firms](/blog/client-portal-for-cpa-firms), which covers the US side of the same problem.
+
+## Features that matter for UK firms
+
+1. **Quarterly record requests for MTD clients**, with automated reminders before each update deadline
+2. **Engagement letter and AML document collection**, including identity documents, stored securely
+3. **Approval flows** for accounts and returns, with a timestamped record
+4. **Client dashboards** showing turnover, profit and tax estimates in GBP, refreshed from your accounting data
+5. **Mobile-friendly upload**, so clients can photograph receipts on their phone
+
+## How to plan a portal project
+
+1. Map your current process: what you request, when and from whom
+2. List the systems involved: accounting software, practice management, e-signature
+3. Pick the three workflows that cause most chasing and start there
+4. Decide who owns support and onboarding for clients
+5. Pilot with a small group of clients before rolling out
+
+### Getting clients to use it
+
+The best portal fails if clients keep emailing attachments. Firms that succeed usually make the portal the only route for documents, send each client a short welcome guide or video, set up the first login during an onboarding call and reply to emailed documents with a polite link to the portal. Keep the client side very simple: a clear list of what is needed, a large upload button and a confirmation that each document has arrived. Older clients and sole traders in particular appreciate a mobile-friendly upload page that works without installing an app.
+
+### Measuring success
+
+Track a few simple numbers before and after launch: the average days to collect year-end records, the number of chasing emails per client and how many returns are filed in the last month before the deadline. These show whether the portal is paying for itself.
+
+## Get a client portal built for your firm
+
+Hashtarg designs and builds custom client portals for UK accountants and bookkeepers: secure document exchange, requests and reminders, approvals and live client dashboards, all under your brand. See our [custom web portal service](/custom-web-portals), or [request a quote](/get-a-quote?service=Web%20portals) with a short description of your workflow. If you are not sure whether you need a custom build, [book a call](/book) and we will give you an honest view.`,
+    faq: ['What is a client portal for accountants? | A secure website where clients upload documents, answer requests, approve accounts and message the firm, replacing email attachments and paper.', 'Is a client portal GDPR compliant? | A portal can support UK GDPR compliance with encryption, access controls, audit logs and retention rules, but compliance also depends on how the firm uses it. Check with your data protection lead.', 'How much does a custom client portal cost in the UK? | Typical custom builds range from about £5,000 to £40,000 or more, depending on features, integrations and design. Off-the-shelf tools often charge monthly.', 'Can a portal help with Making Tax Digital? | Yes. A portal can collect quarterly records from MTD clients with reminders and checklists, which makes quarterly updates easier to prepare.'],
+  },
+  {
+    slug: 'crowdfunding-pitch-deck-uk', t: 'Equity crowdfunding pitch deck UK: how to build a campaign that converts', c: 'Presentations', d: '2026-12-31', art: 'pitch', svc: 'PowerPoint', img: '/photos/crowdfunding-pitch-deck-uk.webp', alt: 'Two white light bulbs lying on a bright yellow background',
+    s: 'How to build an equity crowdfunding pitch deck in the UK: what retail investors need, platform review, fair and clear claims, SEIS and EIS mentions and visuals.',
+    key: ['Equity crowdfunding investors are often customers and fans, so the story must be simple and emotional as well as factual.', 'Platforms review your pitch, and claims must be fair, clear and not misleading.', 'Back every claim with evidence and avoid forecasts presented as facts.', 'Visuals, short videos and clear numbers in GBP help people decide quickly on mobile.', 'If you have SEIS or EIS advance assurance, say so, with a note that tax relief depends on individual circumstances.'],
+    body: `Equity crowdfunding has become a common way for UK startups and consumer brands to raise money from their customers and community. Platforms such as Crowdcube let thousands of people invest small amounts, often alongside professional investors.
+
+A crowdfunding pitch is different from a deck sent to a VC. Your audience is broader, often less experienced, and many will read your pitch on a phone. They also invest partly because they love the product. This guide covers how to build a pitch deck and campaign page that converts, while staying on the right side of the rules.
+
+> This is general guidance on presentation, not legal, financial or tax advice. Investing in early-stage companies is high risk. Your platform will review your campaign and has its own requirements; follow them and take professional advice.
+
+## How crowdfunding audiences read a pitch
+
+| Audience | What they look for | What to show |
+| Customers and fans | Belief in the product and mission | Story, product, community |
+| Experienced angels | Traction, team, valuation | Numbers, milestones, use of funds |
+| First-time investors | Clarity and trust | Simple explanations and risks |
+| Lead investors | Terms and governance | Data room, cap table, board plans |
+
+You need to serve all four, which means a clear structure with simple headlines and detail available for those who want it.
+
+## A crowdfunding pitch structure
+
+1. **The hook.** One sentence on what you do and why it matters.
+2. **The problem.** Real and relatable, ideally with a customer story.
+3. **The product.** Photos, short video or screenshots.
+4. **Traction.** Revenue, customers, retention, press, all with dates.
+5. **Market.** Bottom-up and realistic, in GBP.
+6. **Business model.** How you make money and your margins.
+7. **Team.** Faces, roles and relevant experience.
+8. **Use of funds.** What the money buys and what milestones it reaches.
+9. **The raise.** Target, valuation, minimum investment and any SEIS or EIS status.
+10. **Risks.** Honest and specific.
+
+::bars What typically drives crowdfunding interest (illustrative) | Product and story 80 | Traction 75 | Team 60 | Community perks 40 | Valuation 55
+
+## Fair, clear and not misleading
+
+In the UK, investment promotions are regulated, and platforms review campaigns before they go live. The principle to remember is that claims must be fair, clear and not misleading. In practice:
+
+- Back every factual claim with evidence the platform can check
+- Label forecasts as forecasts and explain the main assumptions
+- Avoid cherry-picked metrics, such as the best month presented as typical
+- Show risks clearly, not hidden in small print
+
+::pair Avoid: "We will be the UK market leader by 2029 and return 10x to investors." | Prefer: "Revenue grew from £120k to £310k in the 12 months to June 2027. Our plan targets £900k in 2028; this is a forecast and involves risk."
+
+::image /photos/crowdfunding-pitch-deck-uk.webp | A crowdfunding pitch must spark interest and still be accurate enough to pass platform review
+
+### Mentioning SEIS and EIS
+
+Many UK crowdfunding investors look for SEIS or EIS eligibility. If you have advance assurance from HMRC, state it clearly on the raise slide, with a note that relief depends on each investor's circumstances and may change. Do not promise relief. Our [SEIS and EIS pitch deck](/blog/seis-eis-pitch-deck-uk) guide explains how to present it.
+
+## Design for mobile
+
+Many people view crowdfunding pages and decks on their phones. Design for that:
+
+- Large, short headlines and one idea per slide
+- Charts with few data points and big labels
+- Product images that work at small sizes
+- A short video under two minutes, with captions
+- GBP figures formatted the same way everywhere
+
+For chart choices, see [how to choose the right chart](/blog/choose-the-right-chart). Our guide to [demo day pitch decks](/blog/demo-day-pitch-deck) has more tips for short, punchy slides.
+
+### Show the numbers investors look for
+
+Even in a community-led raise, experienced investors decide on numbers. Make sure your deck answers these clearly, in GBP:
+
+| Question | Where to answer it |
+| How much are you raising and at what valuation? | Raise slide |
+| How much revenue do you have, and how fast is it growing? | Traction slide |
+| What are your gross margins? | Business model slide |
+| How long will this money last? | Use of funds slide |
+| What happens after this round? | Milestones or roadmap slide |
+
+Keep the full financial model in the documents section of the campaign, and make sure every figure in the deck matches it.
+
+## Before, during and after the campaign
+
+- **Before.** Build a list of interested customers and investors. Many campaigns open privately to their community first.
+- **During.** Post regular updates with new traction, press and answers to common questions.
+- **Last days.** Many campaigns see renewed interest near the close, so plan a final round of updates and outreach.
+- **After.** Keep investors informed with regular updates; a simple [monthly investor update](/blog/monthly-investor-update) builds trust for future rounds.
+
+> Your crowd is also your marketing team. Make the deck easy to share and easy to understand in a minute.
+
+## Get a crowdfunding deck that stands out
+
+Hashtarg designs equity crowdfunding decks and campaign visuals for UK startups and consumer brands: clear stories, native charts in GBP and mobile-friendly slides ready for platform review. See our [pitch deck design service](/powerpoint-presentation/pitch-deck-design), the [portfolio](/portfolio) or [request a quote](/get-a-quote?service=PowerPoint).`,
+    faq: ['How is a crowdfunding pitch different from a VC pitch? | Crowdfunding investors are a wider audience, often customers, reading on mobile. The pitch needs a simpler story, strong visuals and clear risks, as well as the numbers.', 'Do crowdfunding platforms check my pitch? | Yes. UK platforms review campaigns before launch, and claims must be fair, clear and not misleading. Expect to provide evidence for your statements.', 'Can I mention SEIS or EIS in a crowdfunding pitch? | Yes, if you have advance assurance or a clear basis, with a note that relief depends on individual circumstances. Do not promise tax relief.', 'How many slides should a crowdfunding deck have? | Often 10 to 15 core slides, plus a campaign page, video and supporting documents. Keep each slide simple enough to read on a phone.'],
+  },
+  {
+    slug: 'charity-impact-report-google-slides-uk', t: 'Charity impact report in Google Slides: a UK guide for trustees', c: 'Google Slides', d: '2026-12-31', art: 'story', svc: 'Google Slides', img: '/photos/charity-impact-report-google-slides-uk.webp', alt: 'Two volunteers packing food into cardboard boxes on a table in a bright room',
+    s: 'How to build a charity impact report in Google Slides in the UK: telling impact clearly, using data well and supporting the trustees annual report and funders.',
+    key: ['An impact report shows funders, donors and the public what changed because of your work.', 'It complements, but does not replace, the trustees annual report and accounts required for registered charities.', 'Lead with outcomes and stories, then support them with clear numbers.', 'Google Slides works well for collaborative charity teams and exports easily to PDF.', 'Build one template and reuse it for funder reports, AGMs and annual reviews.'],
+    body: `UK charities report in many ways: statutory accounts, the trustees' annual report, funder monitoring forms and the annual review that goes to donors and supporters. An impact report, often a short, visual deck, is the version people actually read. It shows what changed because of your work.
+
+Many charities already use Google Workspace, so Google Slides is a natural tool: the whole team can work on the same file, and it exports cleanly to PDF. This guide shows how to build a clear, honest impact report in Google Slides.
+
+## Impact report vs trustees' annual report
+
+Charities registered in England and Wales must prepare a trustees' annual report and accounts. According to Charity Commission guidance, charities with income over £25,000 must file them with the Commission, and the rules on content depend on the charity's size and structure. Scotland and Northern Ireland have their own regulators (OSCR and the Charity Commission for Northern Ireland).
+
+An impact report is different. It is not a legal filing, so you can design it for your audience.
+
+| Document | Main audience | Purpose |
+| Trustees' annual report and accounts | Regulator, public, funders | Statutory reporting |
+| Impact report | Funders, donors, partners, supporters | Showing outcomes and value |
+| Funder monitoring report | A specific funder | Reporting against grant conditions |
+| AGM presentation | Members and trustees | Summary of the year |
+
+> This is general guidance on presenting impact, not legal or accounting advice. Check Charity Commission guidance, OSCR or CCNI as relevant, and your governing document.
+
+## Structure of a strong impact report
+
+1. **Our purpose.** One sentence on why the charity exists.
+2. **The year in numbers.** Four or five headline figures.
+3. **Outcomes.** What changed for the people you support.
+4. **Stories.** Two or three short case studies, with consent.
+5. **How we did it.** Programs, volunteers, partners.
+6. **Finances.** Where the money came from and how it was spent, in GBP.
+7. **What we learned.** Honest reflection, including what did not work.
+8. **What's next.** Plans and how supporters can help.
+
+::pair Avoid: "We ran 240 sessions and distributed 12,000 leaflets." | Prefer: "72% of participants said they felt less isolated after 12 weeks, based on our end-of-program survey of 180 people."
+
+## Outputs, outcomes and impact
+
+Funders increasingly look beyond activity. Show the chain:
+
+- **Outputs:** what you delivered (sessions, meals, hours of support)
+- **Outcomes:** what changed for people (confidence, skills, health, stability)
+- **Impact:** longer-term change you contributed to
+
+::bars Example: how a funder might weigh the evidence (illustrative) | Outcomes data 85 | Case studies 70 | Outputs 50 | Photos 30
+
+Only use figures you can stand behind. If you surveyed 40 people, say so. Our guide to [presenting survey results](/blog/present-survey-results) explains how to show percentages and sample sizes honestly.
+
+::image /photos/charity-impact-report-google-slides-uk.webp | Numbers show scale, but stories and outcomes show what the work meant for people
+
+## Building it in Google Slides
+
+### Set up the theme first
+
+Open Slide, Edit theme and set your fonts, colors and logo on the master and layouts. Create layouts for a title, a big number, a chart, a quote and a case study. Everyone who adds slides will then stay on brand. See our guide to a [Google Slides template for your brand](/blog/google-slides-template-for-your-brand).
+
+### Link charts to Google Sheets
+
+Build charts in Google Sheets and insert them with Insert, Chart, From Sheets. When the data changes, click Update on the chart. This keeps funder reports and the annual review consistent.
+
+### Collaborate safely
+
+Use Share settings to give editing access only to the people who need it, and use comments for review. Remove personal details from case studies unless you have consent to share them.
+
+### Export and accessibility
+
+Export with File, Download, PDF. Use real text, not text inside images, so screen readers can read it, add alt text to images (right-click, Alt text) and check color contrast.
+
+### Telling stories ethically
+
+Case studies are often the most powerful part of an impact report, but they involve real people. Get informed consent for every story and photo, explain where it will be used and for how long, and offer to anonymize details. Change names where needed and say so. Avoid images that reduce people to their need; show them as active participants. Many charities keep a simple consent form and a register of approved stories so the same material can be reused safely in funder reports and social media.
+
+### Reuse the same deck all year
+
+A good Google Slides template can serve several purposes. Duplicate the file and adjust it for the annual review, a funder report, a trustee meeting or an AGM. Keep the headline numbers on one linked Google Sheet so every version shows the same figures.
+
+## Finances on one slide
+
+Show income by source and spending by activity, in GBP, with the year-end date. A simple stacked bar or two donut charts work well. Keep detailed accounts in the trustees' annual report and link to it. Our article on the [nonprofit annual report presentation](/blog/nonprofit-annual-report-presentation) has more layout ideas.
+
+> Supporters do not need every number. They need to trust that the numbers you show are real.
+
+## Get a charity impact report designed
+
+Hashtarg designs impact reports, annual reviews and funder presentations in Google Slides and PowerPoint for UK charities. We build a branded template your team can reuse, turn your data into clear charts and help you tell your impact honestly. See our [Google Slides presentation service](/google-slides-presentation) or [request a quote](/get-a-quote?service=Google%20Slides).`,
+    faq: ['Is an impact report the same as a trustees annual report? | No. The trustees annual report is a statutory document for registered charities. An impact report is a voluntary, audience-focused summary of outcomes and stories.', 'Which charities must file accounts with the Charity Commission? | According to Charity Commission guidance, charities in England and Wales with income over £25,000 must file their trustees annual report and accounts, and CIOs file regardless of income.', 'Why use Google Slides for an impact report? | It is easy for teams to collaborate, many charities already use Google Workspace, charts can link to Google Sheets and it exports to PDF.', 'How long should a charity impact report be? | Often 8 to 16 slides or pages. Short enough to read in a few minutes, with links to full accounts and data.'],
+  },
+  {
+    slug: 'xero-to-power-bi-dashboard-uk', t: 'Xero to Power BI dashboard: a UK guide to live finance reporting', c: 'Power BI', d: '2026-12-31', art: 'tools', svc: 'Power BI', img: '/photos/xero-to-power-bi-dashboard-uk.webp', alt: 'Laptop showing a financial chart next to printed reports and graphs on a desk',
+    s: 'How to connect Xero to Power BI for UK finance dashboards: connector options, data model, P&L and cash pages in GBP, multi-company reporting and refresh tips.',
+    key: ['There are several routes from Xero to Power BI: exports, third-party connectors from the Xero App Store, or the Xero API.', 'The right route depends on how often you need data refreshed and how many companies you report on.', 'Build a proper data model with a date table and account mapping, not one flat table.', 'Start with a P&L, cash and aged debtors page, then add KPIs.', 'Check each connector for security, data location and cost before you commit.'],
+    body: `Xero is one of the most widely used accounting platforms among UK small and medium-sized businesses and their accountants. Its built-in reports cover the basics, but as businesses grow, finance teams want more: multi-company views, custom KPIs, budgets vs actuals and dashboards that directors can open on their phones. Power BI is a common next step.
+
+This guide explains the main ways to get Xero data into Power BI, how to model it and which pages to build first.
+
+## Ways to connect Xero to Power BI
+
+| Route | How it works | Best for | Watch out for |
+| Manual export | Export reports from Xero to Excel, then load into Power BI | Monthly packs, testing ideas | Manual work, no automatic refresh |
+| Third-party connector | An app from the Xero App Store syncs data to Power BI or a database | Regular refresh without coding | Subscription cost, data location, permissions |
+| Xero API | A custom script pulls data into a database that Power BI reads | Full control, complex groups | Development and maintenance effort |
+
+Microsoft's own list of Power BI connectors changes over time. Check the current list and the Xero App Store for up-to-date options before you choose.
+
+::pair Avoid: Rebuilding the same Excel export every month and pasting it into Power BI by hand. | Prefer: A scheduled connector or API feed into a structured model that refreshes automatically.
+
+## Build a proper data model
+
+Whichever route you choose, the model matters more than the visuals.
+
+1. **Fact tables:** journal lines or transactions, invoices, bills, bank transactions
+2. **Dimension tables:** accounts, contacts, tracking categories, companies, dates
+3. **Date table:** a dedicated calendar with your financial year, months and quarters (UK companies often have a year end that is not 31 December)
+4. **Account mapping:** a table that maps Xero accounts to your management reporting lines
+5. **Measures:** DAX measures for revenue, gross profit, overheads, net profit and variance
+
+For example, a year-to-date revenue measure:
+Revenue YTD = TOTALYTD([Revenue], 'Date'[Date], "03-31")
+
+The third argument sets the year end, here 31 March, which is common in the UK. Adjust it to your company's year end.
+
+::image /photos/xero-to-power-bi-dashboard-uk.webp | A refreshed finance dashboard replaces the monthly export-and-paste routine
+
+## Pages to build first
+
+### 1. Profit and loss overview
+
+Revenue, gross margin, overheads and net profit for the month and year to date, in GBP, with actual vs budget and last year. Show a trend line for the last 12 months.
+
+### 2. Cash and bank
+
+Closing cash by bank account, cash movement for the month and a simple forecast if you have one.
+
+### 3. Aged debtors and creditors
+
+Outstanding invoices by age band (current, 30, 60, 90+ days) and the top customers by balance. This is often the page directors use most.
+
+### 4. Group view
+
+If you run several Xero organizations, combine them with a company dimension and show each entity side by side and in total. Intercompany eliminations need careful handling; agree the approach with your accountant.
+
+::bars Pages finance teams use most (illustrative) | P&L overview 90 | Aged debtors 80 | Cash 75 | Budget variance 65 | Group view 50
+
+For layout inspiration, see [Power BI visuals executives read](/blog/power-bi-visuals-executives-read). If you use QuickBooks in another part of the business, our [QuickBooks to Power BI dashboard](/blog/quickbooks-to-power-bi-dashboard) guide covers that route.
+
+### Design tips for finance pages
+
+- Put the most important number in the top left, where people look first
+- Use the same colors for actual, budget and last year on every page
+- Add short text boxes with commentary that the finance team updates each month
+- Keep slicers for period, company and department in the same place on every page
+- Test the report on a phone if directors will open it on the move
+
+## UK specifics
+
+- Show figures excluding VAT in management views, with VAT balances on the balance sheet page
+- Use your actual financial year in the date table
+- Format currency as GBP with consistent thousands separators
+- If data includes personal information about contacts, apply UK GDPR principles; see our guide to [UK GDPR and Power BI](/blog/gdpr-compliant-power-bi-dashboards-uk)
+
+### Budgets and forecasts
+
+Xero stores budgets, but many UK businesses keep their budget or forecast in Excel. You can load a budget sheet into Power BI as a separate table with month, account or reporting line and amount, then compare it with actuals through the shared date and account mapping tables. Keep the budget layout simple and long (one row per month per line), not wide with months across columns, as Power BI works best with long tables. Our [budget vs actual report in Excel](/blog/budget-vs-actual-report-excel) guide explains the same logic in a spreadsheet.
+
+## Security and refresh
+
+- Use a service account or app connection with read-only access where possible
+- Check where each connector stores data and whether that fits your data policy
+- Schedule refreshes at sensible times, such as daily overnight
+- Apply row-level security if managers should only see their own entity or department
+
+> A finance dashboard is only trusted if it agrees with the accounts. Reconcile the main figures to Xero reports before you roll it out.
+
+## Get a Xero to Power BI dashboard built
+
+Hashtarg builds Power BI finance dashboards on Xero data for UK businesses and accounting firms. We choose the right connection, build the data model with your financial year and account mapping and design P&L, cash and debtor pages your directors will use. See our [financial dashboard design](/data-analysis-power-bi/financial-dashboard-design) or [request a quote](/get-a-quote?service=Power%20BI).`,
+    faq: ['Can Power BI connect directly to Xero? | Options change over time. Many businesses use a third-party connector from the Xero App Store or the Xero API. Check Microsoft and Xero for current options.', 'How often can Xero data refresh in Power BI? | It depends on the connector and your Power BI license. Daily refresh is common; some connectors support more frequent syncs.', 'Can I combine several Xero companies in one dashboard? | Yes. Add a company dimension and load each organization. Intercompany eliminations need careful handling, so agree the method with your accountant.', 'Do I need Power BI Pro to share a Xero dashboard? | Usually, sharing in the Power BI service needs Pro or Premium Per User licenses, or a Fabric capacity. Check current Microsoft licensing.'],
+  },
+  {
+    slug: 'how-to-make-a-presentation-step-by-step', t: 'How to make a presentation: a step-by-step guide for 2027', c: 'Presentations', d: '2026-12-31', art: 'story', svc: 'PowerPoint', img: '/photos/how-to-make-a-presentation-step-by-step.webp', alt: 'Pale blue sticky notes and a spiral notebook scattered across a white desk',
+    s: 'How to make a presentation step by step: set your goal, plan the story, write slide headlines, design clean slides in PowerPoint or Google Slides and rehearse.',
+    key: ['Start with the goal and the audience, not with the software.', 'Plan the story on paper or sticky notes before you open PowerPoint or Google Slides.', 'Write each slide headline as a full sentence that states the point.', 'Use a template, one idea per slide and native charts for data.', 'Rehearse out loud at least twice and time yourself.'],
+    body: `Most people make a presentation by opening PowerPoint, choosing a template and typing bullet points. It feels productive, but it usually produces a deck that is long, crowded and hard to follow. Good presentations are planned before they are designed.
+
+This step-by-step guide works for any presentation: a team update, a sales pitch, a class project, a conference talk or a board meeting. It applies to PowerPoint, Google Slides and Keynote.
+
+## Plan the presentation
+
+### Step 1: Define the goal in one sentence
+
+Before you touch any slides, finish this sentence: "After this presentation, my audience will..." Approve the budget? Understand the new process? Buy the product? Remember three key facts?
+
+If you cannot write that sentence, the presentation is not ready to build. Every slide should help achieve it.
+
+### Step 2: Know your audience
+
+| Question | Why it matters |
+| Who will be in the room or on the call? | Sets the level of detail and language |
+| What do they already know? | Avoids repeating basics or skipping steps |
+| What do they care about? | Shapes what you lead with |
+| What might they object to? | Lets you answer concerns in advance |
+| How long do you have? | Sets the number of slides |
+
+Executives usually want the conclusion first. Technical teams may want the method. A class wants clarity and examples.
+
+### Step 3: Plan the story before the slides
+
+Write your main points on sticky notes or in a simple outline, one point per note. A reliable structure for most presentations:
+
+1. **The situation:** where things are now
+2. **The problem or opportunity:** what needs to change and why
+3. **The answer:** your idea, plan or recommendation
+4. **The evidence:** data, examples or demonstrations
+5. **The next step:** what you want the audience to do
+
+Move the notes around until the story flows. This is far quicker than rearranging finished slides.
+
+::pair Avoid: Opening PowerPoint first and filling slides with everything you know about the topic. | Prefer: Writing the story as 8 to 12 short points on paper, then building one slide for each.
+
+### Step 4: Write a headline for every slide
+
+Turn each point into a slide headline written as a full sentence. "Q3 sales" is a topic. "Q3 sales grew 18% thanks to the new partner channel" is a point. Read only the headlines in order: if they tell the whole story, your structure works.
+
+::image /photos/how-to-make-a-presentation-step-by-step.webp | Planning the story on sticky notes or paper is faster than rearranging finished slides
+
+## Build the slides
+
+### Step 5: Choose or set up a template
+
+- In **PowerPoint**, choose Design and pick a theme, or use your company template. Adjust fonts and colors in View, Slide Master so every slide stays consistent.
+- In **Google Slides**, choose a theme from the Themes panel, then adjust it in Slide, Edit theme.
+
+Keep it simple: one or two fonts, a small color palette and plenty of white space. If your organization has a brand template, use it. See our guide to presentation design ideas for layouts that look professional without much effort.
+
+### Step 6: Build the slides, one idea at a time
+
+- Put one main idea on each slide
+- Use visuals (charts, diagrams, photos) instead of long text where possible
+- Keep bullet points short, ideally no more than four or five per slide
+- Use native charts, not screenshots, so numbers stay sharp and editable
+- Put detail in the speaker notes or an appendix
+
+::bars How much text audiences prefer per slide (illustrative) | Headline and visual 85 | Headline and 3 bullets 65 | Headline and 6 bullets 35 | Full paragraphs 15
+
+For charts, read [how to choose the right chart](/blog/choose-the-right-chart). For quick wins in the software, see our [PowerPoint tips and tricks](/blog/powerpoint-tips-and-tricks).
+
+### Step 7: Plan the opening and closing
+
+The first and last minutes are what people remember most. Open with a question, a short story or a surprising fact tied to your goal, and close with a clear summary and the next step. Our guides on [how to start a presentation](/blog/how-to-start-a-presentation) and [how to end a presentation](/blog/how-to-end-a-presentation) have examples you can adapt.
+
+## Rehearse and check
+
+### Step 8: Rehearse and refine
+
+- Rehearse out loud, at least twice, standing up if you will present standing
+- Time yourself and cut slides if you run over
+- Use Rehearse with Coach in PowerPoint (Slide Show, Rehearse with Coach) for feedback on pace and filler words
+- Check the deck on the screen or platform you will use
+- Prepare answers to the three hardest questions you might get
+
+> The best presentations feel simple because the presenter did the hard work of deciding what to leave out.
+
+### A quick checklist before you present
+
+1. Does each slide headline state a point?
+2. Is there only one main idea per slide?
+3. Can someone at the back read every word?
+4. Are all numbers correct and consistently formatted?
+5. Do you know your opening and closing lines by heart?
+6. Have you saved a PDF backup?
+
+## Need a presentation that has to win?
+
+When the stakes are high, such as a pitch, a sales meeting, a board update or a conference keynote, Hashtarg can help. We structure your story, design clean slides and turn your data into native charts in PowerPoint or Google Slides. See our [PowerPoint presentation design service](/powerpoint-presentation), browse the [portfolio](/portfolio) or [request a quote](/get-a-quote?service=PowerPoint).`,
+    faq: ['How do I start making a presentation? | Start by writing your goal in one sentence and listing who your audience is. Then plan the story on paper before opening PowerPoint or Google Slides.', 'How many slides should a presentation have? | It depends on time and content. Many speakers use roughly one slide per one to two minutes, but fewer, clearer slides usually work better.', 'What is the best software to make a presentation? | PowerPoint, Google Slides and Keynote all work well. Use the one your audience and team can open and edit easily.', 'How can I make my presentation look professional? | Use a consistent template, one or two fonts, a small color palette, one idea per slide, real visuals and native charts. Remove anything that does not support your goal.'],
+  },
+  {
+    slug: 'how-to-start-a-presentation', t: 'How to start a presentation: 10 opening lines that work', c: 'Presentations', d: '2026-12-31', art: 'story', svc: 'PowerPoint', img: '/photos/how-to-start-a-presentation.webp', alt: 'Silver microphone on a stand in front of soft stage lights in the dark',
+    s: 'How to start a presentation with impact: 10 opening techniques with example lines, what to put on the first slide and mistakes that lose an audience early.',
+    key: ['The first 30 to 60 seconds set whether people pay attention, so plan them word for word.', 'Open with something about the audience: a question, a problem, a story or a surprising fact.', 'Introduce yourself briefly, after the hook, not before it.', 'Your first slide should support the opening line, not compete with it.', 'Avoid apologies, long agendas and technical warm-up chat.'],
+    body: `The first minute of a presentation decides how the rest goes. If you grab attention, the audience leans in. If you start with "So, um, I'm just going to go through some slides," they reach for their phones.
+
+The good news is that a strong opening is one of the easiest parts of a presentation to plan. This guide gives 10 proven ways to start a presentation, with example lines, plus what to put on your opening slide.
+
+## Why the opening matters so much
+
+In the first moments, your audience is deciding three things: is this relevant to me, is this person credible, and will this be worth my time? A planned opening answers all three before you reach your second slide.
+
+::pair Avoid: "Hi everyone, thanks for having me. Sorry, I'll just get my slides up. So, today I'm going to talk about our Q3 results." | Prefer: "Three months ago we set a target most people in this room thought was impossible. Today I'll show you how we beat it, and what it means for next year."
+
+## 10 ways to start a presentation
+
+| Technique | Example opening line | Works best for |
+| 1. Ask a question | "How many hours did your team spend on reports last week?" | Sales, training, workshops |
+| 2. Share a surprising fact | "Most of the data we collect is never used in a decision." | Conference talks, strategy |
+| 3. Tell a short story | "Last Tuesday, a customer called us at 7 a.m. with a problem..." | Pitches, keynotes |
+| 4. State the problem | "We are losing one customer in five within the first month." | Board and leadership meetings |
+| 5. Give the answer first | "My recommendation is that we expand into two new regions." | Executive audiences |
+| 6. Paint a picture | "Imagine opening one dashboard and seeing every number you need." | Product demos, vision talks |
+| 7. Use a quotation | A short, relevant quote from a customer or a well-known source | Ceremonies, inspirational talks |
+| 8. Show a striking image | A single photo or chart with no text | Conferences, large rooms |
+| 9. Make a bold promise | "In 20 minutes you'll know exactly how to cut this cost." | Training, webinars |
+| 10. Refer to the moment | "We're meeting a week before budgets lock, so timing matters." | Internal meetings |
+
+Choose the one that fits your audience and goal. A board wants technique 4 or 5. A conference audience responds well to 2, 3 or 8.
+
+::bars Opening techniques by typical audience engagement (illustrative) | Short story 85 | Question 75 | Surprising fact 75 | Answer first 70 | Agenda slide 25
+
+### Where to introduce yourself
+
+Unless the audience does not know why you are there, put your introduction after the hook, not before it. Keep it to one or two sentences that explain why you are credible on this topic.
+
+"I'm Sam, and I've spent the past five years building reporting systems for finance teams. Here's what we've learned."
+
+If someone introduces you, skip your own introduction and go straight to the hook.
+
+::image /photos/how-to-start-a-presentation.webp | Plan your first 60 seconds word for word; it is the part of the talk most likely to be remembered
+
+## What to put on your first slide
+
+Your first slide should support the opening line, not repeat your whole introduction:
+
+- For a question or story: a single image or one large word
+- For a surprising fact: the number, very large, with a source in small type
+- For the answer first: the recommendation as one headline sentence
+- For a formal meeting: title, date and presenter, then move quickly to the content
+
+Save the agenda for slide two or three, and keep it short. In a 15-minute talk you may not need one at all.
+
+## Mistakes that lose people early
+
+1. **Apologizing.** "Sorry, I'm not a great presenter" lowers expectations instantly.
+2. **Technical warm-up.** Test the screen and the link before people arrive.
+3. **Reading the title slide.** The audience can read.
+4. **A long agenda.** Ten bullet points of what you will cover are not a hook.
+5. **Starting with your company history.** Start with the audience's problem instead.
+6. **Jokes that do not fit.** Humor works only if it is natural and relevant.
+
+> People forgive a slow middle more easily than a slow start. Spend extra rehearsal time on the first minute.
+
+## Practice your opening
+
+- Write the first three sentences word for word
+- Practice them until you can say them without looking at notes
+- Pause after the hook; silence makes it land
+- Make eye contact before you speak
+
+For the full process of building a talk, see [how to make a presentation step by step](/blog/how-to-make-a-presentation-step-by-step). For the other end of the talk, read [how to end a presentation](/blog/how-to-end-a-presentation). Our guide to [sales presentation structure](/blog/sales-presentation-structure) shows how openings fit into a full sales story.
+
+## Make every slide as strong as the opening
+
+A great opening earns attention; the slides need to keep it. Hashtarg designs presentations that open strong and stay clear, with a story structure, clean visuals and native charts in PowerPoint or Google Slides. See our [conference presentation design](/powerpoint-presentation/conference-presentation-design) and [PowerPoint presentation design service](/powerpoint-presentation), or [request a quote](/get-a-quote?service=PowerPoint).`,
+    faq: ['What is the best way to start a presentation? | Start with something about your audience: a question, a short story, a surprising fact or the problem you will solve. Then introduce yourself briefly.', 'Should I start a presentation with an agenda? | Not as the very first thing. Open with a hook, then show a short agenda if the talk is long or complex.', 'How do I start a presentation without being nervous? | Memorize your first three sentences, arrive early to test the equipment and take a breath before you speak. A planned opening reduces nerves.', 'Is it OK to start with a joke? | Only if it is natural, relevant and suits the audience. A strong question or story is usually safer.'],
+  },
+  {
+    slug: 'how-to-end-a-presentation', t: 'How to end a presentation: strong closing lines and final slides', c: 'Presentations', d: '2026-12-31', art: 'story', svc: 'PowerPoint', img: '/photos/how-to-end-a-presentation.webp', alt: 'Empty theater with a lit wooden stage and rows of red seats',
+    s: 'How to end a presentation with impact: closing techniques, example lines, what to put on the final slide and how to handle Q&A without losing your ending.',
+    key: ['Plan your ending as carefully as your opening; it is often what people remember.', 'Summarize the key message in one or two sentences, then give a clear call to action.', 'Take questions before your final close, not after it.', 'Replace a plain "Thank you" slide with a final slide that restates your message and next step.', 'Finish on time and end with confidence, not "So, that is it."'],
+    body: `Many presentations do not end; they simply stop. The speaker reaches the last slide, says "So, that's it, any questions?" and the energy disappears. Yet the ending is what the audience is most likely to remember and act on.
+
+This guide shows how to end a presentation with impact: what to say, what to put on the final slide and how to handle questions without losing your close.
+
+## What a strong ending does
+
+A good ending does three things:
+
+1. **Reminds** the audience of the main message
+2. **Tells** them exactly what to do next
+3. **Leaves** them with a feeling: confidence, urgency or inspiration
+
+::pair Avoid: "Okay, I think that's everything. Thanks. Any questions?" | Prefer: "So, three things: costs are down, quality is up, and we're ready to scale. The decision we need today is approval for phase two. Let's take your questions."
+
+## 8 ways to end a presentation
+
+| Technique | Example closing line | Works best for |
+| 1. Summarize in three points | "Three things to remember: ..." | Training, updates |
+| 2. Call to action | "Sign up for the pilot by Friday." | Sales, internal proposals |
+| 3. Ask for the decision | "We're asking for approval of the budget today." | Board and leadership meetings |
+| 4. Return to the opening | "Remember the customer who called at 7 a.m.? Here's what happens now." | Pitches, keynotes |
+| 5. Look ahead | "Imagine where we'll be in 12 months if we start now." | Vision and strategy talks |
+| 6. A memorable quote | A short line that captures your message | Ceremonies, inspiration |
+| 7. A challenge | "Try one change from today before next Monday." | Workshops, webinars |
+| 8. A striking number | "Every month we wait costs us 4% of our customers." | Data-led presentations |
+
+::bars What audiences tend to remember most (illustrative) | Final message 85 | Opening 75 | Stories 70 | Middle slides 35 | Agenda 15
+
+## Handle Q&A before your final close
+
+A common mistake is ending with Q&A. If the last question is off topic or difficult, that becomes the ending people remember. Instead:
+
+1. Give your summary and call to action
+2. Take questions
+3. Close again with one or two sentences that restate your message and next step
+
+"Thanks for the questions. To bring it back: we're asking for approval of phase two, and we can start in March."
+
+### What to put on the final slide
+
+The final slide often stays on screen during Q&A, sometimes for 10 minutes or more. Make it work for you:
+
+- Your key message as a headline
+- The call to action or decision needed
+- Contact details or a link, if relevant
+- A simple visual that ties back to your story
+
+::image /photos/how-to-end-a-presentation.webp | The final slide stays on screen the longest, so make it restate your message and next step
+
+A plain "Thank you" or "Questions?" slide wastes that time. If you want to thank the audience, say it out loud.
+
+### Closing a sales or pitch presentation
+
+In sales and investor meetings, the ending is where the next step is agreed. Be specific:
+
+- "Can we schedule a technical review with your team next week?"
+- "We're raising our seed round and already have commitments for half of it. Would you like to see the data room?"
+- "If this looks right, the next step is a two-week pilot. Shall we set a start date?"
+
+Our guides to [sales presentation structure](/blog/sales-presentation-structure) and [pitch decks investors remember](/blog/pitch-deck-investors-remember) explain how the close fits into a full story.
+
+## Mistakes to avoid at the end
+
+1. **Running out of time** and rushing the ending. Cut slides from the middle instead.
+2. **Adding new information** at the end, which confuses the message.
+3. **Apologizing** for the length or for skipping slides.
+4. **Fading out** with "So, yeah, that's about it."
+5. **Ending on Q&A** with no final close.
+6. **Leaving a cluttered slide** on screen during questions.
+
+> Plan your last 60 seconds word for word, and rehearse them more than any other part except the opening.
+
+## Practice your ending
+
+- Write the final three sentences and memorize them
+- Slow down at the end; pause before your last line
+- Make eye contact and hold it for a moment after you finish
+- Stop speaking and let the silence work before taking questions
+
+For the full process, see [how to make a presentation step by step](/blog/how-to-make-a-presentation-step-by-step), and for the other end of the talk, read [how to start a presentation](/blog/how-to-start-a-presentation).
+
+### Endings for different situations
+
+- **Team update:** summarize the three main points and confirm who does what by when.
+- **Training session:** recap the key skills and give one task to try straight away.
+- **Conference talk:** return to your opening story or image and leave one memorable line.
+- **Online meeting:** put the next step and a link in the chat as you close, so people can act immediately.
+- **Interview presentation:** restate why you are the right person and thank the panel by name if appropriate.
+
+## Get a presentation that closes the deal
+
+Hashtarg designs presentations with a clear story from opening to close, including final slides that restate your message and next step. We work in PowerPoint and Google Slides for sales, pitch, board and conference decks. See our [sales presentation design](/powerpoint-presentation/sales-presentation-design) and [PowerPoint presentation design service](/powerpoint-presentation), or [request a quote](/get-a-quote?service=PowerPoint).`,
+    faq: ['What is the best way to end a presentation? | Summarize the key message in one or two sentences, give a clear call to action, take questions and then close again with your main point.', 'Should my last slide say Thank you? | Usually not. Use the final slide to restate your message and next step, and say thank you out loud instead.', 'Should I end with questions? | Take questions before your final close. Then finish with one or two sentences that bring the audience back to your message.', 'How long should a presentation conclusion be? | Often one to two minutes. Long enough to summarize and give a call to action, short enough to keep energy high.'],
+  },
+  {
+    slug: 'best-fonts-for-powerpoint', t: 'Best fonts for PowerPoint presentations: safe, modern and readable', c: 'Presentations', d: '2026-12-31', art: 'rule', svc: 'PowerPoint', img: '/photos/best-fonts-for-powerpoint.webp', alt: 'Scattered vintage metal letterpress type pieces on a white surface',
+    s: 'The best fonts for PowerPoint presentations: safe system fonts, modern choices, pairings, recommended sizes and how to avoid font problems when sharing decks.',
+    key: ['Choose fonts that are readable from the back of the room and available on the computers that will open the file.', 'Aptos, Calibri, Segoe UI, Arial and Georgia are safe choices for most Windows-based teams.', 'Use one font family, or two at most: one for headlines, one for body text.', 'Set fonts in the Slide Master so every slide stays consistent.', 'Embed fonts or share a PDF when using a custom font others may not have.'],
+    body: `Fonts shape how a presentation feels before anyone reads a word. The right font makes slides look clear and professional. The wrong one makes them look dated, cramped or, worse, broken, when a font is replaced on someone else's computer.
+
+This guide covers the best fonts for PowerPoint presentations, how to pair them, what sizes to use and how to avoid the classic font problems when you share a deck.
+
+## What makes a good presentation font
+
+- **Readability at a distance.** Clear letter shapes, generous spacing and distinct characters (such as l, I and 1).
+- **Availability.** The font must be installed on every computer that opens the file, or embedded in it.
+- **Weights.** Regular, bold and ideally light or semibold give you hierarchy without changing fonts.
+- **Personality that fits.** A bank and a design studio do not need the same font.
+
+## Safe fonts that work almost everywhere
+
+These fonts ship with Microsoft Office or Windows, so they are safe for most business decks.
+
+| Font | Style | Best for |
+| Aptos | Modern sans serif, the newer Microsoft 365 default | General business, modern decks |
+| Calibri | Rounded sans serif, the long-time Office default | Internal decks, compatibility with older files |
+| Segoe UI | Clean sans serif used across Windows | Tech, product and data slides |
+| Arial | Neutral sans serif, available almost everywhere | Shared files, cross-platform decks |
+| Georgia | Readable serif | Headlines with a traditional feel |
+| Verdana | Wide, very readable sans serif | Small text, accessibility |
+
+On Mac, fonts such as Helvetica Neue are common, but they may not exist on Windows. If your audience uses Windows, test on Windows.
+
+## Modern fonts for a more designed look
+
+If you can embed fonts or present from your own computer, these popular, freely available Google Fonts work well:
+
+- **Inter:** very clear at small sizes, great for data-heavy slides
+- **Montserrat:** geometric and bold, strong for headlines
+- **Lato:** friendly and readable
+- **Roboto:** neutral and versatile
+- **Source Serif or Merriweather:** readable serifs for headlines
+
+::pair Avoid: Decorative script fonts, condensed fonts for body text, or five different fonts across one deck. | Prefer: One clean sans serif in two or three weights, with an optional serif or display font for headlines.
+
+::image /photos/best-fonts-for-powerpoint.webp | Typography has rules that go back centuries; on slides, readability always comes first
+
+### Font pairings that work
+
+| Headline font | Body font | Feel |
+| Aptos Display | Aptos | Modern, consistent Microsoft look |
+| Georgia | Calibri | Classic and approachable |
+| Montserrat | Lato | Contemporary, marketing |
+| Segoe UI Semibold | Segoe UI | Clean, technical |
+| Merriweather | Inter | Editorial and data-friendly |
+
+When in doubt, use one family. Different weights of the same font create hierarchy without any risk of clashing.
+
+## Recommended font sizes
+
+Font size depends on room size and screen, but these are common starting points for presented slides:
+
+::bars Common minimum font sizes for presented slides (pt) | Slide title 32 | Subheadings 24 | Body text 20 | Chart labels 14 | Footnotes 12
+
+For decks that are read rather than presented, such as a document sent by email, slightly smaller body text can work. For large rooms, go bigger. Check readability by viewing the slide at 50% zoom, or from the back of the room.
+
+## Set fonts in the Slide Master and share them safely
+
+### Set fonts once in the Slide Master
+
+Instead of changing fonts on each slide:
+
+1. Go to **View, Slide Master**
+2. Select the top master slide
+3. Choose **Fonts** in the Slide Master tab, then **Customize Fonts**
+4. Set the heading and body font, name the font set and save
+5. Close the master view
+
+Every new slide and layout now uses the right fonts. Text boxes set to "+Headings" and "+Body" will follow the theme, which makes it easy to change fonts later. This is one of our favorite [PowerPoint tips and tricks](/blog/powerpoint-tips-and-tricks).
+
+### Avoid font problems when sharing
+
+If someone opens your deck without your font installed, PowerPoint substitutes another, which can break layouts. To prevent this:
+
+- **Embed fonts.** On Windows, go to File, Options, Save and check "Embed fonts in the file". Recent Mac versions also support embedding under PowerPoint, Preferences, Save. Some fonts do not allow embedding due to licensing.
+- **Send a PDF** for reading, and keep the PPTX for editing.
+- **Use safe fonts** for templates that many people will edit.
+- **Check font licenses** before using commercial fonts in company templates.
+
+> A beautiful font that breaks on the client's laptop is worse than a plain font that always works.
+
+### Fonts and accessibility
+
+Clear sans serif fonts, sufficient size, good contrast and avoiding all-caps paragraphs all help people read your slides, including those with visual impairments or dyslexia. Left-aligned text is easier to read than centered or justified blocks. Our guide to [common PowerPoint design mistakes](/blog/common-powerpoint-design-mistakes) covers more readability issues.
+
+## Get a template with the right typography
+
+Hashtarg designs PowerPoint and Google Slides templates with typography that matches your brand, works on every computer and stays readable on any screen. See our [PowerPoint template design service](/powerpoint-presentation/template-design) or [request a quote](/get-a-quote?service=PowerPoint). For Google Slides fonts, read our [Google Slides template for your brand](/blog/google-slides-template-for-your-brand) guide.`,
+    faq: ['What is the best font for a PowerPoint presentation? | For most business decks, a clean sans serif such as Aptos, Calibri, Segoe UI or Arial is safe and readable. For a more designed look, consider Inter, Montserrat or Lato if you can embed them.', 'What font size should I use in PowerPoint? | Common starting points are around 32 pt for titles and at least 20 pt for body text in presented slides. Adjust for room size and screen.', 'How do I stop fonts changing on other computers? | Embed fonts (File, Options, Save on Windows), use fonts available on all computers, or share a PDF for reading.', 'How many fonts should a presentation use? | One or two. Use one family in different weights, or pair one headline font with one body font.'],
+  },
+  {
+    slug: 'presentation-design-ideas', t: 'Presentation design ideas: 15 ways to make slides look professional', c: 'Presentations', d: '2026-12-31', art: 'visuals', svc: 'PowerPoint', img: '/photos/presentation-design-ideas.webp', alt: 'Flat lay of interior design material samples, color swatches, pens and scissors',
+    s: 'Presentation design ideas that make slides look professional: 15 practical layouts and techniques for PowerPoint and Google Slides, with tips and pitfalls.',
+    key: ['Professional slides come from consistency, space and hierarchy, not decoration.', 'Big numbers, full-bleed photos and simple diagrams are among the most effective layouts.', 'Use color with purpose: one accent color to highlight what matters.', 'Replace bullet lists with visual structures such as timelines, grids and comparisons.', 'Build ideas into the Slide Master so the whole deck stays consistent.'],
+    body: `Looking for presentation design ideas usually means one thing: your slides look plain, crowded or dated, and you want them to look professional without hiring a designer for every deck. The good news is that most of what makes slides look polished comes from a few repeatable ideas, not special skills.
+
+Here are 15 presentation design ideas you can use in PowerPoint or Google Slides today, with notes on when each works best.
+
+## Foundations: the ideas that matter most
+
+### 1. Use plenty of white space
+
+Space around text and images signals confidence. Leave generous margins and do not fill every corner. If a slide feels crowded, split it in two.
+
+### 2. Stick to a grid
+
+Align text boxes, images and charts to the same invisible columns. In PowerPoint, turn on View, Guides; in Google Slides, use View, Guides, Show guides. Consistent alignment is the single biggest difference between amateur and professional slides.
+
+### 3. Create a clear hierarchy
+
+One large headline, smaller supporting text and even smaller notes. The eye should know where to look first.
+
+### 4. Limit your color palette
+
+Use one or two main brand colors, neutrals for text and backgrounds and one accent color to highlight what matters.
+
+::pair Avoid: Five bright colors on one chart, with every bar a different color. | Prefer: Gray for context and one accent color for the bar or line that carries your message.
+
+## Layout ideas that look polished
+
+| Idea | How it works | Best for |
+| 5. The big number | One huge figure with a short label | KPIs, results, key facts |
+| 6. Full-bleed photo | An image filling the slide, text in a clear area | Openings, section breaks, stories |
+| 7. Split screen | Image on one half, text on the other | Product slides, case studies |
+| 8. Before and after | Two columns comparing old and new | Proposals, redesigns, change |
+| 9. Timeline | Steps or dates along a line | Plans, history, roadmaps |
+| 10. Icon grid | 3 to 6 short points, each with an icon | Features, benefits, services |
+| 11. Process diagram | Boxes and arrows showing flow | Methods, workflows |
+| 12. Quote slide | One customer quote, large, with attribution | Social proof, testimonials |
+
+::bars How quickly each layout gets its point across (illustrative) | Big number 90 | Before and after 80 | Full-bleed photo 75 | Timeline 70 | Bullet list 35
+
+Our guide to a [timeline in PowerPoint](/blog/timeline-in-powerpoint) shows how to build idea 9 step by step.
+
+::image /photos/presentation-design-ideas.webp | Like an interior designer, a presentation designer works with a small, consistent set of colors, materials and shapes
+
+## Data and consistency ideas
+
+### 13. Make every chart make one point
+
+Write the conclusion as the chart's headline ("Online sales overtook stores in March"), remove gridlines and legends you do not need and label data directly. See our [data visualization best practices](/blog/data-visualization-best-practices).
+
+### 14. Use native charts, not screenshots
+
+Native charts in PowerPoint or Google Slides stay sharp, match your fonts and can be updated. Screenshots blur and can be out of date.
+
+### 15. Build it all into the Slide Master
+
+Put your fonts, colors, logo position and favorite layouts into the master once (View, Slide Master in PowerPoint; Slide, Edit theme in Google Slides). Then every new slide starts in the right style, and colleagues cannot easily break it. A shared master is the core of any good team template.
+
+### A bonus idea: choose photos with care
+
+Photos can lift a deck, but only if they are relevant, high resolution and consistent in style. Pick images with a clear area for text, avoid obvious stock clichés such as handshakes and puzzle pieces, and use the same treatment (for example, all full-bleed or all in rounded frames) throughout. One strong photo beats four small ones.
+
+## Design ideas to avoid
+
+- Heavy drop shadows, 3D effects and bevels
+- Busy background images behind text
+- Clip art and low-resolution logos
+- Animations on every bullet
+- Text in all caps for whole paragraphs
+- Stretched or distorted images (hold Shift while resizing)
+
+> If you remove an element and the slide still works, it did not need to be there.
+
+## A quick makeover routine
+
+When a slide looks wrong, try this order:
+
+1. Rewrite the headline as a single clear point
+2. Cut the text by half
+3. Choose a layout from the list above
+4. Align everything to the grid
+5. Use one accent color for the key element
+6. Check it from across the room, or at 50% zoom
+
+This routine fixes most slides in a few minutes. For bigger decks, see [redesign an old PowerPoint presentation](/blog/redesign-old-powerpoint-presentation), and for typography read the [best fonts for PowerPoint](/blog/best-fonts-for-powerpoint).
+
+### Before and after in practice
+
+Picture a typical slide titled "Customer feedback" with eight bullet points of survey comments in small type. After the makeover, the headline reads "Customers value speed most, but want clearer pricing". Below it, a simple bar chart shows the top five themes, with the top bar in the accent color, and one short customer quote sits on the right. Same information, a fraction of the reading time, and the audience knows the point in seconds.
+
+## Want slides that look professional every time?
+
+Hashtarg designs presentations and reusable templates that turn these ideas into a consistent system for your whole team. We work in PowerPoint and Google Slides, with native charts and layouts you can reuse. See our [presentation redesign service](/powerpoint-presentation/redesign), our [PowerPoint presentation design service](/powerpoint-presentation) and the [portfolio](/portfolio), or [request a quote](/get-a-quote?service=PowerPoint).`,
+    faq: ['How can I make my presentation look more professional? | Use a consistent template, align everything to a grid, limit colors and fonts, leave white space and use visual layouts such as big numbers, timelines and comparisons instead of long bullet lists.', 'What are good slide layouts for presentations? | Big number, full-bleed photo, split screen, before and after, timeline, icon grid, process diagram and quote slides all work well.', 'Do these design ideas work in Google Slides? | Yes. Guides, themes, native charts and layouts are all available in Google Slides, through View, Guides and Slide, Edit theme.', 'How many colors should a presentation use? | Usually one or two brand colors, neutral tones for text and background, and one accent color to highlight the key point on each slide.'],
+  },
+{
+    slug: 'pitch-deck-design-cost-canada', t: 'Pitch deck design cost in Canada: typical CAD prices for 2027', c: 'Presentations', d: '2026-12-31', art: 'pitch', svc: 'PowerPoint', img: '/photos/pitch-deck-design-cost-canada.webp', alt: 'Vancouver skyline and marina in front of snow-capped mountains on a clear day',
+    s: 'Pitch deck design cost in Canada explained: typical CAD price ranges for templates, freelancers and agencies, what drives the price and how to budget in 2027.',
+    key: ['Most Canadian founders pay somewhere between a few hundred and several thousand dollars CAD for a pitch deck, depending on scope.', 'Price is driven by slide count, how much story and copy work is needed, data and chart work, and the number of revision rounds.', 'A designer working remotely can cost less than a downtown Toronto or Vancouver agency without lowering quality.', 'Ask every quote to state the currency, whether GST/HST is included and whether you receive the editable source files.', 'The cheapest deck is rarely the best value if it has to be rebuilt before your next raise.'],
+    body: `If you are raising a pre-seed, seed or Series A round in Canada, sooner or later you will ask the same question every founder asks: how much should a pitch deck cost? The honest answer is that prices vary widely, from a cheap template to a full strategy and design project. This guide breaks down typical ranges in Canadian dollars, what changes the price, and how to get value for your budget.
+
+All figures below are typical ranges based on public market listings and our own experience, not fixed prices. Always compare written quotes for the same scope.
+
+## Typical pitch deck design prices in Canada (CAD)
+
+| Option | Typical range (CAD) | What you usually get |
+| DIY template | 0 to 150 | A layout to fill in yourself, no story or data help |
+| Freelancer, design only | 800 to 2,500 | Your content placed into a clean, branded design |
+| Specialist designer or small studio | 2,000 to 6,000 | Story review, copy editing, custom charts, two or three revision rounds |
+| Full-service agency | 6,000 to 15,000+ | Narrative strategy, financial slides, investor research, brand work |
+
+Quotes from US agencies are often in USD, so check the currency. A quote of 3,000 USD is a noticeably larger number once it is converted to CAD, and the exchange rate moves.
+
+## What drives the price
+
+### Slide count and versions
+
+A 12 to 15 slide investor deck is the usual core. Many founders also need a short teaser version to send by email, a longer appendix for due diligence, and sometimes a demo-day version with fewer words. Each version adds time. If you are unsure how long your deck should be, our guide on [how many slides a pitch deck needs](/blog/how-many-slides-pitch-deck) explains the trade-offs.
+
+### Story and copy work
+
+Design is only part of the job. If your draft is a long document or a set of notes, someone has to turn it into a sequence: problem, solution, market, traction, business model, team and the ask. That writing and editing work is often where the real value sits, and it is also where cheap quotes cut corners.
+
+### Data and charts
+
+Traction charts, market sizing, unit economics and a summary of your financial model all need to be accurate and readable. Rebuilding charts natively in PowerPoint or Google Slides, so you can update them before every meeting, takes longer than pasting screenshots, but it saves time across the whole raise.
+
+### Revisions and turnaround
+
+Two revision rounds is common. Rush delivery in under a week often costs more.
+
+::bars Share of project time by task (illustrative) | Layout and styling 30 | Story and copy 35 | Charts and data 25 | Revisions 10*
+
+## Hidden costs to ask about
+
+Before you sign, ask each designer:
+
+- **Currency and tax.** Is the price in CAD or USD, and is GST/HST added on top? A Canadian business that is registered for GST/HST will usually charge it. A supplier outside Canada may not, but you may still have tax obligations, so ask your accountant.
+- **Source files.** Do you get the editable PowerPoint or Google Slides file, or only a PDF? You will edit this deck many times during a raise.
+- **Fonts and images.** Are licensed fonts and stock photos included, or billed separately?
+- **Ownership.** Do you own the final design outright?
+- **Future updates.** What does a small update cost after the project ends, such as new traction numbers next quarter?
+
+::pair Avoid: Choosing the lowest quote and discovering later that you only received a flat PDF and cannot change a single number. | Prefer: Paying for native, editable charts and a master template so your team can update the deck before every investor meeting.
+
+## Local agency vs a remote specialist
+
+Downtown agencies in Toronto, Vancouver, Montreal and Calgary carry high office and staff costs, and their pricing reflects it. A remote specialist can deliver the same quality for less, as long as communication is clear. Pitch deck work suits remote collaboration well: you share your draft, data and brand files, then review the deck over video calls.
+
+::image /photos/pitch-deck-design-cost-canada.webp | Whether you are pitching in Vancouver, Toronto or Montreal, investors expect a clear story and accurate numbers
+
+What matters more than location is relevant experience. Ask to see decks for companies at your stage, and ask how the designer handles investor feedback between meetings.
+
+> A good pitch deck pays for itself if it shortens the raise by even a few weeks. A bad one costs you meetings you never hear about.
+
+## How to get more value from a smaller budget
+
+1. **Write your story first.** Send a one-page outline with your key messages. Designers price lower when the narrative is already clear.
+2. **Gather the numbers in one place.** A tidy spreadsheet with traction, revenue and model outputs saves hours of back and forth. If your model is still a draft, our guide to a [startup financial model in Excel](/blog/startup-financial-model-excel) can help.
+3. **Brief properly.** Our guide on [how to brief a presentation designer](/blog/how-to-brief-a-presentation-designer) lists everything to send.
+4. **Ask for a master template.** Even on a small budget, a reusable template lets you build later slides yourself.
+5. **Start with the core deck.** Add the teaser and appendix once the main story is working.
+
+For a comparison with American pricing, see our article on [pitch deck design cost in the USA](/blog/pitch-deck-design-cost-usa).
+
+## Get a pitch deck quote in CAD
+
+Hashtarg designs investor decks for Canadian founders remotely, in PowerPoint or Google Slides, with native charts and a template you can keep updating through your raise. Explore our [pitch deck design service](/powerpoint-presentation/pitch-deck-design), browse our [portfolio](/portfolio), or [request a quote](/get-a-quote?service=PowerPoint) and we will reply within one business day with a clear scope and price.`,
+    faq: ['How much does a pitch deck cost in Canada? | Typical ranges run from a few hundred dollars CAD for design-only freelance work to 2,000 to 6,000 CAD for a specialist with story and chart work, and more for full-service agencies. Always compare quotes for the same scope.', 'Do I pay GST/HST on pitch deck design? | A Canadian supplier registered for GST/HST will usually charge it. Rules for suppliers outside Canada differ, so confirm with your accountant or the CRA.', 'Is a remote designer as good as a local agency? | Often yes. Pitch deck work suits remote collaboration, and what matters most is relevant experience, clear communication and editable source files.', 'How long does a pitch deck take to design? | A typical 12 to 15 slide deck takes one to three weeks including revisions, depending on how ready your story and data are.'],
+  },
+  {
+    slug: 'investor-pitch-deck-canada', t: 'Investor pitch deck for Canadian startups: what investors expect', c: 'Presentations', d: '2026-12-31', art: 'pitch', svc: 'PowerPoint', img: '/photos/investor-pitch-deck-canada.webp', alt: 'Toronto skyline with the CN Tower seen across the water from the Toronto Islands',
+    s: 'Investor pitch deck for Canadian startups: slide order, how to show non-dilutive funding, US expansion plans and traction so Canadian angels and VCs say yes.',
+    key: ['Canadian investors read the same core slides as anyone else, but they look closely at capital efficiency and non-dilutive funding.', 'Show government support such as SR&ED credits or IRAP funding as risk reduction, not as your main business model.', 'If the US is part of your plan, show a concrete path with a timeline, not a vague promise to expand one day.', 'Keep the core deck to roughly 10 to 15 slides and move detail into an appendix.', 'Use CAD consistently, or label USD clearly if your customers and investors think in USD.'],
+    body: `Canada has an active startup ecosystem, with angel groups, accelerators, regional funds and national venture firms in Toronto, Waterloo, Montreal, Vancouver, Calgary and beyond. A strong investor pitch deck is still the document that opens most of those doors. This guide covers what Canadian investors tend to look for, how to structure the deck, and the local details that make it more credible.
+
+## The core slide order
+
+Most investor decks follow a familiar sequence. It works because investors can find what they need quickly.
+
+1. **Title and one-line pitch.** What you do, for whom, in one sentence.
+2. **Problem.** Who has the pain, and how they deal with it today.
+3. **Solution.** Your product and why it is better.
+4. **Market.** A realistic, bottom-up estimate of who will buy.
+5. **Traction.** Revenue, users, pilots, letters of intent or growth rate.
+6. **Business model.** How you make money and your unit economics.
+7. **Competition.** An honest view of alternatives.
+8. **Go-to-market.** How you will win customers, including outside Canada.
+9. **Team.** Why this team can execute.
+10. **Financials.** A summary of the model, not the full spreadsheet.
+11. **The ask.** How much you are raising and what milestones it buys.
+
+Some Canadian angel groups ask for a deck of around 10 to 15 slides plus a multi-year forecast with your application, so check each group's submission rules. For a deeper look at length, see [how many slides a pitch deck needs](/blog/how-many-slides-pitch-deck).
+
+## Local details that build credibility
+
+### Non-dilutive funding
+
+Canadian founders often combine equity with government programs such as the SR&ED tax incentive program run by the CRA, or advisory and funding support from NRC IRAP. Investors generally see this as a positive sign of capital efficiency. Show it clearly on your financials or use-of-funds slide:
+
+- Which programs you have used or applied for
+- Amounts received or expected, labeled as approved or estimated
+- How it extends your runway
+
+Do not present expected tax credits as guaranteed. Label estimates honestly and check the details with your accountant. If you are preparing an IRAP conversation, our [IRAP funding presentation guide](/blog/irap-funding-presentation-canada) covers what to prepare.
+
+### A concrete plan for the US and other markets
+
+Canada's domestic market is smaller than the US, so many investors ask early about expansion. A slide that says "US expansion in the future" tells them very little. A better slide shows the first US segment, the channel, the timeline, and what has to be true before you spend money there.
+
+::pair Avoid: "We plan to expand to the US and Europe after we dominate Canada." | Prefer: "Q3 2027: first 5 US customers in the Pacific Northwest through our existing distributor, funded from this round."
+
+### Currency
+
+Pick one currency and use it everywhere. If your revenue is mostly in USD, it can make sense to present in USD, but say so on every financial slide. Mixing CAD and USD without labels is a common way to lose an investor's trust.
+
+## Show traction the way investors read it
+
+Traction is the slide investors look at longest. Use a simple chart with a clear headline that states the point, such as "Monthly recurring revenue up 3x in 12 months". Use your real numbers; the chart below only shows the shape.
+
+::bars Monthly recurring revenue, CAD thousands (illustrative) | Q1 12 | Q2 19 | Q3 28 | Q4 41*
+
+| Weak traction slide | Strong traction slide |
+| Many small metrics with no headline | One headline metric and a clear chart |
+| Screenshot of a dashboard | Native chart that can be updated |
+| Mixed CAD and USD | One labeled currency |
+| No dates on the axis | Clear months or quarters |
+
+> Investors do not need every number on the slide. They need the right number, a trend and a reason to believe it continues.
+
+::image /photos/investor-pitch-deck-canada.webp | From Toronto to Vancouver, investors want a clear story, honest numbers and a credible growth plan
+
+## Common mistakes in Canadian decks
+
+- **Overstating the market.** A huge top-down total market number with no bottom-up logic is easy to dismiss.
+- **Too much text.** Investors skim. Your headlines should tell the whole story on their own.
+- **No clear ask.** State the amount, the instrument if decided (for example a SAFE or priced round) and the milestones it funds.
+- **Leaning on awards.** Local pitch competition wins rarely change an investment decision. Lead with customers and data.
+- **Forgetting the teaser.** Many first contacts are by email, so prepare a short version that reads without you in the room.
+
+Our article on [pitch decks investors remember](/blog/pitch-deck-investors-remember) covers more design and story principles, and [Series A pitch deck](/blog/series-a-pitch-deck) explains what changes at a later stage.
+
+### Prepare the appendix and data room
+
+Once an investor is interested, expect requests for more detail. Prepare an appendix and a simple data room before you start pitching, so you can respond the same day:
+
+- A detailed financial model with assumptions in CAD
+- Your cap table and details of any SAFEs or convertible notes
+- A customer list or pipeline summary, shared with permission where needed
+- Incorporation documents and key contracts
+- A short summary of government funding received and any conditions attached
+
+Fast, organized answers signal a well-run company. Slow, messy ones raise doubts.
+
+## Build an investor-ready deck with Hashtarg
+
+Hashtarg works remotely with Canadian founders to turn notes, data and financial models into investor decks in PowerPoint or Google Slides. We structure the story, rebuild your charts natively and hand over a template you can update through the raise. See our [pitch deck design service](/powerpoint-presentation/pitch-deck-design), or [book a call](/book) to talk through your round.`,
+    faq: ['What do Canadian investors look for in a pitch deck? | The same core story as anywhere, plus attention to capital efficiency, sensible use of non-dilutive funding and a concrete plan for growth beyond Canada.', 'Should I mention SR&ED or IRAP in my pitch deck? | Yes, if relevant. Show amounts received or expected, label estimates honestly and explain how the funding extends your runway.', 'Should my pitch deck be in CAD or USD? | Use the currency your investors and customers think in, and label it clearly on every financial slide. Do not mix currencies without labels.', 'How long should a pitch deck be for Canadian angels? | Around 10 to 15 core slides is common, with an appendix for detail. Check each angel group or fund for its own submission rules.'],
+  },
+  {
+    slug: 'irap-funding-presentation-canada', t: 'IRAP funding presentation: how to prepare for NRC IRAP in Canada', c: 'Presentations', d: '2026-12-31', art: 'pitch', svc: 'PowerPoint', img: '/photos/irap-funding-presentation-canada.webp', alt: 'Electronics workbench with a power supply, circuit boards, tools and components laid out on a cutting mat',
+    s: 'IRAP funding presentation guide for Canadian SMEs: how to explain your project to an NRC IRAP advisor, which slides to prepare and how to show your capacity.',
+    key: ['NRC IRAP supports innovative small and medium-sized businesses in Canada with advice and, where suitable, project funding.', 'The process usually starts with a conversation, and an Industrial Technology Advisor gets to know your company and project.', 'A short, clear deck helps you explain the technical challenge, commercial potential, team capacity and benefits to Canada.', 'Check timing carefully: you generally need approval before starting the work you want funded.', 'Keep the deck factual and confirm all program rules on the NRC website, as criteria can change.'],
+    body: `The National Research Council of Canada Industrial Research Assistance Program, usually called NRC IRAP, is one of the best-known innovation support programs for Canadian small and medium-sized businesses. It offers advisory services and, for suitable projects, financial support. Many founders prepare a short presentation to explain their company and project to an IRAP advisor. This guide explains how to structure it.
+
+> This article is general information, not funding or legal advice. Program rules, eligibility and processes can change, so always confirm current details on the official NRC IRAP website or with an IRAP advisor.
+
+## How the IRAP process usually works
+
+Based on NRC's published information, the typical path looks like this:
+
+1. **First contact.** You reach out to NRC IRAP, often by phone or the online contact form.
+2. **Initial conversation.** You discuss your company, your innovation and what kind of help you need.
+3. **Industrial Technology Advisor (ITA).** If there is a fit, an ITA, a technical and business expert employed by NRC, works with you to understand your strategy, capacity and project.
+4. **Project proposal.** If funding is appropriate, you are invited to submit a proposal, which is assessed on factors such as technical merit, commercial potential, business capacity and benefits to Canada.
+
+A key practical point: you generally need to be accepted before you begin the project work you want supported. Do not start and then ask for funding afterward.
+
+## Why a presentation helps
+
+An ITA meeting is a conversation, not a pitch competition. Still, a short, clear deck helps you:
+
+- Explain a complex technical challenge in plain language
+- Show that you have thought through the commercial side
+- Keep the meeting focused on what matters
+- Leave behind a document the advisor can refer to
+
+::pair Avoid: A 40-slide investor deck full of market hype and valuation talk. | Prefer: A focused 8 to 12 slide deck on the technical problem, your plan, your team and the impact for your company and Canada.
+
+## The slides to prepare
+
+| Slide | What to cover |
+| Company snapshot | What you do, founding date, location, team size, revenue stage |
+| The technical challenge | What is hard, uncertain or new, and why existing solutions fall short |
+| Your approach | How you plan to solve it, with milestones |
+| Project plan | Work packages, timeline and who does what |
+| Team and capacity | Key people, skills, any hiring needed, partners |
+| Budget overview | Main cost categories such as salaries and contractors, in CAD |
+| Commercial potential | Target customers, market size, early validation |
+| Benefits to Canada | Jobs, skills, exports, intellectual property kept in Canada |
+| Risks and mitigation | Technical and business risks, and how you will manage them |
+
+### Make the technical challenge concrete
+
+Advisors are technical people. Avoid vague words like "AI-powered platform". Describe the specific problem, what you have tried, what is still uncertain and how you will know if you succeeded.
+
+### Show business capacity honestly
+
+Advisors want to see that the company can carry the project through. That means a realistic team, budget and timeline. If you will hire, say so. If you depend on a partner or a university lab, name the relationship.
+
+::bars Where to spend your slide count (illustrative) | Company 1 | Technical challenge 2 | Plan and milestones 2 | Team 1 | Budget 1 | Commercial 2 | Impact 1*
+
+::image /photos/irap-funding-presentation-canada.webp | Advisors want to understand the real technical work behind your innovation, not just the marketing story
+
+## Presenting your budget and milestones
+
+Show your budget in CAD and keep it simple: categories, amounts and timing. A milestone chart, such as a simple timeline or Gantt view, helps an advisor see how the project unfolds. If you track hours and costs in Excel, the same data can feed later SR&ED documentation. Our guide on an [SR&ED expense tracker in Excel](/blog/sred-expense-tracker-excel-canada) explains how to set that up, and [Gantt chart in Excel](/blog/gantt-chart-in-excel) shows how to build the timeline.
+
+Keep in mind that government programs often have rules about which costs can be supported and how stacking with other funding works. Ask your advisor rather than assuming.
+
+## Design tips for a funding presentation
+
+- **One message per slide.** Write the headline as a sentence that states the point.
+- **Diagrams over paragraphs.** A simple process diagram explains a technical approach faster than text.
+- **Plain, consistent design.** Clarity beats decoration. Use your brand colors and a readable font size.
+- **Real numbers, clearly labeled.** Mark estimates as estimates.
+- **A leave-behind version.** Prepare a PDF that reads well without you presenting.
+
+Many of the same principles apply to investor decks, so the work is reusable. See our guide to an [investor pitch deck for Canadian startups](/blog/investor-pitch-deck-canada) and our article on the [executive summary slide](/blog/executive-summary-slide).
+
+### Keep the deck and the proposal consistent
+
+If you are later invited to submit a formal proposal, the numbers and milestones in your presentation should match it. Advisors notice when a budget changes between the meeting and the application without explanation. Keep one source spreadsheet for budget, hours and milestones, and update the deck from it. After the meeting, send a short follow-up email summarizing what you discussed and any information the advisor asked for.
+
+## Get help with your IRAP or funding deck
+
+Hashtarg helps Canadian SMEs turn technical notes, budgets and project plans into clear PowerPoint presentations for advisors, funders and investors. We do not prepare funding applications or give program advice, but we make your story and numbers easy to follow. See our [PowerPoint presentation design service](/powerpoint-presentation), or [request a quote](/get-a-quote?service=PowerPoint) for your next funding conversation.`,
+    faq: ['Do I need a presentation for NRC IRAP? | It is not always required, but a short deck helps you explain your company, technical challenge, plan and capacity clearly to an Industrial Technology Advisor.', 'Who can apply to NRC IRAP? | NRC IRAP is aimed at innovative small and medium-sized businesses in Canada. Check the current eligibility criteria on the official NRC website before you apply.', 'Can I start my project before IRAP approval? | Generally you should not start the work you want supported before approval. Confirm timing with your advisor.', 'How long should an IRAP presentation be? | Around 8 to 12 focused slides is usually enough to cover the company, technical challenge, plan, team, budget, commercial potential and benefits to Canada.'],
+  },
+  {
+    slug: 'bilingual-presentation-english-french-canada', t: 'Bilingual presentations in Canada: English and French slide design', c: 'Google Slides', d: '2026-12-31', art: 'rule', svc: 'Google Slides', img: '/photos/bilingual-presentation-english-french-canada.webp', alt: 'Sunlit cobblestone street in Old Montreal lined with stone buildings and plants',
+    s: 'Bilingual presentations in Canada: how to design English and French slides in Google Slides or PowerPoint, handle text expansion and keep both versions in sync.',
+    key: ['French text often runs longer than English, so bilingual layouts need extra space from the start.', 'Decide early between separate language versions, side-by-side slides or a bilingual cover with two decks.', 'Use professional translation and a native reviewer; do not rely on machine translation alone for client-facing slides.', 'Build one master template with styles that work for both languages, including French punctuation spacing.', 'If you sell in Quebec, check the Charter of the French Language rules with the OQLF or a lawyer.'],
+    body: `Canada has two official languages, and many organizations present to audiences in both English and French. Federal institutions, national nonprofits, associations and companies selling into Quebec often need bilingual slides. Done well, a bilingual presentation feels natural in both languages. Done badly, the French version looks squeezed, out of date or machine-translated.
+
+This guide covers the practical design side of bilingual presentations in Google Slides and PowerPoint.
+
+> Language law is outside the scope of this article. If you do business in Quebec, the Charter of the French Language sets rules on commercial documents, advertising and contracts, and some obligations changed in 2025. Confirm what applies to you with the Office québécois de la langue française (OQLF) or a qualified lawyer.
+
+## Choose the right bilingual format
+
+| Format | Best for | Watch out for |
+| Two separate decks, one per language | Most client, sales and training decks | Keeping both versions in sync |
+| Side-by-side on each slide | Signage-style slides, short titles, events | Half the space for each language, small text |
+| Alternating slides (EN, then FR) | Live bilingual events | Long decks, repetition |
+| Bilingual title and section slides, two decks inside | Formal reports and AGMs | More files to manage |
+
+For most business use, two separate decks built from one shared master template work best. Each audience gets a clean, readable deck, and design stays consistent.
+
+## Plan for text expansion
+
+French text is frequently longer than the English source, sometimes noticeably so. A headline that fits on one line in English may wrap to two in French.
+
+- Leave generous space in text boxes and avoid fixing them tightly to the English length.
+- Use short, punchy English headlines so the French version also stays short.
+- Avoid putting text inside images or charts where you cannot resize it.
+- Test your template with real French copy, not placeholder text.
+
+::pair Avoid: Designing every slide around the English text, then shrinking the French font to make it fit. | Prefer: Designing with the longer language in mind, so both versions use the same font sizes.
+
+::bars Space to allow in text boxes (illustrative) | English headline 100 | French headline 120*
+
+### Typography and punctuation
+
+French typography has conventions that English templates often break:
+
+- **Spacing before punctuation.** French uses a space (ideally a non-breaking one) before colons, semicolons, question marks and exclamation marks, and inside guillemets.
+- **Guillemets.** French quotation marks look like « this ».
+- **Accents on capitals.** In Canadian French, accents are generally kept on capital letters, for example "É". Make sure your chosen font supports all accented characters.
+- **Numbers and currency.** French Canadian style commonly writes amounts like 1 250,50 $, with a space for thousands, a comma for decimals and the dollar sign after the number. English writes $1,250.50.
+- **Dates.** Write dates in a way that is clear in both languages, or spell out the month.
+
+Set these rules in your style guide so every author follows them.
+
+## Keep both versions in sync
+
+The biggest risk with two decks is drift: someone updates the English numbers and forgets the French.
+
+1. **Make one deck the source of truth.** Usually the language in which content is written first.
+2. **Use the same slide numbers and order.** Slide 7 in English should be slide 7 in French.
+3. **Track changes.** Keep a simple change log listing which slides changed and when.
+4. **Link charts to one data source.** In Google Slides, charts can be linked to a Google Sheets file, and you update them from the chart's menu. In PowerPoint, linked Excel charts can be refreshed. Each deck can point to the same data, with labels translated.
+5. **Review together.** Have a bilingual reviewer check both decks side by side before publishing.
+
+::image /photos/bilingual-presentation-english-french-canada.webp | A bilingual deck should feel natural in both languages, from Montreal to Ottawa to Moncton
+
+## Translation quality
+
+Machine translation tools have improved a lot and can help with drafts. For client-facing, public or formal presentations, use a professional translator familiar with Canadian French, and ask a native speaker to read the final slides in context. Words that look fine in a spreadsheet can read awkwardly on a slide.
+
+Also localize examples, not just words. A case study or reference that resonates in Toronto may need a different example for an audience in Quebec City.
+
+## Google Slides or PowerPoint for bilingual decks?
+
+Both work. Google Slides makes real-time collaboration between English and French writers easy and keeps one shared link per version. PowerPoint offers stronger master layouts and offline control, which some organizations prefer. Our comparison of [Google Slides vs PowerPoint](/blog/google-slides-vs-powerpoint) goes deeper, and our guide to a [Google Slides template for your brand](/blog/google-slides-template-for-your-brand) shows how to set up layouts both languages can share. For more general tips, see [Google Slides tips](/blog/google-slides-tips).
+
+### Name files clearly
+
+Name files so nobody confuses the versions, for example Company-Overview-2027-EN and Company-Overview-2027-FR. Put the language code on the cover slide too, and store both versions in the same folder. When you share a link, share both, so each audience can pick its language.
+
+## Get a bilingual template built properly
+
+Hashtarg designs Google Slides and PowerPoint templates that work in both English and French, with layouts that allow for text expansion, consistent styles and linked charts. You provide the approved translations, and we build two matching decks that stay easy to update. See our [Google Slides presentation service](/google-slides-presentation), or [request a quote](/get-a-quote?service=Google%20Slides).`,
+    faq: ['Is French text longer than English on slides? | Often, yes. French copy frequently runs longer than the English source, so leave extra space in text boxes and test templates with real French text.', 'Should a bilingual presentation be one deck or two? | For most business use, two separate decks built from one shared template work best. Side-by-side slides suit short titles or event signage.', 'Do I need a French presentation in Quebec? | It depends on the situation. The Charter of the French Language sets rules for commercial documents and advertising, so check with the OQLF or a qualified lawyer.', 'Can I use machine translation for bilingual slides? | It can help with drafts, but for client-facing or formal decks use a professional translator and a native reviewer.'],
+  },
+  {
+    slug: 'agm-presentation-canada', t: 'AGM presentation for Canadian nonprofits and co-ops: slide guide', c: 'Google Slides', d: '2026-12-31', art: 'story', svc: 'Google Slides', img: '/photos/agm-presentation-canada.webp', alt: 'Row of black leather office chairs with chrome arms at a long white meeting table',
+    s: 'AGM presentation guide for Canadian nonprofits, co-ops and associations: agenda slides, financial statements, elections and voting, built in Google Slides.',
+    key: ['An annual general meeting deck should follow the formal agenda so members always know where they are.', 'Present the financial statements in plain language, with one or two clear charts, and keep the full statements available.', 'Make motions, nominations and voting instructions easy to read, especially for virtual and hybrid meetings.', 'Check your bylaws and the statute that governs your organization for notice, quorum and voting rules.', 'Google Slides suits AGMs because several volunteers and staff can edit one shared deck.'],
+    body: `Every year, thousands of Canadian nonprofits, charities, co-operatives, associations and condominium corporations hold an annual general meeting. The AGM is where members receive the financial statements, elect directors, appoint the auditor or accountant and vote on motions. A clear presentation keeps the meeting on schedule, helps members follow along and leaves a record of what was shared.
+
+> This guide covers presentation design. AGM rules on notice, quorum, proxies and voting come from your bylaws and the legislation that governs your organization, for example the federal Canada Not-for-profit Corporations Act, Ontario's Not-for-Profit Corporations Act, provincial cooperative acts or condominium acts. Check them, or ask a lawyer, before you plan the meeting.
+
+## Follow the agenda, slide by slide
+
+The easiest AGM deck to follow mirrors the official agenda. Use one section divider per agenda item, with the item number, so members can match the slides to the notice of meeting.
+
+A common running order:
+
+1. Welcome, land acknowledgement if your organization uses one, and housekeeping
+2. Confirmation of quorum and notice
+3. Approval of the agenda
+4. Approval of the previous AGM minutes
+5. Chair's or president's report
+6. Executive director's report
+7. Presentation of the financial statements
+8. Appointment of the auditor or public accountant, where required
+9. Election of directors
+10. Other business and motions
+11. Adjournment
+
+### Make the reports visual
+
+Annual reports are often long documents. The AGM is not the place to read them out. Pick three to five highlights per report and show them with numbers, photos or a short quote.
+
+::pair Avoid: Pasting full paragraphs from the annual report onto slides and reading them aloud. | Prefer: One headline per slide, such as "We served 18% more families this year", with a chart or photo and a link to the full report.
+
+For a deeper look at telling the year's story, see our guide to the [nonprofit annual report presentation](/blog/nonprofit-annual-report-presentation).
+
+## Present the financial statements clearly
+
+Members are not accountants. The financial section should explain, in plain language, where money came from, where it went and how the organization finished the year.
+
+| Slide | What to show |
+| Revenue by source | Grants, donations, fees, earned revenue, in CAD |
+| Expenses by category | Programs, staff, administration, fundraising |
+| Surplus or deficit | Year result compared with the prior year |
+| Reserves or net assets | Position at year end |
+| Key notes | Anything unusual members should know |
+
+::bars Revenue by source, CAD thousands (illustrative) | Government grants 420 | Donations 260 | Program fees 150 | Other 40*
+
+Always state that the slides are a summary and that the approved financial statements are the official document, available to members. Have your treasurer or accountant check every figure. If your organization is a registered charity, the same numbers will also feed your annual T3010 return to the CRA, so consistency matters. Our guide on [presenting financial data to non-finance people](/blog/present-financial-data-to-non-finance-people) has more techniques.
+
+## Motions, nominations and voting
+
+This is where confusion costs time. Give each motion its own slide:
+
+- **The motion text,** exactly as worded in the notice
+- **Moved by and seconded by,** filled in live if needed
+- **How to vote:** show of hands, online poll, ballot or proxy
+- **Result,** added after the vote
+
+For elections, show the number of open seats, each nominee's name and a one-line summary, and the voting method. Keep it neutral and equal for every candidate.
+
+> In virtual and hybrid AGMs, put the voting instructions on screen every time, including the link or poll name. Members join late and miss earlier explanations.
+
+::image /photos/agm-presentation-canada.webp | Whether members are in the room or online, an AGM deck should make every agenda item easy to follow
+
+## Why Google Slides works well for AGMs
+
+AGM decks are usually built by several people: the chair, the executive director, the treasurer and staff. Google Slides lets everyone work in one shared file, see comments and avoid emailing versions around. You can:
+
+- Assign each section to an owner with comments
+- Link financial charts to a Google Sheets file so the treasurer updates numbers in one place
+- Present directly from a browser in a virtual meeting
+- Share a view-only link to members after the meeting
+
+Lock the master layouts so volunteers do not change fonts and colors. Our guide to a [Google Slides template for your brand](/blog/google-slides-template-for-your-brand) shows how. For more on what directors expect to see throughout the year, read [what to include in a board presentation](/blog/what-to-include-in-a-board-presentation).
+
+## Accessibility and bilingual needs
+
+- Use large, high-contrast text that is readable on a video call.
+- Add alt text to charts and images.
+- Share the deck in advance for members using screen readers.
+- If your members speak English and French, plan bilingual slides early, with matching English and French versions built from one template.
+
+### Rehearse the running order
+
+Hold a short run-through a few days before the AGM with the chair, the presenters and whoever manages the virtual platform. Check that every slide matches the agenda in the notice, that motion wording is exact, that polls are ready and that someone is assigned to take minutes. A 30-minute rehearsal prevents most AGM stumbles.
+
+## Get an AGM template your team can reuse
+
+Hashtarg designs Google Slides and PowerPoint templates for Canadian nonprofits, co-ops and associations, with agenda dividers, financial chart layouts linked to Sheets, and motion and election slides you can reuse every year. See our [Google Slides presentation service](/google-slides-presentation), or [request a quote](/get-a-quote?service=Google%20Slides).`,
+    faq: ['What should be in an AGM presentation? | Follow the agenda: welcome, quorum, agenda and minutes approval, reports, financial statements, auditor or accountant appointment, director elections, motions and adjournment.', 'How do I present financial statements at an AGM? | Summarize revenue, expenses, the year result and reserves in plain language with one or two charts, and make the approved statements available as the official document.', 'Can we hold a virtual AGM in Canada? | Many organizations can, but it depends on your governing legislation and bylaws. Check them or ask a lawyer before planning a virtual or hybrid meeting.', 'Why use Google Slides for an AGM? | Several people can edit one shared deck, charts can be linked to Google Sheets, and it is easy to present and share online.'],
+  },
+  {
+    slug: 'sred-expense-tracker-excel-canada', t: 'SR&ED expense tracker in Excel: track hours and costs in Canada', c: 'Excel', d: '2026-12-31', art: 'tools', svc: 'Excel', img: '/photos/sred-expense-tracker-excel-canada.webp', alt: 'Bright laboratory workbench with a microscope, analytical instruments and white cabinets',
+    s: 'SR&ED expense tracker in Excel for Canadian companies: log project hours, salaries, materials and contractor costs all year so your claim is easier to prepare.',
+    key: ['SR&ED claims are easier and stronger when hours, costs and project notes are recorded during the year, not rebuilt afterward.', 'A simple Excel tracker needs three linked tables: projects, time entries and costs.', 'Use Excel Tables, drop-down lists and SUMIFS so totals by project and category update automatically.', 'Keep evidence such as test results, commits and meeting notes linked to each project.', 'Rules on eligible costs and credit rates change, so confirm details with the CRA or an SR&ED professional.'],
+    body: `The Scientific Research and Experimental Development (SR&ED) tax incentive program is one of the largest sources of support for innovative businesses in Canada. Claims are filed with the CRA, generally on Form T661 with your tax return. Many companies, especially startups, only start thinking about SR&ED at year end, then spend weeks rebuilding hours and costs from memory and old emails.
+
+A well-designed Excel tracker solves that. This guide shows how to set one up.
+
+> This article is general information, not tax advice. SR&ED eligibility, credit rates, expenditure limits and filing rules are set by the CRA and federal legislation and have been changing; for example, Budget 2025 proposed a higher expenditure limit for the enhanced refundable credit. Always confirm current rules with the CRA or a qualified SR&ED advisor or accountant.
+
+## Why track SR&ED during the year
+
+The CRA asks claimants to describe the technological uncertainty, the systematic work done and the advancement sought, and to support the costs claimed. Records created at the time of the work, such as timesheets, test logs and design notes, are generally much stronger than reconstructions.
+
+There is also a hard deadline. For corporations, the CRA's SR&ED reporting deadline is 12 months after the income tax return filing due date, which generally works out to about 18 months after the end of the tax year. Expenditures not reported by then generally cannot be claimed. Tracking as you go makes it far less likely that you miss anything.
+
+## The structure: three linked tables
+
+Create a workbook with these sheets. Convert each range to an Excel Table (select it and press Ctrl+T) so formulas and drop-downs grow automatically.
+
+| Sheet | Columns |
+| Projects | Project ID, name, start date, technical uncertainty summary, lead, status |
+| Time | Date, employee, project ID, hours, activity type, short note |
+| Costs | Date, project ID, category, supplier, amount (CAD), document link |
+
+Add a fourth sheet, **People**, with each employee's name, role and an hourly cost you agree with your accountant. That lets Excel estimate labor cost per project.
+
+### Use drop-down lists
+
+On the Time and Costs sheets, use **Data > Data Validation > Allow: List** for project IDs, employee names and cost categories. This keeps spelling consistent, which matters when you total by project later. Our guide to the [drop-down list in Excel](/blog/drop-down-list-in-excel) walks through it step by step.
+
+### Total by project and category with SUMIFS
+
+On a Summary sheet, list projects down the rows and cost categories across the columns. Then use SUMIFS, for example:
+
+=SUMIFS(Costs[Amount],Costs[Project ID],$A2,Costs[Category],B$1)
+
+For hours, use the same pattern on the Time table. See [SUMIFS and COUNTIFS in Excel](/blog/sumifs-countifs-in-excel) for more examples.
+
+::pair Avoid: One giant sheet where every person types project names their own way and totals are added by hand. | Prefer: Linked Tables with drop-down lists, so every hour and dollar is tagged to a project and totals update automatically.
+
+## Categories to track
+
+Your advisor will tell you how to treat each item, but most trackers separate:
+
+- **Salaries and wages** of employees directly engaged in the work, based on hours
+- **Materials** consumed or transformed in the work
+- **Contractor and subcontractor payments**, noting whether the contractor is arm's length
+- **Overhead**, depending on the method your advisor chooses
+- **Capital items**, tracked separately because their treatment has changed over time
+
+Keep a **document link** column pointing to the invoice, receipt or contract in your shared drive.
+
+::bars Typical share of tracked records by category (illustrative) | Salaries 60 | Contractors 20 | Materials 15 | Other 5*
+
+## Capture the technical story too
+
+Numbers alone are not a claim. Add a simple **Evidence** sheet with: date, project ID, type of evidence (test result, code commit, prototype, design review) and a link. Ask engineers to add a one-line note per week. That small habit gives your advisor real material for the technical narrative.
+
+::image /photos/sred-expense-tracker-excel-canada.webp | Experimental work leaves a trail of tests and results, so record it while it happens
+
+## Make the tracker easy to use
+
+- **Weekly timesheet entry.** Five minutes on Friday is better than a guess in December.
+- **Protect formulas.** Lock the Summary sheet and leave input sheets editable.
+- **Conditional formatting.** Highlight entries with missing project IDs or notes. Our guide to [conditional formatting in Excel](/blog/conditional-formatting-in-excel) shows how.
+- **A PivotTable dashboard.** Hours by person and project, costs by month. See [Excel pivot tables for business reports](/blog/excel-pivot-tables-for-business-reports).
+- **Clean data before sharing.** Remove duplicate entries, fix typos and trim extra spaces.
+
+### When to move beyond a spreadsheet
+
+Excel works well for small and mid-sized teams. If you already log time in a project tool or payroll system, you can pull those exports into Excel with Power Query instead of retyping. As the company grows, a Power BI dashboard can combine payroll, accounting and time data.
+
+Whatever tool you use, review the tracker with your SR&ED advisor once or twice during the year, not only at claim time. Early feedback on how projects and activities are described makes the year-end work much faster.
+
+## Get a custom SR&ED tracker built
+
+Hashtarg builds Excel trackers and dashboards for Canadian technology and manufacturing companies, with linked tables, drop-downs, automatic summaries and clean exports for your SR&ED advisor or accountant. We do not prepare claims or give tax advice; we make your data accurate and easy to hand over. See our [Excel data analysis service](/data-analysis-excel), or [request a quote](/get-a-quote?service=Excel).`,
+    faq: ['Can I track SR&ED expenses in Excel? | Yes. A workbook with linked tables for projects, time and costs, plus drop-down lists and SUMIFS summaries, works well for many small and mid-sized companies.', 'What is the SR&ED filing deadline? | For corporations, the CRA reporting deadline is generally 12 months after the income tax return filing due date, which is about 18 months after the tax year end. Confirm your date with the CRA or your advisor.', 'What records does the CRA expect for SR&ED? | Records created during the work, such as timesheets, test results, design notes and invoices, support both the technical description and the costs claimed.', 'Is this tax advice? | No. Rules and rates change, so confirm eligibility and calculations with the CRA or a qualified SR&ED advisor or accountant.'],
+  },
+  {
+    slug: 'gst-hst-tracker-spreadsheet-canada', t: 'GST/HST tracker spreadsheet for Canadian small businesses', c: 'Excel', d: '2026-12-31', art: 'tools', svc: 'Excel', img: '/photos/gst-hst-tracker-spreadsheet-canada.webp', alt: 'Hands sorting paper receipts next to a blue calculator and laptop on a wooden desk',
+    s: 'GST/HST tracker spreadsheet for Canadian small businesses: record sales tax collected and input tax credits by province, and prepare totals for your CRA return.',
+    key: ['A GST/HST tracker records tax collected on sales and tax paid on business purchases in one place.', 'Use a rate table by province so Excel looks up GST, HST or other rates instead of typing them by hand.', 'Total each reporting period with SUMIFS to prepare the figures for your return.', 'Your filing frequency depends on your annual taxable supplies, and deadlines depend on the period.', 'Sales tax rules are detailed, so confirm place of supply and rates with the CRA or an accountant.'],
+    body: `If your business is registered for GST/HST, you collect tax on most sales and can usually claim input tax credits (ITCs) for the tax you pay on business expenses. At the end of each reporting period, you report the difference to the CRA. Many small businesses track this in accounting software, but a well-built spreadsheet is still useful for freelancers, side businesses and anyone who wants a clear check on their numbers.
+
+> This article is general information, not tax advice. GST/HST rules, rates and place of supply are detailed. Confirm your obligations with the CRA or a qualified accountant.
+
+## Quick refresher: rates and thresholds
+
+As published by the CRA at the time of writing:
+
+| Province or territory | Federal or harmonized rate |
+| Alberta, BC, Manitoba, Quebec, Saskatchewan, territories | 5% GST |
+| Ontario | 13% HST |
+| Nova Scotia | 14% HST (since April 1, 2025) |
+| New Brunswick, Newfoundland and Labrador, Prince Edward Island | 15% HST |
+
+Several provinces also charge their own sales tax separately from GST, such as PST in British Columbia and Saskatchewan, RST in Manitoba and QST in Quebec. Those are administered differently and are not covered by your GST/HST return in the same way.
+
+You generally must register once your worldwide taxable supplies exceed 30,000 dollars in a single calendar quarter or over four consecutive calendar quarters (the small supplier threshold). Some businesses, such as taxi and ride-sharing drivers, must register regardless.
+
+## Build the tracker
+
+Create an Excel workbook with three sheets.
+
+### 1. Rates sheet
+
+A small Table with Province and Rate. Name it Rates. Update it if rates change.
+
+### 2. Sales sheet
+
+| Column | Example |
+| Date | 2027-02-14 |
+| Invoice number | INV-1042 |
+| Customer | Example Co. |
+| Province of supply | ON |
+| Net amount (CAD) | 2,000.00 |
+| Rate | Looked up with XLOOKUP |
+| Tax collected | Net amount times rate |
+| Period | Calculated from the date |
+
+For the rate, use: =XLOOKUP([@Province],Rates[Province],Rates[Rate]). If you are new to lookups, our [XLOOKUP vs VLOOKUP](/blog/xlookup-vs-vlookup) guide explains the difference.
+
+Use a drop-down list for Province so every entry matches the Rates table exactly.
+
+### 3. Purchases sheet
+
+Date, supplier, description, net amount, GST/HST paid as shown on the receipt, supplier's GST/HST number, eligible for ITC (Yes or No), and a link to the receipt. Keep the actual tax amount from the receipt rather than recalculating it, because that is what you paid.
+
+::pair Avoid: Typing a different tax rate on every row from memory. | Prefer: A Rates table and XLOOKUP, so one change updates every row and typos cannot creep in.
+
+## Summarize by reporting period
+
+Add a Period column, for example =TEXT([@Date],"yyyy")&"-Q"&ROUNDUP(MONTH([@Date])/3,0) for quarterly filers. On a Summary sheet:
+
+- Tax collected: =SUMIFS(Sales[Tax collected],Sales[Period],A2)
+- ITCs: =SUMIFS(Purchases[GST/HST paid],Purchases[Period],A2,Purchases[Eligible],"Yes")
+- Net tax: collected minus ITCs
+
+A positive result is generally an amount owing; a negative result may be a refund. Your accountant or software will prepare the actual return.
+
+::bars Net GST/HST by quarter, CAD (illustrative) | Q1 1850 | Q2 2400 | Q3 2100 | Q4 3050*
+
+## Filing frequency and deadlines
+
+The CRA assigns a reporting period based mainly on your annual taxable supplies:
+
+- **1.5 million dollars or less:** annual, with the option to elect monthly or quarterly
+- **More than 1.5 million up to 6 million:** quarterly, with the option to elect monthly
+- **More than 6 million:** monthly
+
+For monthly and quarterly filers, the return and payment are generally due one month after the end of the period. Annual filers generally have three months, with special rules for some individuals with business income, such as a later filing date but an April 30 payment date. Check your exact dates in your CRA business account.
+
+::image /photos/gst-hst-tracker-spreadsheet-canada.webp | Logging each receipt as you go turns quarter-end into a quick check instead of a scramble
+
+## Tips to keep it accurate
+
+- **Record the supplier's GST/HST number** for larger purchases, since ITC claims need supporting documents.
+- **Keep receipts linked.** Store them in a shared drive and paste the link in the row. Our [tax season document organizer](/blog/tax-season-document-organizer) has a folder structure.
+- **Flag missing data.** Use conditional formatting to highlight rows with no province or no receipt.
+- **Reconcile to your bank.** Every quarter, compare totals with your bank deposits and accounting records.
+- **Lock formulas.** Protect the Rates and Summary sheets.
+
+For a wider view of your finances, pair this tracker with a [13-week cash flow forecast](/blog/13-week-cash-flow-forecast-canada) so you set money aside before the payment is due.
+
+### Common mistakes to avoid
+
+- Charging the wrong rate because the province of supply was not checked; place of supply rules depend on what you sell and where it is delivered.
+- Claiming input tax credits on personal or non-eligible expenses.
+- Recording invoices in the wrong reporting period.
+- Mixing PST or QST amounts into the GST/HST columns.
+- Not setting money aside, then struggling to pay the balance when the return is due.
+
+If any of these sound familiar, ask an accountant to review your setup once.
+
+## Get a tracker built for your business
+
+Hashtarg builds Excel workbooks and dashboards for Canadian small businesses: sales tax trackers, cash flow models and monthly reports that pull from your accounting exports. We do not file returns or give tax advice; we make your numbers clean and easy for you and your accountant to review. See our [Excel data analysis service](/data-analysis-excel), or [request a quote](/get-a-quote?service=Excel).`,
+    faq: ['Can I track GST/HST in Excel? | Yes. A workbook with sales, purchases and a provincial rate table, plus SUMIFS summaries by reporting period, gives a clear view of tax collected and input tax credits.', 'What are the HST rates in Canada? | At the time of writing, Ontario is 13%, Nova Scotia is 14% since April 1, 2025, and New Brunswick, Newfoundland and Labrador and Prince Edward Island are 15%. Other provinces and territories use 5% GST. Confirm current rates with the CRA.', 'When do I have to register for GST/HST? | Generally when your worldwide taxable supplies exceed 30,000 dollars in a calendar quarter or over four consecutive quarters. Some businesses must register regardless. Check with the CRA.', 'How often do I file GST/HST? | It depends on your annual taxable supplies: annual for 1.5 million dollars or less, quarterly above that up to 6 million, and monthly above 6 million, with some options to elect more frequent filing.'],
+  },
+  {
+    slug: '13-week-cash-flow-forecast-canada', t: '13-week cash flow forecast in Excel for Canadian businesses', c: 'Excel', d: '2026-12-31', art: 'tools', svc: 'Excel', img: '/photos/13-week-cash-flow-forecast-canada.webp', alt: 'Canadian twenty-dollar bill resting among coins in soft light',
+    s: 'Build a 13-week cash flow forecast in Excel for a Canadian business: weekly receipts, payroll remittances, GST/HST and loans in CAD, plus a warning chart.',
+    key: ['A 13-week cash flow forecast shows your expected bank balance week by week for the next quarter.', 'Include Canadian timing items such as payroll source deduction remittances, GST/HST payments and tax instalments.', 'Build it as rows of receipts and payments, with a running closing balance and a minimum cash line.', 'Update it every week by replacing forecasts with actuals and rolling forward one week.', 'Use it to make decisions early, such as chasing invoices or arranging a line of credit.'],
+    body: `Profit and cash are not the same thing. Many profitable Canadian businesses still run short of cash because customers pay late, a large GST/HST payment lands in the same week as payroll, or a big supplier invoice arrives early. A 13-week cash flow forecast is a simple tool that shows those pinch points before they happen.
+
+This guide walks through building one in Excel.
+
+## What a 13-week forecast is
+
+It is a weekly view of cash in and cash out for the next 13 weeks, roughly one quarter. Each column is a week, each row is a type of receipt or payment, and the bottom line is your expected bank balance at the end of each week.
+
+Why 13 weeks? It is long enough to see a quarter's worth of tax and payroll cycles, and short enough that your estimates are still reasonably accurate.
+
+### Set up the layout
+
+| Row | What goes here |
+| Opening balance | Bank balance at the start of the week |
+| Customer receipts | Expected payments from invoices, by customer or in total |
+| Other receipts | Grants, loans received, GST/HST refunds |
+| Payroll (net pay) | Salaries paid to employees |
+| Payroll remittances | Source deductions sent to the CRA |
+| Suppliers | Inventory, contractors, software |
+| Rent and utilities | Fixed monthly costs |
+| GST/HST payments | Net tax due for the period, if any |
+| Loan payments | Principal and interest |
+| Income tax instalments | If your business pays instalments |
+| Closing balance | Opening plus receipts minus payments |
+
+Put week-ending dates across row 1. In the first week, the opening balance is today's bank balance. Each later week's opening balance equals the previous week's closing balance.
+
+::pair Avoid: A monthly forecast that hides a week where payroll and a large tax payment both leave the account. | Prefer: A weekly view that shows exactly which week the balance dips and by how much.
+
+## Canadian timing items to include
+
+Every business is different, so confirm amounts and due dates with your accountant or the CRA, but common Canadian items include:
+
+- **Payroll source deductions.** Income tax, CPP contributions and EI premiums withheld from pay, plus the employer's share, are remitted to the CRA. When they are due depends on your remitter type; many small employers remit monthly.
+- **GST/HST.** If you are a quarterly filer, your net tax for the quarter is generally due one month after the quarter ends. See our [GST/HST tracker spreadsheet](/blog/gst-hst-tracker-spreadsheet-canada) for how to estimate it.
+- **Corporate income tax instalments.** Some corporations pay monthly or quarterly instalments.
+- **Provincial items.** Workers' compensation premiums, employer health tax in some provinces, and provincial sales tax where you collect it.
+- **Seasonal costs.** Winter heating, snow removal, or a slow summer for some sectors.
+
+> General information only, not tax or accounting advice. Your remittance and instalment schedule depends on your situation, so confirm it in your CRA business account or with an accountant.
+
+## Forecasting customer receipts
+
+This is usually the hardest row. Start from your accounts receivable list:
+
+1. List each open invoice with its due date.
+2. Adjust for how each customer actually pays. If a client reliably pays 15 days late, forecast it 15 days late.
+3. Add expected new sales, converted to the week you expect cash, not the week you invoice.
+
+A simple helper table with invoice, amount and expected payment week lets you total receipts with SUMIFS. Our guide on [SUMIFS and COUNTIFS in Excel](/blog/sumifs-countifs-in-excel) shows the formula patterns.
+
+## Add a warning line and chart
+
+Add a row called **Minimum cash** with the lowest balance you are comfortable holding, for example 25,000 CAD. Then:
+
+- Use conditional formatting to turn the closing balance red when it falls below the minimum.
+- Insert a line chart of closing balance against the minimum line.
+
+::bars Closing cash balance by week, CAD thousands (illustrative) | Wk 1 62 | Wk 3 48 | Wk 5 31 | Wk 7 19* | Wk 9 27 | Wk 11 38 | Wk 13 44
+
+In the example above, week 7 is the problem. You now have six weeks to act: chase two large invoices, delay a discretionary purchase or talk to your bank about a line of credit.
+
+::image /photos/13-week-cash-flow-forecast-canada.webp | A weekly forecast turns cash surprises into decisions you can make weeks in advance
+
+## The weekly update routine
+
+1. Replace last week's forecast numbers with actuals from your bank.
+2. Check the variance: where were you wrong, and why?
+3. Add a new week 13 at the end.
+4. Review the closing balance line and any red weeks.
+5. Share a one-line summary with your leadership team or lender.
+
+Over time, the variance check makes your forecasts sharper. For a dashboard-style view of the same data, see our [Excel cash flow dashboard](/blog/excel-cash-flow-dashboard) guide, and for comparing results to plan, [budget vs actual report in Excel](/blog/budget-vs-actual-report-excel).
+
+### Add scenarios
+
+Once the base forecast works, copy it into two scenarios: a cautious one where large customers pay two weeks later and sales are 10% lower, and an optimistic one. Showing all three closing balance lines on one chart helps leaders and lenders see the range of outcomes, not just a single guess.
+
+## Get a cash flow forecast built for you
+
+Hashtarg builds 13-week cash flow models and dashboards for Canadian businesses, pulling receivables and payables from your accounting exports so the weekly update takes minutes. See our [Excel dashboard design service](/data-analysis-excel/dashboard-design), or [request a quote](/get-a-quote?service=Excel).`,
+    faq: ['What is a 13-week cash flow forecast? | A weekly forecast of cash receipts, payments and closing bank balance for the next 13 weeks, used to spot cash shortfalls early.', 'What Canadian items should I include? | Common items include payroll source deduction remittances, GST/HST payments, corporate tax instalments, workers compensation and provincial taxes, depending on your situation. Confirm with your accountant.', 'How often should I update it? | Weekly. Replace forecasts with actuals, check variances, add a new week at the end and review any weeks below your minimum cash level.', 'Can I build it in Excel? | Yes. A simple grid of weeks and cash rows, a SUMIFS helper for receivables, conditional formatting and a line chart is enough for most small businesses.'],
+  },
+  {
+    slug: 'power-bi-consultant-cost-canada', t: 'Power BI consultant cost in Canada: CAD rates and project prices', c: 'Power BI', d: '2026-12-31', art: 'tools', svc: 'Power BI', img: '/photos/power-bi-consultant-cost-canada.webp', alt: 'Laptop on a dark desk showing an analytics dashboard with a large metric and trend chart',
+    s: 'Power BI consultant cost in Canada: typical CAD hourly rates and project prices for dashboards, data models and support, and how to compare quotes.',
+    key: ['Power BI consultant rates in Canada vary widely by experience, from contract roles to senior specialists.', 'Fixed-price projects are common for a defined set of dashboards; hourly or retainer work suits ongoing support.', 'The biggest cost driver is usually data preparation, not visual design.', 'Budget separately for Power BI licenses, which Microsoft prices per user.', 'A clear brief with sample data and the questions you need answered cuts the cost of any quote.'],
+    body: `Power BI is the most common business intelligence tool in many Canadian organizations, partly because so many already use Microsoft 365. When it is time to build proper dashboards, the next question is usually cost. This guide explains typical Canadian rates, what drives a project price and how to get the most from your budget.
+
+All figures are typical ranges drawn from public job postings, marketplace listings and our own experience. They are not quotes.
+
+## Typical hourly rates in Canada (CAD)
+
+| Type of help | Typical range per hour (CAD) |
+| Junior contractor or freelancer | 50 to 80 |
+| Experienced consultant | 80 to 130 |
+| Senior specialist or architect | 120 to 180+ |
+| Large consulting firm | Often higher, billed by role |
+
+Rates in Toronto, Vancouver, Calgary and Montreal tend to sit at the higher end. Remote consultants, including teams outside major cities, can cost less for the same skill level. For US comparisons, see our article on [Power BI consultant cost](/blog/power-bi-consultant-cost).
+
+## Typical project prices
+
+Many dashboard projects are priced as a fixed fee once the scope is clear.
+
+| Project | Typical range (CAD) |
+| One focused dashboard from clean Excel data | 1,500 to 4,000 |
+| Department dashboard set, two or three sources | 4,000 to 12,000 |
+| Finance reporting suite with data model and automation | 10,000 to 30,000+ |
+| Monthly support retainer | 500 to 3,000 per month |
+
+These ranges assume a clear brief. A project with messy data, unclear requirements or many stakeholders will cost more.
+
+::bars Where project time goes (illustrative) | Data cleaning and modeling 45 | Measures and logic 20 | Visual design 20 | Testing and handover 15*
+
+## What drives the cost
+
+### Data preparation
+
+Most of the time goes into getting data ready: connecting sources, cleaning, joining and building a proper model. If your data lives in a tidy Excel table, costs drop. If it is spread across exports from QuickBooks Online, a CRM, a payroll system and several spreadsheets, costs rise. See [connect Excel to Power BI](/blog/connect-excel-to-power-bi) and [QuickBooks to Power BI dashboard](/blog/quickbooks-to-power-bi-dashboard) for common setups.
+
+### Number of measures and pages
+
+Every KPI needs a tested DAX measure. Twenty well-defined measures is a very different job from eighty.
+
+### Security and sharing
+
+Row-level security, sharing with external users and workspace setup add time. Privacy expectations under PIPEDA and provincial laws may also shape how data is stored and shared, so involve whoever is responsible for privacy early.
+
+### Bilingual reports
+
+If reports must work in English and French, labels, titles and tooltips need translation and testing.
+
+::pair Avoid: Asking for "a dashboard with everything" and accepting the lowest hourly rate. | Prefer: Listing the five to ten questions the dashboard must answer, sharing sample data and asking for a fixed price for that scope.
+
+### License costs are separate
+
+Consulting fees do not include Microsoft licenses. Power BI Pro and Premium Per User are priced per user per month, and Microsoft changes prices from time to time, so check the current Canadian price on Microsoft's site or with your Microsoft partner. Viewers generally need a license too, unless content is hosted in capacity that allows free viewers. Ask your consultant to recommend the simplest setup for your team size.
+
+::image /photos/power-bi-consultant-cost-canada.webp | Most of a Power BI budget goes into clean data and reliable measures, not just the visuals on screen
+
+## How to compare quotes
+
+Ask every consultant the same questions:
+
+1. Is the price fixed or hourly, and in CAD or USD?
+2. Is GST/HST included?
+3. How many revision rounds are included?
+4. Who owns the Power BI file and the data model?
+5. Will you document the measures and data sources?
+6. What does support cost after handover?
+7. Can you show examples of similar dashboards?
+
+> The cheapest quote often becomes the most expensive project if the data model has to be rebuilt six months later.
+
+## Ways to reduce the cost
+
+- **Start with one dashboard,** prove the value, then expand.
+- **Clean your source data first.** Even basic fixes help; see [clean data in Excel](/blog/clean-data-in-excel).
+- **Agree KPI definitions internally** before the project starts.
+- **Reuse a design template** across reports.
+- **Train one internal owner** to make small changes.
+
+If you are unsure whether you need Power BI at all, a well-built Excel report may be enough for a small team to start with.
+
+### What a good brief includes
+
+- The audience and how often they will use the report
+- The five to ten questions it must answer
+- A list of data sources, with sample exports
+- KPI definitions, such as how you calculate gross margin
+- Who needs access, inside and outside the organization
+- Deadline and budget range
+
+A brief like this lets consultants quote accurately, and it usually lowers the price because there is less uncertainty to price in. It also gives you a fair way to compare quotes, since every consultant is pricing the same scope.
+
+## Get a fixed-price Power BI quote
+
+Hashtarg builds Power BI dashboards remotely for Canadian businesses and nonprofits, with clean data models, documented measures and designs leaders actually read. Send us your questions and a sample of your data, and we will reply with a clear scope and price in CAD. See our [Power BI data analysis service](/data-analysis-power-bi), or [request a quote](/get-a-quote?service=Power%20BI).`,
+    faq: ['How much does a Power BI consultant cost in Canada? | Typical ranges run from about 50 to 80 CAD per hour for junior help to 80 to 130 CAD for experienced consultants and more for senior specialists. Fixed-price projects are common.', 'How much does a Power BI dashboard cost in Canada? | A focused dashboard from clean data often falls in the low thousands of dollars CAD, while multi-source reporting suites can cost tens of thousands.', 'Are Power BI licenses included in consulting fees? | No. Licenses are priced per user by Microsoft and are billed separately. Check current Canadian pricing with Microsoft or a partner.', 'How can I reduce the cost of a Power BI project? | Start with one dashboard, clean your data, agree KPI definitions in advance and send a clear brief with sample data.'],
+  },
+  {
+    slug: 'charity-dashboard-power-bi-canada', t: 'Charity dashboard in Power BI for Canadian nonprofits', c: 'Power BI', d: '2026-12-31', art: 'visuals', svc: 'Power BI', img: '/photos/charity-dashboard-power-bi-canada.webp', alt: 'Donation box filled with canned food, bottled water and fresh vegetables',
+    s: 'Build a charity dashboard in Power BI for a Canadian nonprofit: donations, grants, program outcomes and spending, with numbers that line up with your T3010.',
+    key: ['A charity dashboard brings donations, grants, program results and spending into one view for staff and the board.', 'Start with the questions your board and funders ask most, not with every field in your database.', 'Use categories that line up with your financial statements and T3010 so numbers match across reports.', 'Protect donor privacy with aggregated views and role-based access.', 'Power BI can refresh from Excel, accounting exports and donor databases on a schedule.'],
+    body: `Canadian charities and nonprofits collect a lot of data: donations, grants, volunteer hours, program attendance and spending. Too often it lives in separate spreadsheets and systems, and someone spends days pulling it together before every board meeting or funder report. A Power BI dashboard can turn that into one reliable, regularly updated view.
+
+## Start with the questions
+
+Before choosing visuals, list the questions people actually ask:
+
+- How much have we raised this year compared with last year?
+- Which campaigns and channels bring in the most donations?
+- How much grant funding is confirmed, pending or due for reporting?
+- How many people did each program serve, and what changed for them?
+- What share of spending went to programs, administration and fundraising?
+- Are we on track against the budget?
+
+Each question becomes a measure or a visual. If a chart does not answer one of them, leave it out.
+
+## Recommended dashboard pages
+
+| Page | Key visuals |
+| Overview | Total raised, expenses, surplus, cash on hand, budget variance |
+| Fundraising | Donations by month, by channel, by campaign, donor retention |
+| Grants | Pipeline by status, reporting deadlines, funder breakdown |
+| Programs | People served, outcomes, cost per participant |
+| Finance | Spending by category, budget vs actual |
+
+Keep the overview to a single screen that a board member can read in a minute. Our guide to [Power BI visuals executives read](/blog/power-bi-visuals-executives-read) explains which chart types work best.
+
+## Line up with your financial reporting
+
+Registered charities file an annual T3010 information return with the CRA, generally within six months of the fiscal year end, and much of it is public. Your board also approves financial statements each year. If the dashboard uses different categories from those documents, people will notice the numbers do not match.
+
+- Map your chart of accounts to the same expense categories used in your financial statements.
+- Use your fiscal year, not the calendar year, in date filters.
+- Label figures clearly as unaudited or management numbers during the year.
+
+> General information only. For T3010 and accounting questions, rely on the CRA's charity guidance and your accountant or auditor. The dashboard should make your numbers easier to read, not replace your financial reporting.
+
+::pair Avoid: A dashboard that shows "admin costs" one way while the financial statements show them another, leaving the board unsure which to trust. | Prefer: The same categories and fiscal year as your statements, so every number reconciles.
+
+## Showing impact, not just money
+
+Funders increasingly ask for outcomes, not only activity. Pair financial data with program data:
+
+- Participants served by program and region
+- Outcomes such as completion rates or follow-up survey results
+- Cost per participant or per outcome
+- Volunteer hours and their contribution
+
+::bars People served by program (illustrative) | Food access 3200* | Youth mentoring 450 | Newcomer support 780 | Seniors outreach 610
+
+If you collect survey data, our guide on how to [present survey results](/blog/present-survey-results) helps you show it fairly.
+
+::image /photos/charity-dashboard-power-bi-canada.webp | The best charity dashboards connect every dollar to the people and programs it supports
+
+### Protect donor privacy
+
+Donor and client data is personal information. In Canada, privacy obligations for nonprofits vary by province and by activity, and PIPEDA can apply to commercial activities. Practical steps:
+
+- Show aggregated figures on shared dashboards, not individual donor names.
+- Use row-level security so only fundraising staff see donor-level detail.
+- Avoid exporting personal data to uncontrolled spreadsheets.
+- Store data in your organization's Microsoft 365 tenant with appropriate access.
+
+Ask your privacy lead or a lawyer if you are unsure which rules apply.
+
+## Data sources and refresh
+
+Common sources for a Canadian charity dashboard:
+
+- Accounting exports from tools such as QuickBooks Online or Sage
+- Donor database exports
+- Grant tracker spreadsheets
+- Program attendance and survey data in Excel or Forms
+
+Power BI can combine these, and with a gateway or cloud sources, refresh them on a schedule. If your data is in Excel today, read [connect Excel to Power BI](/blog/connect-excel-to-power-bi). If your organization is still deciding between tools, [Power BI vs Excel](/blog/power-bi-vs-excel) helps. Document every source in a short data dictionary: what each field means, where it comes from and who maintains it, so the dashboard survives staff turnover. Nonprofits may be eligible for Microsoft's nonprofit offers, so check the current terms on Microsoft's website.
+
+### From dashboard to board meeting
+
+Many charities also present dashboard highlights at board meetings and the AGM. Use the same categories and charts in those slides, so directors and members see numbers that match the dashboard.
+
+### Start small and grow
+
+Many charities begin with a single overview page built from the spreadsheets they already have, then add fundraising, grants and program pages over a few months. That approach keeps cost down, gives staff time to trust the numbers and shows the board value early. Assign one staff member as the dashboard owner, responsible for refreshing data, checking figures before meetings and collecting requests for new visuals. A short monthly review of what people actually use keeps the dashboard focused.
+
+## Get a charity dashboard built
+
+Hashtarg builds Power BI dashboards for Canadian charities and nonprofits, connecting fundraising, grants, programs and finance data into one clear view that staff, boards and funders can trust. See our [Power BI data analysis service](/data-analysis-power-bi), our [financial dashboard design](/data-analysis-power-bi/financial-dashboard-design) page, or [request a quote](/get-a-quote?service=Power%20BI).`,
+    faq: ['What should a charity dashboard include? | Donations, grants, program outcomes, spending by category and budget variance, organized around the questions your board and funders ask most.', 'Can a Power BI dashboard match our T3010? | It can use the same expense categories and fiscal year as your financial statements, which makes reconciling easier. The T3010 itself should still be prepared from your official records.', 'How do we protect donor privacy in Power BI? | Show aggregated data on shared pages, use row-level security for donor detail and control exports. Ask your privacy lead about the rules that apply to you.', 'Is Power BI affordable for small nonprofits? | Often yes. Many charities start with one dashboard built from existing Excel data, and Microsoft has nonprofit offers worth checking.'],
+  },
+  {
+    slug: 'cad-usd-financial-dashboard-canada', t: 'CAD and USD financial dashboard in Power BI for Canadian exporters', c: 'Power BI', d: '2026-12-31', art: 'visuals', svc: 'Power BI', img: '/photos/cad-usd-financial-dashboard-canada.webp', alt: 'Close-up of a Canadian two-dollar coin lying on a pile of other coins',
+    s: 'Build a CAD and USD financial dashboard in Power BI: convert US revenue with a rate table, compare both currencies and show currency impact for Canadian firms.',
+    key: ['Canadian businesses that sell in USD need reports that show results in CAD without hiding the currency effect.', 'Store transactions in their original currency and convert with a separate exchange rate table.', 'Decide which rate to use, such as a daily or monthly average, and apply it consistently.', 'Show a currency impact measure so leaders can separate real growth from exchange rate movement.', 'Confirm with your accountant which rates to use for tax and statutory reporting.'],
+    body: `Many Canadian companies earn part of their revenue in US dollars while paying most of their costs in Canadian dollars. Software firms, manufacturers, agri-food exporters and service businesses with American clients all face the same reporting problem: when the exchange rate moves, results jump around, and it is hard to see how the business is really doing.
+
+A well-designed Power BI dashboard solves this by showing both currencies clearly and separating operating performance from currency effect.
+
+> General information only. The exchange rates you use for tax returns and financial statements should follow your accountant's guidance and CRA rules. A management dashboard can use the same rates or a simpler monthly rate, as long as it is clearly labeled.
+
+## The core idea: keep the original currency
+
+The most common mistake is converting everything to CAD in the source spreadsheet, then losing the original amounts. Instead:
+
+1. Store every transaction with its **amount**, **currency code** (CAD or USD) and **date**.
+2. Keep a separate **exchange rate table** with date, currency and rate to CAD.
+3. Convert in Power BI with a measure.
+
+That way you can always show results in CAD, in USD, or at a constant rate.
+
+## Building the exchange rate table
+
+| Date | Currency | Rate to CAD |
+| 2027-01-31 | USD | rate for that month |
+| 2027-01-31 | CAD | 1.00 |
+| 2027-02-28 | USD | rate for that month |
+
+The Bank of Canada publishes daily exchange rates, which many Canadian businesses use as a reference. Decide whether you need daily rates or a monthly average. Monthly averages are simpler and usually fine for management reporting. If your accountant uses a specific source, use the same one so numbers reconcile.
+
+Load the table into Power BI, relate it to your transactions on date and currency (or a month key and currency), and keep a CAD row with a rate of 1 so every row converts the same way.
+
+### The key measures
+
+Create these measures in your model:
+
+- **Revenue (original currency):** the sum of the amount column, filtered by currency
+- **Revenue (CAD):** each transaction amount multiplied by its rate, summed with SUMX
+- **Revenue at constant rate:** the same, but using one fixed budget rate for every period
+- **Currency impact:** Revenue (CAD) minus Revenue at constant rate
+
+The last measure is the one leaders find most useful. It answers the question: how much of this change is the business, and how much is the exchange rate?
+
+::pair Avoid: A revenue chart in CAD that shows growth of 12% without saying that 5 points came from a weaker Canadian dollar. | Prefer: A bridge or table that splits the change into volume and price growth and currency impact.
+
+## Dashboard layout
+
+| Page | What it shows |
+| Summary | Revenue, gross margin and EBITDA in CAD, with currency impact |
+| Revenue by currency | CAD and USD revenue side by side, monthly trend |
+| Customers and regions | Top customers, Canada vs US vs other |
+| Margin | Margin by product, with USD revenue vs CAD costs |
+| Rates | Exchange rate trend and the rate used each month |
+
+::bars Revenue growth explained, CAD thousands (illustrative) | Prior year 1800 | Volume growth 160 | Price changes 40 | Currency impact 90* | Current year 2090
+
+A waterfall chart is a good visual for this. Power BI's built-in waterfall chart works well with a small table of steps.
+
+::image /photos/cad-usd-financial-dashboard-canada.webp | When revenue is earned in USD and costs are paid in CAD, the exchange rate belongs on the dashboard
+
+## Practical tips
+
+- **Label every figure with its currency.** Put "CAD" or "USD" in titles and axis labels.
+- **Use a slicer for display currency** only if your audience really needs it; otherwise default to CAD.
+- **Show the rate used.** A small card with the monthly rate prevents confusion.
+- **Watch margins.** USD revenue against CAD costs means margins move with the rate. Show margin in both views.
+- **Refresh rates on a schedule.** Automate the rate table where possible, or assign one person to update it monthly.
+
+If your data is in QuickBooks Online, Xero or Excel today, see our guides on [QuickBooks to Power BI dashboards](/blog/quickbooks-to-power-bi-dashboard) and [connecting Excel to Power BI](/blog/connect-excel-to-power-bi). For design principles, read [Power BI visuals executives read](/blog/power-bi-visuals-executives-read).
+
+### Presenting it to the board
+
+Board members want one clear sentence: "Revenue grew 16% in CAD; excluding currency, growth was 11%." Put that sentence at the top of the summary page and the first slide of your board pack. Our guide to a [board pack from raw data](/blog/board-pack-from-raw-data-canada) shows how to carry dashboard numbers into slides.
+
+### Common pitfalls
+
+- Using the rate on the invoice date for some transactions and month-end rates for others.
+- Converting costs but not revenue, or the other way around.
+- Forgetting that USD bank balances also change in CAD value as rates move.
+- Comparing this year's CAD revenue with last year's without a constant-currency view.
+- Hard-coding a rate inside a measure instead of using the rate table.
+
+A short note on the dashboard explaining the rate method avoids most of these questions.
+
+## Get a multi-currency dashboard built
+
+Hashtarg builds Power BI financial dashboards for Canadian exporters and companies with US customers, including exchange rate tables, constant-currency measures and clear board-ready summaries. See our [financial dashboard design service](/data-analysis-power-bi/financial-dashboard-design), or [request a quote](/get-a-quote?service=Power%20BI).`,
+    faq: ['How do I convert USD to CAD in Power BI? | Keep transactions in their original currency, add an exchange rate table by date and currency, relate it to your data and use a SUMX measure to multiply each amount by its rate.', 'Which exchange rate should I use? | Many Canadian businesses use Bank of Canada rates as a reference, either daily or monthly averages. For tax and statutory reporting, follow your accountant and CRA guidance.', 'What is constant currency reporting? | It converts every period at the same fixed rate, so you can see growth without the effect of exchange rate changes.', 'Can I show both CAD and USD on one dashboard? | Yes. You can show both side by side or add a display currency slicer, as long as every figure is clearly labeled.'],
+  },
+  {
+    slug: 'client-portal-accounting-firms-canada', t: 'Client portal for accounting firms in Canada: features and privacy', c: 'Web portals', d: '2026-12-31', art: 'tools', svc: 'Web portals', img: '/photos/client-portal-accounting-firms-canada.webp', alt: 'Wooden shelves filled with rows of colorful office binders and folders',
+    s: 'Client portal for accounting firms in Canada: secure document upload, e-signatures and status tracking, plus privacy points under PIPEDA and provincial laws.',
+    key: ['A client portal replaces email attachments with secure upload, download and messaging for every client.', 'Canadian firms should consider PIPEDA and provincial privacy laws, including Quebec Law 25, when choosing where data is stored.', 'Canadian hosting regions are available on major cloud platforms if your clients or policies require it.', 'The most useful features are document requests, status tracking, e-signature and reminders before tax deadlines.', 'Choose between an off-the-shelf tool and a custom portal based on your workflows and integrations.'],
+    body: `Every tax season, Canadian accounting and bookkeeping firms chase hundreds of documents: T4 slips, T5 slips, receipts, bank statements and signed authorization forms. Email attachments get lost, sent to the wrong address or forgotten in an inbox. A client portal gives every client one secure place to upload documents, check progress and sign what is needed.
+
+This guide covers the features that matter and the Canadian privacy points to think about.
+
+> General information only, not legal advice. Privacy obligations depend on your firm, your clients and your province. Consult your professional body, a privacy lawyer or the Office of the Privacy Commissioner of Canada for guidance.
+
+## Why accounting firms move to portals
+
+- **Security.** Sensitive files such as SIN numbers and financial statements stay out of email.
+- **Fewer follow-ups.** Clients see exactly which documents are still missing.
+- **Faster turnaround.** Staff stop searching inboxes for attachments.
+- **A clear record.** Every upload, message and signature is logged.
+- **Better client experience.** Clients log in from a phone or laptop at any time.
+
+For a general introduction, read [what is a client portal](/blog/what-is-a-client-portal).
+
+## Features that matter most
+
+| Feature | Why it helps |
+| Document request lists | Clients see a checklist of what to upload for each engagement |
+| Secure upload and download | Encrypted transfer and storage instead of email |
+| Status tracker | Shows stages such as received, in progress, review, filed |
+| E-signature | Engagement letters and authorization forms signed online |
+| Secure messaging | Questions stay attached to the right client file |
+| Reminders | Automatic nudges before key deadlines |
+| Role-based access | Staff see only the clients they work on |
+| Audit log | Who viewed or changed what, and when |
+
+::pair Avoid: Emailing a scanned return with a SIN number and asking the client to reply with a signed PDF. | Prefer: Uploading the return to the client's portal folder and collecting the signature online, with a full log.
+
+## Privacy and data location in Canada
+
+### PIPEDA and provincial laws
+
+The Personal Information Protection and Electronic Documents Act (PIPEDA) applies to many private-sector organizations in Canada. Alberta and British Columbia have their own private-sector privacy laws, and Quebec's Law 25 updated that province's privacy rules, including requirements around privacy assessments before personal information is transferred outside Quebec. Your firm remains accountable for client data even when a vendor stores or processes it.
+
+### Where the data lives
+
+PIPEDA does not generally require data to stay in Canada, but many firms and clients prefer Canadian hosting, and some contracts or policies require it. Major cloud providers offer Canadian regions; for example, Microsoft Azure has Canada Central and Canada East, and AWS has regions in Montreal and Calgary. A custom portal can be deployed entirely in a Canadian region.
+
+### Practical safeguards
+
+- Multi-factor authentication for staff and clients
+- Encryption in transit and at rest
+- Clear retention rules and secure deletion
+- A documented breach response process
+- Consent language that explains how documents are stored
+
+::bars What clients use most in an accounting portal (illustrative) | Document upload 90* | Status tracking 70 | E-signature 65 | Messaging 50 | Invoices and payment 40
+
+::image /photos/client-portal-accounting-firms-canada.webp | A portal replaces shelves of paper and scattered email attachments with one secure, searchable file per client
+
+## Off-the-shelf tool or custom portal?
+
+There are many practice management tools with built-in portals. They are quick to start and work well for standard workflows. A custom portal makes sense when:
+
+- You want your own brand and domain end to end
+- You need specific workflows, such as multi-entity corporate clients or bookkeeping packages
+- You need to integrate with your existing software, CRM or document storage
+- You want control over hosting location and data
+- Per-user subscription fees across a large team become expensive
+
+See our comparisons of [client portal vs CRM](/blog/client-portal-vs-crm) and our US-focused guide to a [client portal for CPA firms](/blog/client-portal-for-cpa-firms) for more on the trade-offs. If cost is the main question, read [web portal development cost in Canada](/blog/web-portal-development-cost-canada).
+
+## Rolling it out before tax season
+
+1. **Pilot with ten friendly clients** in the fall.
+2. **Write a one-page guide** with screenshots for clients.
+3. **Set up document request templates** for personal, corporate and trust returns.
+4. **Train staff** to stop accepting email attachments for sensitive files.
+5. **Launch to all clients** in January, before T-slips start arriving.
+
+> The best portal is the one clients actually use. Make the upload step as simple as taking a photo on a phone.
+
+### Measure whether it works
+
+Track a few simple numbers after launch: the share of clients who log in, how many documents arrive through the portal instead of email, average days from first request to a complete file, and the number of follow-up emails staff send. Review them after the first tax season. If adoption is low, the cause is usually friction at login or upload, which is often quick to fix. Ask a few clients directly what was confusing; their answers are often more useful than the numbers.
+
+## Build a portal for your firm
+
+Hashtarg builds custom client portals for Canadian accounting, bookkeeping and advisory firms: branded login, document requests, status tracking, e-signature integration and hosting in a Canadian cloud region if you need it. See our [custom web portal service](/custom-web-portals), or [request a quote](/get-a-quote?service=Web%20portals).`,
+    faq: ['Does PIPEDA require client data to be stored in Canada? | PIPEDA does not generally require Canadian storage, but your firm stays accountable for the data, and some provinces, contracts or clients have additional expectations. Get advice for your situation.', 'What features should an accounting client portal have? | Document request lists, secure upload, status tracking, e-signature, secure messaging, reminders, role-based access and an audit log.', 'Can a client portal be hosted in Canada? | Yes. Major cloud providers have Canadian regions, so a custom portal can be deployed and stored entirely in Canada.', 'Should we buy a portal or build a custom one? | Off-the-shelf tools suit standard workflows. A custom portal makes sense when you need your own brand, special workflows, integrations or control over hosting.'],
+  },
+  {
+    slug: 'web-portal-development-cost-canada', t: 'Web portal development cost in Canada: CAD price ranges for 2027', c: 'Web portals', d: '2026-12-31', art: 'tools', svc: 'Web portals', img: '/photos/web-portal-development-cost-canada.webp', alt: 'Computer screen showing colorful HTML code in a dark code editor',
+    s: 'Web portal development cost in Canada: typical CAD price ranges for client and customer portals, what drives cost, hosting fees and how to scope version one.',
+    key: ['A simple client or customer portal can cost a few thousand dollars CAD; complex portals with integrations cost much more.', 'Cost is driven by user roles, integrations, data security needs and how much custom workflow you need.', 'Plan for ongoing hosting, maintenance and support, not just the build.', 'Start with a focused first version that solves one problem well, then add features.', 'Ask quotes to state currency, GST/HST, hosting location and who owns the code.'],
+    body: `More Canadian businesses are replacing email threads and shared spreadsheets with a web portal: a secure place where clients, customers, partners or staff log in to see their documents, orders, reports or projects. Before you start, you need a realistic budget. This guide explains typical Canadian price ranges, what changes the cost and how to plan a sensible first version.
+
+All figures are typical ranges in CAD, not quotes. Prices vary with scope, provider and location.
+
+## Typical web portal costs in Canada (CAD)
+
+| Portal type | Typical build range (CAD) | Example |
+| Simple document or report portal | 4,000 to 12,000 | Clients log in to download reports and upload files |
+| Customer portal with workflows | 12,000 to 40,000 | Orders, requests, status tracking, notifications |
+| Portal with several integrations | 30,000 to 90,000 | Connects to accounting, CRM, ERP or payment systems |
+| Enterprise or regulated portal | 90,000+ | Complex roles, audits, high security requirements |
+
+A no-code or off-the-shelf portal can cost less to start, with monthly subscription fees instead of a build cost.
+
+::bars Where a portal budget typically goes (illustrative) | Planning and design 15 | Core features 40* | Integrations 25 | Testing and security 12 | Launch and training 8
+
+## What drives the cost
+
+### User roles and permissions
+
+A portal where every client sees only their own files is simpler than one where companies have multiple users with different rights, managers approve requests and staff see subsets of clients.
+
+### Integrations
+
+Connecting to other systems is often the biggest variable. Pulling invoices from QuickBooks Online, syncing contacts with a CRM, embedding Power BI reports or taking payments all add work. Our guide to [web portal vs Power BI](/blog/web-portal-vs-power-bi) explains when to embed reports.
+
+### Security and privacy
+
+Canadian businesses handling personal information should think about PIPEDA, provincial privacy laws such as Quebec's Law 25 and Alberta and BC private-sector laws, and any contractual requirements. Features such as multi-factor authentication, audit logs, encryption and Canadian hosting add some cost but are often essential.
+
+### Custom design and branding
+
+A fully branded portal costs more than a template, but it builds trust with clients who log in regularly. Accessibility matters too: a portal that works with keyboards and screen readers serves every client and reduces support requests.
+
+### Content and data migration
+
+Moving years of existing files and records into the new portal is easy to underestimate. Ask how existing files, users and history will be moved, who checks the result and whether old links will still work. A migration plan with a test run avoids surprises on launch day.
+
+::pair Avoid: Trying to build every feature anyone has ever requested in version one. | Prefer: A focused first release that solves the most painful problem, launched in weeks, then improved with real user feedback.
+
+## Ongoing costs to budget for
+
+| Item | Typical range (CAD) |
+| Cloud hosting | 30 to 500+ per month, depending on users and storage |
+| Maintenance and updates | Often 10% to 20% of build cost per year |
+| Support retainer | 300 to 2,000+ per month |
+| Third-party services | Email, e-signature, SMS, payments, as used |
+
+If data location matters to your clients, ask for hosting in a Canadian cloud region. Major providers including Microsoft Azure and AWS offer them.
+
+::image /photos/web-portal-development-cost-canada.webp | Most portal cost sits in workflows, integrations and security rather than in the screens users see
+
+## How to scope a first version
+
+1. **Name the main user and their main task.** For example, "Clients upload documents and see job status."
+2. **List the must-have features,** no more than five or six.
+3. **List the integrations** you truly need at launch.
+4. **Define success.** Fewer emails, faster turnaround or fewer support calls.
+5. **Set a launch date** and a budget range, and ask providers to fit the scope to it.
+
+## How to compare quotes
+
+Ask every provider:
+
+- Is the price fixed or hourly, and in CAD or USD? Is GST/HST included?
+- Who owns the source code and data?
+- Where will the portal be hosted?
+- What security measures are included?
+- What does maintenance cost after launch?
+- Can you show portals you have built?
+
+> A cheaper build that you cannot maintain or move to another provider is not really cheaper.
+
+For more background, read [what is a client portal](/blog/what-is-a-client-portal) and [client portal vs CRM](/blog/client-portal-vs-crm). Accounting firms will find specific advice in our guide to a [client portal for accounting firms in Canada](/blog/client-portal-accounting-firms-canada).
+
+### Fixed price, hourly or phased?
+
+Fixed-price quotes suit a well-defined first version: you know the cost up front, and the provider carries the risk of estimating. Hourly or time-and-materials billing suits work where requirements will change as you learn. Many projects use a mix: a fixed-price discovery and first release, then a monthly budget for improvements. Whatever the model, ask for a breakdown by feature so you can remove items to fit your budget, and agree how change requests are priced before the project starts.
+
+## Get a portal quote in CAD
+
+Hashtarg designs and builds custom web portals for Canadian businesses: client portals, customer and partner portals, and reporting portals with embedded dashboards, hosted in a Canadian region if you need it. Tell us what problem you want to solve and we will suggest a focused first version with a clear price. See our [custom web portal service](/custom-web-portals), or [request a quote](/get-a-quote?service=Web%20portals).`,
+    faq: ['How much does a web portal cost in Canada? | Typical ranges run from about 4,000 to 12,000 CAD for a simple document or report portal to 12,000 to 40,000 CAD for portals with workflows, and more with several integrations.', 'What are the ongoing costs of a portal? | Hosting, maintenance, support and third-party services. Maintenance is often budgeted at around 10% to 20% of the build cost per year.', 'Can my portal be hosted in Canada? | Yes. Major cloud providers offer Canadian regions, so the portal and its data can be hosted in Canada.', 'How long does it take to build a portal? | A focused first version can often launch in several weeks; complex portals with many integrations take longer.'],
+  },
+  {
+    slug: 'real-estate-listing-presentation-canada', t: 'Real estate listing presentation for Canadian agents: slide guide', c: 'Presentations', d: '2026-12-31', art: 'story', svc: 'PowerPoint', img: '/photos/real-estate-listing-presentation-canada.webp', alt: 'Red brick bungalow in Toronto with snow on the roof and front yard',
+    s: 'Real estate listing presentation guide for Canadian agents: slides for pricing in CAD, local market data, marketing plans and seller costs that win listings.',
+    key: ['A listing presentation should be about the seller and their home, not a long biography of the agent.', 'Use local, recent comparable sales in CAD and explain your pricing logic clearly.', 'Show a concrete marketing plan with dates, channels and photography.', 'Mention costs sellers ask about, such as commission and legal fees, and point them to professionals for tax questions.', 'A reusable PowerPoint or Google Slides template lets you tailor each presentation in under an hour.'],
+    body: `In busy Canadian markets such as the Greater Toronto Area, Metro Vancouver, Calgary, Ottawa and Montreal, sellers often interview several agents before signing a listing agreement. The listing presentation is where you win or lose that decision. A clear, data-driven deck shows you understand the home, the neighborhood market and the seller's goals.
+
+## What sellers want to know
+
+Sellers usually come to a listing appointment with four questions:
+
+1. What is my home worth, and why?
+2. How will you sell it?
+3. How long will it take?
+4. What will it cost me, and what will I walk away with?
+
+Structure your presentation around those questions, not around your own story.
+
+## The slide structure
+
+| Section | What to include |
+| Welcome | The seller's address, a photo of the home, the meeting agenda |
+| Seller goals | Timing, price expectations, next move |
+| Market snapshot | Local trends: prices, days on market, inventory, in CAD |
+| Comparable sales | Recent sales nearby, with adjustments explained |
+| Pricing strategy | Recommended list price range and the reasoning |
+| Preparation | Repairs, staging, decluttering, timing |
+| Marketing plan | Photography, video, online listing, open houses, social media |
+| Timeline | Week-by-week plan from signing to closing |
+| Costs and net proceeds | Commission, legal fees and other typical costs |
+| About you | Short: results, approach, reviews |
+| Next steps | What happens after they sign |
+
+::pair Avoid: Opening with ten slides about your awards, your brokerage and your sales volume. | Prefer: Opening with the seller's goals and their home, then showing your results briefly near the end.
+
+## Fill the key slides with real detail
+
+### Market data
+
+Market data is the heart of the presentation. Pull it from the sources your brokerage and local board provide, and make sure it is recent and relevant to the exact neighborhood and property type.
+
+- Use simple charts: average sale price over 12 months, days on market, sale-to-list ratio.
+- Label everything in CAD with the date range.
+- Compare like with like: detached with detached, condos with condos.
+- Explain adjustments for size, lot, condition and parking.
+
+::bars Example comparable sales, CAD thousands (illustrative) | Comp A 1,085 | Comp B 1,120 | Comp C 1,040 | Subject home estimate 1,095*
+
+For more on choosing chart types, see [choose the right chart](/blog/choose-the-right-chart).
+
+### Marketing plan
+
+Sellers want to see effort and a plan, not promises. Show:
+
+- Professional photography, video and floor plans, with example images
+- Where the listing will appear online
+- Open house and private showing schedule
+- Social media and email campaigns
+- A week-by-week timeline
+
+### Costs and net proceeds
+
+Sellers appreciate an honest estimate of what they will net. A simple table can show the sale price range, commission, legal fees, mortgage payout and any other costs to estimate proceeds.
+
+> Keep tax out of your own advice. Questions about capital gains, the principal residence exemption or provincial land transfer tax on their next purchase belong with an accountant or a real estate lawyer. Point sellers to the CRA and their professionals, and stick to what you know.
+
+::image /photos/real-estate-listing-presentation-canada.webp | Sellers want to see their own home and street in the presentation, not a generic template
+
+## Design tips
+
+- **Use photos of the actual home** on the cover and key slides.
+- **Large, readable numbers.** Many listing appointments happen at a kitchen table on a laptop or tablet.
+- **Consistent branding** that matches your brokerage rules.
+- **A printed or PDF leave-behind** that reads well without you.
+- **Keep it to 12 to 18 slides.** You can keep extra detail in an appendix.
+
+Avoid using trademarked terms or logos you are not authorized to use, and follow your brokerage and regulator's advertising rules.
+
+## Build a reusable template
+
+Most agents give many listing presentations a year. A master template in PowerPoint or Google Slides, with placeholder slides for the market snapshot, comparables and net proceeds, lets you tailor each one quickly. Link your charts to a spreadsheet so you update numbers once. See our guide to [turn Excel data into PowerPoint](/blog/turn-excel-data-into-powerpoint) and our [company profile presentation](/blog/company-profile-presentation) guide for a matching brokerage or team profile. If you also work with investors, see the [real estate syndication investor deck](/blog/real-estate-syndication-investor-deck).
+
+### Tailor for condos and rural properties
+
+A downtown condo listing needs different slides from a rural property. For condos, add building details such as maintenance fees, amenities and recent sales in the same building. For rural or cottage properties, show lot size, services such as well and septic, access and seasonal factors. Comparable sales may be sparse, so explain your adjustments more carefully.
+
+### Follow up after the appointment
+
+Send the seller a PDF of the presentation the same day, with a short note summarizing the recommended price range, the next steps and the dates you discussed. If they are interviewing other agents, a clear written summary keeps your proposal top of mind. If you win the listing, the same deck becomes the plan you both work from: update the timeline, add the marketing calendar and share progress weekly.
+
+## Get a listing presentation template designed
+
+Hashtarg designs listing presentation templates for Canadian real estate agents and teams, with editable market charts, comparable sales layouts and a branded look that wins appointments. See our [real estate presentation design service](/powerpoint-presentation/real-estate-presentation-design), or [request a quote](/get-a-quote?service=PowerPoint).`,
+    faq: ['What should be in a real estate listing presentation? | Seller goals, a local market snapshot, comparable sales, pricing strategy, preparation advice, marketing plan, timeline, costs and net proceeds, a short agent profile and next steps.', 'How long should a listing presentation be? | Around 12 to 18 slides is usually enough, with extra detail in an appendix or leave-behind.', 'Should I include tax information for sellers? | Keep to general costs you know, and refer capital gains, principal residence and land transfer tax questions to an accountant, lawyer or the CRA.', 'Should I use PowerPoint or Google Slides? | Both work. A master template with linked charts lets you update market data quickly for each appointment.'],
+  },
+  {
+    slug: 'board-pack-from-raw-data-canada', t: 'Board pack from raw data: monthly board reports for Canadian firms', c: 'Data', d: '2026-12-31', art: 'story', svc: 'Data to deck', img: '/photos/board-pack-from-raw-data-canada.webp', alt: 'Long modern boardroom table with grey chairs beside floor-to-ceiling windows',
+    s: 'Turn raw data into a board pack: a step-by-step process for Canadian companies and nonprofits to build monthly or quarterly board reports that directors read.',
+    key: ['A board pack turns accounting exports, spreadsheets and KPIs into a short, decision-focused report for directors.', 'Start from the decisions the board must make, then choose the few numbers that support them.', 'Use a standard structure every meeting so directors know where to look.', 'Automate the data steps with Excel Power Query or Power BI so each pack takes hours, not days.', 'Send the pack early and keep the meeting for discussion, not reading.'],
+    body: `Directors of Canadian companies, startups, cooperatives and nonprofits all share one complaint about board packs: too long, too late and too hard to read. Behind most bad packs is a messy process, where someone copies numbers from accounting software, spreadsheets and emails into slides by hand every month.
+
+This guide shows how to go from raw data to a clear board pack, and how to make the process repeatable.
+
+## Step 1: Start with the decisions
+
+Before touching any data, ask the chair and CEO:
+
+- What decisions will the board make this quarter?
+- What risks are directors most concerned about?
+- Which metrics do they track every meeting?
+- Which items need a formal resolution or vote?
+
+Write the answers down and share them with whoever prepares the pack.
+
+A board pack is not a data dump. Every page should help directors oversee performance, understand risk or make a decision.
+
+## Step 2: Choose a standard structure
+
+| Section | Contents |
+| Cover and agenda | Meeting date, agenda, decisions required |
+| Executive summary | One page: performance, key issues, asks |
+| Financial results | P&L, balance sheet, cash, budget vs actual, in CAD |
+| KPIs | Five to ten agreed metrics with trends |
+| Operations and people | Headcount, hiring, key projects |
+| Risks and compliance | Risk register changes, regulatory items, filings due |
+| Decisions | Each motion with background and recommendation |
+| Appendix | Detailed tables for directors who want them |
+
+Keep the same order every meeting. Directors learn where to look, and trends become easy to compare. Our guide on [what to include in a board presentation](/blog/what-to-include-in-a-board-presentation) covers each section in more detail, and the [executive summary slide](/blog/executive-summary-slide) guide shows how to write the most important page.
+
+## Step 3: Gather and clean the raw data
+
+Typical sources for a Canadian company:
+
+- Accounting exports from QuickBooks Online, Xero or Sage
+- Payroll reports
+- CRM or sales pipeline exports
+- Operational spreadsheets
+- Bank and cash reports
+
+Bring them into one Excel workbook or Power BI model. Use Power Query to import and clean each export the same way every month, so you only build the steps once. Read [automate monthly reports with Power Query](/blog/automate-monthly-reports-power-query) and [clean data in Excel](/blog/clean-data-in-excel) for the details.
+
+::pair Avoid: Copying numbers from five systems into slides by hand every month and hoping nothing changed. | Prefer: One refreshable data model that feeds every chart, so updating the pack means refreshing, checking and writing commentary.
+
+## Step 4: Turn numbers into insight
+
+Directors do not need every number. They need the story behind the few that matter.
+
+- **Write headline titles.** Not "Revenue", but "Revenue 6% ahead of budget, driven by Ontario contracts".
+- **Compare to something.** Budget, prior year or forecast.
+- **Explain variances.** A short note for anything more than an agreed threshold.
+- **Show trends.** Twelve months of data says more than one month.
+- **Keep one version of the truth.** Every figure should come from the same model, so the CEO's commentary and the finance pages always agree.
+- **Flag Canadian deadlines.** Tax filings, GST/HST remittances or annual returns due before the next meeting.
+
+::bars Time spent preparing the pack, hours per month (illustrative) | Manual copy and paste 32 | Partly automated 14 | Fully refreshable model 6*
+
+Plain language matters here: many directors are not accountants, so explain what each number means for the organization.
+
+::image /photos/board-pack-from-raw-data-canada.webp | A good board pack means directors arrive prepared and the meeting is spent on decisions, not reading
+
+## Step 5: Design for reading, not presenting
+
+Board packs are read before the meeting, often on a tablet. Design accordingly:
+
+- Use a consistent template with clear section dividers.
+- Keep charts simple and labeled in CAD.
+- Use one accent color to highlight what matters.
+- Number every page.
+- Keep the main pack to 15 to 25 pages, with detail in the appendix.
+
+If your organization works in both official languages, plan the bilingual approach up front, with matching English and French packs built from one template.
+
+### Send early and run a better meeting
+
+Send the pack several days before the meeting. In the meeting, assume it has been read. The CEO highlights the three most important points, and the rest of the time goes to questions and decisions.
+
+> A board pack that arrives the night before tells directors their time does not matter. One that arrives a week early, short and clear, earns better questions and better decisions.
+
+The same structure works for monthly management reports and quarterly board meetings alike.
+
+### Agree a reporting calendar
+
+Work backward from each meeting date: data close, first draft, CEO review, final pack and send date. Put it in everyone's calendar for the whole year. Most late packs are caused by an unclear timetable, not by the work itself.
+
+### Review after every meeting
+
+Ask the chair one question after each meeting: what in the pack was most useful, and what could be dropped? Small changes each quarter, such as removing an unused table or adding one trend chart, keep the pack short and focused as the organization grows.
+
+## Let Hashtarg build your board pack process
+
+Hashtarg turns raw accounting exports, spreadsheets and KPIs into clear, repeatable board packs for Canadian companies and nonprofits. We build the data model, the charts and a PowerPoint or Google Slides template, so each new pack is a refresh and a review. See our [raw data to boardroom deck service](/raw-data-to-boardroom-deck), or [request a quote](/get-a-quote?service=Data%20to%20deck).`,
+    faq: ['What is a board pack? | A set of documents sent to directors before a board meeting, usually including an executive summary, financial results, KPIs, risks and the decisions required.', 'How long should a board pack be? | Many effective packs keep the main body to around 15 to 25 pages, with detailed tables in an appendix.', 'How can I automate board reporting? | Use Excel Power Query or Power BI to import and clean your accounting and operational exports, and link charts to that model so each pack is a refresh.', 'When should a board pack be sent? | Several days before the meeting, so directors have time to read it and the meeting can focus on discussion and decisions.'],
+  },
+  {
+    slug: 'conditional-formatting-in-excel', t: 'Conditional formatting in Excel: rules, formulas and real examples', c: 'Excel', d: '2026-12-31', art: 'colour', svc: 'Excel', img: '/photos/conditional-formatting-in-excel.webp', alt: 'Fan of paint color swatches in soft neutral shades spread across a table',
+    s: 'Conditional formatting in Excel explained: highlight cells, data bars, color scales, icon sets and formula rules, with step-by-step examples for reports.',
+    key: ['Conditional formatting changes how a cell looks based on its value, so problems stand out without manual coloring.', 'Built-in rules cover most needs: highlight cells, top and bottom, data bars, color scales and icon sets.', 'Formula rules are the most powerful option, for example highlighting a whole row when a status is overdue.', 'Use Manage Rules to control order and remove old rules that slow a workbook down.', 'Use color sparingly: one or two highlight colors make a report easier to read than a rainbow.'],
+    body: `Conditional formatting is one of the most useful features in Excel. It changes a cell's color, font or icon automatically when its value meets a rule. Instead of scanning hundreds of rows for late invoices, low stock or missed targets, you let Excel highlight them for you.
+
+This guide covers the main rule types, the formula rules that make it really powerful, and how to keep a workbook clean.
+
+## Where to find it
+
+Select the cells you want to format, then go to **Home > Conditional Formatting**. You will see:
+
+- **Highlight Cells Rules:** greater than, less than, between, equal to, text that contains, a date occurring, duplicate values
+- **Top/Bottom Rules:** top 10 items, top 10%, bottom items, above or below average
+- **Data Bars:** a bar inside each cell sized to its value
+- **Color Scales:** a gradient from low to high
+- **Icon Sets:** arrows, traffic lights, flags or ratings
+- **New Rule, Clear Rules and Manage Rules**
+
+## Quick wins with built-in rules
+
+### Highlight values above or below a target
+
+Select your sales column, choose **Highlight Cells Rules > Less Than**, type the target (or click a cell that holds it), and choose a format. Every value under target turns red.
+
+### Spot duplicates
+
+Choose **Highlight Cells Rules > Duplicate Values** to color repeated entries. It is a fast check before you clean a list; see our guide to [remove duplicates in Excel](/blog/remove-duplicates-in-excel).
+
+### Show size with data bars
+
+Data bars turn a column of numbers into a mini bar chart. They work well in tables where readers compare values row by row.
+
+### Show ranges with color scales
+
+Color scales suit heat maps, such as sales by region and month. Pick a two-color scale where light means low and dark means high, rather than a red-yellow-green scale that is hard to read for people with color vision deficiency.
+
+| Rule type | Best for | Watch out for |
+| Highlight cells | Flags such as late, low, over budget | Too many colors |
+| Top/Bottom | Best and worst performers | Ties and small lists |
+| Data bars | Comparing sizes in a table | Negative values and mixed scales |
+| Color scales | Heat maps across a grid | Red-green palettes |
+| Icon sets | Status at a glance | Icons without a legend |
+
+## Formula rules: the real power
+
+Choose **New Rule > Use a formula to determine which cells to format**. The formula must return TRUE or FALSE, and it is written for the top-left cell of your selection.
+
+### Highlight a whole row based on one column
+
+Select A2:F200 (your table without headers). Enter:
+
+=$F2="Overdue"
+
+The dollar sign before F locks the column, while the row number changes. Every row where column F says Overdue is highlighted across all columns.
+
+### Highlight dates in the next 7 days
+
+=AND($D2>=TODAY(),$D2<=TODAY()+7)
+
+### Highlight a row if it is above average
+
+=$C2>AVERAGE($C$2:$C$200)
+
+### Alternate row shading
+
+=MOD(ROW(),2)=0
+
+Converting your range to an Excel Table (Ctrl+T) also gives banded rows without a rule.
+
+::pair Avoid: Coloring cells by hand every week, then forgetting to remove last week's colors. | Prefer: A formula rule that recalculates automatically whenever the data changes.
+
+::image /photos/conditional-formatting-in-excel.webp | Like a good palette, conditional formatting works best with a few deliberate colors
+
+## Manage rules and keep workbooks fast
+
+Go to **Home > Conditional Formatting > Manage Rules** and choose "This Worksheet" to see every rule.
+
+> Conditional formatting is a signal, not decoration. If a rule does not help someone decide or act, remove it.
+
+- **Order matters.** Rules are applied from top to bottom. Use the arrows to reorder.
+- **Stop If True** prevents lower rules from applying when a higher one matches.
+- **Check the Applies to range.** Copying and pasting rows can split one rule into dozens of fragments. Delete the duplicates and set one clean range.
+- **Clear old rules.** Use **Clear Rules > Clear Rules from Entire Sheet** when rebuilding.
+
+Large numbers of rules over huge ranges, especially with volatile functions like TODAY, can make a workbook slower.
+
+::bars How many highlight colors to use in a report (illustrative) | One accent 95* | Two colors 85 | Three colors 60 | Five or more 25
+
+## Design tips for business reports
+
+- **Highlight the exception, not everything.** If half the cells are red, nothing stands out.
+- **Use one accent color** for "needs attention" and keep the rest neutral.
+- **Add a short legend** explaining what each color or icon means.
+- **Keep it accessible.** Do not rely on red versus green alone; add icons or text such as "Late".
+
+Our guide to [dashboard colour best practice](/blog/dashboard-colour-best-practice) explains color choices in more depth, and [data visualization best practices](/blog/data-visualization-best-practices) covers the wider principles.
+
+### Conditional formatting in Google Sheets
+
+Google Sheets has the same idea under **Format > Conditional formatting**, with single-color and color-scale rules and a "Custom formula is" option that works much like Excel's formula rules.
+
+### Use it in a dashboard
+
+Conditional formatting is a key ingredient in Excel dashboards: red flags for overdue items, data bars in top-ten tables and color scales in heat maps. See our [KPI dashboard in Excel](/blog/kpi-dashboard-in-excel) guide for a full example.
+
+## Want a report that highlights what matters?
+
+Hashtarg builds Excel reports and dashboards that flag problems automatically, with clean formula rules, consistent colors and layouts managers read in seconds. See our [Excel data analysis service](/data-analysis-excel), or [request a quote](/get-a-quote?service=Excel).`,
+    faq: ['How do I apply conditional formatting in Excel? | Select the cells, go to Home > Conditional Formatting and pick a rule such as Highlight Cells Rules, Data Bars or Color Scales, or choose New Rule to write your own.', 'How do I highlight a whole row based on one cell? | Select the full range, choose New Rule > Use a formula, and enter a formula such as =$F2="Overdue" with the dollar sign before the column letter.', 'Why is my conditional formatting not working? | Common causes are a formula written for the wrong starting cell, missing or extra dollar signs, numbers stored as text, or a higher rule with Stop If True.', 'Does conditional formatting slow Excel down? | It can, if there are many fragmented rules over very large ranges. Use Manage Rules to merge and remove duplicates.'],
+  },
+  {
+    slug: 'drop-down-list-in-excel', t: 'How to create a drop-down list in Excel (including dynamic lists)', c: 'Excel', d: '2026-12-31', art: 'tools', svc: 'Excel', img: '/photos/drop-down-list-in-excel.webp', alt: 'Overhead view of hands typing on a laptop showing a spreadsheet, beside a notebook, sunglasses and a coffee',
+    s: 'How to create a drop-down list in Excel step by step: Data Validation lists, dynamic lists that grow, dependent drop-downs, error alerts and removing them.',
+    key: ['Drop-down lists are created with Data Validation and keep entries consistent, which makes reports and formulas reliable.', 'Point the list at a range on another sheet rather than typing values, so it is easy to update.', 'Make the list grow automatically with a named range on a Table, or a spilled UNIQUE formula.', 'Dependent drop-downs, where the second list depends on the first, can be built with INDIRECT or FILTER.', 'Use the Error Alert tab to stop people typing values that are not on the list.'],
+    body: `A drop-down list lets people pick a value from a set list instead of typing it. It is one of the simplest ways to make a spreadsheet reliable. When everyone picks "North" from a list, nobody types "Nrth" or "north region", and your totals, pivot tables and charts stay correct.
+
+Here is how to create drop-down lists in Excel, from the basic version to dynamic and dependent lists.
+
+## The basic drop-down list
+
+1. Select the cell or cells where you want the drop-down.
+2. Go to **Data > Data Validation** (in the Data Tools group).
+3. On the **Settings** tab, under **Allow**, choose **List**.
+4. In **Source**, either type the items separated by commas, such as North,South,East,West, or select a range of cells that contains the items.
+5. Make sure **In-cell dropdown** is ticked, then click **OK**.
+
+A small arrow now appears when you select the cell.
+
+::pair Avoid: Typing the options directly into the Source box for a list that will change. | Prefer: Keeping the options in a range on a separate Lists sheet and pointing the Source at that range.
+
+### Keep lists on their own sheet
+
+Create a sheet called Lists. Put each list in its own column with a header: Regions, Status, Product categories, Owners. Then point each drop-down to the right range, such as =Lists!$A$2:$A$10.
+
+This keeps every list in one place, makes updates easy, and you can hide the sheet if you prefer.
+
+## Make the list grow automatically
+
+A fixed range like A2:A10 will not include item 11. Two good fixes:
+
+### Option 1: a Table plus a named range
+
+1. Select your list and press **Ctrl+T** to make it a Table. Give it a name such as tblRegions in **Table Design**.
+2. Go to **Formulas > Name Manager > New**. Name it RegionList and set Refers to as =tblRegions[Regions].
+3. In Data Validation, set Source to =RegionList.
+
+Now new items added to the Table appear in the drop-down. Data Validation does not accept structured Table references typed directly into Source, which is why the named range step helps.
+
+### Option 2: a spilled formula (Microsoft 365 and Excel 2021 or later)
+
+If your options come from data, for example every customer in a sales table, put =SORT(UNIQUE(Sales[Customer])) in an empty cell on the Lists sheet, say B2. Then set the drop-down Source to =Lists!$B$2#. The # refers to the whole spilled range, so it grows and shrinks with the data.
+
+| Method | Grows automatically | Works in older Excel |
+| Typed list in Source | No | Yes |
+| Fixed range | No | Yes |
+| Table plus named range | Yes | Yes |
+| Spilled UNIQUE range with # | Yes | Microsoft 365 and Excel 2021 or later |
+
+## Dependent drop-down lists
+
+A dependent drop-down changes based on another choice, for example choose a Country, then see only that country's Cities.
+
+### Classic method with INDIRECT
+
+1. Put each city list in its own range and name each range exactly as the country appears, such as Canada, Australia (names cannot contain spaces, so use underscores like United_Kingdom).
+2. First drop-down in A2: the list of countries.
+3. Second drop-down in B2: Source =INDIRECT(A2).
+
+### Modern method with FILTER
+
+With a two-column table of Country and City, put =FILTER(tblCities[City],tblCities[Country]=A2) in a helper cell, then point the second drop-down at that spilled range with #. This works best for one selection at a time, such as a form or a dashboard filter.
+
+::image /photos/drop-down-list-in-excel.webp | Drop-down lists keep data entry quick and consistent, which keeps every total and chart accurate
+
+## Input messages, error alerts and housekeeping
+
+In the Data Validation dialog:
+
+- **Input Message** tab: a tip that appears when the cell is selected, such as "Choose the region of the customer".
+- **Error Alert** tab: what happens when someone types a value not on the list. **Stop** blocks it, **Warning** asks for confirmation, and **Information** just notifies.
+
+Use **Stop** for fields that feed reports.
+
+> A drop-down list does not stop someone from pasting a value into the cell. Pasting overwrites the validation, so protect the sheet or check entries with conditional formatting if accuracy matters.
+
+::bars Typing errors in a shared tracker (illustrative) | Free text entry 100 | Drop-down with Warning 35 | Drop-down with Stop 5*
+
+### Copy, find and remove drop-downs
+
+- **Copy** a cell with a drop-down and use **Paste Special > Validation** to apply it elsewhere.
+- **Find** all cells with validation via **Home > Find & Select > Data Validation**.
+- **Remove** a drop-down by selecting the cells, opening Data Validation and clicking **Clear All**.
+
+In recent versions of Microsoft 365, you can also type in a drop-down cell to filter the list, which helps with long lists.
+
+### Drop-down lists in Google Sheets
+
+In Google Sheets, select the cells and choose **Insert > Dropdown**, or use **Data > Data validation**. You can enter items or choose "Dropdown (from a range)".
+
+## Where drop-downs make the biggest difference
+
+Trackers and dashboards depend on consistent categories. Drop-downs are essential in a [job search tracker](/blog/job-search-tracker-spreadsheet), an [inventory dashboard in Excel](/blog/inventory-dashboard-excel) or any shared log. They also make [SUMIFS and COUNTIFS](/blog/sumifs-countifs-in-excel) totals reliable, because every category is spelled the same way. For speed tips, see [Excel shortcuts](/blog/excel-shortcuts).
+
+## Need a spreadsheet your whole team can use?
+
+Hashtarg builds Excel trackers, forms and dashboards with drop-down lists, validation and protected formulas, so data stays clean however many people use it. See our [Excel data analysis service](/data-analysis-excel), or [request a quote](/get-a-quote?service=Excel).`,
+    faq: ['How do I create a drop-down list in Excel? | Select the cells, go to Data > Data Validation, choose List under Allow, enter the items or select a range in Source, and click OK.', 'How do I make a drop-down list update automatically? | Base it on a Table with a named range, or in Microsoft 365 use a spilled formula such as =SORT(UNIQUE(range)) and refer to it with the # sign.', 'How do I make a dependent drop-down list? | Name each sub-list after its parent item and use =INDIRECT(cell) as the Source, or use FILTER to build a spilled helper list in newer Excel.', 'How do I remove a drop-down list in Excel? | Select the cells, open Data > Data Validation and click Clear All.'],
+  },
+  {
+    slug: 'sumifs-countifs-in-excel', t: 'SUMIFS and COUNTIFS in Excel: formulas with practical examples', c: 'Excel', d: '2026-12-31', art: 'tools', svc: 'Excel', img: '/photos/sumifs-countifs-in-excel.webp', alt: 'Cup of black coffee, glasses and a pen resting on an open planner and printed spreadsheet',
+    s: 'SUMIFS and COUNTIFS in Excel explained with practical examples: multiple criteria, dates, wildcards, OR logic and fixes for the most common formula errors.',
+    key: ['SUMIFS adds numbers that meet one or more conditions; COUNTIFS counts rows that meet them.', 'In SUMIFS the sum range comes first, then pairs of criteria range and criteria.', 'Put operators in quotes and join them to cell references, such as ">="&E1, for date and number conditions.', 'Use wildcards for partial text and an array constant inside SUM for simple OR logic.', 'Most errors come from mismatched range sizes, numbers stored as text or extra spaces.'],
+    body: `SUMIFS and COUNTIFS are two of the most useful formulas in Excel. They answer everyday business questions in one cell: total sales for the North region in March, the number of overdue invoices over 1,000, or hours logged by one person on one project. Once you know the pattern, you can build summary tables and dashboards without pivot tables.
+
+## The syntax
+
+### SUMIFS
+
+=SUMIFS(sum_range, criteria_range1, criteria1, [criteria_range2, criteria2], ...)
+
+The **sum range comes first**. Then you add as many pairs of criteria range and criteria as you need, and all of them must be true (AND logic).
+
+### COUNTIFS
+
+=COUNTIFS(criteria_range1, criteria1, [criteria_range2, criteria2], ...)
+
+There is no sum range, because it counts rows.
+
+> SUMIF (without the S) puts the sum range last. That difference trips up many people, so it is simplest to always use SUMIFS, even for one condition.
+
+## Example data
+
+Imagine a sales table with Date in column A, Region in B, Rep in C, Product in D and Amount in E.
+
+| Question | Formula |
+| Total sales in the North | =SUMIFS(E:E,B:B,"North") |
+| North sales by Priya | =SUMIFS(E:E,B:B,"North",C:C,"Priya") |
+| Number of orders over 1,000 | =COUNTIFS(E:E,">1000") |
+| North orders over 1,000 | =COUNTIFS(B:B,"North",E:E,">1000") |
+| Sales for the region in cell H2 | =SUMIFS(E:E,B:B,H2) |
+
+If your data is an Excel Table named Sales, you can write =SUMIFS(Sales[Amount],Sales[Region],"North"), which is easier to read and grows with the data.
+
+## Criteria: numbers, dates, text and OR logic
+
+### Numbers and dates
+
+Put the operator in quotes, and join it to a cell with an ampersand.
+
+- Greater than a value in H1: =SUMIFS(E:E,E:E,">"&H1)
+- Between two dates in H1 and H2: =SUMIFS(E:E,A:A,">="&H1,A:A,"<="&H2)
+- Not equal to: =COUNTIFS(B:B,"<>South")
+- Blank cells: =COUNTIFS(C:C,"")
+
+For monthly totals, put the first day of each month in a column and use ">="&H2 with "<"&EDATE(H2,1). That builds a clean monthly summary.
+
+::pair Avoid: =SUMIFS(E:E,A:A,">=H1"), which compares against the text "H1". | Prefer: =SUMIFS(E:E,A:A,">="&H1), which joins the operator to the value in cell H1.
+
+### Partial text with wildcards
+
+- An asterisk (*) matches any number of characters: =SUMIFS(E:E,D:D,"*Pro*") sums every product containing "Pro".
+- A question mark (?) matches one character.
+- To match a real asterisk or question mark, put a tilde before it: "~*".
+
+### OR logic
+
+SUMIFS uses AND logic. For OR, such as North or South, add an array constant and wrap it in SUM:
+
+=SUM(SUMIFS(E:E,B:B,{"North","South"}))
+
+For more complex OR conditions, newer Excel versions let you use FILTER with SUM, or SUMPRODUCT in any version.
+
+::image /photos/sumifs-countifs-in-excel.webp | SUMIFS and COUNTIFS turn a long list of transactions into the summary numbers people actually ask for
+
+### Related functions
+
+| Function | What it does |
+| AVERAGEIFS | Average of values that meet conditions |
+| MAXIFS | Largest value that meets conditions (Excel 2019 and later) |
+| MINIFS | Smallest value that meets conditions (Excel 2019 and later) |
+| COUNTIF / SUMIF | Older single-condition versions |
+
+## Build a summary table
+
+1. List regions down column H and months across row 1.
+2. In the first cell, write one SUMIFS that refers to the region with a locked column ($H2) and the month with a locked row (I$1).
+3. Copy it across and down.
+
+You now have a summary that updates instantly when the data changes, ready for a chart or a [sales dashboard in Excel](/blog/sales-dashboard-in-excel).
+
+::bars Time to build a monthly summary (illustrative) | Manual filtering 60 | Pivot table 15 | SUMIFS grid 10*
+
+### SUMIFS across sheets
+
+The ranges can sit on a different sheet from the formula, for example =SUMIFS(Data!E:E,Data!B:B,H2). Keep raw data on one sheet and summaries on another, so nobody types over the source. Avoid referring to other workbooks if you can, because the links break when files move; Power Query is a safer way to bring data in from other files.
+
+### Percentages and shares
+
+To show each region's share of the total, divide its SUMIFS by the overall total: =SUMIFS(E:E,B:B,H2)/SUM(E:E), then format as a percentage. COUNTIFS works the same way for the share of orders, customers or tickets that meet a condition, such as the share of invoices paid on time. These shares are often the most useful numbers on a dashboard, because they compare categories of very different sizes fairly.
+
+Pivot tables are faster for exploring; SUMIFS gives you a fixed layout for reports. See [Excel pivot tables for business reports](/blog/excel-pivot-tables-for-business-reports) to compare.
+
+## Fixing common errors
+
+- **#VALUE!** often means the ranges are different sizes, such as E2:E100 with B2:B90. Make them match, or use whole columns or Table columns.
+- **Result is 0** but should not be: numbers or dates stored as text, extra spaces, or a typo in the criteria. Use TRIM and check with ISNUMBER. Our [clean data in Excel](/blog/clean-data-in-excel) guide helps.
+- **Wrong totals:** criteria like "North" also match "north" (it is not case-sensitive) but not "North " with a trailing space.
+- **Slow workbook:** thousands of SUMIFS over whole columns can slow things down; use Table columns instead.
+
+Consistent categories make all of this easier, which is why a [drop-down list in Excel](/blog/drop-down-list-in-excel) is the best friend of SUMIFS.
+
+## Need a report built on reliable formulas?
+
+Hashtarg builds Excel reports, summaries and dashboards with clean, documented formulas that your team can trust and maintain. See our [Excel data analysis service](/data-analysis-excel), or [request a quote](/get-a-quote?service=Excel).`,
+    faq: ['What is the difference between SUMIF and SUMIFS? | SUMIF handles one condition with the sum range last. SUMIFS handles one or more conditions with the sum range first. SUMIFS is the more flexible choice.', 'How do I use SUMIFS with dates? | Join the operator to a cell, for example =SUMIFS(E:E,A:A,">="&H1,A:A,"<="&H2) to sum values between the dates in H1 and H2.', 'Can SUMIFS use OR logic? | Not directly, but =SUM(SUMIFS(E:E,B:B,{"North","South"})) adds the totals for North or South. SUMPRODUCT or FILTER handle more complex cases.', 'Why does my SUMIFS return zero? | Common causes are numbers stored as text, extra spaces, typos in the criteria or ranges that do not line up.'],
+  },
+  {
+    slug: 'if-function-in-excel', t: 'IF function in Excel: nested IF, IFS, AND, OR with examples', c: 'Excel', d: '2026-12-31', art: 'rule', svc: 'Excel', img: '/photos/if-function-in-excel.webp', alt: 'Forest trail splitting into two paths beside a wooden signpost among evergreen trees',
+    s: 'The IF function in Excel explained: syntax, nested IF, IFS, AND and OR conditions, IFERROR and SWITCH, with practical business examples you can copy and adapt.',
+    key: ['IF returns one value when a test is true and another when it is false.', 'Combine IF with AND or OR to test several conditions at once.', 'For more than two or three outcomes, IFS, SWITCH or a lookup table are easier to read than deep nested IFs.', 'IFERROR replaces error values with something friendlier, but use it carefully so real problems are not hidden.', 'Keep thresholds in cells, not inside formulas, so rules can change without rewriting.'],
+    body: `The IF function is often the first logical formula people learn in Excel, and it stays useful forever. It lets a spreadsheet make decisions: mark an invoice as overdue, apply a discount, assign a grade or flag a budget overspend. This guide covers IF from the basics to the modern alternatives that keep formulas readable.
+
+## The basic IF
+
+=IF(logical_test, value_if_true, value_if_false)
+
+Examples:
+
+- =IF(B2>=100,"Target met","Below target")
+- =IF(C2>TODAY(),"Not due","Due")
+- =IF(D2="","Missing","OK")
+- =IF(E2>F2,E2-F2,0) returns the overspend, or zero
+
+The test can use =, <>, >, <, >= and <=. Text in the result must be in quotes; numbers do not need them.
+
+### Testing several conditions with AND and OR
+
+- **AND:** all conditions must be true. =IF(AND(B2>=100,C2="Paid"),"Bonus","No bonus")
+- **OR:** at least one condition must be true. =IF(OR(D2="Urgent",E2<3),"Prioritize","Normal")
+- **NOT:** reverses a test. =IF(NOT(F2="Closed"),"Open","Closed")
+
+### IF with dates
+
+Dates are numbers in Excel, so you can compare them directly: =IF(A2<TODAY(),"Past","Upcoming"). To check a month, combine IF with MONTH, such as =IF(MONTH(A2)=12,"Year-end",""). Avoid typing dates as text inside the formula; put the date in a cell or use the DATE function, for example =IF(A2>=DATE(2027,1,1),"New year","Prior year").
+
+### IF with text
+
+Text comparisons in IF are not case-sensitive, so "paid" and "Paid" match. To test whether a cell contains a word rather than equals it, use ISNUMBER with SEARCH: =IF(ISNUMBER(SEARCH("refund",B2)),"Refund","Sale"). Watch for extra spaces, which make two values that look the same unequal; TRIM fixes them.
+
+## More than two outcomes
+
+### Nested IF
+
+When there are more than two outcomes, you can put one IF inside another:
+
+=IF(B2>=90,"A",IF(B2>=80,"B",IF(B2>=70,"C","D")))
+
+Excel checks from left to right and stops at the first true test, so order the conditions from highest to lowest. Nested IFs work, but they get hard to read quickly.
+
+::pair Avoid: A formula with seven nested IFs and the thresholds typed inside it. | Prefer: IFS or a small lookup table, with thresholds stored in cells everyone can see and change.
+
+### IFS: cleaner multiple conditions
+
+In Excel 2019, Excel 2021 and Microsoft 365, IFS takes pairs of tests and results:
+
+=IFS(B2>=90,"A",B2>=80,"B",B2>=70,"C",TRUE,"D")
+
+The last pair, TRUE,"D", acts as the "everything else" option. Without it, IFS returns #N/A when no test is true.
+
+### SWITCH: matching exact values
+
+When you compare one value against a list of exact matches, SWITCH is tidy:
+
+=SWITCH(C2,"ON","Ontario","BC","British Columbia","AB","Alberta","Other")
+
+### A lookup table: the scalable option
+
+For tiered rules, such as commission rates or shipping bands, a lookup table is often best:
+
+| Sales from | Commission rate |
+| 0 | 2% |
+| 10,000 | 4% |
+| 25,000 | 6% |
+| 50,000 | 8% |
+
+Then use an approximate match: =XLOOKUP(B2,Tiers[Sales from],Tiers[Commission rate],,-1). The -1 tells XLOOKUP to return the next smaller value when there is no exact match. Change a rate in the table and every formula updates. Lookup tables also make audits easier: anyone can see the rules at a glance, and you can add a new tier by inserting one row instead of editing hundreds of formulas. Our [XLOOKUP vs VLOOKUP](/blog/xlookup-vs-vlookup) guide explains the options.
+
+::bars Readability of formulas with many outcomes (illustrative) | Nested IF 30 | IFS 65 | Lookup table 90*
+
+::image /photos/if-function-in-excel.webp | Every IF formula is a fork in the road: one path when the test is true, another when it is false
+
+## Handling errors with IFERROR and IFNA
+
+- =IFERROR(A2/B2,0) returns 0 instead of #DIV/0! when B2 is zero.
+- =IFNA(XLOOKUP(...),"Not found") only catches #N/A, so other errors still show.
+
+A good habit is to show a clear message, such as "Check input", rather than zero, so a problem is visible instead of silently changing a total.
+
+> Use IFERROR on purpose, not by habit. Wrapping every formula in IFERROR can hide a broken reference or a typo that should be fixed.
+
+## Practical business examples
+
+- **Overdue flag:** =IF(AND(D2<TODAY(),E2<>"Paid"),"Overdue","")
+- **Budget status:** =IF(C2>B2,"Over budget",IF(C2>B2*0.9,"Near limit","On track"))
+- **Pass or fail with blanks:** =IF(B2="","",IF(B2>=60,"Pass","Fail"))
+- **Tiered discount:** =IFS(B2>=5000,10%,B2>=1000,5%,TRUE,0)
+
+Combine these with conditional formatting so the results stand out; see [conditional formatting in Excel](/blog/conditional-formatting-in-excel).
+
+### Common IF mistakes
+
+- Putting quotes around numbers, such as "100", which turns them into text.
+- Forgetting quotes around text results, which returns a #NAME? error.
+- Ordering nested conditions from lowest to highest, so the first test always wins.
+- Comparing against a value that has trailing spaces or different formatting.
+- Leaving out value_if_false, which returns FALSE instead of a blank; use "" for a blank.
+- Using IF where MAX or MIN would be simpler, such as =MAX(0,E2-F2) for an overspend that cannot go below zero.
+
+### Tips for readable IF formulas
+
+1. **Keep thresholds in cells,** such as a Settings sheet, and refer to them.
+2. **Use LET** in Microsoft 365 to name parts of a long formula.
+3. **Break complex logic into helper columns** instead of one giant formula.
+4. **Test edge cases:** exactly on the threshold, blanks and text where numbers are expected.
+5. **Document the rule** in a note next to the formula.
+
+If you are building a full report, our guide to a [KPI dashboard in Excel](/blog/kpi-dashboard-in-excel) shows how IF-based flags feed status indicators. For help writing tricky logic, see [Copilot in Excel](/blog/copilot-in-excel).
+
+## Need help with complex spreadsheet logic?
+
+Hashtarg builds Excel models and reports with clear, documented logic: tiered pricing, commissions, status flags and dashboards that stay easy to maintain. See our [Excel data analysis service](/data-analysis-excel), or [request a quote](/get-a-quote?service=Excel).`,
+    faq: ['How do I use the IF function in Excel? | Write =IF(test, value_if_true, value_if_false), for example =IF(B2>=100,"Target met","Below target").', 'How do I use IF with multiple conditions? | Combine IF with AND when all conditions must be true, or OR when any one is enough, for example =IF(AND(B2>=100,C2="Paid"),"Bonus","No bonus").', 'What is the difference between nested IF and IFS? | Nested IF puts one IF inside another. IFS, available in Excel 2019 and later, lists test and result pairs in one function, which is easier to read.', 'Should I use IFERROR? | Use it where an error is expected, such as division by zero, but avoid wrapping every formula, since it can hide real mistakes.'],
+  },
+  {
+    slug: 'remove-duplicates-in-excel', t: 'How to remove duplicates in Excel: 5 methods that keep data safe', c: 'Excel', d: '2026-12-31', art: 'tools', svc: 'Excel', img: '/photos/remove-duplicates-in-excel.webp', alt: 'Tall stack of white paper documents and colorful folders on a desk',
+    s: 'How to remove duplicates in Excel: the Remove Duplicates button, UNIQUE, Advanced Filter, COUNTIF flags and Power Query, plus finding duplicates first.',
+    key: ['Always find and review duplicates before deleting them, and work on a copy of the data.', 'The Remove Duplicates button is fastest for a one-off cleanup.', 'The UNIQUE function returns a live list of distinct values without changing the source data.', 'Power Query is best for exports you clean every week or month, because the steps repeat automatically.', 'Many hidden duplicates come from extra spaces or different spellings, so clean text first.'],
+    body: `Duplicate rows are one of the most common problems in business spreadsheets. They creep in when exports are combined, when forms are submitted twice or when several people paste data into the same list. Duplicates inflate totals, double-count customers and make reports wrong.
+
+This guide covers five ways to find and remove duplicates in Excel, and when to use each.
+
+## Before you start
+
+- **Work on a copy.** Duplicate removal deletes rows. Save a backup or copy the sheet first.
+- **Decide what counts as a duplicate.** The same email address? The same invoice number? The same combination of customer, date and amount? This choice changes the result.
+- **Clean text first.** "Acme Ltd" and "Acme Ltd " (with a space) look the same but are different to Excel. Use TRIM and check spelling. Our [clean data in Excel](/blog/clean-data-in-excel) guide covers this.
+- **Check related columns.** Two rows with the same customer name may be different people or different branches; look at email, address or ID before treating them as duplicates.
+
+## Five ways to find and remove duplicates
+
+### Method 1: highlight duplicates first
+
+Select the column, then go to **Home > Conditional Formatting > Highlight Cells Rules > Duplicate Values**. Excel colors every repeated value so you can review before deleting. See [conditional formatting in Excel](/blog/conditional-formatting-in-excel) for more rules.
+
+::pair Avoid: Clicking Remove Duplicates on the whole sheet without looking at what will be deleted. | Prefer: Highlighting or flagging duplicates first, checking a few, then removing them on a copy.
+
+### Method 2: the Remove Duplicates button
+
+1. Click anywhere in your data (or select the range).
+2. Go to **Data > Remove Duplicates** (in the Data Tools group).
+3. Tick **My data has headers** if it does.
+4. Choose the columns that define a duplicate. Tick only Email to keep one row per email, or tick Customer, Date and Amount to remove exact repeated transactions.
+5. Click **OK**. Excel tells you how many duplicates were removed and how many unique values remain.
+
+> Once you save and close the file, removed rows cannot be brought back with Undo. Keep the original export somewhere safe until you have checked the result.
+
+Excel keeps the first occurrence and deletes the later ones, so sort your data first if you want to keep, for example, the most recent record. The comparison is not case-sensitive.
+
+### Method 3: the UNIQUE function
+
+In Microsoft 365 and Excel 2021 or later:
+
+- =UNIQUE(A2:A500) returns a list of distinct values that spills down.
+- =UNIQUE(A2:C500) returns distinct rows across three columns.
+- =SORT(UNIQUE(A2:A500)) returns them in order.
+- =UNIQUE(A2:A500,,TRUE) returns only values that appear exactly once.
+
+The source data is not changed, and the list updates when the data changes. It is ideal for drop-down lists and summary tables; see [drop-down list in Excel](/blog/drop-down-list-in-excel).
+
+### Method 4: Advanced Filter
+
+Works in every version of Excel:
+
+1. Select your data.
+2. Go to **Data > Advanced** (in the Sort & Filter group).
+3. Choose **Copy to another location**, pick a destination and tick **Unique records only**.
+
+You get a clean copy and keep the original untouched.
+
+### Method 5: Power Query for repeat cleanups
+
+If you clean the same export every week or month, Power Query is the best choice:
+
+1. Select the data and go to **Data > From Table/Range**.
+2. In the Power Query Editor, select the columns that define a duplicate.
+3. Go to **Home > Remove Rows > Remove Duplicates**.
+4. Click **Close & Load**.
+
+Next time, paste or connect the new export and click **Refresh**. Every step repeats automatically. Read [automate monthly reports with Power Query](/blog/automate-monthly-reports-power-query) to go further.
+
+| Method | Changes source data | Repeats automatically | Best for |
+| Highlight duplicates | No | Yes | Reviewing before deleting |
+| Remove Duplicates button | Yes | No | Quick one-off cleanup |
+| UNIQUE function | No | Yes | Live distinct lists |
+| Advanced Filter | No (copy) | No | Older Excel versions |
+| Power Query | No (new table) | Yes, on refresh | Recurring exports |
+
+::image /photos/remove-duplicates-in-excel.webp | Duplicate records pile up quietly, and they distort every total built on top of them
+
+## Flag duplicates with a formula
+
+Sometimes you want to keep all rows but mark repeats. Add a helper column:
+
+- =COUNTIF($A$2:$A$500,A2)>1 returns TRUE for every value that appears more than once.
+- =COUNTIF($A$2:A2,A2)>1 returns TRUE only for the second and later occurrences, leaving the first one unflagged.
+
+Filter the helper column on TRUE to review or delete.
+
+::bars Customer count before and after cleanup (illustrative) | Raw export 1240 | After TRIM 1195 | After removing duplicates 1080*
+
+### Duplicates in Google Sheets
+
+In Google Sheets, select the range and use **Data > Data cleanup > Remove duplicates**. The UNIQUE function works there too.
+
+## Prevent duplicates in the first place
+
+- Use a **drop-down list** or **Data Validation** rules for key fields.
+- Give each record a **unique ID**, such as an invoice or order number.
+- Use **Power Query** to combine exports instead of copy and paste.
+- Use a custom Data Validation rule such as =COUNTIF($A:$A,A2)=1 to block duplicate entries in a column.
+
+Clean, de-duplicated data is the foundation of any reliable report, from pivot tables to a full small business dashboard.
+
+## Want your data cleaned and kept clean?
+
+Hashtarg cleans messy exports and builds Excel and Power Query workflows that remove duplicates and fix formatting automatically every time you refresh. See our [Excel data analysis service](/data-analysis-excel), or [request a quote](/get-a-quote?service=Excel).`,
+    faq: ['How do I remove duplicates in Excel? | Select your data, go to Data > Remove Duplicates, choose the columns that define a duplicate and click OK. Work on a copy first.', 'How do I find duplicates without deleting them? | Use Home > Conditional Formatting > Highlight Cells Rules > Duplicate Values, or add a COUNTIF helper column to flag repeats.', 'Which row does Remove Duplicates keep? | It keeps the first occurrence and removes later ones, so sort your data first if you want to keep a particular record.', 'How do I remove duplicates automatically every month? | Use Power Query: load the data, choose Remove Rows > Remove Duplicates, and click Refresh each time new data arrives.'],
+  },
+{
+    slug: 'power-bi-consultant-cost-australia', t: 'Power BI consultant cost in Australia: 2027 pricing guide in AUD', c: 'Power BI', d: '2026-12-31', art: 'tools', svc: 'Power BI', img: '/photos/power-bi-consultant-cost-australia.webp', alt: 'Melbourne city skyline at golden hour reflected in the Yarra River',
+    s: 'Power BI consultant cost in Australia for 2027: typical AUD hourly rates, dashboard project ranges, licence costs and how to get an accurate quote.',
+    key: ['Power BI consultant cost in Australia depends mostly on the number of data sources, the data model and how many reports you need.', 'Typical ranges run from a few thousand AUD for one dashboard to tens of thousands for multi-source reporting.', 'Licences are a separate, recurring cost: Microsoft lists Power BI Pro at AU$21 per user per month, paid yearly, excluding GST.', 'Fixed-price quotes need a clear scope: data sources, pages, users, refresh frequency and security rules.', 'A remote specialist can deliver the same work as a local firm, often at a lower rate, as long as access and handover are planned.'],
+    body: `If you are an Australian business owner, finance lead or operations manager looking at Power BI, the first question is usually simple: what will a consultant cost? The honest answer is that it depends on scope, but the ranges are predictable once you know what drives them. This guide explains the typical rates in AUD, what you get at each budget level and how to compare quotes from Sydney, Melbourne, Brisbane, Perth or a remote specialist.
+
+All prices in this article are typical ranges seen in the market, not fixed quotes. Rates move with experience, complexity and timing.
+
+## What drives Power BI consultant cost
+
+Three things decide most of the price:
+
+- **Data sources.** One clean Excel file is quick. Xero, MYOB, a CRM, a SQL database and a few spreadsheets that do not agree with each other take far longer.
+- **Data modeling.** A good model (a star schema with proper date tables and measures) is what makes a report fast and trustworthy. It is also where most of the hours go.
+- **Number of pages and users.** Ten report pages for three departments, each with its own security rules, cost more than one executive overview.
+
+Smaller factors include refresh frequency, whether you need a gateway for on-premises data, training, and documentation.
+
+## Typical AUD rates and project ranges
+
+| Engagement type | Typical range (AUD, excl. GST) | Usually includes |
+| Hourly specialist | $100 to $250 per hour | Fixes, new measures, small changes |
+| Day rate consultant | $800 to $1,800 per day | Workshops, modeling, build days |
+| Single dashboard, one source | $3,000 to $15,000 | Model, 1 to 3 pages, publishing |
+| Multi-source reporting suite | $15,000 to $45,000+ | Several sources, many pages, security |
+| Monthly support retainer | $500 to $3,000 per month | Changes, monitoring, small additions |
+
+The spread is wide because a "dashboard" can mean a single sales page or a full finance pack with budgets, forecasts and drill-through. Always compare quotes on the same scope.
+
+::bars Share of a typical project budget (illustrative) | Discovery and scoping 10 | Data preparation 30 | Data model and measures 30* | Report design 20 | Testing and handover 10
+
+> Most of the cost in a Power BI project sits behind the visuals: cleaning data and building the model. A quote that skips those steps will look cheaper and cost more later.
+
+## Do not forget licence costs
+
+Consulting fees are one-off. Licences are recurring. At the time of writing, Microsoft's Australian pricing page lists Power BI Pro at AU$21.00 per user per month and Premium Per User at AU$35.90 per user per month, both paid yearly and excluding GST. Check the current page before you budget, because prices change.
+
+As a rule, anyone who publishes or shares reports needs a Pro or Premium Per User licence, and viewers need one too unless the content sits in a larger Fabric or Premium capacity. For a team of ten, that is a real line in the budget, so include it when you compare Power BI with staying in Excel. Our [Power BI vs Excel](/blog/power-bi-vs-excel) guide covers that choice in detail.
+
+::pair Avoid: Choosing a consultant on the lowest hourly rate and discovering the data model has to be rebuilt six months later. | Prefer: Asking each consultant how they will model your data, handle dates and document measures before you compare prices.
+
+## Local firm or remote specialist?
+
+Australian businesses often assume they need a consultant in their own city. For Power BI work that is rarely true. Almost everything happens online: access to your Microsoft 365 tenant, screen-share workshops and published reports.
+
+What matters is:
+
+1. **Time zone overlap.** Agree on a few hours each week when you can talk live. AEST and AWST teams often prefer morning calls.
+2. **Secure access.** Use a guest account or a dedicated user in your tenant, never shared passwords.
+3. **Handover.** You should own the workspace, the data model and the documentation at the end.
+
+A remote team can be a good option for small and medium businesses that want senior skills without big-firm overheads. For a wider view of pricing outside Australia, see our [Power BI consultant cost](/blog/power-bi-consultant-cost) and [Power BI dashboard cost](/blog/power-bi-dashboard-cost) guides.
+
+::image /photos/power-bi-consultant-cost-australia.webp | Power BI projects for Australian teams in Sydney, Melbourne or Perth are usually delivered remotely, so location matters less than scope
+
+## How to get an accurate quote
+
+Send each consultant the same short brief:
+
+- The questions the dashboard must answer, in plain words
+- A list of data sources, such as Xero, MYOB, Shopify, HubSpot or Excel files
+- How many people will view the reports and whether each sees different data
+- How often the data must refresh (daily, hourly, monthly)
+- Examples of current reports, even if they are messy spreadsheets
+- Your deadline, for example before the end of financial year on 30 June or a board meeting
+
+With that brief, a good consultant can give a fixed price or a tight range. If someone quotes without asking about your data, treat the number with caution.
+
+### Questions to ask before you sign
+
+- Who owns the files, workspace and data model at the end?
+- Will measures and data sources be documented?
+- What happens if a source system changes?
+- Is training for your team included?
+
+### Fixed price or time and materials?
+
+Fixed prices suit projects with a clear scope and known data sources: you know the cost up front, and the consultant carries the risk of overruns. Time and materials suits exploratory work, such as cleaning unknown data or ongoing changes, where the scope will evolve. Many Australian businesses combine both: a fixed price for the first dashboard, then a small monthly retainer for changes.
+
+## Get a clear Power BI quote in AUD
+
+Hashtarg builds Power BI dashboards for Australian businesses, from single sales reports to full finance packs connected to Xero, Excel and CRM data. We work remotely across Australian time zones and quote fixed prices in AUD once we understand your data. See our [Power BI data analysis service](/data-analysis-power-bi), browse the [portfolio](/portfolio) or [request a quote](/get-a-quote?service=Power%20BI) and we will reply within one business day.`,
+    faq: ['How much does a Power BI consultant cost in Australia? | Typical ranges run from about AU$100 to AU$250 per hour, or roughly AU$3,000 to AU$15,000 for a single dashboard with one data source. Multi-source reporting suites often cost more. These are typical ranges, not quotes.', 'Are Power BI licence costs included in the consultant fee? | Usually not. Licences are paid to Microsoft. At the time of writing, Power BI Pro is listed at AU$21 per user per month, paid yearly, excluding GST. Check Microsoft for current pricing.', 'Can a remote Power BI consultant work with my Australian business? | Yes. Most Power BI work is done online through your Microsoft 365 tenant. Agree on meeting times that suit your time zone and use secure guest access.', 'How long does a Power BI dashboard project take? | A single dashboard with clean data often takes one to three weeks. Projects with several messy sources or detailed security rules take longer.'],
+  },
+  {
+    slug: 'xero-power-bi-dashboard-australia', t: 'Xero to Power BI: build a finance dashboard for your Australian business', c: 'Power BI', d: '2026-12-31', art: 'tools', svc: 'Power BI', img: '/photos/xero-power-bi-dashboard-australia.webp', alt: 'Hands using a pink calculator over a pile of printed receipts and invoices',
+    s: 'How to connect Xero to Power BI in Australia: connection options, finance dashboard pages to build, GST and BAS views, and mistakes to avoid.',
+    key: ['There is no built-in Microsoft connector for Xero, so you choose between exports, a third-party connector or a custom API build.', 'Exports to Excel or CSV are the cheapest start and work well for monthly reporting.', 'Third-party connectors add scheduled refresh but carry their own subscription cost and data access terms.', 'A good Xero dashboard covers profit and loss, cash, receivables, GST and budget vs actual on an Australian 1 July to 30 June year.', 'Build a proper date table set to the Australian financial year so year-to-date figures match your accountant.'],
+    body: `Xero is the accounting system of choice for a large share of Australian small and medium businesses. Its built-in reports are fine for an accountant, but owners and boards often want something different: one page that shows cash, profit, overdue invoices and GST at a glance, with trends over time. That is where Power BI helps.
+
+This guide explains how to get Xero data into Power BI, which dashboard pages matter for an Australian business, and the mistakes that make finance reports disagree with the ledger.
+
+## How to connect Xero to Power BI
+
+Power BI does not include a native Xero connector from Microsoft. An older Xero content pack was retired, so you have three realistic options.
+
+| Option | How it works | Best for | Watch out for |
+| Export to Excel or CSV | Run Xero reports, save to SharePoint or OneDrive, load into Power BI | Monthly reporting, tight budgets | Manual step each month |
+| Third-party connector | A paid app pulls Xero data on a schedule | Daily refresh without coding | Subscription cost, data access terms |
+| Custom API build | Power Query or a small pipeline calls the Xero API | Larger businesses, special needs | OAuth setup and ongoing maintenance |
+
+For many businesses, the export route is the right start. Save the same Xero reports each month (for example Profit and Loss by month, Aged Receivables and the General Ledger detail) into one SharePoint folder, then use Power Query's folder connector to combine them. Our guide to [automating monthly reports with Power Query](/blog/automate-monthly-reports-power-query) shows that pattern step by step.
+
+If you need daily numbers, compare a few connectors listed in the Xero App Store. Check what data they copy, where they store it and how they handle security before you sign up.
+
+::pair Avoid: Copying numbers from Xero into a spreadsheet by hand every month and pasting them into charts. | Prefer: Saving standard Xero exports to one folder so Power Query refreshes the whole dashboard in a click.
+
+## The dashboard pages to build
+
+### 1. Profit and loss overview
+
+Revenue, gross margin and net profit by month, compared with last year and with budget. Keep the account groupings the same as your Xero chart of accounts so your accountant recognizes every number.
+
+### 2. Cash and bank
+
+Closing bank balances, cash in and cash out by month, and a simple 13-week cash view if you track forecasts. Cash is the number owners check first.
+
+### 3. Receivables and payables
+
+Aged receivables by customer with 30, 60 and 90+ day buckets, and the same for payables. Add a list of the ten largest overdue invoices so someone can act on it.
+
+### 4. GST and BAS view
+
+A summary of GST collected and GST paid by BAS period. This helps you see what is coming before you lodge. It does not replace your BAS agent or accountant, and the lodged figures must come from Xero itself.
+
+### 5. Budget vs actual
+
+If you keep budgets in Xero or Excel, bring them in and show variance by account group. See our [budget vs actual report in Excel](/blog/budget-vs-actual-report-excel) guide for the logic.
+
+::bars Pages owners open most often (illustrative) | GST view 35 | Payables 40 | Budget vs actual 55 | Profit and loss 75 | Cash 90*
+
+::image /photos/xero-power-bi-dashboard-australia.webp | A Xero dashboard turns receipts, invoices and ledger lines into a few pages an owner can read in two minutes
+
+## Set up the Australian financial year correctly
+
+Most Australian businesses run a 1 July to 30 June financial year. Power BI assumes a calendar year unless you tell it otherwise, so:
+
+1. Create a dedicated date table and mark it as the date table.
+2. Add a Financial Year column, for example FY2027 for 1 July 2026 to 30 June 2027.
+3. Add a Financial Month Number so July sorts as month 1.
+4. Use the year-end argument in DAX, such as TOTALYTD with "30/6" or "6-30", so year-to-date resets on 1 July.
+
+> If your year-to-date profit in Power BI does not match Xero, check the date table and the year-end setting first. It is the most common cause.
+
+## Common mistakes with Xero reports in Power BI
+
+- **Mixing cash and accrual views.** Decide which basis each page uses and label it.
+- **Ignoring tracking categories.** If you use Xero tracking for locations or divisions, bring them in so managers can filter.
+- **Including GST in revenue.** Make sure sales figures are GST-exclusive unless the page is explicitly about GST.
+- **No owner for the data.** Someone must check that the monthly export is saved on time.
+
+For a similar build with another accounting system, our [QuickBooks to Power BI dashboard](/blog/quickbooks-to-power-bi-dashboard) guide covers the same ideas, and [connecting Excel to Power BI](/blog/connect-excel-to-power-bi) helps if your budgets live in spreadsheets.
+
+This article is general information, not tax or accounting advice. Confirm BAS and GST figures with your registered BAS agent, tax agent or the ATO.
+
+### Who should own the dashboard
+
+Decide early who keeps the dashboard healthy. In most small businesses this is the bookkeeper or finance manager, who saves the monthly exports, checks that totals match Xero and flags anything odd. A short monthly routine (save exports, refresh, compare profit and cash to Xero, note changes) takes less than an hour once the report is built.
+
+### Add non-financial data later
+
+Once the finance pages are trusted, many businesses add data from other systems, such as sales pipeline from a CRM, orders from Shopify or hours from a rostering app. Joining these to Xero figures by month and by customer turns a finance dashboard into a business dashboard. Add one source at a time, and check each against its own system before you combine it.
+
+## Get a Xero finance dashboard built for you
+
+Hashtarg builds Power BI finance dashboards for Australian businesses on Xero, with profit and loss, cash, receivables, GST and budget pages set to your 1 July financial year. We can start from your existing exports and add automated refresh later. See our [financial dashboard design](/data-analysis-power-bi/financial-dashboard-design) service, or [request a quote](/get-a-quote?service=Power%20BI) for a fixed price in AUD.`,
+    faq: ['Does Power BI have a Xero connector? | Not a native Microsoft one. You can use Xero exports to Excel or CSV, a third-party connector from the Xero App Store, or a custom build on the Xero API.', 'Can Power BI show my BAS figures? | It can summarize GST collected and paid by period from your Xero data, which helps with planning. Lodged BAS figures should come from Xero and be checked by your BAS agent or accountant.', 'How do I make Power BI use the Australian financial year? | Create a date table with financial year columns starting 1 July and use the year-end argument in time intelligence functions so year-to-date resets on 1 July.', 'How often can a Xero dashboard refresh? | With monthly exports it refreshes when you save new files. With a third-party connector or API build it can refresh daily or more often, depending on the tool and licence.'],
+  },
+  {
+    slug: 'ndis-provider-dashboard-australia', t: 'NDIS provider dashboard: the KPIs Australian providers should track', c: 'Power BI', d: '2026-12-31', art: 'visuals', svc: 'Power BI', img: '/photos/ndis-provider-dashboard-australia.webp', alt: 'Laptop showing a column chart and pie chart beside a tablet with a calendar',
+    s: 'An NDIS provider dashboard for Australian providers: KPIs for claims, rostering, incidents, complaints and worker screening, built in Power BI.',
+    key: ['An NDIS provider dashboard brings claims, rostering, incidents, complaints and staff compliance into one view.', 'Track service delivery against plans so you spot unclaimed hours and cancellations early.', 'Incident and complaint trends help boards see risk and show that the incident management system is working.', 'Worker screening and training expiry dates are simple to track and costly to miss.', 'Participant data is sensitive, so use row-level security, minimal personal details and Australian privacy obligations as design rules.'],
+    body: `Running an NDIS provider means juggling service delivery, claiming, rostering, staff compliance and quality obligations at the same time. Most providers hold this information in several places: a client management system, a rostering app, the NDIA portal, spreadsheets and an incident register. Managers spend hours each week pulling it together.
+
+An NDIS provider dashboard in Power BI puts the key numbers in one place for managers and boards. This guide covers which KPIs to track, how to design the pages and how to handle sensitive participant data.
+
+This article is general information, not legal or compliance advice. Always check current requirements with the NDIS Quality and Safeguards Commission and the NDIA.
+
+## Why NDIS providers need a dashboard
+
+- **Cash flow depends on claiming.** Delivered supports that are not claimed, or claims that are rejected, hit cash quickly.
+- **Rosters change daily.** Cancellations, short-notice changes and unfilled shifts affect both participants and revenue.
+- **Quality obligations are ongoing.** Registered providers must keep an incident management system and handle complaints, and boards need to see trends, not only individual cases.
+- **Staff compliance has expiry dates.** Worker screening checks, first aid and mandatory training all lapse if nobody is watching.
+
+## The KPIs to track
+
+| Area | Example KPIs | Typical source |
+| Service delivery | Hours delivered vs planned, by participant and support type | Client management or rostering system |
+| Claiming | Value claimed, rejected claims, days from service to claim | NDIA portal exports, finance system |
+| Rostering | Unfilled shifts, short-notice cancellations, overtime hours | Rostering app |
+| Incidents | Incidents by type and site, time to notify and close | Incident register |
+| Complaints | Complaints received, open, closed, average days to resolve | Complaints register |
+| Workforce | Screening and training due in the next 30, 60, 90 days | HR system or spreadsheet |
+
+Keep the list short at first. Five well-defined KPIs that everyone trusts are better than thirty that nobody checks. Our [KPI examples for small business](/blog/kpi-examples-small-business) guide has more on writing clear KPI definitions.
+
+::bars Hours delivered as a share of planned hours (illustrative) | Week 1 78 | Week 2 84 | Week 3 81 | Week 4 92*
+
+## Designing the pages
+
+### Page 1: Management overview
+
+Four or five headline cards (hours delivered, value claimed, open incidents, open complaints, compliance items due), each with a trend line. Managers should see in seconds whether this week is better or worse than last.
+
+### Page 2: Service delivery and claiming
+
+Delivered vs planned hours by support category and team, with a table of services delivered but not yet claimed. This is where most revenue is recovered.
+
+### Page 3: Quality and safeguards
+
+Incidents and complaints by month, type and site, with time to close. Show counts and categories, not personal details. Some reportable incidents have to be notified to the NDIS Commission within short timeframes, such as 24 hours or five business days depending on the type, so a "time to notify" measure helps managers see whether the process works. Confirm the current rules in the Commission's guidance.
+
+### Page 4: Workforce compliance
+
+A list of staff with checks or training expiring soon, sorted by date, with simple red, amber and green status. This page saves a lot of last-minute scrambling before audits.
+
+::pair Avoid: Putting participant names, diagnoses and incident narratives on a board dashboard. | Prefer: Showing counts, categories and trends, with drill-through to records only for authorized staff.
+
+::image /photos/ndis-provider-dashboard-australia.webp | A provider dashboard turns rostering, claiming and incident data into a weekly view managers can act on
+
+## Handling sensitive data
+
+Participant information often includes health and disability details, which are sensitive under Australian privacy law. Organizations that provide health services can be covered by the Privacy Act even when their turnover is below the small business threshold, so check your position with the Office of the Australian Information Commissioner (OAIC) or a legal adviser.
+
+Practical design rules:
+
+1. **Collect less.** Use participant IDs instead of names where the page does not need names.
+2. **Use row-level security.** Team leaders see their own participants and sites only. Our guide to [Power BI dashboard examples by department](/blog/power-bi-dashboard-examples-by-department) shows how security changes what each viewer sees.
+3. **Control sharing.** Publish to a workspace with named users, never "publish to web".
+4. **Keep an audit trail.** Know who has access and review it every quarter.
+
+> A good NDIS dashboard answers "are we delivering, claiming and keeping people safe?" without exposing anyone's personal story.
+
+## Presenting to your board
+
+Boards need trends, risks and decisions, not raw tables. Pair the dashboard with a short monthly pack: headline KPIs, incident and complaint trends, compliance status and any decisions required. The guide on [Power BI visuals executives actually read](/blog/power-bi-visuals-executives-read) explains which charts work best for that audience.
+
+### Start small and grow
+
+Many providers start with one or two pages built from existing exports, such as rostering and claims, then add incidents and workforce compliance once the first pages are trusted. Agree definitions early: what counts as a delivered hour, a cancellation or a closed complaint. Write them in a short data dictionary so every manager reads the numbers the same way, and review the definitions once a year or whenever your systems change.
+
+### Refresh and timing
+
+Decide how fresh each page needs to be. Rostering and unfilled shifts may need daily updates, while claims and incident trends are usually fine weekly. Monthly board pages can be frozen as a snapshot so the numbers directors discuss do not change after the pack is sent. Setting these expectations early avoids confusion when figures move between meetings.
+
+## Get an NDIS provider dashboard built
+
+Hashtarg designs Power BI dashboards for Australian care and disability service providers, connecting rostering, claiming, incident and HR data into secure, easy-to-read reports. We build with row-level security and minimal personal data from the start. Explore our [Power BI service](/data-analysis-power-bi), see the [portfolio](/portfolio) or [book a call](/book) to talk through your data.`,
+    faq: ['What should an NDIS provider dashboard include? | Common pages cover service delivery against plans, claiming, rostering, incidents, complaints and staff compliance such as worker screening and training expiry.', 'Is it safe to put participant data in Power BI? | It can be, with careful design: minimal personal details, row-level security, named-user sharing and regular access reviews. Check your privacy obligations with the OAIC or a legal adviser.', 'Can a dashboard replace my incident management system? | No. The incident management system remains the record. A dashboard summarizes trends and timeliness so managers and boards can see how it is working.', 'Which data sources can an NDIS dashboard use? | Most providers combine exports from their client management or rostering system, NDIA portal claim data, finance data and spreadsheets such as compliance registers.'],
+  },
+  {
+    slug: 'climate-reporting-dashboard-australia', t: 'Climate reporting in Australia: turn AASB S2 data into a board pack', c: 'Data', d: '2026-12-31', art: 'story', svc: 'Data to deck', img: '/photos/climate-reporting-dashboard-australia.webp', alt: 'Three wind turbines on green rolling hills under a clear blue sky in South Australia',
+    s: 'Climate reporting in Australia under AASB S2: who reports and when, the data boards need, and how to turn emissions data into a clear board pack.',
+    key: ['Mandatory climate reporting in Australia is phased in: Group 1 from 1 January 2025, Group 2 from 1 July 2026 and Group 3 from 1 July 2027.', 'AASB S2 disclosures follow four areas: governance, strategy, risk management, and metrics and targets.', 'Boards need a clear view of emissions, climate risks and progress against targets before the report is signed off.', 'A dashboard tracks the data through the year; a board pack tells the story and asks for decisions.', 'This is general information only; confirm your obligations with your auditor or adviser.'],
+    body: `Climate-related financial disclosure is now part of annual reporting for many Australian companies. Under the Australian sustainability reporting standard AASB S2, large entities started first, and more businesses are joining each year. Directors are accountable for what is disclosed, so they need to understand the numbers well before the sustainability report is finalized.
+
+This guide explains the reporting timeline, the data involved and how to present it to a board in a way that is clear and defensible. It is general information, not legal, audit or accounting advice. Confirm your obligations with your auditor, legal adviser and the guidance from ASIC and the AASB.
+
+## Who reports and when
+
+Reporting is phased in by group, based on financial years starting on or after these dates:
+
+| Group | Financial years starting on or after | Typical entities |
+| Group 1 | 1 January 2025 | The largest entities and listed companies over the size thresholds |
+| Group 2 | 1 July 2026 | Large entities below Group 1 thresholds, and some asset owners |
+| Group 3 | 1 July 2027 | Medium entities that meet the size tests, with a narrower obligation |
+
+Group 3 entities generally only need to report if they face material climate-related risks or opportunities, though they may still need to say so. The size thresholds are set in legislation and depend on revenue, assets and employees, so check where your entity sits.
+
+## What the disclosures cover
+
+AASB S2 is based on the international standard IFRS S2 and organizes disclosures into four areas:
+
+1. **Governance.** How the board and management oversee climate-related risks and opportunities.
+2. **Strategy.** The risks and opportunities, their effect on the business model, and scenario analysis.
+3. **Risk management.** How climate risks are identified, assessed and managed.
+4. **Metrics and targets.** Greenhouse gas emissions (Scope 1, Scope 2 and, after transitional relief, Scope 3), and any climate targets.
+
+Much of this is narrative, but the metrics need reliable data, and the narrative must match the data.
+
+::bars Where reporting teams often spend the most time (illustrative) | Governance 15 | Risk management 20 | Strategy and scenarios 30 | Emissions data 35*
+
+## The data problem
+
+Emissions and climate data usually arrive from many places: energy bills, fuel cards, fleet systems, refrigerant logs, supplier data, travel bookings and site spreadsheets. Each comes in a different format and frequency. The common issues:
+
+- Missing months for some sites
+- Different units (kWh, MWh, litres, kilograms)
+- Emission factors applied inconsistently
+- No clear owner for each data source
+
+> Treat climate data like financial data: one owner per source, documented calculations and a clear audit trail. Your auditor will ask for all three.
+
+::pair Avoid: Collecting a year of emissions data in a rush two months before the report is due. | Prefer: Loading data monthly into a tracked workbook or dashboard so gaps show up early.
+
+## A dashboard for the year, a pack for the board
+
+The two tools do different jobs.
+
+### The dashboard: track data all year
+
+A Power BI or Excel dashboard can show emissions by scope, site and month, data completeness by source, and progress against targets. It helps the sustainability and finance teams spot gaps and outliers early. Our guide on [data visualization best practices](/blog/data-visualization-best-practices) covers the chart choices that keep these views readable.
+
+### The board pack: tell the story and ask for decisions
+
+Directors do not need every data point. They need:
+
+- A one-page summary of where the disclosure stands and what is still open
+- Headline emissions by scope compared with the prior period, with reasons for changes
+- The top climate risks and opportunities, with likelihood and impact
+- Progress against any targets, with honest commentary
+- The decisions or approvals required, and by when
+
+Structure each slide with a headline that states the point, not just the topic. Our guides on [what to include in a board presentation](/blog/what-to-include-in-a-board-presentation) and [presenting financial data to non-finance people](/blog/present-financial-data-to-non-finance-people) apply directly here.
+
+::image /photos/climate-reporting-dashboard-australia.webp | Wind and solar may feature in the transition plan, but the board pack still has to show the emissions data behind every claim
+
+## A practical timeline
+
+For a 1 July to 30 June financial year:
+
+1. **July to September:** Confirm your group and scope, agree data owners and set up the tracking workbook or dashboard.
+2. **October to March:** Load data monthly, run scenario workshops and draft the risk register.
+3. **April to June:** Close data gaps, draft the narrative and run a board briefing.
+4. **After 30 June:** Finalize metrics, align the narrative with the financial report and prepare for audit or assurance.
+
+Adjust this to your own reporting date and assurance requirements.
+
+### Keep finance and sustainability aligned
+
+Climate disclosures sit inside the annual report, so the finance team, the sustainability lead and the auditor need to work from the same data. Agree one master file for emissions and climate metrics, lock prior-period figures once they are signed off and keep a change log. When the board pack, the dashboard and the draft report all draw on that one source, inconsistencies are far less likely.
+
+### Keep slides consistent year to year
+
+Use the same chart types, colors and scope order in every board pack, so directors can compare periods at a glance. If a methodology or emission factor changes, add a short note on the slide and restate the prior period where appropriate. Consistency is one of the simplest ways to build trust in climate figures.
+
+## Turn your climate data into a clear board story
+
+Hashtarg helps Australian finance and sustainability teams turn messy emissions spreadsheets into clean dashboards and board-ready presentations with consistent charts, clear headlines and an appendix your auditor can follow. We do not provide assurance or legal advice, but we make the data and the story clear. Learn about our [raw data to boardroom deck](/raw-data-to-boardroom-deck) service or [request a quote](/get-a-quote?service=Data%20to%20deck).`,
+    faq: ['When does mandatory climate reporting start in Australia? | It is phased in. Group 1 entities report for financial years starting on or after 1 January 2025, Group 2 from 1 July 2026 and Group 3 from 1 July 2027. Check the legislation and ASIC guidance for your entity.', 'What is AASB S2? | AASB S2 Climate-related Disclosures is the Australian sustainability reporting standard for climate. It is based on IFRS S2 and covers governance, strategy, risk management, and metrics and targets.', 'Do I need a dashboard for climate reporting? | It is not required, but tracking emissions and data completeness monthly in a dashboard or structured workbook makes year-end reporting and audit far easier.', 'What should a climate board pack include? | A status summary, emissions by scope with explanations, top risks and opportunities, progress against targets and the decisions the board needs to make.'],
+  },
+  {
+    slug: 'eofy-checklist-spreadsheet-australia', t: 'EOFY checklist spreadsheet for Australian small businesses (2027)', c: 'Excel', d: '2026-12-31', art: 'tools', svc: 'Excel', img: '/photos/eofy-checklist-spreadsheet-australia.webp', alt: 'Three empty checkbox squares with the first one ticked in red on a light blue background',
+    s: 'Build an EOFY checklist spreadsheet for your Australian small business: key dates after 30 June, task tracking, stocktake tabs and Excel formulas.',
+    key: ['The Australian financial year ends on 30 June, and an EOFY checklist spreadsheet keeps every task, owner and due date in one place.', 'Include post-EOFY dates such as Single Touch Payroll finalisation, the June quarter BAS and tax return deadlines.', 'Separate tabs for tasks, dates, stocktake, assets and documents keep the workbook easy to use.', 'Simple formulas such as COUNTIF and conditional formatting turn the list into a progress tracker.', 'This is general information; confirm dates and rules with the ATO or your registered tax agent.'],
+    body: `For Australian businesses, 30 June is the busiest date of the year. The end of financial year (EOFY) means reconciling accounts, finalizing payroll, counting stock, gathering receipts and preparing for tax returns, often while running the business as usual. A simple EOFY checklist spreadsheet stops tasks from slipping and shows everyone what is left.
+
+This guide shows how to build one in Excel (it works the same in Google Sheets), which tabs to include and which dates to add. It is general information only, not tax advice. Always confirm dates and obligations with the ATO or your registered tax agent, because they can change and may differ if you use an agent.
+
+## Why use a spreadsheet for EOFY
+
+Accounting software handles the ledger, but EOFY involves much more: stocktakes, asset lists, payroll checks, conversations with your accountant and document gathering. A shared spreadsheet gives you:
+
+- One list of every task, with an owner and due date
+- A clear view of what is overdue
+- A record you can copy and reuse next year
+
+## The tabs to include
+
+| Tab | What it holds | Key columns |
+| Checklist | Every EOFY task | Task, Owner, Due date, Status, Notes |
+| Key dates | Lodgment and payment dates | Item, Date, Applies to us?, Done |
+| Stocktake | Stock on hand at 30 June | Item code, Description, Qty, Unit cost, Value |
+| Assets | Assets bought or sold in the year | Asset, Date, Cost, Supplier, Invoice saved? |
+| Documents | Files your accountant needs | Document, Where saved, Sent to accountant |
+
+Keep each tab as a proper Excel table (select the range and press Ctrl+T). Tables expand automatically and make formulas easier to read.
+
+## Tasks to put on the checklist
+
+### Before 30 June
+
+- Reconcile all bank accounts and credit cards
+- Chase overdue invoices and review bad debts with your accountant
+- Check that payroll, leave balances and super are up to date
+- Plan the stocktake date and team
+- Collect receipts for business expenses and save them in one folder
+- Review asset purchases and keep invoices
+
+### After 30 June
+
+- Finalize Single Touch Payroll for the year (the ATO's usual due date is 14 July)
+- Count stock as at 30 June and record values
+- Prepare and lodge the June quarter or June month BAS
+- Send your accountant the documents tab and supporting files
+- Archive the year's reports and close the period in your accounting software
+
+## Key dates to add
+
+Add the dates that apply to you, using the ATO's published calendar. Common ones for a 1 July to 30 June year include:
+
+- **14 July:** Single Touch Payroll finalisation for most employers
+- **28 July:** June quarter BAS for quarterly reporters lodging themselves (monthly reporters have a 21st of the month date)
+- **31 October:** Tax return due date for those lodging themselves
+
+If a due date falls on a weekend or public holiday, you generally have until the next business day. If you use a registered tax or BAS agent, different dates may apply. Super has also changed: from 1 July 2026, Payday Super means employers pay super with each pay cycle, which affects what you track after this EOFY. Our [Payday Super tracker](/blog/payday-super-tracker-excel-australia) guide covers that.
+
+> A checklist only works if every task has one named owner. "The team" is not an owner.
+
+::pair Avoid: A long list of tasks with no dates, no owners and no status column. | Prefer: One row per task with an owner, a due date and a status from a drop-down list.
+
+::image /photos/eofy-checklist-spreadsheet-australia.webp | Each ticked box is one task closed: an EOFY checklist turns 30 June from a scramble into a plan
+
+## Formulas that turn the list into a tracker
+
+1. **Status drop-down.** Select the Status column, go to Data > Data Validation, choose List and enter Not started, In progress, Done.
+2. **Overdue flag.** In a new column, use =IF(AND([@Status]<>"Done",[@[Due date]]<TODAY()),"Overdue","") so overdue tasks stand out.
+3. **Progress percentage.** On a summary sheet, use =COUNTIF(Checklist[Status],"Done")/COUNTA(Checklist[Task]) and format it as a percentage.
+4. **Conditional formatting.** Highlight rows where the overdue flag is not empty in a soft red.
+5. **Stock value.** In the stocktake tab, =[@Qty]*[@[Unit cost]] gives the line value, and a total row gives the closing stock figure.
+
+A small chart on the summary sheet makes progress visible to the whole team.
+
+::bars EOFY tasks completed by week (illustrative) | 2 June 20 | 9 June 35 | 16 June 55 | 23 June 70 | 30 June 85*
+
+## Make it reusable
+
+At the end, save a copy as next year's template, clear the status column and update the dates. Over a few years the checklist becomes a reliable process guide for new staff. For more on keeping your files organized at tax time, see our [tax season document organizer](/blog/tax-season-document-organizer), and for cleaner source data, our guide to [cleaning data in Excel](/blog/clean-data-in-excel). If you want to compare results against plan, the [budget vs actual report](/blog/budget-vs-actual-report-excel) is the next step.
+
+### Share it with your accountant
+
+Give your accountant or tax agent view access to the Documents tab, or export it as a PDF when you send files. It shows what is ready, what is missing and where each file is saved, which saves several rounds of email in July and August.
+
+### Use filters for each person
+
+Turn on the filter buttons in the Checklist table header and let each team member filter by their own name. Combined with the overdue flag, everyone sees their outstanding tasks in seconds. In Google Sheets, filter views let each person save their own view without changing it for others.
+
+## Want a custom EOFY workbook?
+
+Hashtarg builds Excel workbooks and dashboards for Australian small businesses: EOFY checklists, stocktake sheets, asset registers and month-end reports that tie back to Xero or MYOB exports. Explore our [Excel data analysis service](/data-analysis-excel) or [request a quote](/get-a-quote?service=Excel) for a fixed price in AUD.`,
+    faq: ['When is EOFY in Australia? | The standard Australian financial year ends on 30 June. Some businesses have an approved substituted accounting period, so check with your accountant.', 'What should an EOFY checklist include? | Bank reconciliations, receivables review, payroll and super checks, Single Touch Payroll finalisation, stocktake, asset records, BAS and documents for your accountant.', 'When is Single Touch Payroll finalisation due? | The ATO usual due date is 14 July for most employers. Confirm the current date and any exceptions on the ATO website.', 'Can I use Google Sheets instead of Excel? | Yes. Tables, drop-downs, COUNTIF and conditional formatting all work in Google Sheets with small differences in menus.'],
+  },
+  {
+    slug: 'bas-gst-tracker-excel-australia', t: 'BAS and GST tracker in Excel: a template for Australian businesses', c: 'Excel', d: '2026-12-31', art: 'rule', svc: 'Excel', img: '/photos/bas-gst-tracker-excel-australia.webp', alt: 'Printed receipts, orange invoice copies and papers spread across a white desk',
+    s: 'Build a BAS and GST tracker in Excel for your Australian business: GST on sales and purchases, quarterly due dates and checks before you lodge.',
+    key: ['A BAS and GST tracker in Excel shows what GST you owe before the BAS is due, so the payment is never a surprise.', 'Track GST on sales (1A) and GST on purchases (1B) by period and keep a running set-aside balance.', 'Quarterly BAS for self-lodgers is generally due 28 October, 28 February, 28 April and 28 July.', 'Use a date-to-quarter formula so every transaction lands in the right BAS period automatically.', 'Your accounting software and your BAS agent or accountant remain the source for lodged figures.'],
+    body: `For many Australian small businesses, the Business Activity Statement (BAS) arrives faster than expected. The GST collected from customers sat in the bank account, got spent, and now the payment is due. A simple BAS and GST tracker in Excel fixes this by showing what you are likely to owe as the quarter goes, and how much to set aside each week.
+
+This guide shows how to build the tracker, which columns to use and which checks to run before you lodge. It is general information only, not tax advice. Your accounting software, your registered BAS or tax agent and the ATO are the sources for what you actually lodge.
+
+## GST and BAS basics to build around
+
+- GST in Australia is 10% on most taxable sales.
+- You generally must register for GST once your GST turnover is $75,000 or more ($150,000 for non-profit organizations), within 21 days of reaching the threshold.
+- Most small businesses report quarterly. The ATO's usual quarterly due dates for those lodging themselves are 28 October, 28 February, 28 April and 28 July. Monthly reporters are generally due on the 21st of the following month.
+- Small businesses using Simpler BAS mainly report total sales (G1), GST on sales (1A) and GST on purchases (1B).
+
+If a due date falls on a weekend or public holiday, you generally have until the next business day, and registered agents may have different dates.
+
+## The tracker layout
+
+Create one Excel table (Ctrl+T) called Transactions with these columns:
+
+| Column | Example | Purpose |
+| Date | 14/08/2026 | Drives the BAS period |
+| Type | Sale or Purchase | Separates 1A from 1B |
+| Description | Invoice 1042, ABC Pty Ltd | Audit trail |
+| Amount incl. GST | 1,100.00 | What was paid or received |
+| GST code | GST, GST-free, Input taxed | Which rows carry GST |
+| GST amount | 100.00 | Calculated |
+| BAS period | FY27 Q1 | Calculated |
+
+Most businesses can export this data from Xero, MYOB or QuickBooks each month rather than typing it. The tracker is for visibility, not a second set of books.
+
+## The formulas
+
+1. **GST amount.** For a GST-inclusive amount at 10%, GST is one eleventh: =IF([@[GST code]]="GST",ROUND([@[Amount incl. GST]]/11,2),0)
+2. **Financial year.** For a 1 July start: ="FY"&RIGHT(YEAR([@Date])+IF(MONTH([@Date])>=7,1,0),2)
+3. **Quarter.** Q1 is July to September: ="Q"&(MOD(INT((MONTH([@Date])-7)/3),4)+1). Combine with the financial year for a BAS period label such as FY27 Q1.
+4. **GST on sales (1A).** On a summary sheet: =SUMIFS(Transactions[GST amount],Transactions[Type],"Sale",Transactions[BAS period],B2)
+5. **GST on purchases (1B).** The same formula with "Purchase".
+6. **Estimated net GST.** 1A minus 1B. A positive number is what you expect to pay.
+
+Test the quarter formula on a few dates (for example 1 July, 30 September, 1 October and 30 June) before you rely on it.
+
+::pair Avoid: Working out GST from the bank balance the week the BAS is due. | Prefer: Tracking estimated net GST each week and moving it to a separate savings account.
+
+::bars Estimated net GST building through a quarter (illustrative) | July 1800 | August 3900 | September 6200*
+
+## Add a set-aside account view
+
+The most useful page in the tracker is not about tax rules. It is a simple comparison:
+
+- Estimated net GST for the current period
+- Amount already moved to your tax savings account
+- The gap to cover before the due date
+
+Some businesses also add PAYG withholding and PAYG instalments to the same view, since they appear on the BAS too. Keep each on its own row so the numbers stay clear.
+
+> The goal of a BAS tracker is simple: no surprise payments. If the set-aside balance covers the estimate, you are on track.
+
+::image /photos/bas-gst-tracker-excel-australia.webp | Receipts and invoices become a running GST estimate when every line has a date, a type and a GST code
+
+## Checks before you lodge
+
+Before your BAS agent or accountant lodges, compare the tracker with your accounting software:
+
+- Total sales (G1) in the tracker and the software are close, with differences explained
+- GST-free and input-taxed items are coded correctly
+- Large purchases have a valid tax invoice saved
+- Any adjustments, refunds or credit notes are included in the right period
+
+If the numbers differ, the accounting software is the record. Use the tracker to find the cause, then fix the source.
+
+## Build a quarterly dashboard
+
+Once the table is in place, add a small dashboard: net GST by quarter for the last two years, sales vs purchases trend and a countdown to the next due date with =[@[Due date]]-TODAY(). Our guides on [KPI dashboards in Excel](/blog/kpi-dashboard-in-excel) and [Excel pivot tables for business reports](/blog/excel-pivot-tables-for-business-reports) show how to turn the table into charts quickly. If your exports are messy, start with [cleaning data in Excel](/blog/clean-data-in-excel).
+
+### Keep it to one page
+
+Owners rarely need more than one summary page: the current BAS period, estimated net GST, the set-aside balance and the next due date. Put detailed transactions on a separate tab. If the summary fits on one screen, it gets checked every week instead of once a quarter.
+
+### Watch for common coding errors
+
+The most frequent tracker mistakes are simple: GST-free sales such as many basic foods or some health services coded as GST, private expenses mixed in with business purchases, and imported services or overseas subscriptions coded inconsistently. Review a sample of rows each month and ask your BAS agent about any category you are unsure of. A few minutes of checking prevents larger corrections later.
+
+### Look back at past quarters
+
+Keep at least two years of periods in the tracker. Comparing this quarter with the same quarter last year shows seasonal patterns, which helps you plan how much to set aside in busy months.
+
+## Get a BAS-ready workbook built for you
+
+Hashtarg builds Excel trackers and dashboards for Australian businesses, from GST and BAS estimates to cash flow and month-end packs that read directly from Xero or MYOB exports. We set up the formulas, checks and charts so your team only updates the data. See our [Excel data analysis service](/data-analysis-excel) or [request a quote](/get-a-quote?service=Excel).`,
+    faq: ['When is my quarterly BAS due in Australia? | For businesses lodging themselves, the ATO usual quarterly due dates are 28 October, 28 February, 28 April and 28 July. Registered agents may have different dates, so check the ATO website.', 'How do I calculate GST from a GST-inclusive amount? | At the standard 10% rate, divide the GST-inclusive amount by 11. For example, $1,100 including GST contains $100 of GST.', 'Can an Excel tracker replace my accounting software for BAS? | No. Lodged figures should come from your accounting records. The tracker helps you estimate, set money aside and spot errors before lodging.', 'What is Simpler BAS? | Simpler BAS is the ATO reporting method for small businesses that mainly requires total sales (G1), GST on sales (1A) and GST on purchases (1B). Check the ATO for eligibility.'],
+  },
+  {
+    slug: 'payday-super-tracker-excel-australia', t: 'Payday Super tracker in Excel: stay on top of the 2026 super changes', c: 'Excel', d: '2026-12-31', art: 'rule', svc: 'Excel', img: '/photos/payday-super-tracker-excel-australia.webp', alt: 'Glass jar filled with coins on a reflective table against a warm brown background',
+    s: 'A Payday Super tracker in Excel for Australian employers: log each payday, the 7 business day deadline and fund receipts under the 2026 rules.',
+    key: ['From 1 July 2026, Payday Super means employers pay super with each pay cycle instead of quarterly.', 'Super generally needs to reach the employee fund within 7 business days after payday, with some exceptions such as new employees.', 'A tracker logs each payday, the amount, the deadline and the date the fund received it.', 'WORKDAY in Excel calculates the 7 business day deadline, and a status column flags late or at-risk payments.', 'This is general information; check the ATO payment deadlines page or ask your registered tax agent.'],
+    body: `Since 1 July 2026, Australian employers have been working under Payday Super. Instead of paying super guarantee contributions quarterly, employers now pay super alongside each pay cycle, and the money has to reach the employee's fund within a short window. For businesses with weekly or fortnightly pay runs, that means far more payments to track.
+
+Payroll software does most of the work, but many owners and bookkeepers still want a simple check: did every payday's super reach the fund on time? This guide shows how to build a Payday Super tracker in Excel. It is general information only, not tax or payroll advice. Check the ATO's Payday Super pages or talk to your registered tax agent about your situation.
+
+## What changed with Payday Super
+
+Based on the ATO's guidance:
+
+- From 1 July 2026, super generally has to be **received by the employee's fund**, with enough information to allocate it, within **7 business days after each payday**.
+- There are some exceptions to the 7 business day timeframe, for example for some new employees. The ATO payment deadlines page lists them.
+- The final quarterly payment for the June 2026 quarter was due by 28 July 2026, separate from the new rules.
+- The ATO's Small Business Superannuation Clearing House has closed, so many employers moved to a commercial clearing house or their payroll software's super payment feature.
+- Late or short payments can attract the super guarantee charge.
+
+Note the key word: received. A payment sent on day six that arrives on day eight is late. Your tracker should record the date the fund received the money, not only the date you paid.
+
+## The tracker layout
+
+Create an Excel table (Ctrl+T) named Payday with one row per payday per employee, or one row per pay run if your software pays all funds together.
+
+| Column | Example | Notes |
+| Payday | 06/07/2026 | Date wages were paid |
+| Employee or pay run | Fortnightly run 1 | Name or run ID |
+| Super amount | 1,248.60 | From payroll |
+| Deadline | 15/07/2026 | Calculated |
+| Date paid | 08/07/2026 | From clearing house |
+| Date received by fund | 10/07/2026 | From confirmation |
+| Status | On time | Calculated |
+
+## The formulas
+
+1. **Deadline.** Excel's WORKDAY function adds business days and skips weekends: =WORKDAY([@Payday],7,Holidays[Date]). Create a small table called Holidays with the public holidays that apply to you, because public holidays vary by state. Check the result against the ATO's examples; for a payday on Monday 6 July 2026, the ATO lists a due date of Wednesday 15 July.
+2. **Status.** =IF([@[Date received by fund]]="",IF(TODAY()>[@Deadline],"Late, not received","Pending"),IF([@[Date received by fund]]<=[@Deadline],"On time","Late"))
+3. **Days to deadline.** =[@Deadline]-TODAY() for pending rows, so you see what is due this week.
+4. **Summary.** =COUNTIFS(Payday[Status],"Late*") on a summary sheet gives the number of late payments.
+
+Use conditional formatting to color Late rows red and Pending rows within two days of the deadline amber.
+
+::pair Avoid: Recording only the date you sent super and assuming it arrived. | Prefer: Recording the fund's received date from the clearing house confirmation for every payday.
+
+::bars Super payments per year by pay frequency (illustrative) | Quarterly (old) 4 | Monthly 12 | Fortnightly 26 | Weekly 52*
+
+The chart shows why tracking matters more now: a weekly payroll means 52 deadlines a year instead of four.
+
+> With Payday Super, the risk is no longer one big quarterly payment. It is one small payment going missing among dozens.
+
+::image /photos/payday-super-tracker-excel-australia.webp | Super now flows with every pay cycle, so each payday needs its own check that the money arrived
+
+## Reconcile every month
+
+Once a month, compare three numbers:
+
+- Total super calculated in payroll for the month
+- Total super paid through the clearing house
+- Total confirmed as received by funds
+
+Any gap needs a reason. Common causes are a new employee with no fund details yet, rejected contributions because of wrong member details, and payments delayed by a public holiday.
+
+## Add a simple dashboard
+
+A summary sheet with on-time percentage by month, a list of late or pending payments and total super paid year to date gives owners and bookkeepers a fast weekly check. Our guides on building a [KPI dashboard in Excel](/blog/kpi-dashboard-in-excel) and an [Excel cash flow dashboard](/blog/excel-cash-flow-dashboard) show the layout. For the wider year-end process, see our [EOFY checklist spreadsheet](/blog/eofy-checklist-spreadsheet-australia).
+
+### Add new employees carefully
+
+New starters are where many late payments begin. Their fund details may arrive after the first payday, or a stapled fund may need to be requested from the ATO. Add a simple checklist row for each new employee: fund chosen, details entered in payroll, first contribution confirmed. The ATO notes that some new employee situations have different deadlines, so check the payment deadlines page for each case.
+
+### Keep evidence
+
+Save clearing house confirmations or remittance reports in a folder named by pay period, and record the file name in the tracker. If a question comes up later, you can show exactly when each contribution was paid and received.
+
+### Plan for public holidays
+
+Public holidays differ between states and territories, and some regional holidays apply only in parts of a state. Add the holidays that apply to your workplace locations at the start of each financial year. If you have staff in several states, the safest approach is to check deadlines with your payroll software and the ATO guidance rather than relying on one holiday list.
+
+### Review the tracker weekly
+
+A quick weekly look at pending and late rows takes a few minutes. It is much easier to fix a missing payment within days than to correct several weeks of late contributions later.
+
+## Get a payroll compliance tracker built
+
+Hashtarg builds Excel trackers and dashboards for Australian employers and bookkeepers: Payday Super checks, BAS estimates, cash flow and month-end reporting from your payroll and accounting exports. We handle formulas, holiday tables and dashboards so your team just adds the data. Explore our [Excel data analysis service](/data-analysis-excel) or [request a quote](/get-a-quote?service=Excel).`,
+    faq: ['What is Payday Super? | Payday Super is the change, starting 1 July 2026, that requires Australian employers to pay super guarantee contributions with each pay cycle rather than quarterly.', 'How long do I have to pay super under Payday Super? | The ATO guidance says contributions generally need to be received by the employee fund within 7 business days after payday, with some exceptions. Check the ATO payment deadlines page.', 'How do I calculate 7 business days in Excel? | Use WORKDAY with the payday, 7 and a list of public holidays, for example =WORKDAY(A2,7,Holidays). Check results against ATO examples for your state holidays.', 'Does my payroll software already handle Payday Super? | Many payroll products now calculate and pay super each pay run. A tracker is still useful to confirm that funds received each payment on time.'],
+  },
+  {
+    slug: 'pitch-deck-australia', t: 'Pitch deck for Australian investors: what to include in 2027', c: 'Presentations', d: '2026-12-31', art: 'pitch', svc: 'PowerPoint', img: '/photos/pitch-deck-australia.webp', alt: 'Sydney Harbour Bridge across blue water at sunset seen from a harbourside walkway',
+    s: 'How to build a pitch deck for Australian investors in 2027: slide order, AUD metrics, ESIC and R&D Tax Incentive points, and what local angels and VCs look for.',
+    key: ['A pitch deck for Australian investors follows the same core story as anywhere: problem, solution, traction, market, team and the raise.', 'Show the numbers in AUD, with clear revenue, growth and burn figures that match your financial model.', 'Mention ESIC status or R&D Tax Incentive claims only when they are confirmed, and explain them simply.', 'Australian rounds are often smaller than US rounds, so show exactly what the money achieves and by when.', 'Keep it to around 10 to 15 slides and build a separate, fuller version to send ahead of meetings.'],
+    body: `Australia has an active startup scene, with angel networks, accelerators and venture funds in Sydney, Melbourne, Brisbane, Perth and Adelaide. Investors here see a steady flow of decks, and the ones that get a second meeting share a few traits: a clear story, honest numbers and a specific plan for the money.
+
+This guide covers what to include in a pitch deck for Australian investors, how to present local tax incentives and how to design slides that work both in a meeting and as a file sent ahead. It is general information, not financial, legal or tax advice.
+
+## The core slide order
+
+Most strong decks follow a familiar sequence. Australian investors are not looking for something exotic, they are looking for clarity.
+
+1. **Title and one-line description.** What you do, in plain words.
+2. **Problem.** Who has it and what it costs them.
+3. **Solution.** How your product solves it, with a screenshot or photo.
+4. **Traction.** Revenue, customers, growth rate, pilots or letters of intent.
+5. **Market.** A credible sizing, ideally bottom-up, starting with Australia and showing the path overseas if that is your plan.
+6. **Business model.** How you make money, pricing in AUD and unit economics.
+7. **Competition.** Honest positioning against alternatives.
+8. **Go-to-market.** How you will win customers in the next 18 to 24 months.
+9. **Team.** Why you are the people to build this.
+10. **Financials.** Revenue, burn and runway in AUD.
+11. **The raise.** Amount, instrument and what it achieves.
+
+For more on length, see [how many slides a pitch deck should have](/blog/how-many-slides-pitch-deck).
+
+## Local details that matter
+
+| Topic | What to show | Why it matters |
+| Currency | All figures in AUD, with USD only where you sell overseas | Avoids confusion and conversion questions |
+| ESIC status | Only if confirmed, with one line on what it means | Can make the round more attractive to eligible investors |
+| R&D Tax Incentive | Expected or received offset, clearly labeled | Affects runway, but timing and amounts must be accurate |
+| Grants | Received or applied, with status | Shows validation, but should not carry the story |
+| Expansion | Australia first, then a clear next market | Investors want to know the path beyond a smaller home market |
+
+### ESIC
+
+An early stage innovation company (ESIC) can offer eligible investors tax incentives, including a non-refundable tax offset generally equal to 20% of the amount invested, capped at $200,000 per investor and their affiliates per year, with lower limits for investors who are not sophisticated investors. The rules are detailed, so confirm status with your adviser and refer investors to the ATO guidance rather than promising outcomes.
+
+### R&D Tax Incentive
+
+If you claim the R&D Tax Incentive, show it as a separate line in your cash flow, not hidden in revenue. Registration of R&D activities is generally due within 10 months after the end of your income year (30 April for a 30 June year end). Investors will ask when the refund arrives, so be precise.
+
+::pair Avoid: Counting an expected R&D refund as revenue or as certain cash in month one. | Prefer: Showing the expected offset as a separate, dated line with a note on when it is likely to arrive.
+
+## Show what the money does
+
+Australian seed and pre-seed rounds are often smaller than US equivalents, so every dollar is scrutinized. Replace "we are raising $1.5M for growth" with a use of funds slide that shows outcomes:
+
+::bars Use of funds for a seed round (illustrative) | Operations 10 | Marketing 20 | Sales hires 30 | Product and engineering 40*
+
+Then link it to milestones: "This round gets us to $1.2M ARR and 18 months of runway." Our [Series A pitch deck](/blog/series-a-pitch-deck) guide shows how to frame milestones for the next round.
+
+> Investors do not fund a deck. They fund a plan they believe. The deck's job is to make the plan easy to believe.
+
+::image /photos/pitch-deck-australia.webp | Australian investors in Sydney and beyond see many decks each month, so clarity and honest numbers stand out
+
+## Design for two uses
+
+Most decks are used twice: once projected in a meeting, once sent as a file. Build two versions:
+
+- **Presenting version.** Fewer words, big numbers, one idea per slide.
+- **Send-ahead version.** Slightly fuller headlines and notes so the deck explains itself without you.
+
+Use native, editable charts linked to your financial model, a consistent template and readable font sizes. Our guide to [pitch decks investors remember](/blog/pitch-deck-investors-remember) goes deeper on design.
+
+## Common mistakes
+
+- Market size slides built only from big top-down numbers
+- Different revenue figures on the traction slide and the financials slide
+- No clear ask, or an ask with no milestones
+- Twenty dense slides when twelve would do
+
+### Tailor for each investor type
+
+Australian angels, angel groups, accelerators and venture funds look for different things. Angels often care about the founder and the local opportunity; funds care more about market size, growth rate and how the company could reach a large outcome. Keep one master deck, then adjust the market, traction and ask slides for each audience. Small changes, such as leading with a strong customer pilot for a corporate venture investor, make the deck feel written for them.
+
+### Prepare the data room
+
+Interested investors will ask for more than the deck. Prepare a simple data room with your financial model, cap table, key contracts, customer metrics, company constitution and any R&D or grant documentation. Make sure the figures in the data room match the deck exactly, because investors will compare them.
+
+## Get a pitch deck built for Australian investors
+
+Hashtarg designs investor pitch decks for Australian founders, with clear story structure, AUD financial charts and clean, editable PowerPoint or Google Slides files. We work remotely across Australian time zones. See our [pitch deck design service](/powerpoint-presentation/pitch-deck-design), browse the [portfolio](/portfolio) or [request a quote](/get-a-quote?service=PowerPoint).`,
+    faq: ['How many slides should a pitch deck for Australian investors have? | Around 10 to 15 slides for the presenting version is typical, with an appendix or a fuller send-ahead version for detail.', 'Should I mention ESIC in my pitch deck? | Only if your status is confirmed or clearly marked as expected. Explain it in one line and point investors to the ATO guidance or your adviser.', 'Should I show figures in AUD or USD? | Use AUD for an Australian raise. Add USD only where you sell overseas or pitch to foreign investors, and label currencies clearly.', 'Can I include the R&D Tax Incentive in my runway? | You can show it as a separate, dated cash line with a clear note. Do not count it as revenue, and be accurate about timing.'],
+  },
+  {
+    slug: 'government-tender-presentation-australia', t: 'Government tender presentation in Australia: how to win the shortlist', c: 'Presentations', d: '2026-12-31', art: 'story', svc: 'PowerPoint', img: '/photos/government-tender-presentation-australia.webp', alt: 'Flagpole with the Australian flag above Parliament House in Canberra against a pale sky',
+    s: 'How to prepare a government tender presentation in Australia: structure it around the evaluation criteria, show value for money and win the panel.',
+    key: ['A government tender presentation in Australia should follow the evaluation criteria in the approach to market, in the same order and language.', 'Value for money is the core principle of Commonwealth procurement, so show cost, quality and risk together.', 'Evidence beats claims: past projects, named methods, staffing and measurable outcomes.', 'Rehearse with a strict timer and assign every question topic to a named presenter.', 'Federal opportunities are on AusTender; states use portals such as buy.nsw, Buying for Victoria, QTenders and Tenders WA.'],
+    body: `Getting shortlisted for an Australian government contract is a big step. Many agencies invite shortlisted tenderers to present, demonstrate or attend a clarification meeting before the final decision. That session is often where close contests are decided, because the evaluation panel finally meets the people who will deliver the work.
+
+This guide covers how to structure a government tender presentation in Australia, what panels look for and how to design slides that support your written response instead of repeating it. Always follow the specific instructions in the approach to market (ATM) documents; they override any general advice.
+
+## Know where the rules come from
+
+Commonwealth agencies buy under the Commonwealth Procurement Rules, which put value for money at the center. Opportunities are published on AusTender. States and territories have their own rules and portals, including buy.nsw in New South Wales, Buying for Victoria, QTenders in Queensland, Tenders WA, SA Tenders and Contracts, Tenders Tasmania, Tenders ACT and NT Tenders Online.
+
+The Department of Finance's Selling to Government site has free guidance for suppliers and is worth reading before your first federal bid.
+
+## Structure around the evaluation criteria
+
+The single most useful rule: build the presentation around the evaluation criteria, in the order they appear in the ATM, using the same words. Panel members score against those criteria, often with a scoring sheet in front of them. Make their job easy.
+
+| Typical criterion | What to show | Evidence that helps |
+| Understanding of requirements | Their problem in their words | A one-slide summary of the need and constraints |
+| Capability and experience | Similar work you have delivered | Two or three short case studies with outcomes |
+| Methodology | How you will deliver, step by step | A phased timeline with milestones |
+| Personnel | Who will do the work | Named people, roles and time commitment |
+| Risk management | What could go wrong and your plan | A short risk table with owners |
+| Price and value | What the agency gets for the cost | Cost linked to outcomes, not just a total |
+
+If the ATM gives weightings, spend your time in proportion to them.
+
+::bars Presentation time split by criterion weighting (illustrative) | Risk 10 | Personnel 15 | Capability 20 | Understanding 20 | Methodology 35*
+
+## What evaluation panels look for
+
+- **Confidence you understand the need.** Restate the requirement better than the agency did.
+- **Evidence, not adjectives.** "We delivered a similar service for a state agency in nine months, on budget" beats "we are a leading provider".
+- **The delivery team.** Panels want to meet the people who will do the work, not only sales staff.
+- **Low risk.** Clear governance, reporting and contingency plans.
+- **Value for money.** Price matters, but so do quality, whole-of-life cost and risk.
+
+::pair Avoid: Opening with ten minutes of company history, awards and office locations. | Prefer: Opening with the agency's requirement, your understanding of it and the outcome you will deliver.
+
+## Slide design for panels
+
+Government panels often include procurement officers, technical experts and probity advisers. Design for all of them:
+
+1. **One message per slide.** Write the headline as a full statement, such as "Our phased rollout keeps every site operating during transition".
+2. **Readable from the back of the room.** Large fonts, high contrast, no dense tables on screen.
+3. **Accessible.** Good color contrast and clear fonts help everyone and reflect well on suppliers bidding for public work.
+4. **Consistent with your written bid.** Never introduce prices or commitments that differ from your submission.
+5. **A leave-behind only if permitted.** Check the ATM; some processes do not allow extra material.
+
+> A tender presentation does not replace your written response. It proves the people behind it can deliver what they wrote.
+
+::image /photos/government-tender-presentation-australia.webp | Commonwealth and state panels score against published criteria, so structure the presentation in the same order
+
+## Prepare for questions
+
+Questions are often scored too. Prepare by:
+
+- Listing the 20 most likely questions, especially on risk, staffing and price
+- Assigning each topic to one presenter
+- Practicing short answers of under a minute
+- Agreeing who says "we will confirm that in writing" if a question needs checking
+
+Run at least two full rehearsals with a strict timer. Sessions often run to tight time limits and panels may stop you on time.
+
+## Related reading
+
+Our guide to the [RFP finalist presentation](/blog/rfp-finalist-presentation) covers the same stage for corporate buyers, and the [executive summary slide](/blog/executive-summary-slide) guide helps with the opening. If you also need a short supplier profile, see our [Australian capability statement](/blog/capability-statement-australia) guide.
+
+### Follow probity rules
+
+Government processes have strict probity requirements. Do not contact evaluation panel members outside the formal process, do not offer gifts or hospitality and route all questions through the contact officer named in the ATM. In the presentation itself, stick to what is in your submission and answer questions factually. If you are unsure whether something is allowed, ask the contact officer in writing before the session.
+
+### After the decision
+
+Whether you win or lose, ask for a debrief. Many agencies offer one to unsuccessful tenderers, and the feedback on scoring is valuable for the next bid.
+
+### Use visuals that prove delivery
+
+Panels respond well to simple visuals that show how the work will run: a phased timeline with milestones, an organization chart showing who reports to whom, and a short table of risks with mitigations and owners. Keep each visual readable from across the room and consistent with the methodology in your written response.
+
+## Get help with your tender presentation
+
+Hashtarg designs tender and shortlist presentations for Australian suppliers bidding on federal, state and local government work. We structure decks around the evaluation criteria, build clear timelines and risk tables and keep everything consistent with your written response. Explore our [sales presentation design service](/powerpoint-presentation/sales-presentation-design) or [request a quote](/get-a-quote?service=PowerPoint) with your submission date.`,
+    faq: ['Where are Australian government tenders published? | Commonwealth opportunities are published on AusTender. States and territories use their own portals, such as buy.nsw, Buying for Victoria, QTenders, Tenders WA and SA Tenders and Contracts.', 'How should I structure a tender presentation? | Follow the evaluation criteria in the approach to market documents, in the same order and language, and spend time in proportion to any published weightings.', 'Can I change my price in the presentation? | No. Keep everything consistent with your written submission unless the agency formally invites a revised offer. Follow the ATM instructions and probity rules.', 'Who should present at a government tender presentation? | Include the people who will deliver the work, such as the project lead and key specialists, not only sales staff. Panels want to meet the delivery team.'],
+  },
+  {
+    slug: 'capability-statement-australia', t: 'Capability statement in Australia: template and examples for suppliers', c: 'Presentations', d: '2026-12-31', art: 'rule', svc: 'PowerPoint', img: '/photos/capability-statement-australia.webp', alt: 'Busy construction site seen from above with a yellow tower crane and red formwork',
+    s: 'How to write a capability statement in Australia: what government and corporate buyers expect, ABN and certifications, and a simple two-page layout.',
+    key: ['A capability statement in Australia is a short, factual profile that helps buyers decide whether to invite you to quote or tender.', 'Keep it to one or two pages with core services, past projects, credentials and contact details.', 'Include your ABN, relevant certifications, insurances and any registrations such as Supply Nation or state supplier schemes.', 'Tailor the first section to each buyer: their sector, their problem and your matching experience.', 'Design it for skimming: clear headings, short lines, a few numbers and no dense paragraphs.'],
+    body: `Australian government buyers, prime contractors and large corporates often ask suppliers for a capability statement. It is a short document, usually one or two pages, that explains what you do, who you have done it for and why you are a safe choice. A good one gets you onto supplier lists, panels and quote requests. A weak one gets filed and forgotten.
+
+This guide covers what to include in a capability statement in Australia, how to lay it out and how to tailor it for different buyers.
+
+## When you need a capability statement
+
+- Registering interest with federal, state or local government buyers
+- Approaching prime contractors for subcontracting work, for example in construction, defence or infrastructure
+- Following up a meet-the-buyer event or industry briefing
+- Supporting a profile on supplier platforms such as the Industry Capability Network (ICN) Gateway
+- Sending to corporate procurement teams before a tender opens
+
+It is not a tender response. It is a door opener.
+
+## What to include
+
+| Section | What it contains | Tip |
+| Header | Business name, logo, ABN, contact details | Put a named contact, phone and email at the top |
+| Summary | Two or three lines on what you do and for whom | Write it for the specific buyer |
+| Core capabilities | Four to six services | Use the buyer's terms, not internal jargon |
+| Past performance | Two to four short project examples | Client type, scope, value range, outcome |
+| Differentiators | What makes you a lower-risk choice | Evidence only: years, certifications, capacity |
+| Credentials | Certifications, insurances, registrations | ISO standards, licences, Supply Nation if applicable |
+| Codes and locations | Industry codes, service regions | States and regions you cover |
+
+### Australian details buyers look for
+
+- **ABN** and, where relevant, ACN
+- **Insurances**, such as public liability and professional indemnity, with cover amounts
+- **Certifications**, such as ISO 9001 quality management, ISO 45001 safety or ISO 27001 information security, only if you hold them
+- **Indigenous business certification**, such as Supply Nation registration, where it applies; the Commonwealth Indigenous Procurement Policy makes this relevant to many buyers
+- **State prequalification or supplier schemes** you belong to
+- **Security clearances** for defence or sensitive government work, if held
+
+Never list a certification or registration you do not hold or that has lapsed.
+
+::pair Avoid: "We are a passionate, innovative, customer-focused team delivering world-class solutions." | Prefer: "We have delivered 40+ fit-outs for state schools in NSW and QLD since 2018, with ISO 45001 certified safety systems."
+
+## Layout and design
+
+Buyers skim capability statements in seconds. Design for that:
+
+1. **Two columns.** A narrow column for contact details, credentials and codes; a wide column for summary, capabilities and projects.
+2. **Short lines.** Bullets of one line where possible.
+3. **A few strong numbers.** Years operating, projects delivered, staff, service regions.
+4. **Real photos of your work** where possible, rather than generic stock.
+5. **One color system and one font family** that match your website and tender documents.
+6. **A PDF export** that stays under a few megabytes so it passes email filters and portal limits.
+
+::bars What buyers read first (illustrative) | Credentials 40 | Contact details 45 | Core capabilities 70 | Past projects 85*
+
+> A capability statement answers one question for the buyer: "Is it safe to invite this supplier to quote?" Everything on the page should help them say yes.
+
+::image /photos/capability-statement-australia.webp | Construction, defence and infrastructure primes often ask subcontractors for a capability statement before any quote request
+
+## Tailor it for each buyer
+
+Keep a master version, then adjust the summary and project examples for each sector:
+
+- **Federal agency:** Emphasize compliance, security, reporting and past government work.
+- **State or local council:** Show local presence, regional coverage and community outcomes.
+- **Prime contractor:** Focus on capacity, safety record, availability and similar subcontracts.
+- **Corporate buyer:** Lead with outcomes, service levels and account management.
+
+Changing three or four lines for each buyer takes minutes and makes the document feel written for them.
+
+## Common mistakes
+
+- Five pages of history and mission statements
+- No ABN or named contact
+- Project examples without a client type, scope or outcome
+- Low-resolution logos and inconsistent fonts
+- Sending the same version to every buyer
+
+For a US-focused comparison of the same document, see our [government capability statement](/blog/government-capability-statement) guide. For longer company documents, our [company profile presentation](/blog/company-profile-presentation) guide shows how to expand the same content. If you have been shortlisted, read the [government tender presentation](/blog/government-tender-presentation-australia) guide next.
+
+### Keep it current
+
+A capability statement goes out of date quickly. Review it every quarter: add recent projects, remove old ones, check that insurance and certification dates are current and update staff numbers. Keep the editable master in PowerPoint or Google Slides so anyone in the team can make small changes, and export a dated PDF each time. Put the version date in the footer so you always know which copy a buyer received.
+
+### Match your other documents
+
+Buyers often see your capability statement next to your website, tender responses and company profile. Use the same service names, numbers and project examples across all of them, so nothing looks inconsistent when a procurement officer compares them.
+
+### Use clear project examples
+
+For each project, write one line each for the client type, the scope, the value range or size and the result, such as "State health agency, 14-site network upgrade, completed two weeks early". Ask clients before naming them, and use descriptions such as "a national retailer" when permission is not given.
+
+## Get a capability statement designed
+
+Hashtarg designs capability statements and company profiles for Australian suppliers in construction, professional services, technology and defence supply chains. We write tight copy with you, design a clean two-page layout and deliver editable PowerPoint and print-ready PDF files. Explore our [company profile design service](/powerpoint-presentation/company-profile-design) or [request a quote](/get-a-quote?service=PowerPoint).`,
+    faq: ['How long should a capability statement be in Australia? | One or two pages is typical. Buyers skim them quickly, so keep only the information that helps them decide whether to invite you to quote.', 'Should I include my ABN on a capability statement? | Yes. Include your ABN, a named contact, phone, email and website at the top, along with relevant insurances and certifications.', 'What is the difference between a capability statement and a tender response? | A capability statement is a short general profile used to open doors. A tender response answers a specific approach to market and its evaluation criteria in full.', 'Should Indigenous businesses mention Supply Nation? | If your business is certified or registered with Supply Nation, include it, as many government and corporate buyers have Indigenous procurement targets.'],
+  },
+  {
+    slug: 'real-estate-listing-presentation-australia', t: 'Real estate listing presentation in Australia: win more appraisals', c: 'Presentations', d: '2026-12-31', art: 'pitch', svc: 'PowerPoint', img: '/photos/real-estate-listing-presentation-australia.webp', alt: 'Two-storey timber-framed house with a large veranda behind a green lawn and young trees',
+    s: 'How to build a real estate listing presentation in Australia: slide order for appraisals, sale methods, comparable sales and pricing compliance.',
+    key: ['A real estate listing presentation in Australia should be built around the vendor, their property and their goals, not the agency history.', 'Show comparable sales, a clear price guide approach and the reasoning behind your recommended sale method.', 'Explain auction, private treaty or expressions of interest in plain terms, with timelines.', 'Lay out the marketing plan and its costs clearly, including any vendor-paid advertising.', 'Follow your state rules on price estimates and underquoting, and check with your fair trading regulator.'],
+    body: `In Australian real estate, the listing presentation (often called the appraisal or listing appointment) is where agents win or lose the business. The vendor may be meeting two or three agents that week. They compare how well each one understands their property, how clearly each explains the sale process and how confident they feel about the person in front of them.
+
+A well-designed presentation does not replace a good conversation, but it gives the conversation a structure and leaves the vendor with something to review afterwards. This guide shows how to build a real estate listing presentation that works in Australia.
+
+## What vendors want to know
+
+Before you design a single slide, remember the questions running through the vendor's head:
+
+- Do you understand my property and my street?
+- What do you think it will sell for, and why?
+- How will you sell it, and how long will it take?
+- What will it cost me?
+- Why should I trust you over the other agents?
+
+Every slide should answer one of these.
+
+## The slide order
+
+1. **Welcome and the vendor's goals.** Their timeline, their next move and what matters most to them.
+2. **The property.** Photos you took at the walk-through and the features buyers will value.
+3. **The local market.** Recent conditions in the suburb, days on market and buyer demand.
+4. **Comparable sales.** Three to six recent sales with photos, dates, prices and how each compares.
+5. **Price guide approach.** Your estimate and the evidence behind it, presented in line with your state's rules.
+6. **Recommended sale method.** Auction, private treaty or expressions of interest, and why.
+7. **Marketing plan.** Photography, floor plan, online listings, signboard, social media and open homes.
+8. **Costs.** Commission structure and marketing budget, itemized.
+9. **Your track record.** Recent sales nearby and short vendor testimonials, used with permission.
+10. **Next steps.** The agency agreement, timeline and what happens this week.
+
+::pair Avoid: Opening with ten slides about the agency, its awards and its history. | Prefer: Opening with the vendor's goals and photos of their own property.
+
+## Sale methods compared
+
+| Method | How it works | Often suits |
+| Auction | Public bidding on a set date, with a reserve price | High-demand areas, unique properties |
+| Private treaty | Listed with a price guide, offers negotiated privately | Steady markets, wider buyer pools |
+| Expressions of interest | Buyers submit offers by a closing date | Prestige, commercial or hard-to-price property |
+
+Explain the timeline for each in weeks, so the vendor can picture the campaign.
+
+## Pricing and compliance
+
+Price is the most sensitive part of any listing presentation. Each state and territory sets its own rules on how agents estimate and advertise prices, and states such as New South Wales and Victoria have specific underquoting laws. In Victoria, for example, agents must provide a Statement of Information for residential sales. Check the current rules with your state fair trading or consumer affairs regulator and your agency's compliance process, and make sure every price figure in your presentation matches what you will put in the agency agreement.
+
+> Show the evidence first and the number second. Vendors trust a price they can see being built from real sales.
+
+::bars Vendor priorities when choosing an agent (illustrative) | Fees 30 | Marketing plan 45 | Price guide evidence 70 | Trust in the agent 85*
+
+## Designing the slides
+
+- **Big photos of the vendor's home.** Personalization is the single strongest signal of effort.
+- **Clean comparable sales layout.** Photo, address, sale date, price and a one-line comparison.
+- **Simple maps.** Show where comparables sit relative to the property.
+- **A consistent template.** Fonts, colors and logo that match your agency brand.
+- **Tablet and print friendly.** Many appraisals happen at the kitchen table, so design for an iPad and for a printed leave-behind.
+
+::image /photos/real-estate-listing-presentation-australia.webp | Personal photos of the vendor's own home do more to win the listing than pages of agency history
+
+## Build a template, then personalize
+
+Agents present often, so the smart approach is a master template with locked layouts for each section. For each appointment, you only swap in the property photos, comparables, price evidence and marketing budget. A good template cuts preparation time and keeps every agent in the office on brand.
+
+Our guide to [real estate presentation design](/powerpoint-presentation/real-estate-presentation-design) shows examples of listing and investor decks. If your current deck is dated, our [redesign service](/powerpoint-presentation/redesign) can rebuild it without starting from zero. For general structure tips, see [sales presentation structure](/blog/sales-presentation-structure) and [common PowerPoint design mistakes](/blog/common-powerpoint-design-mistakes).
+
+### Common mistakes
+
+- Generic market reports with no link to the vendor's street
+- Comparable sales that are too old or not truly comparable
+- Marketing costs hidden at the end or left vague
+- Too much text on each slide to read at a kitchen table
+
+This article is general information, not legal advice. Check your obligations with your state regulator and your agency principal.
+
+### Leave something behind
+
+After the appointment, send a short digital version of the presentation the same day, with the comparable sales, the marketing plan and the costs. Vendors often compare agents that evening, and the one whose summary is easiest to read has an advantage.
+
+### Follow up with data
+
+During the campaign, weekly vendor reports keep trust high. Show inspection numbers, online views, enquiries and buyer feedback in a simple, consistent format, so the vendor can see how the campaign is tracking against the plan you presented. The same template can feed your next listing presentation as evidence of how you communicate.
+
+## Get a listing presentation template built
+
+Hashtarg designs real estate listing presentation templates for Australian agents and agencies: personalized appraisal decks, comparable sales layouts and marketing plan slides in PowerPoint or Google Slides, ready to reuse for every appointment. See our [real estate presentation design service](/powerpoint-presentation/real-estate-presentation-design) or [request a quote](/get-a-quote?service=PowerPoint).`,
+    faq: ['What should a real estate listing presentation include in Australia? | The vendor goals, the property, local market conditions, comparable sales, the price guide approach, the recommended sale method, the marketing plan, costs, your track record and next steps.', 'How many slides should a listing presentation have? | Around 10 to 15 slides is common. Keep it short enough to discuss at a kitchen table and leave detailed data in a printed or digital leave-behind.', 'Do I need to follow rules on price estimates in my presentation? | Yes. States and territories set rules on price estimates and advertising, and some have specific underquoting laws. Check with your state regulator and keep figures consistent with your agency agreement.', 'Should I use PowerPoint or Google Slides for listing presentations? | Either works. PowerPoint suits polished templates and offline use; Google Slides suits teams sharing one template across agents. Choose what your office already uses.'],
+  },
+  {
+    slug: 'presentation-design-cost-australia', t: 'Presentation design cost in Australia: what you pay in 2027 (AUD)', c: 'Presentations', d: '2026-12-31', art: 'tools', svc: 'PowerPoint', img: '/photos/presentation-design-cost-australia.webp', alt: 'Empty training room with rows of black chairs facing a projector screen',
+    s: 'Presentation design cost in Australia for 2027: typical AUD prices per slide and per deck, what changes the price and how to brief for a quote.',
+    key: ['Presentation design cost in Australia is usually quoted per slide, per deck or per day, in AUD and excluding GST.', 'Typical ranges are roughly $40 to $150 per slide, depending on complexity and whether content writing is included.', 'Charts, custom illustrations, animation and tight deadlines push prices up.', 'A reusable master template costs more once but saves money across every future deck.', 'Remote designers can deliver to Australian time zones; what matters is process, files and revisions.'],
+    body: `Whether you need an investor pitch, a sales deck, a board pack or a conference keynote, presentation design is one of the easiest marketing costs to underestimate and one of the easiest to overpay for. Prices across Australia vary widely, from freelancers on marketplaces to agencies in Sydney and Melbourne.
+
+This guide explains typical presentation design costs in Australia in AUD, what drives the price up or down and how to brief a designer for an accurate quote. All figures are typical ranges seen in the market, not fixed prices.
+
+## How designers price presentations
+
+There are three common pricing models:
+
+- **Per slide.** Simple and easy to compare. Works best when content is already written.
+- **Per project.** A fixed price for a full deck, usually including a set number of revisions.
+- **Day rate.** Common for larger projects, workshops or ongoing support.
+
+Most quotes in Australia are shown excluding GST, so check whether 10% GST is added.
+
+## Typical AUD price ranges
+
+| Project | Typical range (AUD, excl. GST) | Notes |
+| Simple slide cleanup | $25 to $60 per slide | Formatting existing content to a template |
+| Standard designed slide | $40 to $150 per slide | New layouts, icons, simple charts |
+| Pitch deck (10 to 15 slides) | $1,500 to $6,000 | Story help and financial charts add cost |
+| Sales or company deck (20 to 30 slides) | $2,500 to $9,000 | Depends on content and imagery |
+| Master PowerPoint template | $2,000 to $8,000 | Layouts, theme colors, fonts, guide |
+| Conference keynote | $3,000 to $12,000+ | Custom visuals, animation, rehearsal support |
+
+::bars What adds most to a presentation quote (illustrative) | Extra revisions 20 | Tight deadline 35 | Animation 40 | Copywriting 55 | Data and charts 70*
+
+## What drives the price
+
+### Content readiness
+
+If your content is final, a designer can focus on layout. If you send rough notes and expect a story, that is copywriting and structure work, and it costs more. It is often worth paying for, especially for pitch and sales decks.
+
+### Charts and data
+
+Native, editable charts built from your spreadsheets take more time than text slides, but they are usually where the deck earns its keep. Our guide on [turning Excel data into PowerPoint](/blog/turn-excel-data-into-powerpoint) shows what is involved.
+
+### Deadlines
+
+A deck needed in 48 hours often costs more than one needed in two weeks.
+
+### Templates
+
+A master template is a one-off cost that pays back quickly: every future deck your team builds is faster and on brand. See our [template design service](/powerpoint-presentation/template-design).
+
+::pair Avoid: Asking five designers for a "price for a 20 slide deck" with no content, brand files or deadline. | Prefer: Sending the same short brief, draft content and brand guidelines to each, so quotes are comparable.
+
+> The cheapest quote is often for a different job. Compare what is included: story help, charts, revisions, templates and editable files.
+
+::image /photos/presentation-design-cost-australia.webp | A deck shown on a big screen to a full room is worth investing in; an internal update may need only a clean template
+
+## Local studio, freelancer or remote agency?
+
+| Option | Strengths | Watch out for |
+| Local studio | In-person workshops, local market knowledge | Higher rates and overheads |
+| Freelancer | Lower cost, direct contact | Capacity, availability and backup |
+| Remote agency | Team capacity, wide skills, competitive pricing | Agree time zone overlap and communication |
+
+Presentation work is almost entirely digital, so many Australian businesses work with remote designers. What matters is a clear process, quick responses during your working hours and editable source files at the end. Our article on [freelancer vs agency for presentation design](/blog/freelancer-vs-agency-presentation-design) compares the options in detail, and [outsourcing PowerPoint design](/blog/outsource-powerpoint-design) covers how to manage the process.
+
+## How to get an accurate quote
+
+Send each designer:
+
+1. The purpose and audience of the deck
+2. Your draft content or outline
+3. Brand guidelines, logo files and fonts
+4. Any data or charts needed, as Excel or Google Sheets files
+5. Your deadline and the event or meeting date
+6. The format: PowerPoint, Google Slides or both
+
+For a deeper look at international pricing, read our [PowerPoint presentation design cost](/blog/powerpoint-presentation-design-cost) guide.
+
+### Ask what is included
+
+Before you accept a quote, confirm these points in writing:
+
+- Number of revision rounds included
+- Whether stock photos, icons or fonts carry extra licence costs
+- Delivery format: editable PowerPoint, Google Slides, PDF or all three
+- Whether charts are native and editable or pasted as images
+- Who owns the final files and templates
+
+Two quotes with the same total can be very different once you compare these items. A slightly higher price that includes editable charts, a reusable template and three revision rounds is often the better value.
+
+### When to spend more
+
+Spend more on decks that win money or decisions: investor pitches, major sales proposals, board packs and conference keynotes. Spend less on internal updates, where a clean template is usually enough.
+
+### Budget for updates
+
+Decks are rarely finished forever. Sales decks need new case studies, pitch decks need new traction numbers and board packs change every quarter. Ask your designer about rates for small updates, or choose a template-based approach so your own team can update content without breaking the design. Planning for updates up front usually costs far less than paying for a full redesign every year.
+
+## Get a fixed quote in AUD
+
+Hashtarg designs PowerPoint and Google Slides presentations for Australian businesses, startups and agencies: pitch decks, sales decks, board packs, templates and keynotes. We quote fixed prices in AUD after a short brief and work to Australian time zones. Explore our [PowerPoint presentation design service](/powerpoint-presentation), see the [portfolio](/portfolio) or [request a quote](/get-a-quote?service=PowerPoint).`,
+    faq: ['How much does presentation design cost in Australia? | Typical ranges run from about $40 to $150 per designed slide, or roughly $1,500 to $6,000 for a 10 to 15 slide pitch deck, excluding GST. Prices vary with content, charts and deadlines.', 'Is GST included in presentation design quotes? | Most Australian business quotes are shown excluding GST. If the supplier is registered for GST, 10% is usually added to the invoice. Ask to confirm.', 'Is it cheaper to hire a remote presentation designer? | Often, yes. Remote designers and agencies can offer lower rates than local studios, but compare process, revisions, file ownership and time zone overlap too.', 'How long does a presentation design project take? | A 10 to 15 slide deck with ready content often takes three to seven business days. Larger decks, templates and keynotes take longer.'],
+  },
+  {
+    slug: 'nfp-board-report-google-slides-australia', t: 'Not-for-profit board report in Google Slides: an Australian template', c: 'Google Slides', d: '2026-12-31', art: 'rule', svc: 'Google Slides', img: '/photos/nfp-board-report-google-slides-australia.webp', alt: 'Empty modern boardroom with a long wooden table, mesh chairs and a wall screen',
+    s: 'Build a not-for-profit board report in Google Slides for Australian charities: slide structure, ACNC dates, linked Sheets charts and design tips.',
+    key: ['A not-for-profit board report in Google Slides gives volunteer directors a consistent, shareable pack every meeting.', 'Use the same structure each time: summary, finance, programs, risk, compliance and decisions.', 'Link charts from Google Sheets so finance figures update with one click.', 'Include an ACNC compliance tracker, such as the Annual Information Statement due date.', 'Keep the pack short and clear; many board members read it on a phone or tablet.'],
+    body: `Australian charities and not-for-profits often run on volunteer boards. Directors give their time generously, but they have limited hours to read papers. A clear, consistent board report helps them focus on decisions instead of hunting for numbers in long documents.
+
+Google Slides is a natural fit for many not-for-profits, especially those already using Google Workspace (Google offers discounted or free plans to eligible nonprofits). This guide shows how to build a reusable board report template in Google Slides, with linked charts from Google Sheets and a simple compliance tracker.
+
+## Why Google Slides works for NFP boards
+
+- **Easy sharing.** One link, with view or comment access for directors.
+- **Comments.** Directors can ask questions on specific slides before the meeting.
+- **Version history.** File > Version history shows exactly what changed.
+- **Linked charts.** Charts from Google Sheets update with a click.
+- **Low cost.** No extra software for volunteers.
+
+## The board report structure
+
+Use the same order every meeting so directors know where to look.
+
+| Section | Slides | What it shows |
+| Summary | 1 | Three to five key messages and the decisions needed |
+| Finance | 2 to 3 | Income vs budget, expenses, cash and reserves |
+| Programs and impact | 2 | Activity against targets, service numbers, outcomes |
+| People | 1 | Staff and volunteer numbers, vacancies, wellbeing items |
+| Risk | 1 | Top risks, changes and actions |
+| Compliance | 1 | ACNC, grant reporting, insurance and policy reviews |
+| Decisions | 1 | Each decision with the recommendation |
+
+Our guide on [what to include in a board presentation](/blog/what-to-include-in-a-board-presentation) has more detail on each section.
+
+## Linking charts from Google Sheets
+
+1. Keep your finance and program data in a Google Sheets file with one tab per topic.
+2. Build each chart in Sheets first (Insert > Chart).
+3. In Slides, go to Insert > Chart > From Sheets, choose the file and chart, and keep "Link to spreadsheet" ticked.
+4. Before each meeting, update the Sheets data, then click Update on each linked chart in Slides (or use Tools > Linked objects to update all at once).
+
+This keeps the numbers consistent between the treasurer's spreadsheet and the board pack. For chart setup tips, see our guide to [making a chart in Google Sheets](/blog/chart-in-google-sheets).
+
+::bars Income vs budget by quarter, percent of budget (illustrative) | Q1 92 | Q2 98 | Q3 104* | Q4 96
+
+::pair Avoid: Pasting screenshots of spreadsheets into slides, where nobody can check or update the numbers. | Prefer: Linking charts from one Google Sheets file and updating them before every meeting.
+
+## The compliance slide
+
+Charities registered with the Australian Charities and Not-for-profits Commission (ACNC) have ongoing obligations. A simple tracker table keeps the board aware of them:
+
+- **Annual Information Statement.** Generally due within six months of the end of your reporting period, so 31 December for a 30 June year end.
+- **Annual financial report.** Required for medium and large charities, with review or audit depending on size.
+- **Changes to details.** Updates to responsible people or governing documents notified to the ACNC within the required timeframes.
+- **Grant acquittals** and funder reports, with due dates.
+- **Insurance renewals and policy reviews.**
+
+Check current requirements and size thresholds on the ACNC website, as they can change. This article is general information, not legal or accounting advice.
+
+> A board pack should make the next decision easy. If directors finish reading and do not know what they are being asked to approve, the pack has not done its job.
+
+::image /photos/nfp-board-report-google-slides-australia.webp | Volunteer directors read board packs between other commitments, so a short, consistent structure matters
+
+## Design tips for volunteer boards
+
+- **Headlines that state the point.** "Cash reserves cover 4.2 months of operating costs" is better than "Reserves".
+- **One chart per slide.** Big enough to read on a tablet.
+- **Traffic-light status** for program targets and compliance items, with text labels so it works for color-blind readers.
+- **A consistent theme.** Set fonts and colors once in Slide > Edit theme. Our guide to a [Google Slides template for your brand](/blog/google-slides-template-for-your-brand) explains how.
+- **Appendix for detail.** Full financial statements and reports go at the back or in linked documents.
+
+For the annual version presented to members, our [nonprofit annual report presentation](/blog/nonprofit-annual-report-presentation) guide covers the story side.
+
+### Set up the workflow
+
+A board pack is only as good as the process behind it. A simple monthly routine works for most charities:
+
+1. The treasurer or finance officer updates the Google Sheets data by a set date.
+2. The CEO or executive officer updates the program and risk slides.
+3. Linked charts are refreshed and the pack is shared with directors one week before the meeting.
+4. Directors add comments on slides instead of long email threads.
+5. After the meeting, a copy is saved as a PDF in the board records folder.
+
+### Access and privacy
+
+Share the pack with named directors rather than "anyone with the link", and remove access when directors leave the board. Keep personal information about clients, donors or staff out of the slides unless the board needs it for a decision.
+
+### Measure impact clearly
+
+Program slides are where many board packs become vague. Pick a small set of measures for each program, show them against targets with a short explanation and keep the same measures every month. If outcome data is only available yearly, show activity measures monthly and outcomes when they arrive, clearly labeled. The same structure makes grant acquittals and annual reports easier to prepare.
+
+## Get a board report template built
+
+Hashtarg designs Google Slides board report templates for Australian charities and not-for-profits, with linked Sheets charts, compliance trackers and a clean theme your team can reuse every meeting. Explore our [Google Slides presentation service](/google-slides-presentation) or [request a quote](/get-a-quote?service=Google%20Slides).`,
+    faq: ['Why use Google Slides for a not-for-profit board report? | It is easy to share by link, supports comments and version history, links charts from Google Sheets and costs little for organizations already using Google Workspace.', 'When is the ACNC Annual Information Statement due? | Generally within six months of the end of the charity reporting period, so 31 December for a 30 June year end. Check the ACNC website for your charity.', 'How do linked charts work in Google Slides? | Insert a chart from Google Sheets with linking turned on. When the Sheets data changes, click Update on the chart in Slides to refresh it.', 'How long should a board report be? | Many boards work well with 8 to 12 slides plus an appendix. Keep each slide focused on one point and end with clear decisions.'],
+  },
+  {
+    slug: 'client-portal-australia', t: 'Client portal for Australian businesses: cost, privacy and features', c: 'Web portals', d: '2026-12-31', art: 'tools', svc: 'Web portals', img: '/photos/client-portal-australia.webp', alt: 'Laptop on a dark desk showing a report with a blue column chart and a donut chart',
+    s: 'A client portal for Australian businesses: typical AUD build costs, Privacy Act and data breach points, onshore hosting and the features clients use.',
+    key: ['A client portal gives customers one secure place for documents, reports, invoices and requests.', 'Typical custom builds range from about AU$8,000 for a focused portal to $40,000 or more for complex systems.', 'Privacy obligations depend on your business; the Privacy Act generally applies above $3 million turnover and to some smaller businesses, such as health service providers.', 'Many businesses choose Australian cloud regions for hosting to keep client data onshore.', 'Start with three or four features clients use every week, then grow the portal from real feedback.'],
+    body: `Australian service businesses (accounting and bookkeeping firms, property managers, consultants, agencies, NDIS and health providers, builders) all share one problem: client information is spread across email, shared drives and phone calls. A client portal puts it in one secure place, with a login for each client.
+
+This guide covers what a client portal is, what it typically costs in Australia, the privacy points to consider and which features matter most. If you are new to the idea, start with our explainer on [what a client portal is](/blog/what-is-a-client-portal).
+
+## What a client portal does
+
+A portal is a private website where each client logs in and sees only their own information:
+
+- **Documents.** Upload and download files instead of emailing attachments.
+- **Reports and dashboards.** Monthly reports, project status or performance dashboards.
+- **Invoices and payments.** View invoices and pay online.
+- **Requests and approvals.** Submit requests, approve quotes or sign off work.
+- **Messages.** Keep conversations attached to the right client and job.
+
+## Typical costs in AUD
+
+| Option | Typical cost (AUD) | Best for |
+| Off-the-shelf portal software | $20 to $100+ per user or client per month | Standard needs, fast setup |
+| Configured platform (for example on Microsoft 365) | $5,000 to $15,000 setup | Teams already on Microsoft tools |
+| Custom portal, focused scope | $8,000 to $25,000 | Specific workflows, branded experience |
+| Custom portal, complex | $25,000 to $60,000+ | Integrations, dashboards, many user types |
+
+These are typical ranges, not quotes, and exclude GST. Hosting and support are ongoing costs, often a few hundred dollars per month for a small portal.
+
+::bars Features clients use most in a portal (illustrative) | Messages 35 | Approvals 45 | Invoices 60 | Reports 75 | Documents 90*
+
+## Privacy and security in Australia
+
+Client portals hold personal and business information, so privacy and security belong in the design from day one. This is general information, not legal advice.
+
+- **The Privacy Act.** The Australian Privacy Principles generally apply to businesses with annual turnover above $3 million, and also to some smaller businesses, including health service providers and businesses that trade in personal information. Check your position with the Office of the Australian Information Commissioner (OAIC).
+- **Notifiable Data Breaches scheme.** Businesses covered by the Privacy Act must assess suspected data breaches and notify affected people and the OAIC when an eligible data breach occurs.
+- **Reform.** Privacy law reform is ongoing, and changes to the small business exemption have been proposed. Build as if the rules apply to you, because good security protects your reputation either way.
+
+### Security features to require
+
+1. Multi-factor authentication for every login
+2. Role-based access so each user sees only their own data
+3. Encryption in transit and at rest
+4. Audit logs of who viewed or downloaded what
+5. Regular backups and a tested restore process
+
+### Australian hosting
+
+Major cloud providers, including Microsoft Azure and Amazon Web Services, offer Australian data center regions. Many businesses choose them so client data stays onshore, which can simplify conversations with clients and regulators.
+
+::pair Avoid: Emailing tax returns, contracts and ID documents as attachments to personal inboxes. | Prefer: Sharing files through a secure portal with multi-factor login and an audit log.
+
+> The best portal is the one clients actually log in to. Make the first screen show what they came for.
+
+::image /photos/client-portal-australia.webp | A good client portal opens on the reports and documents each client needs, not a generic welcome page
+
+## Portal, CRM or both?
+
+A CRM is for your team to manage clients. A portal is for clients to interact with you. Many businesses connect the two. Our article on [client portal vs CRM](/blog/client-portal-vs-crm) explains the difference, and [client portals for CPA firms](/blog/client-portal-for-cpa-firms) shows how accounting practices use them; the same ideas apply to Australian tax and BAS agents.
+
+## How to plan your portal
+
+1. List the five most common client requests by phone or email.
+2. Choose the three or four features that remove most of them.
+3. Decide user types: clients, staff, admins, maybe partners.
+4. Map integrations, such as Xero, Microsoft 365, your CRM or Power BI.
+5. Agree privacy and security requirements before design starts.
+6. Launch with a small group of clients and improve from their feedback.
+
+### Measure adoption
+
+After launch, track a few simple numbers: how many clients log in each month, how many files are shared through the portal instead of email and how many requests come through the portal. If adoption is low, the cause is usually the first screen, the login process or a feature that does not match what clients need. Small changes, such as a clearer welcome email or a single sign-in link, often make a big difference.
+
+### Plan for support
+
+A portal needs an owner inside your business. Someone should handle client access requests, answer how-to questions and review user lists every quarter. Agree with your developer what ongoing support, hosting and updates are included, so the portal stays secure after launch.
+
+### Typical timeline
+
+A focused custom portal often takes six to twelve weeks from scoping to launch, depending on integrations and the number of user types. A sensible plan is two to three weeks for scoping and design, four to six weeks for building and testing, then a pilot with a small group of clients before the full launch.
+
+## Get a client portal built
+
+Hashtarg builds secure custom client portals for Australian businesses, with document sharing, dashboards, approvals and integrations with Microsoft 365, Xero and Power BI. We can host in Australian cloud regions and design around your privacy obligations. Explore our [custom web portals service](/custom-web-portals), see the [portfolio](/portfolio) or [request a quote](/get-a-quote?service=Web%20portals).`,
+    faq: ['How much does a client portal cost in Australia? | Off-the-shelf tools often cost $20 to $100 or more per user per month. Custom portals typically range from about $8,000 for a focused build to $40,000 or more for complex systems, excluding GST.', 'Does the Privacy Act apply to my client portal? | It generally applies to businesses with turnover above $3 million and to some smaller ones, such as health service providers. Check the OAIC small business guidance or ask a legal adviser.', 'Can my client portal data be hosted in Australia? | Yes. Major cloud providers, including Microsoft Azure and AWS, have Australian regions, so portals can be hosted onshore.', 'Can a client portal connect to Xero or Power BI? | Yes. Custom portals can show Power BI dashboards and pull invoice or account data through integrations, depending on the systems and licences involved.'],
+  },
+  {
+    slug: 'grant-application-presentation-australia', t: 'Grant pitch presentation in Australia: present your project to a panel', c: 'Data', d: '2026-12-31', art: 'pitch', svc: 'Data to deck', img: '/photos/grant-application-presentation-australia.webp', alt: 'Bright engineering training lab with test benches, control panels and workstations',
+    s: 'How to build a grant pitch presentation in Australia: structure for assessment panels, budgets in AUD, outcome metrics and data slides that work.',
+    key: ['A grant pitch presentation in Australia should follow the assessment criteria in the grant guidelines, in the same order.', 'Panels fund outcomes: show the problem, the project, the budget and the measurable results.', 'Present the budget in AUD, split by year and category, and match it exactly to your written application.', 'Use data slides to show market need, project milestones and how you will measure impact.', 'Check program status on business.gov.au or the state portal; some programs pause or change rounds.'],
+    body: `Australian businesses, researchers and community groups compete for a wide range of grants: Commonwealth programs listed on business.gov.au and GrantConnect, state government funds, industry programs and philanthropic foundations. Most applications are written, but many competitive rounds include an interview, pitch or presentation stage. That is where a clear deck can make the difference.
+
+This guide covers how to structure a grant pitch presentation, how to present the budget and data and what assessment panels look for. Always follow the program's grant guidelines first; they override any general advice.
+
+## Check the program first
+
+Grant programs change often. Rounds open and close, eligibility changes and some programs pause. For example, the Commonwealth Industry Growth Program offers early-stage commercialisation grants of $50,000 to $250,000 for eligible SMEs, but applicants must first receive an Advisory Service report, and at the time of writing the program page showed new grant applications as paused. Always check the current status on business.gov.au or the relevant state portal before you plan.
+
+Also remember that the R&D Tax Incentive is not a grant. It is a tax offset administered by the Department of Industry, Science and Resources and the ATO, with its own registration rules.
+
+## Structure around the assessment criteria
+
+Grant guidelines publish assessment criteria, often with weightings. Build the presentation around them.
+
+| Typical criterion | What to show | Slide format |
+| Need and opportunity | The problem and who it affects | Data chart with a source |
+| Project design | What you will do, step by step | Phased timeline |
+| Capacity and capability | Team, partners, facilities | Team grid and partner logos only with permission |
+| Budget and value | Costs by category and year | Clear table matching the application |
+| Outcomes and impact | Measurable results | Targets with baselines |
+| Risk | What could go wrong and your plan | Short risk table |
+
+If a criterion is weighted 40%, give it roughly 40% of your time.
+
+## Present the budget clearly
+
+Panels look closely at budgets. On the slide:
+
+- Show totals in AUD, by year and by category (staff, equipment, contractors, other)
+- Separate grant funds from your own contribution if co-funding is required
+- Keep every figure identical to the written application
+- State whether figures include or exclude GST, in line with the guidelines
+
+::bars Project budget by category, percent of total (illustrative) | Other 10 | Equipment 20 | Contractors 25 | Staff 45*
+
+::pair Avoid: A budget slide with a single total and no breakdown. | Prefer: A table by category and year, matching the application exactly, with your co-contribution shown.
+
+## Make the data do the work
+
+Data slides turn a good idea into a fundable project:
+
+1. **Need.** Show the size of the problem with a sourced chart, such as industry data or your own customer research.
+2. **Baseline.** Where things stand today, in numbers.
+3. **Milestones.** What will be delivered and when, on a simple timeline.
+4. **Outcomes.** Targets against the baseline, with how you will measure them.
+
+Each data slide needs a headline that states the conclusion. Our guide on [how to choose the right chart](/blog/choose-the-right-chart) helps you pick the form, and [telling a story with a spreadsheet](/blog/tell-a-story-with-a-spreadsheet) shows how to turn analysis into a message.
+
+> Panels fund outcomes, not activities. Every slide should connect back to what will be different when the project is finished.
+
+::image /photos/grant-application-presentation-australia.webp | Commercialisation and research grants often fund equipment, prototypes and testing, so show exactly what each dollar delivers
+
+## Presentation tips for panels
+
+- **Open with the outcome.** "This project will cut processing time for regional growers by half" is a stronger first line than company history.
+- **Keep it short.** Panels often run tight schedules. Rehearse to the time limit.
+- **Bring the delivery lead.** Panels want to hear from the person who will run the project.
+- **Prepare for budget questions.** Know every line and why it is needed.
+- **Follow the format rules.** Some panels set slide limits or ban extra materials.
+
+For investor-style decks that run alongside a grant, see our [Australian pitch deck](/blog/pitch-deck-australia) guide. For the opening slide, our [executive summary slide](/blog/executive-summary-slide) guide shows a clean format.
+
+This article is general information. Check eligibility and rules in the official grant guidelines and seek professional advice where needed.
+
+### Show your capacity to deliver
+
+Panels worry about projects that start well and stall. Reduce that worry with evidence: the delivery lead and their experience, any partners with letters of support, the facilities or equipment you already have and similar projects you have completed. A simple slide with a phased timeline and named owners for each phase shows you have thought about delivery, not only funding.
+
+### Reuse the work
+
+Much of the material in a grant pitch is reusable. A clean budget table, a project timeline and well-sourced need data can support future grant rounds, investor decks and board reports. Keep the source files organized so you can update them quickly for the next opportunity.
+
+### Build the deck from the application
+
+Start from your written application, not a blank slide. Take each assessment criterion, pull the strongest evidence and numbers from your answer, and turn them into one or two slides. This keeps the presentation consistent with what assessors have already read, and it is much faster than writing new content. Use the same figures, project names and milestones in both documents, and keep a single spreadsheet as the source for all budget and outcome numbers.
+
+## Turn your project data into a fundable pitch
+
+Hashtarg turns project plans, budgets and research data into clear grant pitch presentations for Australian businesses, research teams and community organizations. We build data slides, timelines and budget tables that match your application exactly. See our [raw data to boardroom deck](/raw-data-to-boardroom-deck) service or [request a quote](/get-a-quote?service=Data%20to%20deck).`,
+    faq: ['Do Australian grant programs require a presentation? | Many are assessed on written applications only, but competitive rounds sometimes include an interview or pitch stage. The grant guidelines will say.', 'How should I show the budget in a grant presentation? | Show totals in AUD by category and year, separate grant funds from your contribution and keep every figure identical to the written application.', 'Is the R&D Tax Incentive a grant? | No. It is a tax offset for eligible R&D activities, with its own registration process. It is separate from grant programs.', 'Where can I find Australian government grants? | Commonwealth opportunities are listed on business.gov.au and GrantConnect. States and territories publish their own programs on government websites.'],
+  },
+  {
+    slug: 'dax-formulas-for-beginners', t: 'DAX formulas for beginners: the 12 Power BI functions to learn first', c: 'Power BI', d: '2026-12-31', art: 'rule', svc: 'Power BI', img: '/photos/dax-formulas-for-beginners.webp', alt: 'Close-up of colorful programming code on a dark computer screen',
+    s: 'DAX formulas for beginners: learn measures vs calculated columns and the 12 Power BI DAX functions to master first, with plain-English examples you can copy.',
+    key: ['DAX is the formula language of Power BI, and most reports need only a small set of functions.', 'Use measures for totals and ratios that respond to filters; use calculated columns sparingly for row-level labels.', 'CALCULATE is the most important DAX function: it changes the filter context of a calculation.', 'Use DIVIDE instead of the slash operator to avoid errors when the denominator is zero.', 'Variables (VAR and RETURN) make long formulas easier to read, test and maintain.'],
+    body: `DAX (Data Analysis Expressions) is the formula language behind Power BI, Analysis Services and Power Pivot in Excel. It looks a bit like Excel formulas, which makes it feel familiar, but it works on tables and filters rather than cells. That difference confuses many beginners.
+
+The good news: you do not need hundreds of functions. A dozen will cover most business reports. This guide explains the one concept you must understand, then the 12 DAX functions to learn first, with examples.
+
+## The key idea: filter context
+
+In Excel, a formula points at cells. In DAX, a measure is calculated again for every cell of a visual, using whatever filters apply there: the row of a table, a slicer selection, a chart bar. That set of filters is called the **filter context**.
+
+So one measure, Total Sales = SUM(Sales[Amount]), shows the total for each month in a line chart, each region in a table and the grand total in a card, without any changes. Once you understand this, DAX starts to make sense.
+
+## Measures vs calculated columns
+
+| | Measure | Calculated column |
+| Calculated | At query time, for each visual cell | At refresh, for each row |
+| Stored in the model | No, only the formula | Yes, increases model size |
+| Responds to slicers | Yes | Only through the rows it filters |
+| Typical use | Totals, ratios, comparisons | Labels, categories, keys |
+| Example | Profit Margin % | Customer Size band |
+
+Rule of thumb: if you want to aggregate it, write a measure. If you want to slice or filter by it, consider a column, ideally created in Power Query instead.
+
+::pair Avoid: Creating a calculated column for every total and ratio in the report. | Prefer: Writing measures for totals and ratios, and keeping columns for labels you filter by.
+
+## The 12 DAX functions to learn first
+
+### Aggregations
+
+1. **SUM.** Total Sales = SUM(Sales[Amount])
+2. **AVERAGE.** Average Order = AVERAGE(Sales[Amount])
+3. **COUNTROWS.** Orders = COUNTROWS(Sales). Counting rows of a table is often clearer than counting a column.
+4. **DISTINCTCOUNT.** Customers = DISTINCTCOUNT(Sales[CustomerID])
+
+### Safe math
+
+5. **DIVIDE.** Margin % = DIVIDE([Profit], [Total Sales]). It returns blank (or a value you choose) instead of an error when the denominator is zero.
+
+### Changing filters
+
+6. **CALCULATE.** The most important function in DAX. It evaluates an expression with modified filters: West Sales = CALCULATE([Total Sales], Region[Name] = "West")
+7. **FILTER.** Returns a filtered table, often used inside CALCULATE for more complex conditions: Big Orders = CALCULATE([Orders], FILTER(Sales, Sales[Amount] > 1000))
+8. **ALL.** Removes filters, which is how you calculate shares of a total: Share of Total = DIVIDE([Total Sales], CALCULATE([Total Sales], ALL(Product)))
+
+### Row-by-row calculations
+
+9. **SUMX.** Iterates row by row, then sums: Revenue = SUMX(Sales, Sales[Qty] * Sales[Unit Price])
+10. **RELATED.** Brings a value from a related table into a row calculation, for example RELATED(Product[Category]) inside a calculated column on the Sales table.
+
+### Logic and dates
+
+11. **IF and SWITCH.** Status = IF([Margin %] < 0.2, "Below target", "On target"). SWITCH(TRUE(), ...) handles several conditions more cleanly than nested IFs.
+12. **TOTALYTD.** Sales YTD = TOTALYTD([Total Sales], 'Date'[Date]). Time intelligence needs a proper date table; see our [Power BI time intelligence](/blog/power-bi-time-intelligence) guide.
+
+::bars How often each function family appears in typical business reports (illustrative) | Logic 40 | Iterators 45 | Time intelligence 60 | CALCULATE and filters 80 | Aggregations 95*
+
+## Write cleaner DAX with variables
+
+Variables store an intermediate result so you can reuse it and read the formula top to bottom:
+
+Sales Growth % =
+VAR CurrentSales = [Total Sales]
+VAR PriorSales = CALCULATE([Total Sales], SAMEPERIODLASTYEAR('Date'[Date]))
+RETURN DIVIDE(CurrentSales - PriorSales, PriorSales)
+
+Variables are also faster, because each one is calculated once.
+
+> Build measures on top of measures. Write Total Sales once, then reuse it in margin, growth and share measures. If the definition changes, you fix it in one place.
+
+::image /photos/dax-formulas-for-beginners.webp | DAX looks like code, but most business reports rely on a dozen functions used consistently
+
+## Beginner habits that save time
+
+- **Use a measures table.** Keep all measures in one place, grouped in display folders.
+- **Name measures clearly.** "Sales YTD" beats "Measure 7".
+- **Format as you go.** Set currency, percent and decimal places on each measure.
+- **Fix the model first.** Many DAX problems are really model problems. A clean star schema makes formulas simpler; our [Power BI star schema](/blog/power-bi-star-schema) guide explains why.
+- **Test with a table visual.** Put the measure next to its inputs by month to check the logic.
+
+If your report is slow, inefficient DAX is a common cause. Our guide on [fixing a slow Power BI report](/blog/power-bi-report-slow-fix) covers the usual culprits. Coming from spreadsheets? Read [Power BI vs Excel](/blog/power-bi-vs-excel) to see where DAX fits.
+
+### A simple learning path
+
+Learn DAX in this order: aggregations, then DIVIDE, then CALCULATE with simple filters, then ALL for percent of total, then iterators such as SUMX, then time intelligence. Build each measure on a small, clean model and check the result in a table visual before moving on. Most people become comfortable with everyday business measures within a few weeks of regular practice.
+
+### Document your measures
+
+Add a description to each measure in the Properties pane, explaining what it calculates in plain words. Descriptions appear when users hover over the field, which helps report builders choose the right measure. For larger models, keep a short measure list in a shared document as well, with the business definition next to each DAX formula. Good documentation is the difference between a model only one person understands and a model a whole team can use.
+
+## Need help with DAX or a full report?
+
+Hashtarg builds Power BI reports and data models for teams worldwide, with clean DAX measures, documented logic and dashboards that answer real business questions. We can also review and fix an existing report. Explore our [Power BI data analysis service](/data-analysis-power-bi) or [request a quote](/get-a-quote?service=Power%20BI).`,
+    faq: ['What is DAX in Power BI? | DAX (Data Analysis Expressions) is the formula language used in Power BI, Analysis Services and Power Pivot to create measures, calculated columns and calculated tables.', 'What is the difference between a measure and a calculated column? | A measure is calculated at query time and responds to filters in each visual. A calculated column is calculated row by row at refresh and stored in the model.', 'Which DAX function should I learn first? | Start with SUM and DIVIDE, then learn CALCULATE, which changes the filter context of a calculation and underpins most advanced measures.', 'Is DAX hard to learn? | The basics are quick to learn if you know Excel. The harder part is understanding filter context, which comes with practice on real reports.'],
+  },
+  {
+    slug: 'power-bi-star-schema', t: 'Power BI star schema: how to model data for fast, accurate reports', c: 'Power BI', d: '2026-12-31', art: 'rule', svc: 'Power BI', img: '/photos/power-bi-star-schema.webp', alt: 'Blue fiber optic cables plugged neatly into a network patch panel',
+    s: 'Power BI star schema explained: fact and dimension tables, relationships, date tables and why a star schema makes reports faster and more accurate.',
+    key: ['A star schema organizes data into fact tables (events and numbers) and dimension tables (descriptions you filter by).', 'Relationships should usually be one-to-many, from dimension to fact, with single-direction filtering.', 'A dedicated date table, marked as the date table, is essential for time intelligence.', 'Star schemas make DAX simpler, reports faster and numbers easier to trust than one wide flat table.', 'Most modeling work happens in Power Query before data reaches the model.'],
+    body: `Most Power BI problems that look like DAX problems are actually data model problems. Numbers that do not add up, slicers that do not filter, reports that take ages to load: very often the cause is how the tables are arranged. The fix is a well-known pattern called the star schema.
+
+This guide explains what a star schema is, how to build one in Power BI and the mistakes that break it. Microsoft's own guidance recommends star schema design for Power BI semantic models, and once you see why, you will rarely build a model any other way.
+
+## What is a star schema?
+
+A star schema has two kinds of tables:
+
+- **Fact tables** record events or transactions: sales, orders, invoices, website sessions, support tickets. They are long (many rows) and mostly contain numbers and keys.
+- **Dimension tables** describe the things involved in those events: customers, products, dates, regions, staff. They are shorter and contain the text you filter and group by.
+
+Draw the model and the fact table sits in the middle, with dimensions around it like the points of a star.
+
+| | Fact table | Dimension table |
+| Example | Sales | Product, Customer, Date |
+| Rows | Many (thousands to millions) | Fewer |
+| Columns | Keys and numeric values | Descriptive attributes |
+| Used for | Measures (SUM, COUNT) | Slicers, rows, axes, filters |
+| Grain | One row per event | One row per item |
+
+## Why it matters
+
+- **Simpler DAX.** Measures work naturally when filters flow from dimensions to facts.
+- **Faster reports.** The engine compresses narrow tables well and handles star relationships efficiently.
+- **Correct totals.** Each fact is counted once, at a clear grain.
+- **Easier to extend.** Add a new fact table, such as Budget, and connect it to the same dimensions.
+
+::bars Typical effect of moving from one flat table to a star schema (illustrative) | Model size 60 | Visual load time 55 | Measures needed 70 | Trust in numbers 95*
+
+::pair Avoid: One huge flat table with every column from every system, repeated on every row. | Prefer: A narrow fact table connected to clean dimension tables for date, product, customer and region.
+
+## How to build a star schema in Power BI
+
+1. **Identify the facts.** What events are you measuring? Each type of event with its own grain becomes a fact table.
+2. **Identify the dimensions.** What do people want to filter and group by? Each becomes a dimension table.
+3. **Shape in Power Query.** Split wide source tables into facts and dimensions, remove duplicate rows in dimensions and make sure each dimension has a unique key.
+4. **Create a date table.** Build a continuous calendar covering all dates in your facts, add Year, Month, Quarter and financial year columns, then use Mark as date table.
+5. **Create relationships.** In Model view, connect each dimension key to the matching fact column: one-to-many, single direction, from dimension to fact.
+6. **Hide keys.** Hide foreign key columns in fact tables so report builders use dimension fields instead.
+7. **Write measures on the fact tables.** Total Sales, Orders, Average Order Value.
+
+> The grain of a fact table is a promise: "one row equals one sale line". Write it down. Most double counting comes from breaking that promise.
+
+::image /photos/power-bi-star-schema.webp | Like a tidy patch panel, a star schema gives every connection a clear path, so filters flow where you expect
+
+## Common mistakes
+
+### Bi-directional relationships everywhere
+
+Two-way filtering can seem to fix a slicer problem, but it creates ambiguity and slows reports. Keep single-direction relationships by default and use bi-directional filtering only when you understand why it is needed.
+
+### Many-to-many by accident
+
+If a "dimension" has duplicate keys, Power BI creates a many-to-many relationship. Fix the dimension in Power Query so each key is unique.
+
+### Using dates from the fact table
+
+Slicing by the Order Date column in the fact table breaks time intelligence. Always use the date table.
+
+### Snowflaking too far
+
+Splitting Product into Product, Subcategory and Category tables (a snowflake) works but adds complexity. For most reports, flatten those into one Product dimension.
+
+## Multiple fact tables
+
+Real models often have several facts, such as Sales, Budget and Inventory, sharing dimensions like Date and Product. These shared dimensions (sometimes called conformed dimensions) let you compare facts side by side, for example actual vs budget by month and product. If facts have different grains (daily sales, monthly budget), connect the coarser one at the right level, often through month columns in the date table.
+
+## Next steps
+
+With a clean model, DAX becomes much easier; start with our guide to [DAX formulas for beginners](/blog/dax-formulas-for-beginners). If your current report is slow, [fixing a slow Power BI report](/blog/power-bi-report-slow-fix) is the next read, and [connecting Excel to Power BI](/blog/connect-excel-to-power-bi) helps when your sources are spreadsheets.
+
+### Check your model in five minutes
+
+Open Model view and ask: does every relationship go from a dimension (one side) to a fact (many side)? Is there exactly one date table, marked as such? Are any relationships bi-directional or many-to-many without a clear reason? Are keys hidden in fact tables? If the answer to all four is right, the model is in good shape.
+
+### Name things for business users
+
+Rename tables and columns to plain business terms, such as Customer, Product and Order Date, instead of system names like DIM_CUST_01. Report builders and viewers see these names in the field list and in visuals.
+
+## Get a Power BI model built properly
+
+Hashtarg designs Power BI data models and dashboards for teams worldwide, starting with a clean star schema, a proper date table and documented measures, so reports stay fast and accurate as data grows. We also review and rebuild existing models. Explore our [Power BI data analysis service](/data-analysis-power-bi) or [request a quote](/get-a-quote?service=Power%20BI).`,
+    faq: ['What is a star schema in Power BI? | A star schema is a data model design with fact tables holding events and numbers, connected to dimension tables holding the descriptions you filter by, such as date, product and customer.', 'Why is a star schema better than a flat table? | It usually makes the model smaller, reports faster, DAX simpler and totals more reliable, because each fact is stored once at a clear grain.', 'Should Power BI relationships be one-way or two-way? | Use one-to-many, single-direction relationships from dimension to fact by default. Use bi-directional filtering only for specific needs you understand.', 'Do I need a separate date table in Power BI? | Yes, for reliable time intelligence. Create a continuous date table, add the columns you need and mark it as the date table.'],
+  },
+  {
+    slug: 'power-bi-row-level-security', t: 'Power BI row-level security (RLS): a step-by-step setup guide', c: 'Power BI', d: '2026-12-31', art: 'tools', svc: 'Power BI', img: '/photos/power-bi-row-level-security.webp', alt: 'Hundreds of silver metal keys hanging together on rings',
+    s: 'Set up Power BI row-level security step by step: static and dynamic RLS with USERPRINCIPALNAME, testing with View as and the workspace role trap.',
+    key: ['Row-level security (RLS) in Power BI limits which rows of data each user can see in the same report.', 'Static RLS uses fixed filters per role; dynamic RLS uses USERPRINCIPALNAME() and a security table.', 'Test roles in Power BI Desktop and in the service with View as before sharing.', 'RLS applies to workspace Viewers and app or shared-report users, not to workspace Admins, Members or Contributors.', 'Filters on dimension tables flow to facts, so a clean star schema makes RLS simple and reliable.'],
+    body: `Many organizations want one Power BI report that everyone can use, but each person should see only their own data: a regional manager sees their region, a sales rep sees their accounts, a client sees only their company. Building separate reports for each audience is slow and error-prone. Row-level security (RLS) solves this inside a single semantic model.
+
+This guide explains how RLS works, how to set up static and dynamic roles step by step and the common mistakes that leave data exposed.
+
+## How RLS works
+
+RLS uses **roles**. Each role has a DAX filter on one or more tables. When a user opens the report, Power BI applies the filters of the roles they belong to, and they only see rows that pass. Because filters flow along relationships, a filter on a Region dimension automatically restricts the Sales fact table too.
+
+| Type | How it works | Best for |
+| Static RLS | Fixed filter per role, such as Region = "West" | A small number of stable groups |
+| Dynamic RLS | Filter uses the signed-in user's email and a security table | Many users, frequent changes |
+
+## Static RLS step by step
+
+1. In Power BI Desktop, go to **Modeling > Manage roles**.
+2. Create a role, for example "West".
+3. Select the Region table and add a filter, such as [Region] = "West". Newer versions of Desktop offer a simple filter editor as well as a DAX editor.
+4. Repeat for each role.
+5. Use **Modeling > View as** and pick a role to check the report shows only the right data.
+6. Publish to the Power BI service.
+7. In the workspace, open the semantic model's **Security** settings and add users or, better, security groups to each role.
+
+## Dynamic RLS step by step
+
+Dynamic RLS scales better. Instead of one role per region, you have one role that looks up each user.
+
+1. **Create a security table** with two columns: UserEmail and the key they may see, such as RegionID. One row per user per allowed region.
+2. **Relate it** to the Region dimension (security table to dimension), so filters flow from security table to Region to Sales. Depending on direction, you may need to enable the relationship's "Apply security filter in both directions" option; test carefully.
+3. **Create one role**, for example "Users by region", with a filter on the security table: [UserEmail] = USERPRINCIPALNAME()
+4. **Test** with View as, choosing "Other user" and entering an email from the table.
+5. **Publish**, then add everyone (or a security group) to that role.
+
+Now access is managed by editing rows in the security table, not by changing the model.
+
+::pair Avoid: Creating one static role per person and editing the model every time someone joins or leaves. | Prefer: A dynamic role driven by a security table you can update from a spreadsheet or HR system.
+
+::bars Admin effort as user numbers grow (illustrative) | Dynamic RLS, 50 users 15 | Dynamic RLS, 500 users 20 | Static RLS, 50 users 60 | Static RLS, 500 users 95*
+
+## The workspace role trap
+
+This is the most important point in this guide: **RLS only applies to users with Viewer access** (and to people who access content through an app or direct share with read permission). Users with the **Admin, Member or Contributor** workspace roles can see all data, regardless of RLS.
+
+So:
+
+- Give report consumers the Viewer role, or share through an app
+- Keep Admin, Member and Contributor roles for the small team that builds content
+- Review workspace access regularly
+
+> Always test RLS as a real viewer account before go-live. If you test while signed in as the workspace admin, you will see everything and assume it works.
+
+::image /photos/power-bi-row-level-security.webp | Row-level security gives each user the right key: one report, but each person opens only their own data
+
+## Testing checklist
+
+- Use View as in Desktop for every role
+- Use **Test as role** in the service's Security settings
+- Sign in with a test Viewer account and check totals
+- Check that card and total values change, not only table rows
+- Check users with no row in the security table see nothing, not everything
+
+## Related features
+
+- **Object-level security (OLS)** hides whole tables or columns, such as salary data, from some roles. It is set up with external tools such as Tabular Editor.
+- **Sharing outside your organization** is possible with guest (Microsoft Entra B2B) users, and RLS applies to them too. For client-facing analytics, compare options in our [web portal vs Power BI](/blog/web-portal-vs-power-bi) guide.
+
+RLS works best on a clean model; see our [Power BI star schema](/blog/power-bi-star-schema) guide. For department-level examples, read [Power BI dashboard examples by department](/blog/power-bi-dashboard-examples-by-department).
+
+### Maintain the security table
+
+For dynamic RLS, treat the security table as an important business list. Keep it in a controlled source, such as a SharePoint list, a database table or a locked spreadsheet with an owner. Agree a process for joiners, movers and leavers, and review the list every quarter. Because the report refreshes from this table, a change in access takes effect at the next refresh.
+
+Use Microsoft Entra security groups for workspace and role membership where possible, so access follows your existing identity processes instead of manual lists in Power BI.
+
+### Performance tips
+
+Keep RLS filters simple. Filter on dimension tables with small, indexed keys rather than on large fact tables, and avoid complex DAX inside role filters. Test report speed while viewing as a role, because some filters that perform well for admins can slow down for restricted users.
+
+## Need secure Power BI reports?
+
+Hashtarg builds Power BI reports with static and dynamic row-level security for multi-region companies, franchises and client-facing analytics, including security tables, testing and documentation. Explore our [Power BI data analysis service](/data-analysis-power-bi) or [request a quote](/get-a-quote?service=Power%20BI).`,
+    faq: ['What is row-level security in Power BI? | Row-level security (RLS) restricts which rows of data each user can see in a report, using roles with DAX filters defined in the semantic model.', 'What is dynamic RLS? | Dynamic RLS uses one role with a filter based on USERPRINCIPALNAME() and a security table that maps each user email to the data they are allowed to see.', 'Why can some users still see all data with RLS? | RLS does not apply to workspace Admins, Members or Contributors. Give report consumers the Viewer role or share through an app.', 'How do I test row-level security? | Use View as in Power BI Desktop, Test as role in the service Security settings, and a real Viewer test account before going live.'],
+  },
+  {
+    slug: 'power-bi-licensing-explained', t: 'Power BI licensing explained: Free vs Pro vs Premium Per User vs Fabric', c: 'Power BI', d: '2026-12-31', art: 'tools', svc: 'Power BI', img: '/photos/power-bi-licensing-explained.webp', alt: 'Row of black server racks with red and blue cables in a data center',
+    s: 'Power BI licensing explained for 2027: Free, Pro, Premium Per User and Fabric capacity, who needs which licence and how to choose for your team.',
+    key: ['Power BI Desktop is free; licences matter when you share and collaborate in the Power BI service.', 'Pro is the standard licence for creating and sharing; Microsoft lists it at US$14 per user per month, paid yearly.', 'Premium Per User (US$24 per user per month) adds larger models, more refreshes and advanced features.', 'Fabric capacity of F64 or larger lets free users view shared content, which can suit large viewer audiences.', 'Prices vary by country and change over time, so check the Microsoft pricing page before you budget.'],
+    body: `Power BI licensing confuses almost everyone at first. Desktop is free, the service has several licence types, and capacity options sit on top. Choose wrongly and you either pay for features you never use or discover your colleagues cannot open the report you just shared.
+
+This guide explains each option in plain words, who needs which licence and how to pick the right setup for a small team, a growing company or a large organization. Prices quoted are Microsoft's US list prices at the time of writing; prices differ by country and change, so check the official Power BI pricing page for your region.
+
+## The building blocks
+
+### Power BI Desktop (free)
+
+A free Windows application for building reports and data models. Anyone can download it and build reports on their own computer. Licences only matter once you publish and share.
+
+### Free licence (Microsoft Fabric free)
+
+Lets a user sign in to the service and use their personal My workspace. On its own it does not let them share content with others, or view shared content unless that content sits in a large enough capacity.
+
+### Power BI Pro
+
+The standard licence for business users. Pro users can publish to shared workspaces, share reports and dashboards and collaborate with other Pro users. Microsoft lists Pro at US$14 per user per month, paid yearly. Pro is also included in Microsoft 365 E5.
+
+### Premium Per User (PPU)
+
+Everything in Pro plus Premium features for each licensed user: larger semantic models, more frequent scheduled refreshes, deployment pipelines and other advanced capabilities. Listed at US$24 per user per month, paid yearly. Content in a PPU workspace can only be viewed by other PPU users.
+
+### Fabric capacity (F SKUs)
+
+An organization buys capacity rather than per-user licences for viewing. With capacity of **F64 or larger**, users with a free licence can view content shared from that capacity. Smaller F SKUs give access to Fabric workloads but still require viewers to have Pro or PPU for Power BI content. Report creators and publishers still need Pro or PPU in all cases. Microsoft has been moving capacity customers from the older Power BI Premium P SKUs to Fabric F SKUs. Our [Microsoft Fabric for small business](/blog/microsoft-fabric-for-small-business) guide explains Fabric in more depth.
+
+## Side-by-side comparison
+
+| | Free | Pro | Premium Per User | Fabric F64+ capacity |
+| US list price | 0 | 14 per user per month | 24 per user per month | Capacity price, check Azure |
+| Publish and share | No | Yes | Yes, with PPU users | Creators need Pro or PPU |
+| View shared content | Only from F64+ capacity | Yes | Yes | Free users can view |
+| Max refreshes per day | n/a | 8 | 48 | 48 |
+| Best for | Personal use, viewers on F64+ | Most small and medium teams | Power users needing Premium features | Large viewer audiences |
+
+::bars Monthly licence cost for 20 users at US list prices (illustrative) | All Pro 280 | All PPU 480*
+
+::pair Avoid: Buying Pro for the report author only and assuming colleagues can open shared reports with a free licence. | Prefer: Licensing every viewer with Pro, or placing content in F64 or larger capacity for free-licence viewers.
+
+## How to choose
+
+1. **Fewer than about 100 to 200 users, mostly standard reports:** Pro for everyone who creates or views shared content is usually simplest.
+2. **A few analysts needing larger models or more refreshes:** PPU for those users, but remember PPU content can only be viewed by PPU users.
+3. **Hundreds or thousands of viewers:** compare Pro for everyone with F64 or larger capacity plus Pro for creators. The break-even depends on your local pricing and user count.
+4. **Reports for external customers inside your own app:** look at Power BI Embedded or a custom portal; our [web portal vs Power BI](/blog/web-portal-vs-power-bi) guide compares options.
+
+> Licensing follows the viewer, not only the author. Count everyone who will open a shared report before you choose.
+
+::image /photos/power-bi-licensing-explained.webp | Capacity licences buy shared compute in Microsoft's cloud, while Pro and PPU licences are assigned to each person
+
+## Hidden cost questions
+
+- **Does anyone need data refreshed more than 8 times a day?** That points to PPU or capacity.
+- **Are any models close to the Pro size limit?** Large models may need Premium features.
+- **Do you need guests from other organizations?** Guest users need appropriate licences or capacity too.
+- **Is Pro already included?** Check whether your Microsoft 365 plan, such as E5, includes it.
+
+For the wider budget picture, see our [Power BI dashboard cost](/blog/power-bi-dashboard-cost) guide, and if you are still choosing a platform, read [Power BI vs Tableau](/blog/power-bi-vs-tableau).
+
+### Review licences every year
+
+Teams change, and licence needs change with them. Once a year, check who actually uses Power BI, who publishes content and who only views reports. Remove licences from people who no longer use them, and look again at capacity if your viewer audience has grown a lot. The usage metrics reports in the Power BI service help you see which reports and users are active.
+
+### Trials and testing
+
+Microsoft has offered free trials of Pro and Fabric capacity at various times, which can be useful for a proof of concept. Before you commit, run a small pilot with real users and real reports, then count who actually needs to create content and who only needs to view it. That count, more than any feature list, usually decides the right licence model.
+
+## Get the right setup from the start
+
+Hashtarg builds Power BI reports and advises on workspace, sharing and licensing setup so the right people can see the right reports without overspending. Explore our [Power BI data analysis service](/data-analysis-power-bi) or [book a call](/book) to talk through your team size and needs.`,
+    faq: ['Is Power BI free? | Power BI Desktop is free to download and use. To share and collaborate in the Power BI service, users generally need a Pro or Premium Per User licence, unless content sits in F64 or larger capacity.', 'How much does Power BI Pro cost? | Microsoft lists Power BI Pro at US$14 per user per month, paid yearly, at the time of writing. Prices vary by country, so check the official pricing page.', 'What is the difference between Pro and Premium Per User? | PPU includes everything in Pro plus Premium features such as larger models and up to 48 scheduled refreshes a day. PPU content can only be viewed by PPU users.', 'Can free users view Power BI reports? | Yes, if the content is in a workspace on Fabric F64 or larger capacity (or older Premium capacity). Otherwise viewers need Pro or PPU.'],
+  },
+  {
+    slug: 'power-bi-time-intelligence', t: 'Power BI time intelligence: YTD, YoY and rolling 12 months in DAX', c: 'Power BI', d: '2026-12-31', art: 'rule', svc: 'Power BI', img: '/photos/power-bi-time-intelligence.webp', alt: 'Wooden hourglass with blue sand on a dark wooden desk beside stacked books',
+    s: 'Power BI time intelligence made simple: build a date table, then write DAX for year to date, year over year, rolling 12 months and fiscal years.',
+    key: ['Time intelligence in Power BI needs a continuous date table marked as the date table.', 'TOTALYTD, TOTALQTD and TOTALMTD give year, quarter and month-to-date totals in one line.', 'SAMEPERIODLASTYEAR and DATEADD return prior periods for year-over-year comparisons.', 'DATESINPERIOD creates rolling windows such as the last 12 months.', 'Use the year-end argument, such as "6-30", for financial years that do not end on 31 December.'],
+    body: `Almost every business report compares periods: this month vs last month, year to date vs last year, the last 12 months trend. In Power BI, these comparisons are called time intelligence, and DAX has functions that make them short to write. They only work reliably, though, if your model is set up correctly.
+
+This guide shows how to build the date table, then the most useful time intelligence measures with copy-ready DAX, including financial years that end in June, March or September.
+
+## Step 1: build a proper date table
+
+Time intelligence functions need a date table that:
+
+- Contains one row per day, with no gaps
+- Covers every date in your data, usually from the first day of the earliest year to the last day of the latest year
+- Is related to the date column in each fact table
+- Is marked as the date table (select the table, then Table tools > Mark as date table)
+
+You can create one in DAX with a calculated table:
+
+Date = ADDCOLUMNS(CALENDAR(DATE(2022,1,1), DATE(2027,12,31)), "Year", YEAR([Date]), "Month Number", MONTH([Date]), "Month", FORMAT([Date], "mmm"), "Quarter", "Q" & QUARTER([Date]))
+
+Or build it in Power Query, which many teams prefer. Turn off Auto date/time in File > Options so Power BI does not create hidden date tables for every date column.
+
+::pair Avoid: Using the Order Date column from the sales table on your axes and in time intelligence measures. | Prefer: A dedicated, marked date table related to every fact table, used for all date slicers and axes.
+
+## Step 2: the core measures
+
+Start with a base measure, for example Total Sales = SUM(Sales[Amount]). Then build on it.
+
+| Measure | DAX | What it returns |
+| Year to date | TOTALYTD([Total Sales], 'Date'[Date]) | Total from the start of the year to the current date in context |
+| Quarter to date | TOTALQTD([Total Sales], 'Date'[Date]) | Total from the start of the quarter |
+| Month to date | TOTALMTD([Total Sales], 'Date'[Date]) | Total from the start of the month |
+| Same period last year | CALCULATE([Total Sales], SAMEPERIODLASTYEAR('Date'[Date])) | The same dates one year earlier |
+| Previous month | CALCULATE([Total Sales], DATEADD('Date'[Date], -1, MONTH)) | The period shifted back one month |
+
+## Step 3: year-over-year growth
+
+Combine the base and prior year measures with DIVIDE to avoid errors when last year is zero:
+
+Sales YoY % =
+VAR Curr = [Total Sales]
+VAR Prev = CALCULATE([Total Sales], SAMEPERIODLASTYEAR('Date'[Date]))
+RETURN DIVIDE(Curr - Prev, Prev)
+
+Format it as a percentage. In a table by month, it now shows growth for each month against the same month last year.
+
+::bars Sales YoY growth by quarter (illustrative) | Q1 4 | Q2 7 | Q3 5 | Q4 11*
+
+## Step 4: rolling 12 months
+
+Rolling totals smooth out seasonality and show the real trend:
+
+Sales Rolling 12M = CALCULATE([Total Sales], DATESINPERIOD('Date'[Date], MAX('Date'[Date]), -12, MONTH))
+
+Put it on a line chart by month and you get a smooth trend line that is far easier to read than monthly spikes.
+
+> Show the rolling 12-month line alongside monthly bars. Executives can then see both the noise and the trend in one chart.
+
+::image /photos/power-bi-time-intelligence.webp | Time intelligence answers the question every report gets: compared with when?
+
+## Financial years
+
+Many organizations do not use a calendar year. TOTALYTD accepts a year-end date as text:
+
+- Year ending 30 June: TOTALYTD([Total Sales], 'Date'[Date], "6-30")
+- Year ending 31 March: TOTALYTD([Total Sales], 'Date'[Date], "3-31")
+- Year ending 30 September: TOTALYTD([Total Sales], 'Date'[Date], "9-30")
+
+Also add financial year and financial month columns to your date table so slicers and axes follow the same year. For example, a calculated column for a June year end: Financial Year = "FY" & (YEAR([Date]) + IF(MONTH([Date]) >= 7, 1, 0)), which labels 1 July 2026 to 30 June 2027 as FY2027.
+
+## Common problems and fixes
+
+- **Blank or wrong YTD values:** the date table has gaps, is not marked as a date table, or the visual uses the fact table date.
+- **Future months showing flat YTD lines:** limit the date table or add a filter so dates after the last data date are excluded, for example with a "Has data" flag column.
+- **Year-over-year compares partial months:** if the current month is incomplete, compare to the same number of days last year, or exclude the current month.
+- **Slow reports:** time intelligence on a messy model is slow. A clean [Power BI star schema](/blog/power-bi-star-schema) helps, and our guide to [fixing a slow Power BI report](/blog/power-bi-report-slow-fix) covers the rest.
+
+New to DAX? Start with [DAX formulas for beginners](/blog/dax-formulas-for-beginners). For choosing how to show these comparisons, read [Power BI visuals executives actually read](/blog/power-bi-visuals-executives-read).
+
+### Calendar vs fiscal labels
+
+When your organization uses a financial year, label everything clearly. A chart titled "Sales YTD" can mean calendar or fiscal year to date, and readers will assume one or the other. Use titles such as "Sales FY2027 YTD (July to date)" and keep the same naming in measure names. Consistent labels prevent the most common question in finance meetings: why does this number not match the other report?
+
+### Test measures with a check table
+
+Build a simple table visual with Year, Month, Total Sales, Sales YTD and Sales PY side by side. Check a few months by hand against your source data, especially the first month of the year and the year-end month. Ten minutes of checking here catches most errors before anyone sees the report. Keep that check page hidden in the report so you can use it again after model changes.
+
+## Need period comparisons that just work?
+
+Hashtarg builds Power BI reports with clean date tables, financial year logic and tested time intelligence measures, so every YTD and year-over-year number matches your finance team. Explore our [Power BI data analysis service](/data-analysis-power-bi) or [request a quote](/get-a-quote?service=Power%20BI).`,
+    faq: ['What is time intelligence in Power BI? | Time intelligence is a set of DAX functions, such as TOTALYTD, SAMEPERIODLASTYEAR, DATEADD and DATESINPERIOD, that calculate values over periods like year to date or the prior year.', 'Why is my YTD measure not working in Power BI? | The most common causes are a date table with gaps, a date table not marked as the date table, or visuals using the date column from the fact table instead of the date table.', 'How do I calculate year to date for a financial year? | Add the year-end date to TOTALYTD, for example TOTALYTD([Total Sales], Dates[Date], "6-30") for a year ending 30 June, where Dates is your date table.', 'How do I calculate rolling 12 months in DAX? | Use CALCULATE with DATESINPERIOD, for example CALCULATE([Total Sales], DATESINPERIOD(Dates[Date], MAX(Dates[Date]), -12, MONTH)), where Dates is your date table.'],
+  },
+{
+    slug: 'csrd-esg-dashboard-power-bi-europe', t: 'CSRD ESG dashboard in Power BI: a practical guide for Europe in 2027', c: 'Power BI', d: '2026-12-31', art: 'visuals', svc: 'Power BI', img: '/photos/csrd-esg-dashboard-power-bi-europe.webp', alt: 'Row of wind turbines standing in a dry grass field under a cloudy sky',
+    s: 'How to build a CSRD ESG dashboard in Power BI for European companies: scope after the Omnibus, data model, ESRS metrics, audit trail and board-ready visuals.',
+    key: ['After the 2025 Omnibus deal, CSRD reporting applies to far fewer companies, but buyers, banks and investors still ask for ESG data.', 'A Power BI ESG dashboard works best when every metric traces back to a source file, an owner and a calculation note.', 'Separate the data model by topic: energy and emissions, workforce, governance and supply chain.', 'Show progress against targets and baselines, not just raw totals, so the board can act.', 'Keep the dashboard and the published sustainability statement on the same numbers to avoid audit questions.'],
+    body: `Sustainability reporting in Europe changed shape in 2025. The EU Omnibus agreement narrowed the scope of the Corporate Sustainability Reporting Directive (CSRD), yet the questions from customers, lenders and investors did not go away. Whether your company is still in scope or reporting voluntarily, a clear CSRD ESG dashboard in Power BI is one of the most practical ways to keep sustainability data accurate, current and ready for the board.
+
+This guide explains what changed, what a good ESG dashboard contains and how to build one that auditors and directors both trust.
+
+> This article is general information about reporting tools, not legal or accounting advice. Confirm your obligations with your auditor, legal adviser or national authority.
+
+## What the Omnibus changed for CSRD scope
+
+The final Omnibus deal, agreed by the European Parliament and Council in December 2025, raised the CSRD thresholds to companies with more than 1,000 employees and more than €450 million in net turnover. Listed SMEs were removed from scope, and companies in the second wave that remain in scope now report for financial year 2027, with reports published in 2028.
+
+That means many mid-sized European companies are no longer legally required to publish a CSRD report. In practice, many of them still need the data because:
+
+- Large customers in scope ask suppliers for emissions and workforce data
+- Banks use ESG information in lending and green finance decisions
+- Investors and acquirers include sustainability in due diligence
+- Public tenders increasingly score environmental criteria
+
+A dashboard lets you answer those requests from one trusted source instead of a new spreadsheet each time.
+
+## What a CSRD ESG dashboard should show
+
+The European Sustainability Reporting Standards (ESRS) group disclosures into environmental, social and governance topics. EFRAG has been simplifying the standards to reduce the number of datapoints, so check which version applies to your reporting year. A practical dashboard usually covers four pages.
+
+| Page | Typical metrics | Main data sources |
+| Energy and emissions | Scope 1 and 2 emissions, energy use by site, renewable share | Utility bills, meter data, fuel cards |
+| Workforce | Headcount, turnover, training hours, gender pay gap | HR system, payroll |
+| Governance | Policies in place, incidents, training completion | Compliance register, LMS |
+| Supply chain | Supplier assessments, spend by risk category | Procurement and ERP data |
+
+Each page should show the current value, the baseline year, the target and the trend. A raw total of tonnes of CO2e means little to a director. A line showing progress toward a 2030 target means a lot.
+
+::bars Where ESG data usually takes the most effort to collect (illustrative) | Governance 30 | Workforce 45 | Scope 1 and 2 60 | Supply chain 85*
+
+## Building the data model in Power BI
+
+The biggest risk in ESG reporting is not the chart, it is the data behind it. Build the model so every number can be traced.
+
+### 1. Start with a metric register
+
+Create a simple table that lists every metric with its definition, unit, owner, source system, calculation method and reporting frequency. This register becomes a page in the report and the basis of your audit trail.
+
+### 2. Load source data, not typed totals
+
+Use Power Query to pull utility exports, HR extracts and procurement files directly. If a site manager emails a number, store the email or file in a controlled folder and load it from there. Our guide to [automating monthly reports with Power Query](/blog/automate-monthly-reports-power-query) shows the pattern.
+
+### 3. Keep emission factors in their own table
+
+Emission factors change by year and by country. Store them in a dated table and join them in the model, so recalculating a past year uses the factor that applied then.
+
+### 4. Add a site and entity dimension
+
+European groups often report across several countries. A clean dimension for legal entity, country and site makes filtering and consolidation reliable.
+
+::pair Avoid: One large spreadsheet where totals are typed in by hand each quarter and no one can say where a number came from. | Prefer: A Power BI model fed by source files, with a metric register that records the owner, method and source of every figure.
+
+::image /photos/csrd-esg-dashboard-power-bi-europe.webp | An ESG dashboard turns site-level energy and emissions data into progress against targets
+
+## Designing ESG visuals the board will read
+
+Sustainability dashboards often fail because they try to show everything. Directors need a few clear answers: are we on track, where are the risks, and what needs a decision?
+
+- **Lead with targets.** Put a small progress bar or bullet chart for each headline target on the first page.
+- **Use consistent units.** Do not mix kilograms and tonnes, or kWh and MWh, across pages.
+- **Show intensity as well as totals.** Emissions per million euros of revenue or per employee helps when the business is growing.
+- **Flag data quality.** A small marker for estimated values is honest and saves questions later.
+- **Use color carefully.** Green for good and red for bad is tempting, but keep it to status only. Our article on [dashboard color best practice](/blog/dashboard-colour-best-practice) explains why.
+
+For more on choosing visuals directors actually read, see [Power BI visuals executives read](/blog/power-bi-visuals-executives-read).
+
+## Keeping the dashboard and the report aligned
+
+If your company publishes a sustainability statement, the dashboard and the report must use the same numbers. Lock each reporting period once it is approved, keep a snapshot table for published values and show any later restatements clearly. That way, the figures the board saw in March still match the figures in the annual report.
+
+A short checklist before each board meeting:
+
+1. Refresh all sources and check the refresh log for errors.
+2. Compare totals with the previous period and investigate large swings.
+3. Confirm estimated values are flagged.
+4. Export the key pages to the board pack, or link the live report for directors with access.
+
+## Get a CSRD-ready ESG dashboard built for your team
+
+Hashtarg designs Power BI dashboards for European companies that need sustainability data they can defend, whether they are in CSRD scope or answering customer and lender requests. We build the data model, the metric register and clear board-level pages in English or your preferred language. Explore our [Power BI dashboard service](/data-analysis-power-bi), see examples in our [portfolio](/portfolio) or [request a quote](/get-a-quote?service=Power%20BI).`,
+    faq: ['Is my company still in CSRD scope after the Omnibus? | Under the December 2025 agreement, CSRD applies to companies with more than 1,000 employees and more than €450 million net turnover, with remaining second-wave companies reporting for financial year 2027. Check your position with your auditor or legal adviser.', 'Can Power BI be used for CSRD reporting? | Power BI is well suited to collecting, modeling and presenting ESG data with a clear audit trail. The formal sustainability statement is usually prepared separately, using the same approved numbers.', 'What data do I need to start an ESG dashboard? | Most companies start with energy bills and meter data for Scope 1 and 2 emissions, HR data for workforce metrics and a simple register of policies and incidents.', 'How long does it take to build an ESG dashboard? | A first version covering energy, emissions and workforce typically takes a few weeks, depending on how clean and accessible the source data is.'],
+  },
+  {
+    slug: 'gdpr-compliant-power-bi-europe', t: 'GDPR compliant Power BI dashboards: a guide for European companies', c: 'Power BI', d: '2026-12-31', art: 'rule', svc: 'Power BI', img: '/photos/gdpr-compliant-power-bi-europe.webp', alt: 'Silver combination padlock with keys resting on a white laptop keyboard on a wooden desk',
+    s: 'How to build GDPR compliant Power BI dashboards in Europe: data minimization, row-level security, EU data residency, sharing settings and practical checks.',
+    key: ['GDPR does not ban dashboards with personal data, but it requires a lawful basis, minimization and proper security.', 'Most management dashboards do not need names at all: aggregate or pseudonymize before data reaches Power BI.', 'Row-level security, workspace roles and sensitivity labels control who sees what.', 'Check where your Power BI tenant stores data and review Microsoft EU Data Boundary documentation.', 'Turn off Publish to web and review external sharing, since these are common sources of accidental exposure.'],
+    body: `Power BI is used across Europe for sales, HR, finance and operations reporting, and many of those reports touch personal data. Customer names, employee records, email addresses and even order histories can count as personal data under the General Data Protection Regulation (GDPR). That does not mean you cannot build dashboards. It means you need to design them carefully.
+
+This guide sets out practical steps for GDPR compliant Power BI dashboards. It focuses on the decisions a report designer and data owner can control.
+
+> This is general information, not legal advice. Your data protection officer (DPO) or legal adviser should confirm the lawful basis, retention periods and any data protection impact assessment for your use case.
+
+## Start with data minimization
+
+GDPR's principle of data minimization says you should process only the personal data you need for the purpose. For most management dashboards, that means far less than teams load by default.
+
+Ask these questions before building:
+
+1. Does the audience need to see individuals, or only totals and trends?
+2. Can customers or employees be replaced with an ID or a group, such as region or department?
+3. Which columns are actually used in visuals? Remove the rest in Power Query.
+4. How long does the history need to go back?
+
+A sales director rarely needs customer email addresses to see revenue by region. An HR dashboard for the leadership team can show turnover by department without listing who left.
+
+::pair Avoid: Importing the full CRM or HR table into Power BI "in case someone needs it later". | Prefer: Loading only the columns the report uses, aggregating where possible and keeping identifiable data in the source system.
+
+### Pseudonymize and aggregate before loading
+
+Where row-level detail is needed for analysis, replace direct identifiers with a key that cannot be reversed in the report. Keep the lookup table in the source system with restricted access. For small groups, consider suppressing totals below a threshold so a "team of two" figure does not reveal individual salaries or absences.
+
+| Approach | When to use | Example |
+| Aggregate | Leadership and board dashboards | Turnover rate by department |
+| Pseudonymize | Analysts need row-level patterns | Customer ID instead of name and email |
+| Restrict with RLS | Managers need their own people only | Each manager sees their team |
+| Exclude | Data not needed for the purpose | Home addresses, dates of birth |
+
+## Control access inside Power BI
+
+Power BI has several layers of access control. Use all of them.
+
+- **Workspace roles.** Keep Admin, Member and Contributor roles to the people who build content. Most viewers should get access through an app.
+- **Row-level security (RLS).** Define roles in the model so each user sees only their region, entity or team. Test with "View as" before publishing.
+- **Object-level security.** Hide sensitive columns or tables from some roles entirely.
+- **Sensitivity labels.** If your organization uses Microsoft Purview, label reports that contain personal data so protections follow exports to Excel or PDF.
+
+::bars Common causes of dashboard data exposure (illustrative) | Missing RLS 55 | Broad workspace access 65 | Unchecked exports 70 | Public or external links 90*
+
+## Check where your data is stored
+
+European companies often ask whether Power BI data stays in the EU. Each Power BI tenant has a home region, usually based on the country selected when the Microsoft tenant was created, and Fabric and Premium capacities can be placed in specific regions. You can see the data region in the Power BI service under Help and support, then About Power BI.
+
+Microsoft announced the completion of its EU Data Boundary in February 2025, covering storage and processing of customer data for core cloud services within the EU and EFTA. Some features have had documented exceptions, so review Microsoft's EU Data Boundary documentation and change log for the current position on Power BI and Fabric.
+
+::image /photos/gdpr-compliant-power-bi-europe.webp | Knowing where your Power BI tenant and capacities are located is part of GDPR due diligence
+
+## Lock down sharing settings
+
+Many exposures come from sharing features rather than the data model. A Power BI administrator should review tenant settings regularly.
+
+- **Publish to web.** This creates a public link anyone can view without signing in. Disable it, or restrict it to a small group, and never use it for personal data.
+- **External sharing.** Limit sharing with guest users to named security groups.
+- **Export to Excel and CSV.** Consider restricting exports for reports with personal data, or rely on sensitivity labels.
+- **Email subscriptions.** Check who receives scheduled snapshots, especially after staff changes.
+
+## Document what you built
+
+GDPR expects you to be able to show how you comply. For each dashboard with personal data, keep a short record: purpose, data sources, fields used, who has access, RLS rules, refresh schedule and retention. This also helps when someone asks for a data subject access request, because you will know which reports contain their data.
+
+If you work with health or other special category data, the bar is higher. Our article on [HIPAA healthcare dashboards](/blog/hipaa-healthcare-dashboards) is US-focused, but its design patterns for sensitive data apply in Europe too. For broader design guidance, see [Power BI dashboard examples by department](/blog/power-bi-dashboard-examples-by-department) and [Power BI vs Excel](/blog/power-bi-vs-excel).
+
+## Build a privacy-first Power BI dashboard with Hashtarg
+
+Hashtarg builds Power BI dashboards for European teams with privacy designed in from the start: minimal data models, tested row-level security and clear documentation for your DPO. We work remotely with companies across the EU, the UK and beyond. Explore our [Power BI service](/data-analysis-power-bi), see our [financial dashboard design](/data-analysis-power-bi/financial-dashboard-design) work or [request a quote](/get-a-quote?service=Power%20BI).`,
+    faq: ['Is Power BI GDPR compliant? | Power BI can be used in a GDPR compliant way, but compliance depends on how you use it: the data you load, your lawful basis, access controls, sharing settings and documentation. Ask your DPO to review your use case.', 'Does Power BI store data in the EU? | Each tenant has a home region, often based on the country chosen at sign-up, and capacities can be placed in chosen regions. Check About Power BI in the service and Microsoft EU Data Boundary documentation.', 'Can I show employee names in an HR dashboard? | Only if it is necessary for the purpose and access is restricted. Most leadership dashboards work with aggregated data by team or department instead.', 'What is the biggest GDPR risk in Power BI? | Accidental sharing, such as Publish to web links, broad workspace access or unrestricted exports, is a more common risk than the data model itself.'],
+  },
+  {
+    slug: 'datev-to-power-bi-germany', t: 'DATEV to Power BI: build a finance dashboard for German companies', c: 'Power BI', d: '2026-12-31', art: 'tools', svc: 'Power BI', img: '/photos/datev-to-power-bi-germany.webp', alt: 'Frankfurt skyline with modern towers beside the river Main on a sunny day',
+    s: 'How to connect DATEV exports to Power BI in Germany: file format, encoding, SKR03 and SKR04 mapping, German number formats and a finance dashboard layout.',
+    key: ['DATEV exports are semicolon-separated CSV files, usually in Windows-1252 encoding, with a header row before the column names.', 'In Power Query, set the file origin, the delimiter and the German locale before changing data types.', 'Map SKR03 or SKR04 accounts to your own management reporting lines in a separate table.', 'A good first dashboard shows revenue, gross margin, costs, cash and budget vs actual by month.', 'Germany\'s B2B e-invoicing rollout from 2025 to 2028 makes clean, structured finance data even more valuable.'],
+    body: `Many German companies keep their books in DATEV, often through their Steuerberater, while management reporting still happens in Excel. Monthly BWA reports are useful, but they rarely answer the questions a managing director asks: which customers drive margin, how costs are trending by site, or how this month compares with budget. Connecting DATEV exports to Power BI turns the same accounting data into a finance dashboard that updates in minutes.
+
+This guide explains the DATEV file format, how to load it correctly in Power BI and what a first dashboard should contain.
+
+> This article covers reporting and data handling, not tax advice. For accounting and tax questions, speak to your Steuerberater.
+
+## Understanding the DATEV export format
+
+DATEV's standard exchange format (often called the EXTF or DATEV format) is a CSV file with a fixed structure. According to DATEV's developer documentation:
+
+- Fields are separated by semicolons, not commas
+- The default character set is ISO-8859-1 or Windows code page 1252
+- The first line is a header with metadata such as the format, the fiscal year start and the export date
+- The second line holds the column names, followed by the data rows
+
+Common columns in a booking batch (Buchungsstapel) include the amount, the debit or credit indicator (S or H), the account, the contra account, the document date and the booking text. In many exports the document date is stored as day and month only, with the year taken from the header, so check your file before building date logic.
+
+A useful tip from DATEV's own help: do not open and resave the file in Excel before loading it. Excel can reformat dates and numbers silently. Load the original file into Power BI instead.
+
+## Loading DATEV data into Power BI step by step
+
+1. In Power BI Desktop, choose Get data, then Text/CSV, and select the export file.
+2. In the preview, set File origin to 1252: Western European (Windows) and the delimiter to Semicolon.
+3. Choose Transform Data to open Power Query.
+4. Remove the first row (the metadata header), then use Use First Row as Headers.
+5. For amount columns, use Change Type, then Using Locale, and pick Decimal Number with German (Germany), so "1.234,56" becomes 1234.56.
+6. Create a signed amount column: positive for S (Soll) and negative for H (Haben), or the reverse depending on your reporting convention.
+7. Build a proper date column from the document date and the fiscal year.
+8. Save the query and point it at a folder, so each month's export is appended automatically.
+
+::pair Avoid: Opening the DATEV CSV in Excel, fixing the commas by hand and saving over the original. | Prefer: Loading the untouched export into Power Query with the right encoding, delimiter and German locale, so every refresh works the same way.
+
+## Mapping SKR03 or SKR04 to management lines
+
+Most German companies use the standard charts of accounts SKR03 or SKR04. Those accounts are designed for bookkeeping, not management reporting. Create a mapping table in Excel or SharePoint that assigns each account to your own lines, for example revenue by product group, material costs, personnel costs, rent and IT. Join it in the model so the dashboard groups accounts the way your management team thinks.
+
+| Account range (example) | Management line | Notes |
+| Revenue accounts | Revenue by product group | Split by cost center if available |
+| Material and goods | Cost of sales | Drives gross margin |
+| Wages and salaries | Personnel costs | Include social security contributions |
+| Rent, IT, travel | Operating expenses | Group into five to eight lines |
+
+Keep the mapping in one place and version it. When your Steuerberater opens a new account, only the mapping table changes. Add a simple check in the model that lists any account found in the bookings but missing from the mapping, so new accounts never disappear silently from the totals. If your company uses cost centers (Kostenstellen) or cost objects in DATEV, load them as well, since they let you split revenue and costs by location, department or project.
+
+::image /photos/datev-to-power-bi-germany.webp | German finance teams can turn DATEV exports into a live management dashboard
+
+## What to show on a first finance dashboard
+
+Start with the questions the managing director asks every month:
+
+- Revenue and gross margin by month, with the same month last year
+- Personnel and operating costs as a share of revenue
+- Budget vs actual for each management line
+- Top customers and products by contribution
+- Cash position, if bank data is available
+
+::bars Typical time spent on monthly reporting tasks before automation (illustrative) | Formatting 35 | Checking 50 | Mapping accounts 70 | Copying exports 90*
+
+Our guides to [budget vs actual reporting](/blog/budget-vs-actual-report-excel) and [connecting Excel to Power BI](/blog/connect-excel-to-power-bi) cover the budget side, and [present financial data to non-finance people](/blog/present-financial-data-to-non-finance-people) helps with the final layout.
+
+## Why structured finance data matters more from 2025
+
+Germany is rolling out mandatory B2B e-invoicing. Since 1 January 2025, businesses must be able to receive structured electronic invoices. From 1 January 2027, companies with prior-year turnover above €800,000 must issue them, and from 1 January 2028 the obligation extends to all domestic B2B businesses. Structured invoices make finance data cleaner and faster to analyze, which strengthens the case for a proper reporting model now.
+
+## Get your DATEV data into a Power BI dashboard
+
+Hashtarg builds Power BI finance dashboards for German and DACH companies, working with exports from DATEV and other accounting systems. We set up the Power Query loads, the account mapping and clear management pages, in English or German. See our [financial dashboard design](/data-analysis-power-bi/financial-dashboard-design) service, browse the [portfolio](/portfolio) or [request a quote](/get-a-quote?service=Power%20BI).`,
+    faq: ['Can Power BI connect directly to DATEV? | Many companies use DATEV export files, loaded into Power BI through Power Query from a shared folder. DATEV also offers interfaces and partner solutions, so check which options your DATEV setup and Steuerberater support.', 'Why do my DATEV numbers look wrong in Power BI? | Usually the encoding, delimiter or locale is wrong. Set the file origin to Windows-1252, the delimiter to semicolon and change amount types using the German locale.', 'Do I need SKR03 or SKR04 mapping? | Yes, if you want management reporting lines. A mapping table groups bookkeeping accounts into the categories your managers use.', 'Can the dashboard be in German? | Yes. Labels, number formats and dates can follow German conventions, or the report can be bilingual for international owners.'],
+  },
+  {
+    slug: 'eu-ai-act-board-briefing-europe', t: 'EU AI Act board briefing: how to present AI risk to directors in 2027', c: 'Presentations', d: '2026-12-31', art: 'story', svc: 'PowerPoint', img: '/photos/eu-ai-act-board-briefing-europe.webp', alt: 'Row of European Union flags flying in front of a large modern office building',
+    s: 'How to build an EU AI Act board briefing for European companies: key dates, an AI inventory, risk categories, decisions for directors and a ten-slide outline.',
+    key: ['Boards in Europe need a short, factual AI Act briefing, not a legal treatise.', 'Start with an inventory: which AI systems the company builds, buys or uses, and for what.', 'Group systems by AI Act risk category and show the obligations and dates that apply to each.', 'AI literacy and prohibited practices already apply, while high-risk deadlines have moved under the 2026 Digital Omnibus.', 'End with clear decisions: owners, budget, policy approval and the next review date.'],
+    body: `The EU AI Act is now part of board agendas across Europe. Directors want to know three things: does it affect us, what do we have to do, and by when? Most legal briefings answer those questions in forty pages. A good board presentation answers them in ten slides.
+
+This guide shows how to structure an EU AI Act board briefing that is accurate, short and leads to decisions.
+
+> This article is general information for presentation planning, not legal advice. Dates and obligations should be confirmed by your legal team against the Official Journal of the EU and guidance from the EU AI Office.
+
+## The dates directors need to know
+
+The AI Act entered into force on 1 August 2024 and applies in stages:
+
+- **2 February 2025:** bans on prohibited AI practices and the AI literacy duty in Article 4 started to apply.
+- **2 August 2025:** obligations for general-purpose AI model providers began.
+- **2026:** the Digital Omnibus on AI was agreed, postponing high-risk obligations. Under the agreed text, standalone high-risk systems listed in Annex III move to December 2027, and high-risk AI embedded in regulated products moves to August 2028.
+- Some transparency duties, such as telling people they are interacting with an AI system, keep earlier dates.
+
+Because the timeline has changed more than once, put a footnote on the dates slide stating the source and date of your legal review.
+
+::pair Avoid: A dates slide copied from a 2024 article that still shows August 2026 for every high-risk obligation. | Prefer: A dates slide checked by your legal team, with the source and review date in a footnote.
+
+## Start with an AI inventory
+
+Directors cannot judge risk without knowing what exists. Before writing slides, build a simple inventory with the business owner, the purpose, whether you are the provider (you build it) or the deployer (you use it), the vendor and the data used.
+
+Many companies are surprised by the length of the list. Chatbots, CV screening tools, credit scoring, fraud detection, AI features inside CRM and office software can all fall within the AI Act's definition of an AI system, depending on how they work.
+
+Collecting the inventory is usually a joint effort between IT, procurement, legal and business owners. A short survey to department heads, combined with a review of software contracts and purchase records, catches most systems. Record the date of the inventory on the slide, since new tools appear every month, and agree on who keeps it current. On the slide itself, show counts and a few named examples rather than the full list, which belongs in the appendix.
+
+## Group systems by risk category
+
+The AI Act sorts AI systems by risk. Your briefing should show where each item in the inventory falls.
+
+| Risk category | Examples | What it means for us |
+| Prohibited | Social scoring, certain manipulative techniques | Must not be used, already in force |
+| High risk | Recruitment screening, credit scoring, some safety components | Risk management, documentation, human oversight, conformity steps |
+| Transparency | Chatbots, AI-generated content | Disclose AI use to people affected |
+| Minimal | Spam filters, writing assistance | No specific obligations, AI literacy still applies |
+
+The penalties are significant, which is why the topic belongs at board level: fines for prohibited practices can reach €35 million or 7 percent of worldwide annual turnover, whichever is higher.
+
+::bars Share of board time to spend on each section (illustrative) | Background 10 | Dates 15 | Inventory and risk 40 | Decisions 35*
+
+::image /photos/eu-ai-act-board-briefing-europe.webp | An AI Act briefing should give directors a clear view of obligations, dates and decisions
+
+## A ten-slide outline for the board
+
+1. **Title and purpose.** One sentence: what we are asking the board to decide.
+2. **Executive summary.** Three bullets: our exposure, our readiness, our ask. See our guide to the [executive summary slide](/blog/executive-summary-slide).
+3. **What the AI Act is.** One slide, plain language.
+4. **Dates that apply to us.** The timeline with your legal footnote.
+5. **Our AI inventory.** A count by business area and role (provider or deployer).
+6. **Risk heat map.** Systems plotted by risk category and business importance.
+7. **Gaps.** What is missing today: policy, documentation, training, vendor clauses.
+8. **Plan and budget.** Workstreams, owners and estimated cost ranges.
+9. **AI literacy.** How staff training meets the Article 4 duty.
+10. **Decisions requested.** Approve the policy, appoint an owner, approve the budget, set the next review date.
+
+Put detailed system lists, legal analysis and vendor contracts in an appendix. Our article on [what to include in a board presentation](/blog/what-to-include-in-a-board-presentation) explains how to balance the main deck and the appendix.
+
+## Design tips for a compliance deck
+
+Compliance topics invite dense slides. Resist it.
+
+- Write headlines that state the point, such as "Two of our 18 AI systems are likely high risk".
+- Use one simple heat map instead of a long table on the main slide.
+- Keep legal citations in footnotes, not in the body text.
+- Use the same color for "high risk" on every slide.
+- Make the decisions slide unmissable.
+
+If you need to deliver bad news about readiness, our guide on how to [present bad results to leadership](/blog/present-bad-results-to-leadership) is useful.
+
+## Get a clear AI Act briefing deck for your board
+
+Hashtarg turns legal memos, inventories and risk registers into clear board presentations in PowerPoint or Google Slides. We work with in-house legal, compliance and strategy teams across Europe, and we keep the facts exactly as your advisers approved them. Explore our [PowerPoint presentation service](/powerpoint-presentation) or [request a quote](/get-a-quote?service=PowerPoint).`,
+    faq: ['When does the EU AI Act apply? | It entered into force on 1 August 2024 and applies in stages. Prohibitions and AI literacy applied from February 2025, and the 2026 Digital Omnibus moved most high-risk obligations to December 2027 and August 2028. Confirm current dates with your legal team.', 'Does the AI Act apply if we only use AI tools from vendors? | Often yes. Companies that use AI systems are deployers and have their own obligations, especially for high-risk systems and transparency.', 'How long should an AI Act board briefing be? | About ten slides for the main discussion, with detailed lists and legal analysis in an appendix.', 'What decisions should the board make? | Typically approving an AI policy, naming an accountable owner, approving budget for compliance work and setting a date for the next review.'],
+  },
+  {
+    slug: 'pitch-deck-design-cost-europe', t: 'Pitch deck design cost in Europe: typical prices in EUR for 2027', c: 'Presentations', d: '2026-12-31', art: 'pitch', svc: 'PowerPoint', img: '/photos/pitch-deck-design-cost-europe.webp', alt: 'Amsterdam canal lined with trees, moored boats and historic houses on a sunny day',
+    s: 'How much does pitch deck design cost in Europe? Typical EUR price ranges for freelancers, agencies and remote studios, what affects the price and how to budget.',
+    key: ['Pitch deck design in Europe typically ranges from a few hundred euros for a template refresh to several thousand for a full story and design project.', 'Price depends on slide count, whether you need story and copy help, chart complexity and the number of revision rounds.', 'Agencies in major European cities usually charge more than freelancers or remote studios for similar output.', 'Ask whether the price includes editable native charts, a master template and a short investor version.', 'For B2B services bought from another country, VAT is often handled by reverse charge, so check with your accountant.'],
+    body: `Founders across Europe ask the same question before a fundraising round: how much should a professionally designed pitch deck cost? The answer varies widely between a freelancer in Lisbon, an agency in Amsterdam and a remote studio working across time zones. This guide gives typical ranges in euros, explains what drives the price and shows how to get good value.
+
+> All prices below are typical ranges based on common market offers, not fixed quotes. Your project may cost more or less depending on scope, timing and the team you choose.
+
+## Typical pitch deck design prices in Europe
+
+| Option | What you get | Typical range (EUR) |
+| Template or light refresh | Your content placed into a clean template, minor layout fixes | €300 to €900 |
+| Freelance designer | Full redesign of 12 to 20 slides, limited story input | €800 to €2,500 |
+| Remote presentation studio | Story review, copy edits, design, native charts, master template | €1,500 to €4,500 |
+| City agency (London, Paris, Berlin, Amsterdam) | Workshops, strategic narrative, brand alignment, several revision rounds | €4,000 to €12,000+ |
+
+The upper end usually includes strategy workshops, financial storytelling and multiple deck versions. The lower end assumes your story and numbers are already final.
+
+::bars Typical share of a pitch deck budget by task (illustrative) | Project management 10 | Revisions 15 | Charts and data 25 | Story and copy 25 | Slide design 25*
+
+## What affects the price
+
+### Slide count and versions
+
+Most seed and Series A decks have 12 to 20 main slides plus an appendix. Many founders also need a short send-ahead version and a longer presenting version. Each version adds work. Our guide to [how many slides a pitch deck needs](/blog/how-many-slides-pitch-deck) helps you set the scope.
+
+### Story and copywriting
+
+A designer who only lays out your text costs less than one who restructures the narrative, rewrites headlines and cuts weak slides. If investors have already said your deck is hard to follow, pay for story help.
+
+### Charts and financials
+
+Native, editable charts for traction, unit economics, market size and use of funds take time to build properly. Charts pasted as images are cheaper but harder to update before the next meeting.
+
+### Language
+
+Many European founders pitch in English to international investors and in their own language to local funds or grant bodies. A bilingual deck, for example English and German or English and French, needs layout checks in both languages because text length changes.
+
+### Revisions and turnaround
+
+Two revision rounds are standard. Rush delivery in a few days, or unlimited revisions, increases the price.
+
+### Funding stage and audience
+
+A pre-seed deck for angel investors is usually shorter and simpler than a Series A or growth deck, which needs detailed traction, cohort and unit economics charts. Decks for EU grant programs or public funding bodies may also need a different structure from a venture deck. If you will pitch to several audiences, ask for a core deck plus tailored sections rather than separate projects, which usually costs less overall.
+
+::pair Avoid: Choosing the cheapest quote and discovering later that charts are flat images and there is no reusable template. | Prefer: Comparing quotes on the same scope: slide count, story help, native charts, master template, versions and revision rounds.
+
+::image /photos/pitch-deck-design-cost-europe.webp | European founders can hire locally or work with remote studios that serve clients across the continent
+
+## Questions to ask before you hire
+
+1. Will you review and improve the story, or only design what I send?
+2. Are the charts native and editable in PowerPoint or Google Slides?
+3. Do I get a master template for future slides?
+4. How many revision rounds are included, and what does an extra round cost?
+5. Can you deliver a short version for email and a longer one for meetings?
+6. Is VAT included, and how will it be invoiced?
+
+On VAT: for business-to-business services bought from a supplier in another country, VAT is often handled under the reverse charge mechanism, where the customer accounts for it. Rules depend on your country and situation, so this is not tax advice. Check with your accountant or national tax authority.
+
+## Freelancer, agency or remote studio?
+
+A freelancer suits founders with a final story and a tight budget. An agency suits companies that want workshops and brand strategy as part of the project. A remote presentation studio sits in between, combining story and data skills with design at a price closer to freelance rates. Our comparison of a [freelancer vs agency for presentation design](/blog/freelancer-vs-agency-presentation-design) covers the trade-offs in more detail, and [pitch decks investors remember](/blog/pitch-deck-investors-remember) shows what the money should buy.
+
+## How to get the most from your budget
+
+- Finalize your numbers before design starts, since changing financials mid-project costs time.
+- Send a written brief with your audience, round size and key messages. Our guide on [how to brief a presentation designer](/blog/how-to-brief-a-presentation-designer) has a checklist.
+- Share investor feedback from earlier meetings.
+- Ask for the master template as part of the project, so you can update the deck yourself.
+
+## Get a pitch deck quote in euros
+
+Hashtarg designs investor pitch decks for founders across Europe, working remotely in English and with multilingual versions on request. We handle story, native charts and a reusable template, and we quote clearly in advance. See our [pitch deck design service](/powerpoint-presentation/pitch-deck-design), browse our [portfolio](/portfolio) or [request a quote](/get-a-quote?service=PowerPoint).`,
+    faq: ['How much does a pitch deck designer cost in Europe? | Typical ranges run from about €300 to €900 for a template refresh, €800 to €2,500 for a freelance redesign and €1,500 to €4,500 for a remote studio with story and charts. City agencies often charge more.', 'Is it cheaper to hire a designer outside my country? | Often, yes. Remote studios and freelancers in other regions can offer lower rates. Compare scope, language skills and time zone overlap, not only price.', 'How long does pitch deck design take? | A typical project takes one to two weeks, including two revision rounds. Rush delivery is possible at extra cost.', 'Do I pay VAT on a pitch deck design service from another country? | For B2B services, VAT is often handled under the reverse charge mechanism. This depends on your situation, so check with your accountant.'],
+  },
+  {
+    slug: 'eic-accelerator-pitch-deck-europe', t: 'EIC Accelerator pitch deck: how to prepare for the jury interview', c: 'Presentations', d: '2026-12-31', art: 'pitch', svc: 'PowerPoint', img: '/photos/eic-accelerator-pitch-deck-europe.webp', alt: 'Close-up of a blue electronic circuit board with chips and components',
+    s: 'How to build an EIC Accelerator pitch deck for Europe: what evaluators look for, a slide structure for the 10-minute pitch and how to prepare for jury Q&A.',
+    key: ['The EIC Accelerator funds deep-tech and breakthrough innovation companies in Europe with grant and equity support.', 'The European Commission advises preparing a 10-minute presentation and about 35 minutes of questions at the jury interview.', 'Your deck must explain the innovation, the market, the team and the investment case to a mixed jury of investors and experts.', 'Slides should be visual and readable on a video call or a large screen, with numbers that match the written proposal.', 'Rehearse the Q&A as seriously as the pitch, since the jury decides on both.'],
+    body: `The EIC Accelerator is one of Europe's most competitive funding programs for startups and SMEs with breakthrough technology. Companies that reach the final stage present to a jury of investors and entrepreneurs, and the pitch deck carries much of the weight in that interview. A strong deck makes complex technology easy to follow and makes the investment case obvious.
+
+This guide explains what the jury interview looks like, how to structure your EIC Accelerator pitch deck and how to prepare for questions.
+
+> Programme rules change between work programs. Always check the current EIC Work Programme, the EIC website and your official interview invitation for page limits, formats and dates.
+
+## How the EIC jury interview works
+
+The EIC Accelerator runs in several steps: a short proposal, a full proposal and, for shortlisted companies, a jury interview. The European Commission's tips for applicants advise preparing a 10-minute presentation and being ready for around 35 minutes of questions and answers. The exact format is set out in the invitation.
+
+Funding can combine a grant with equity investment through the EIC Fund. The jury is made up of experienced investors, entrepreneurs and innovation experts, so your deck has to work for a technical and a commercial audience at the same time.
+
+::pair Avoid: A deck built for scientists, with dense diagrams and no clear market or investment story. | Prefer: A deck that explains the breakthrough in one simple visual, then spends most of its time on market, traction, team and why EIC funding unlocks growth.
+
+## What the jury looks for
+
+Evaluators assess three broad areas: excellence of the innovation, impact on the market and society, and the level of risk and implementation. Your slides should make each one easy to score.
+
+| Area | What to show | Slide ideas |
+| Excellence | What is new, why it is hard to copy, technology readiness | Before and after visual, IP summary |
+| Impact | Market size, customers, scaling plan, European benefit | Market slide, go-to-market timeline |
+| Implementation | Team, milestones, budget, risks and mitigation | Team slide, milestone roadmap, use of funds |
+
+::bars Suggested time split in a 10-minute EIC pitch (illustrative) | Problem 10 | Solution and technology 20 | Market and business model 25 | Team and plan 25 | The ask 20*
+
+## A slide structure for the 10-minute pitch
+
+1. **Title.** Company name, one-line description of the innovation.
+2. **Problem.** The pain, who has it and what it costs, with one strong number.
+3. **Solution.** What you have built, shown visually.
+4. **Why it is a breakthrough.** What is new compared with existing solutions.
+5. **Proof.** Pilots, letters of intent, test results, early revenue.
+6. **Market.** Target segment first, then the wider opportunity.
+7. **Business model.** How you make money and the unit economics.
+8. **Go-to-market.** First customers, channels and partners.
+9. **Competition.** A simple comparison on the factors customers care about.
+10. **Team.** The people who will deliver, and key hires planned.
+11. **Milestones and use of funds.** What the grant and investment achieve, by when.
+12. **The ask.** Funding requested and what it unlocks.
+
+Keep the main deck tight. Most applicants find 12 to 15 slides enough for ten minutes. Check the current page limit for the deck submitted with your proposal, since the interview deck is generally expected to match it. Our guide to [how many slides a pitch deck needs](/blog/how-many-slides-pitch-deck) has more on pacing.
+
+::image /photos/eic-accelerator-pitch-deck-europe.webp | Deep-tech pitch decks must make complex technology easy for a mixed jury to understand
+
+## Design tips for deep-tech decks
+
+- **One idea per slide.** Jurors read slides while you speak, so headlines should state the point.
+- **Simplify technical diagrams.** Show the principle, not the full engineering drawing.
+- **Use native charts.** Market and financial charts should be clear and consistent with the full proposal.
+- **Test on a video call.** Interviews may be remote, so check font sizes on a laptop screen shared in a call.
+- **Keep numbers consistent.** Every figure in the deck must match the written proposal and budget.
+
+For more on investor-ready slides, see [pitch decks investors remember](/blog/pitch-deck-investors-remember) and [investor presentation vs pitch deck](/blog/investor-presentation-vs-pitch-deck).
+
+## Preparing for the Q&A
+
+The Q&A is longer than the pitch, so preparation matters.
+
+- List the 30 hardest questions about technology, market, competition, team and finances.
+- Assign each topic to one team member, so answers are short and confident.
+- Prepare backup slides for likely deep dives: regulatory path, manufacturing, pricing, cap table.
+- Rehearse with people who have not seen the deck before and time every answer.
+- Practice saying "we do not know yet, here is how we will find out" for open questions.
+
+Decide in advance who answers which type of question and how you hand over between speakers, especially on a video call where talking over each other wastes time. Keep answers to around a minute, then stop, so jurors can ask follow-ups. If a juror challenges a number, refer to the exact slide or proposal section where it appears. Many teams record a full mock interview, then watch it back to cut filler words and long technical detours.
+
+## Get an EIC-ready pitch deck
+
+Hashtarg designs pitch decks for European deep-tech and innovation companies, turning technical proposals into clear slides for juries and investors. We work in PowerPoint and Google Slides, keep every number aligned with your proposal and build backup slides for the Q&A. See our [pitch deck design service](/powerpoint-presentation/pitch-deck-design) or [book a call](/book).`,
+    faq: ['How long is the EIC Accelerator pitch? | The European Commission advises preparing a 10-minute presentation followed by about 35 minutes of questions. Your interview invitation confirms the exact format.', 'Can I change my pitch deck before the interview? | The interview is generally expected to use the deck from your proposal. Check the current rules and your invitation before making changes.', 'Who sits on the EIC jury? | Juries are made up of experienced investors, entrepreneurs and innovation experts, so the deck must work for both technical and commercial readers.', 'What is the most common weakness in EIC pitch decks? | Too much technical detail and too little on market, business model and how the funding leads to growth.'],
+  },
+  {
+    slug: 'supervisory-board-report-germany', t: 'Supervisory board report in Germany: how to build the Aufsichtsrat deck', c: 'Data', d: '2026-12-31', art: 'story', svc: 'Data to deck', img: '/photos/supervisory-board-report-germany.webp', alt: 'Bright meeting room with a long wooden table, white chairs and a city view through large windows',
+    s: 'How to build a supervisory board report in Germany: Aufsichtsrat reporting duties, a quarterly deck structure, KPI pages and turning raw data into clear slides.',
+    key: ['German stock corporations have a two-tier board, and the management board must report to the supervisory board at least quarterly.', 'A good Aufsichtsrat deck covers the business situation, financials against plan, risks and decisions needed.', 'Use the same KPI pages in the same order every quarter, so members can compare periods quickly.', 'Turn raw finance and operations data into a few clear charts with headlines that state the point.', 'Many boards include international members, so a bilingual German and English deck is often helpful.'],
+    body: `In Germany, the relationship between the Vorstand (management board) and the Aufsichtsrat (supervisory board) is defined by law. Under section 90 of the German Stock Corporation Act (AktG), the management board must report regularly to the supervisory board, including reports on the course of business at least quarterly. For many finance and strategy teams, that means building a supervisory board report every three months from a mix of ERP exports, spreadsheets and commentary.
+
+This guide shows how to structure a clear Aufsichtsrat deck and how to turn raw data into slides that members can read quickly.
+
+> This article is about presentation structure, not legal advice. Your legal counsel or company secretary should confirm the reporting requirements, your company's rules of procedure (Geschäftsordnung) and any information regulation that applies.
+
+## What German supervisory boards expect
+
+Section 90 AktG distinguishes regular reports from special reports. In broad terms, regular reporting covers:
+
+- Intended business policy and fundamental questions of corporate planning, at least annually
+- Profitability, especially return on equity, at the meeting that deals with the annual accounts
+- The course of business, including revenue and the company's situation, at least quarterly
+- Transactions that may be significant for profitability or liquidity, in good time
+
+The German Corporate Governance Code also expects open, regular communication between the boards. Many GmbHs with a supervisory board, for example under co-determination rules, follow similar practices.
+
+## A quarterly supervisory board deck structure
+
+| Section | Purpose | Typical slides |
+| Summary | What members must know in two minutes | Key messages, decisions requested |
+| Business development | Course of business and market | Revenue, order intake, market update |
+| Financials vs plan | Performance against budget and last year | P&L bridge, cash, forecast |
+| Operations | Delivery, capacity, people | Operational KPIs, headcount |
+| Risks and compliance | Changes in the risk position | Risk heat map, major issues |
+| Strategy and projects | Progress on key initiatives | Project status, milestones |
+| Decisions | Items requiring approval | Each decision with options and recommendation |
+
+Keep the main deck to roughly 15 to 25 slides and move detailed tables into an appendix or a separate data pack.
+
+::bars Where supervisory board members spend most attention (illustrative) | Operations 30 | Strategy 45 | Risks 65 | Financials vs plan 85*
+
+## Turning raw data into board-ready slides
+
+Most quarterly decks start with data in several places: ERP exports, controlling spreadsheets, HR reports and project trackers. The work is turning them into a few clear charts.
+
+### 1. Fix a KPI set and keep it stable
+
+Agree on 10 to 15 KPIs with the CFO and the chair, and show them in the same order every quarter. Changing KPIs every meeting makes comparison hard.
+
+### 2. Build one source workbook
+
+Collect the quarter's numbers in one structured Excel workbook or Power BI dataset. Each chart in the deck should come from that source, not from numbers typed into slides. Our guide to [turning Excel data into PowerPoint](/blog/turn-excel-data-into-powerpoint) shows how to keep charts linked.
+
+### 3. Write headlines that state the point
+
+Instead of "Revenue Q3", write "Q3 revenue 4 percent above plan, driven by service contracts". Members should understand the slide from the headline alone.
+
+### 4. Show variance clearly
+
+A waterfall chart from plan to actual explains a gap better than two columns side by side.
+
+### 5. Add a short commentary per section
+
+Each section should end with two or three sentences of management commentary: what happened, why, and what the Vorstand is doing about it. This is where members look for judgment, not just numbers. Keep the tone factual, and flag risks early rather than waiting for a special report.
+
+### 6. Build a timeline for each quarter
+
+Agree on a fixed production schedule: data cut-off, first draft, CFO review, Vorstand approval and dispatch to members. Most boards expect papers some days before the meeting, so work backward from that date and leave time for translation if you produce two language versions.
+
+::pair Avoid: Thirty dense tables copied from the controlling system, with headlines like "Financials" and no explanation of variances. | Prefer: A short summary, a stable set of KPI charts with point-making headlines and detailed tables moved to the appendix.
+
+::image /photos/supervisory-board-report-germany.webp | A clear quarterly deck helps supervisory board members focus on decisions, not data hunting
+
+## Language and format choices
+
+Many German supervisory boards include international members or employee representatives with different backgrounds. Consider:
+
+- **Bilingual decks.** German headlines with English subtitles, or two language versions with identical layouts.
+- **Number formats.** Use German conventions (1.234,5 Mio. €) in the German version and English conventions in the English one, consistently.
+- **Pre-reading.** Send the deck in advance as a PDF, with the same page numbers used in the meeting.
+- **Confidentiality.** Mark documents as confidential and control distribution through a board portal where available.
+
+For more on board materials, see [what to include in a board presentation](/blog/what-to-include-in-a-board-presentation), [board deck for a quarterly board meeting](/blog/board-deck-quarterly-board-meeting) and [present financial data to non-finance people](/blog/present-financial-data-to-non-finance-people).
+
+## Get your supervisory board deck built from raw data
+
+Hashtarg turns ERP exports, controlling spreadsheets and management commentary into clear quarterly decks for German supervisory boards and advisory boards. We build a stable template, linked charts and bilingual versions where needed, so each quarter takes less time. Explore our [raw data to boardroom deck service](/raw-data-to-boardroom-deck) or [request a quote](/get-a-quote?service=Data%20to%20deck).`,
+    faq: ['How often must the Vorstand report to the Aufsichtsrat? | Under section 90 AktG, reports on the course of business are due at least quarterly, with other regular reports at least annually and special reports when significant events occur. Confirm details with your legal counsel.', 'How long should a supervisory board deck be? | Most quarterly decks work well with 15 to 25 main slides, plus an appendix or data pack for detailed tables.', 'Should the deck be in German or English? | It depends on the board. Many companies use German with English subtitles or provide two identical versions for international members.', 'Can the deck update automatically each quarter? | Yes, if charts are linked to a structured Excel workbook or Power BI dataset, most of the deck refreshes with new data.'],
+  },
+  {
+    slug: 'trade-fair-presentation-germany', t: 'Trade fair presentation in Germany: slides and booth screens that work', c: 'Presentations', d: '2026-12-31', art: 'visuals', svc: 'PowerPoint', img: '/photos/trade-fair-presentation-germany.webp', alt: 'Aerial view of a large exhibition hall filled with trade fair booths and visitors',
+    s: 'How to design a trade fair presentation in Germany: booth screen loops, stand talks, follow-up decks and bilingual German and English slides for exhibitors.',
+    key: ['Germany hosts many of the world\'s leading trade fairs, and exhibitors need three kinds of slides: booth loops, stand talks and follow-up decks.', 'A booth screen loop must work without sound, be readable from several meters away and make sense in under ten seconds.', 'Stand talks should be short, visual and built around one customer problem.', 'Bilingual German and English versions help reach both domestic and international visitors.', 'Send a tailored follow-up deck within days of the fair, while the conversation is fresh.'],
+    body: `Germany is one of the world's most important trade fair countries. Events in Hannover, Frankfurt, Munich, Düsseldorf, Cologne, Nuremberg and Berlin attract exhibitors and buyers from around the world. Exhibitors invest heavily in stand space, construction and travel, but the presentations on and around the stand are often an afterthought.
+
+This guide covers the three kinds of trade fair presentation every exhibitor needs and how to design each one so it actually brings in leads.
+
+> Fair organizers and venues publish their own technical rules for stands, screens, sound levels and on-stand presentations. Check the exhibitor manual for your fair before you plan any content.
+
+## The three presentations every exhibitor needs
+
+| Presentation | Where it is used | Main goal |
+| Booth screen loop | Large screens on the stand | Stop people walking past |
+| Stand talk or demo deck | Short talks, product demos, meetings at the stand | Explain value and start a conversation |
+| Follow-up deck | Email and video calls after the fair | Move the lead toward a proposal |
+
+Treat them as three different jobs. A deck that tries to do all three usually does none of them well.
+
+## Designing a booth screen loop
+
+Most visitors give a stand a few seconds of attention as they walk past. A booth screen loop has to work in that time.
+
+- **No sound.** Trade fair halls are loud, so the loop must make sense silently.
+- **Big type.** Text should be readable from several meters away. Use few words and large sizes.
+- **One message per slide.** Show the problem you solve, a product image or a simple result.
+- **Short timing.** Keep each slide on screen for around five to eight seconds and the full loop under two minutes.
+- **Movement with purpose.** Simple transitions and short product videos attract the eye. Avoid busy animation.
+- **Check the screen format.** Many stands use portrait screens or very wide LED walls, so confirm the resolution with your stand builder early.
+
+::pair Avoid: Playing your 40-slide sales deck on the stand screen with small text and full paragraphs. | Prefer: A silent loop of eight to twelve bold slides designed for the exact screen size, with one message each.
+
+## Building a stand talk deck
+
+Many exhibitors run short talks at the stand or in the fair's speaker forums. These talks are typically 10 to 20 minutes.
+
+1. **Open with a customer problem** your visitors recognize.
+2. **Show the solution** with a product image, a live demo or a short video.
+3. **Give one proof point**, such as a pilot result or a customer example you have permission to share.
+4. **Explain what is new** at this fair, since visitors come to see launches.
+5. **Close with a clear next step**: scan a code, book a meeting or visit the demo area.
+
+For keynote-style talks in larger forums, our guide to [conference keynote slide design](/blog/conference-keynote-slide-design) covers stage screens and pacing.
+
+::bars What visitors remember after a stand talk (illustrative) | Company history 15 | Feature lists 30 | Live demo 70 | Customer problem solved 85*
+
+::image /photos/trade-fair-presentation-germany.webp | Trade fair halls are busy and loud, so booth slides must work at a glance and without sound
+
+## German and English versions
+
+Trade fairs in Germany attract both domestic and international buyers. Plan for both languages from the start.
+
+- Build the template with enough space for German, which is often longer than English.
+- Keep two versions with identical layouts, so staff can switch easily.
+- Use German number and date formats in the German version, such as 1.500 € and 31.03.2027.
+- Check that technical terms match how your German customers actually speak about the product.
+
+## The follow-up deck
+
+The real value of a fair comes after it ends. Prepare a follow-up deck before the event so your sales team can send it within days.
+
+- A short recap of what the visitor saw at the stand
+- The solution mapped to their industry or problem
+- Pricing approach or packages, if appropriate
+- Case studies or references
+- A clear proposal for the next step
+
+Our guides to [sales presentation structure](/blog/sales-presentation-structure) and [product launch presentation](/blog/product-launch-presentation) are useful when building this deck. Keep it in PowerPoint or Google Slides so reps can tailor it for each lead.
+
+Make tailoring easy: build the follow-up deck from modules, such as one slide set per industry or product line, so a sales rep can assemble a relevant version in minutes. Add a slide with photos from your stand or the live demo, since it reminds the visitor of the conversation. Agree on a lead scoring method at the stand, so the best leads get a personal deck and a call while smaller leads receive a shorter standard version.
+
+### A preparation timeline
+
+Good trade fair content takes longer than most teams expect, because screens, videos and two language versions all need testing. Work back from the opening day.
+
+1. **Eight weeks before:** agree on messages, launches and screen specifications.
+2. **Six weeks before:** design the loop and the stand talk template.
+3. **Four weeks before:** produce German and English versions and videos.
+4. **Two weeks before:** test on the real screen format and rehearse talks.
+5. **During the fair:** collect questions to improve the follow-up deck.
+6. **Within a week after:** send tailored follow-up decks to every qualified lead.
+
+## Get trade fair slides designed for your stand
+
+Hashtarg designs trade fair presentations for exhibitors in Germany and across Europe: booth screen loops, stand talk decks and follow-up sales decks in German and English. We work to your stand builder's screen specifications and your brand template. See our [conference presentation design](/powerpoint-presentation/conference-presentation-design) and [sales presentation design](/powerpoint-presentation/sales-presentation-design) services, or [request a quote](/get-a-quote?service=PowerPoint).`,
+    faq: ['How long should a trade fair booth loop be? | Keep it under about two minutes, with each slide on screen for five to eight seconds and one message per slide.', 'Should booth slides have sound? | No. Trade fair halls are loud, so design loops to work silently, using large text, images and short videos.', 'Do I need German slides for a German trade fair? | If you want to reach domestic buyers, yes. Many exhibitors prepare matching German and English versions.', 'What screen size should I design for? | Ask your stand builder for the exact resolution and orientation. Portrait screens and wide LED walls need different layouts from a standard 16:9 deck.'],
+  },
+  {
+    slug: 'multilingual-presentations-europe', t: 'Multilingual presentations in Europe: translating Google Slides decks', c: 'Google Slides', d: '2026-12-31', art: 'tools', svc: 'Google Slides', img: '/photos/multilingual-presentations-europe.webp', alt: 'Close-up of a colorful globe showing Europe, Great Britain and the Atlantic Ocean',
+    s: 'How to create multilingual presentations in Europe with Google Slides: translation workflow, text expansion, fonts, number formats and keeping versions in sync.',
+    key: ['Plan multilingual decks from the start: leave space for languages such as German and French, which often run longer than English.', 'Keep one master deck and create language copies, rather than mixing languages on the same slide.', 'Use machine translation for a first draft, then have a fluent reviewer check every slide.', 'Adjust number, date and currency formats for each language, not just the words.', 'Choose fonts that support all the characters you need, including Central and Eastern European languages.'],
+    body: `Companies that sell across Europe rarely present in only one language. A sales deck may need English, German, French and Dutch versions. An investor update may go to a board with members in three countries. Google Slides is a natural tool for this work because teams can collaborate in real time, but translating a deck is more than replacing words.
+
+This guide shows how to build multilingual presentations in Google Slides that look professional in every language and stay in sync.
+
+## Plan for text expansion
+
+Translated text rarely takes the same space as the original. German, French, Spanish and Dutch often need noticeably more space than English, and some headlines can grow considerably. A slide that fits perfectly in English can overflow in German.
+
+- Leave generous margins in text boxes and avoid filling slides to the edge.
+- Keep headlines short in the master language, since short phrases translate more predictably.
+- Avoid text inside images, because it cannot be translated without editing the image.
+- Use layouts from the master template rather than manually placed text boxes.
+
+::bars How much space translated slides may need compared with English (illustrative) | English 100 | Dutch 115 | Spanish 120 | French 120 | German 130*
+
+## Choose a version structure
+
+There are three common ways to organize multilingual decks.
+
+| Approach | How it works | Best for |
+| Separate files | One Google Slides file per language, copied from a master | Most sales and investor decks |
+| Bilingual slides | Two languages on each slide, often headline plus subtitle | Boards and events with mixed audiences |
+| Language sections | All languages in one file, one section per language | Short decks shared as a single link |
+
+For most teams, separate files are easiest to maintain. Name them clearly, for example "Sales deck 2027 EN", "Sales deck 2027 DE" and "Sales deck 2027 FR", and keep them in one shared folder.
+
+::pair Avoid: Mixing English and German on random slides because only some content was translated. | Prefer: A master deck in one language and complete copies for each language, with the same slide order and layouts.
+
+## A translation workflow in Google Slides
+
+1. **Finalize the master deck.** Translation should start only when content is approved, since every later change must be repeated in each language.
+2. **Make a copy.** Use File, then Make a copy, and rename it with the language code.
+3. **Set the language.** Use File, then Language, so spell check works in the target language.
+4. **Create a first draft.** You can translate the text in a document with Google Docs (Tools, then Translate document) or upload a PowerPoint export to Google Translate's document feature, then paste or re-import the result. Always treat this as a draft.
+5. **Review with a fluent speaker.** Machine translation often gets industry terms, tone and formality wrong, such as choosing between formal and informal "you" in German or French.
+
+> Machine translation is a starting point, not a finished product. For legal terms, pricing, contracts and regulated claims, have a qualified translator or a native-speaking colleague with subject knowledge approve the final wording.
+6. **Fix layout slide by slide.** Check overflowing text, line breaks in headlines and labels on charts.
+7. **Update charts.** Linked charts from Google Sheets need translated labels in the source sheet, or a separate language tab.
+
+::image /photos/multilingual-presentations-europe.webp | Multilingual decks help European companies present clearly to customers and boards in several countries
+
+## Localize numbers, dates and currency
+
+Translation is not only about words. European conventions differ:
+
+- **Numbers.** English uses 1,250.50 while German, French and Dutch versions typically use a comma for decimals, for example 1.250,50 or 1 250,50.
+- **Dates.** Avoid ambiguous formats. Use 31 March 2027 in English and 31.03.2027 in German.
+- **Currency.** Many European languages place the euro sign after the amount, such as 1.500 €, while English often places it before.
+- **Units.** Stay consistent with metric units across versions.
+
+Set the locale for linked spreadsheets in Google Sheets (File, then Settings) so chart labels follow local formats.
+
+### Fonts and special characters
+
+Check that your brand font supports every character you need, including Polish, Czech, Hungarian and other Central and Eastern European letters, as well as Nordic characters. If a font lacks a character, Google Slides substitutes another font and the slide looks inconsistent. Test one slide in each language before translating the full deck.
+
+## Keep versions in sync
+
+The hardest part is maintenance. When a price or a case study changes, every version must change.
+
+- Keep a simple change log in the master deck's speaker notes or a shared document.
+- Make changes in the master first, then apply them to each copy.
+- Use the Google Slides version history to see what changed and when.
+- Review all language versions together each quarter.
+- Keep a short glossary of approved translations for product names, job titles and key terms, so every deck uses the same words.
+
+For more on working in Google Slides, see our [Google Slides tips](/blog/google-slides-tips), our guide to a [Google Slides template for your brand](/blog/google-slides-template-for-your-brand) and [Google Slides vs PowerPoint](/blog/google-slides-vs-powerpoint).
+
+## Get multilingual Google Slides decks built for Europe
+
+Hashtarg designs Google Slides and PowerPoint presentations with multilingual versions for companies selling across Europe. We build templates with room for text expansion, set up local number formats and keep every language version consistent. Explore our [Google Slides presentation service](/google-slides-presentation) or [request a quote](/get-a-quote?service=Google%20Slides).`,
+    faq: ['Can Google Slides translate a presentation automatically? | Google Slides has no built-in translate command for slides. Teams often use Google Docs or Google Translate document upload for a first draft, then review it with a fluent speaker.', 'Should I put two languages on one slide? | Only for mixed audiences such as boards or events. For most sales and marketing decks, separate language versions are easier to read and maintain.', 'Why does my translated deck overflow? | Many European languages need more space than English. Leave room in the master template and shorten headlines before translating.', 'How do I change number formats in linked charts? | Set the locale in the source Google Sheets file under File, then Settings, so numbers and dates follow the target language conventions.'],
+  },
+  {
+    slug: 'investor-pitch-deck-ireland', t: 'Investor pitch deck in Ireland: what Irish investors and funds expect', c: 'Google Slides', d: '2026-12-31', art: 'pitch', svc: 'Google Slides', img: '/photos/investor-pitch-deck-ireland.webp', alt: 'Dublin docklands at night with colorful lights reflected in the river Liffey',
+    s: 'How to build an investor pitch deck in Ireland: what Enterprise Ireland, angels and VCs look for, a slide structure, euro financials and Google Slides tips.',
+    key: ['Irish startups often pitch to Enterprise Ireland, angel networks and venture funds, each with slightly different priorities.', 'Enterprise Ireland\'s Pre-Seed Start Fund offers €50,000 or €100,000 through a convertible loan note, so a clear plan for that money matters.', 'Show international ambition early: Irish investors expect export-focused companies.', 'Keep financials in euros, with clear assumptions and a use of funds slide.', 'Google Slides works well for fundraising, since you can share one live link, update it between meetings and keep a PDF for data rooms.'],
+    body: `Ireland has a busy startup ecosystem, with founders raising from Enterprise Ireland, angel investors, Irish and international venture funds and EU programs. Whichever investor you meet first, your pitch deck shapes the first impression. A clear, well-designed deck makes it easier for an investor to say yes to a second meeting.
+
+This guide explains what Irish investors typically look for, gives a slide structure and shares practical Google Slides tips for Irish founders.
+
+> Funding programs and terms change. Check the current details on the Enterprise Ireland website or with your development adviser before relying on any figure.
+
+## Who you are likely to pitch to in Ireland
+
+| Investor type | What they focus on | Deck emphasis |
+| Enterprise Ireland | Export potential, jobs, innovation, founder capability | International market, team, milestones |
+| Angel investors and networks | Founder, early traction, sensible valuation | Story, early customers, use of funds |
+| Venture capital funds | Large market, scalable model, strong growth | Market size, traction, unit economics |
+| EU programs | Innovation, impact, delivery plan | Technology, impact, work plan |
+
+Enterprise Ireland supports export-focused startups. Its Pre-Seed Start Fund, for example, invests €50,000 or €100,000 through a convertible loan note, and High Potential Start-Up (HPSU) companies can access further support. Enterprise Ireland encourages applicants to have a minimum viable product and a clear value proposition before applying.
+
+## A pitch deck structure for Irish founders
+
+1. **Title.** Company name and a one-line value proposition.
+2. **Problem.** Who has the problem and how much it costs them.
+3. **Solution.** Your product, shown with a screenshot or simple visual.
+4. **Why now.** The change in market, technology or regulation that creates the opportunity.
+5. **Market.** Start with your first target segment, then the international opportunity.
+6. **Traction.** Customers, pilots, revenue, growth or waitlist numbers.
+7. **Business model.** Pricing, margins and how you acquire customers.
+8. **Competition.** How you are different, on the factors customers care about.
+9. **Go-to-market and export plan.** Which markets, in what order, through which channels.
+10. **Team.** Founders, key hires and advisers.
+11. **Financials.** Three-year projections in euros with key assumptions.
+12. **The ask.** Amount, instrument and the milestones it will fund.
+
+Our guides to [how many slides a pitch deck needs](/blog/how-many-slides-pitch-deck) and [Series A pitch deck](/blog/series-a-pitch-deck) go deeper on structure and later rounds.
+
+::bars What early-stage investors often check first (illustrative) | Design 20 | Financials 45 | Market 60 | Traction 75 | Team 85*
+
+## Show international ambition
+
+Ireland's domestic market is small, so investors usually want to see a plan for export from early on. Many Irish startups target the UK, the wider EU and North America. Show which market you will enter first, why, and what proof you have, such as pilot customers abroad or partner conversations.
+
+A simple export slide can show three columns: first market, second market and later markets. For each, list the reason you chose it, the channel you will use (direct sales, partners or online) and the evidence you have today. If you already have revenue outside Ireland, show it prominently, even if the numbers are small. Investors tend to give more weight to a few real international customers than to a large addressable market figure with no proof behind it.
+
+### Tell the founder story briefly
+
+Irish investors, like most early-stage investors, back people as much as products. On the team slide, show why your founders are the right people for this problem: relevant industry experience, technical skills, previous companies or deep customer knowledge. Keep it to one line per person and add advisers only if they are actively involved.
+
+::pair Avoid: A market slide that only sizes the Irish market and treats international expansion as a vague future step. | Prefer: A market slide that starts with your first segment, then shows a clear sequence of export markets with evidence for the first one.
+
+::image /photos/investor-pitch-deck-ireland.webp | Irish founders pitching to investors should show a clear plan for international growth
+
+## Financials in euros
+
+Keep financial slides simple and consistent:
+
+- Use euros throughout, with a note if some revenue is in sterling or dollars.
+- Show revenue, gross margin, operating costs and cash runway.
+- List three to five key assumptions, such as customer acquisition cost and conversion rate.
+- Make the use of funds slide specific: hires, product milestones, market entry.
+
+Build the model in Excel or Google Sheets and link the charts. Our [startup financial model in Excel](/blog/startup-financial-model-excel) guide explains the basics.
+
+## Google Slides tips for fundraising
+
+Many Irish founders build their decks in Google Slides because it is easy to share and update.
+
+- **Share a view-only link** with download turned off for viewers when you want to keep control of the file.
+- **Keep a PDF version** for investors who prefer attachments or data rooms.
+- **Use linked charts from Google Sheets** so financial slides update when the model changes.
+- **Create a send-ahead version** with more explanation and a presenting version with less text.
+- **Check fonts and layout on export**, since some fonts render differently in PDF.
+
+Our article on [Google Slides pitch decks for startups](/blog/google-slides-pitch-deck-startups) covers more techniques.
+
+## Get an investor-ready pitch deck
+
+Hashtarg designs investor pitch decks for Irish founders in Google Slides and PowerPoint, working remotely with clear timelines and euro-based financial charts. We help with story, design and a reusable template for future updates. Explore our [Google Slides presentation service](/google-slides-presentation), see our [pitch deck design](/powerpoint-presentation/pitch-deck-design) work or [request a quote](/get-a-quote?service=Google%20Slides).`,
+    faq: ['What do Enterprise Ireland evaluators look for in a pitch? | Generally export potential, innovation, a capable founding team and a credible plan to grow international sales. Check current criteria with Enterprise Ireland or your development adviser.', 'How much does the Pre-Seed Start Fund invest? | Enterprise Ireland states that the Pre-Seed Start Fund invests €50,000 or €100,000 through a convertible loan note. Confirm the current terms before applying.', 'Should my pitch deck be in Google Slides or PowerPoint? | Either works. Google Slides is easy to share and update, while PowerPoint suits teams already on Microsoft 365. Always keep a PDF version.', 'How long should an Irish startup pitch deck be? | Around 12 to 15 main slides, with an appendix for detailed financials, technology and customer evidence.'],
+  },
+  {
+    slug: 'excel-decimal-comma-europe', t: 'Excel decimal comma problems in Europe: fix CSV files and separators', c: 'Excel', d: '2026-12-31', art: 'tools', svc: 'Excel', img: '/photos/excel-decimal-comma-europe.webp', alt: 'White calculator lying at an angle on a plain light gray surface',
+    s: 'Fix Excel decimal comma problems in Europe: semicolon CSV files, decimal and thousands separators, Power Query locale, NUMBERVALUE and formula separators.',
+    key: ['Many European locales use a comma for decimals and a semicolon as the list separator, which breaks CSV files and formulas shared across countries.', 'Use Data, then From Text/CSV, and choose the delimiter and file origin instead of double-clicking a CSV file.', 'In Power Query, change number types with Using Locale to read decimal commas correctly.', 'NUMBERVALUE converts text such as 1.234,56 into a real number with the separators you specify.', 'Excel stores formulas in a language-neutral way, so files work across locales even though separators look different on screen.'],
+    body: `If you work with Excel across Europe, you have probably seen it: a CSV file opens with everything in one column, prices like 12,50 turn into dates, or a colleague's formula uses semicolons where yours uses commas. These problems come from regional settings. Most European countries use a comma as the decimal separator, which changes how Excel reads and writes numbers.
+
+This guide explains why the problems happen and how to fix them reliably in current versions of Excel for Microsoft 365.
+
+> Menu names below refer to the English interface of Excel for Microsoft 365 on Windows. If your Excel runs in another language, the commands are in the same places with translated names.
+
+## Why European Excel behaves differently
+
+Excel takes its default separators from the operating system's regional settings. In English (United Kingdom, Ireland or United States) settings, the decimal separator is a period and the list separator is a comma. In many European settings, such as German, French, Dutch, Spanish and Italian, the decimal separator is a comma, so the list separator becomes a semicolon.
+
+| Setting | English (UK, Ireland) | German, French, Dutch and others |
+| Decimal separator | 1234.56 | 1234,56 |
+| Thousands separator | 1,234.56 | 1.234,56 or 1 234,56 |
+| CSV delimiter Excel expects | Comma | Semicolon |
+| Formula argument separator | =ROUND(A1,2) | =RUNDEN(A1;2) in German Excel |
+
+This is why a comma-separated file from a US system can open incorrectly on a German laptop, and a semicolon file from a French accounting system can look broken in an Irish office.
+
+::bars Most common decimal comma problems reported by European teams (illustrative) | Formula separators 30 | Dates misread 55 | Numbers as text 75 | CSV in one column 90*
+
+## Fixes for CSV files and numbers
+
+### Fix 1: import CSV files instead of opening them
+
+Double-clicking a CSV file lets Excel guess the format using your system settings. Importing gives you control.
+
+1. Open a blank workbook.
+2. Go to Data, then From Text/CSV, and select the file.
+3. In the preview, set File Origin (for example 65001: Unicode UTF-8 or 1252: Western European) so accented characters display correctly.
+4. Set Delimiter to Comma or Semicolon to match the file.
+5. Choose Transform Data if numbers or dates still look wrong, then use the steps below.
+
+::pair Avoid: Double-clicking a CSV from another country and then fixing columns by hand with Text to Columns every month. | Prefer: Importing with Data, then From Text/CSV, setting the delimiter and locale once, and refreshing the query each month.
+
+### Fix 2: set the locale in Power Query
+
+When numbers use a decimal comma and your Excel uses a period (or the reverse), tell Power Query how to read them.
+
+1. In the Power Query Editor, right-click the column header.
+2. Choose Change Type, then Using Locale.
+3. Pick the data type (Decimal Number or Date) and the locale of the source, for example German (Germany) or French (France).
+4. Select OK. The values are converted correctly, regardless of your own settings.
+
+You can also set a default for the whole workbook under Data, Get Data, Query Options, then Regional Settings in the Current Workbook section. Microsoft's documentation notes that a column-level Change Type with locale takes priority over the workbook setting, which takes priority over the operating system.
+
+### Fix 3: convert text numbers with NUMBERVALUE
+
+If numbers arrive as text, such as "1.234,56" pasted from a PDF or web page, use NUMBERVALUE:
+
+- =NUMBERVALUE(A2, ",", ".") converts 1.234,56 into 1234.56
+- The second argument is the decimal separator in the text, and the third is the thousands separator
+
+This works whatever your own regional settings are, which makes it ideal for shared workbooks.
+
+::image /photos/excel-decimal-comma-europe.webp | Decimal commas and semicolon separators are standard in much of Europe and need careful handling in Excel
+
+### Fix 4: change Excel separators without changing Windows
+
+If you regularly work with English-format data on a European machine, you can override separators in Excel only.
+
+1. Go to File, then Options, then Advanced.
+2. Under Editing options, clear Use system separators.
+3. Enter your preferred Decimal separator and Thousands separator.
+4. Select OK.
+
+This affects how Excel displays and accepts numbers. The CSV list separator itself still follows the Windows regional setting, so changing it requires the Windows region settings. Change system settings with care, since other applications use them too.
+
+## Formulas and exports across countries
+
+### Fix 5: understand formulas across languages
+
+Function names and separators are localized in the interface. A German user sees =SUMME(A1:A10) and =WENN(A1>0;"Ja";"Nein"), while an English user sees =SUM(A1:A10) and =IF(A1>0,"Ja","Nein"). Excel stores formulas in a language-neutral form, so the same file opens correctly for both. Problems happen when people copy formulas as text from emails, forums or AI tools written for a different locale. When that happens, replace separators and function names, or ask the tool for the version that matches your Excel language.
+
+### Fix 6: export CSV files the receiver can read
+
+When you send data to another system or country, check what it expects. Save As offers CSV UTF-8 (Comma delimited), which preserves accented characters. If the receiving system needs semicolons and decimal commas, agree the format in writing and test with a small file first.
+
+For more on preparing data, see our guides to [cleaning data in Excel](/blog/clean-data-in-excel), [automating monthly reports with Power Query](/blog/automate-monthly-reports-power-query) and [XLOOKUP vs VLOOKUP](/blog/xlookup-vs-vlookup).
+
+## Get Excel reports that work in every European office
+
+Hashtarg builds Excel workbooks and dashboards for teams that share data across countries, with Power Query imports that handle separators, encodings and locales automatically. See our [Excel data analysis service](/data-analysis-excel), our [Excel dashboard design](/data-analysis-excel/dashboard-design) work or [request a quote](/get-a-quote?service=Excel).`,
+    faq: ['Why does my CSV open in one column in Excel? | Your regional settings probably expect a different delimiter, often a semicolon instead of a comma. Use Data, then From Text/CSV, and choose the correct delimiter.', 'How do I change the decimal separator in Excel? | Go to File, Options, Advanced, clear Use system separators and enter the separators you want. This changes Excel only, not Windows.', 'How do I convert 1.234,56 to a number in Excel? | Use =NUMBERVALUE(A2, ",", "."), which reads the comma as the decimal separator and the period as the thousands separator.', 'Why do formulas use semicolons in German or French Excel? | When the decimal separator is a comma, Excel uses the semicolon as the list separator, including between formula arguments.'],
+  },
+  {
+    slug: 'eu-vat-oss-tracker-excel-europe', t: 'EU VAT OSS tracker in Excel: track cross-border sales across Europe', c: 'Excel', d: '2026-12-31', art: 'rule', svc: 'Excel', img: '/photos/eu-vat-oss-tracker-excel-europe.webp', alt: 'Close-up of euro banknotes in several denominations spread on a table',
+    s: 'Build an EU VAT OSS tracker in Excel for European online sellers: the €10,000 threshold, sales by country, VAT rates, quarterly OSS deadlines and a dashboard.',
+    key: ['The EU One Stop Shop (OSS) lets businesses declare VAT on cross-border B2C sales in one quarterly return.', 'An EU-wide €10,000 threshold applies to cross-border B2C distance sales of goods and certain digital services.', 'An Excel tracker should record sales by customer country, VAT rate and quarter, and flag when the threshold is close.', 'Union OSS returns are due by the end of the month after each quarter, and the deadline does not move for weekends.', 'A tracker supports your records but does not replace advice from an accountant or your national tax authority.'],
+    body: `Selling online to consumers in other EU countries brings a VAT question every quarter: how much did we sell to each country, at which rate, and have we crossed the threshold? The EU One Stop Shop (OSS) simplifies the filing, but you still need accurate data. A well-built Excel tracker gives finance teams a clear view of cross-border sales and makes the quarterly return faster to prepare.
+
+This guide explains the basics of OSS and shows how to structure an EU VAT OSS tracker in Excel.
+
+> This article is general information, not tax advice. VAT rules are complex and change. Confirm your obligations with a qualified accountant or tax adviser, your national tax authority or the European Commission's Your Europe pages.
+
+## OSS basics in brief
+
+- **What it covers.** The Union OSS scheme covers B2C distance sales of goods within the EU and certain B2C services, such as telecommunications, broadcasting and electronic services, supplied to consumers in other EU countries.
+- **The threshold.** There is an EU-wide threshold of €10,000 a year for these cross-border B2C sales. Below it, sellers established in one EU country can generally charge their home country's VAT. Above it, VAT is generally due at the rate of the customer's country.
+- **One return.** Instead of registering in every country, a business registered for OSS files one quarterly return in its home country, listing sales and VAT by country.
+- **Deadlines.** Union OSS returns are quarterly and due by the end of the month after the quarter: 30 April, 31 July, 31 October and 31 January. The deadline is not moved if it falls on a weekend or public holiday.
+- **Import OSS (IOSS)** is a separate monthly scheme for low-value goods imported from outside the EU.
+
+Some changes to how the threshold is calculated are planned from 2027, so check the current rules for your situation.
+
+## What your Excel tracker needs
+
+| Sheet | Contents | Purpose |
+| Sales data | Date, order ID, customer country, net amount, VAT rate, VAT amount, B2B or B2C | Raw records from your shop or invoicing system |
+| VAT rates | Country, standard rate, reduced rates, valid from date | Reference table for checks |
+| Threshold | Running total of cross-border B2C sales for the year | Warns before you reach €10,000 |
+| Quarter summary | Net sales and VAT by country and quarter | Basis for the OSS return |
+| Dashboard | Charts by country, trend by quarter, threshold status | Quick view for management |
+
+Keep the VAT rate table dated. Rates change, and recalculating a past quarter should use the rates that applied then. Examples of current standard rates include 19 percent in Germany, 20 percent in France, 21 percent in the Netherlands and 23 percent in Ireland, but always verify against official sources.
+
+::bars Typical share of cross-border B2C sales by destination for a small seller (illustrative) | Austria 10 | Belgium 15 | Netherlands 20 | France 25 | Germany 30*
+
+## Building the tracker step by step
+
+1. **Import sales with Power Query.** Connect to your shop export (CSV or Excel) using Data, then Get Data, so each month's file is added automatically.
+2. **Format the data as a table.** Use Insert, then Table, so formulas and pivots expand as rows are added.
+3. **Classify each sale.** Add a column for domestic, cross-border B2C or B2B. Only cross-border B2C sales count toward OSS.
+4. **Look up the VAT rate.** Use XLOOKUP against the VAT rate table to return the expected rate by country and date, and compare it with the rate charged.
+5. **Calculate the running threshold.** Use SUMIFS to total cross-border B2C net sales for the calendar year, and conditional formatting to turn the cell amber at €8,000 and red at €10,000.
+6. **Summarize by quarter.** A PivotTable with country in rows and quarter in columns shows net sales and VAT for the return.
+7. **Add a check column.** Flag any sale where the VAT charged does not match the expected rate.
+
+::pair Avoid: Totaling VAT by country by filtering the sales export manually each quarter and typing the figures into the return. | Prefer: A refreshable tracker that classifies sales, checks rates, tracks the threshold and produces a quarterly summary by country.
+
+::image /photos/eu-vat-oss-tracker-excel-europe.webp | An OSS tracker gives European sellers a clear view of cross-border sales and VAT by country
+
+## Designing the OSS dashboard
+
+Keep the dashboard to one screen:
+
+- A threshold gauge or progress bar showing year-to-date cross-border B2C sales against €10,000
+- Net sales and VAT by country for the current quarter
+- A quarterly trend line
+- A count of flagged rate mismatches
+- The next OSS filing deadline
+
+Our guides to [Excel pivot tables for business reports](/blog/excel-pivot-tables-for-business-reports), [KPI dashboard in Excel](/blog/kpi-dashboard-in-excel) and [XLOOKUP vs VLOOKUP](/blog/xlookup-vs-vlookup) explain the techniques used here.
+
+## Good record-keeping habits
+
+- Keep the original exports unchanged in a dated folder.
+- Lock each quarter's summary once the return is filed.
+- Record any corrections and the quarter they relate to.
+- Ask your accountant to review the tracker logic once a year.
+
+## Get an EU VAT tracker built for your business
+
+Hashtarg builds Excel trackers and dashboards for European online sellers and finance teams, with Power Query imports, VAT rate checks and quarterly summaries by country. We build the tools, and your accountant stays in charge of the tax advice. Explore our [Excel data analysis service](/data-analysis-excel) or [request a quote](/get-a-quote?service=Excel).`,
+    faq: ['What is the EU OSS threshold? | There is an EU-wide threshold of €10,000 a year for cross-border B2C distance sales of goods and certain services. Above it, VAT is generally due at the customer country rate. Confirm with your accountant or tax authority.', 'When are OSS returns due? | Union OSS returns are quarterly and due by the end of the month after each quarter: 30 April, 31 July, 31 October and 31 January.', 'Can Excel file my OSS return? | No. Excel helps you prepare and check the figures. The return is filed through your national tax authority portal.', 'Do B2B sales count toward the OSS threshold? | No. The threshold relates to cross-border sales to consumers. B2B sales follow different rules, so ask your accountant.'],
+  },
+  {
+    slug: 'gdpr-client-portal-europe', t: 'GDPR client portal: how to build a secure portal for European clients', c: 'Web portals', d: '2026-12-31', art: 'rule', svc: 'Web portals', img: '/photos/gdpr-client-portal-europe.webp', alt: 'Red padlock resting on a black laptop keyboard lit with green light',
+    s: 'How to build a GDPR client portal for European clients: secure file sharing, EU hosting, access control, retention, audit logs and features clients expect.',
+    key: ['A GDPR client portal replaces email attachments with secure, logged sharing of documents, reports and messages.', 'Design for data minimization, role-based access, encryption and clear retention rules from day one.', 'Choose hosting and sub-processors carefully, and document them for your clients and your DPO.', 'Audit logs and multi-factor authentication help show accountability if something goes wrong.', 'A custom portal can match your brand and workflow, while staying within your compliance requirements.'],
+    body: `Accountants, law firms, consultants, agencies and financial advisers across Europe share sensitive documents with clients every day. Too often, they still do it by email. Attachments get forwarded, sent to the wrong address or kept forever in inboxes. A client portal designed with GDPR in mind solves those problems and gives clients a better experience.
+
+This guide explains what a GDPR client portal should include and how to plan one.
+
+> This article is general information, not legal advice. Your data protection officer or legal adviser should confirm your lawful basis, processing agreements and any data protection impact assessment.
+
+## Why email is a GDPR risk for client data
+
+GDPR requires appropriate technical and organizational measures to protect personal data. Email makes that hard:
+
+- Attachments are copied to many devices and servers
+- A wrong recipient is one autocomplete away
+- There is no easy way to withdraw a file once sent
+- Retention is unclear, since files live in inboxes indefinitely
+- You cannot easily show who accessed what, and when
+
+A portal moves files and messages into one controlled place, with access rules and logs.
+
+::pair Avoid: Emailing payslips, tax documents and contracts as attachments, then hoping nobody forwards them. | Prefer: Uploading documents to a secure portal where each client sees only their own files, access is logged and old files are deleted on schedule.
+
+## Core privacy features of a GDPR client portal
+
+| Feature | What it does | GDPR principle it supports |
+| Role-based access | Each client and staff member sees only what they need | Data minimization, confidentiality |
+| Multi-factor authentication | Adds a second step at login | Security of processing |
+| Encryption in transit and at rest | Protects data on the network and in storage | Security of processing |
+| Audit log | Records uploads, downloads and changes | Accountability |
+| Retention rules | Deletes or archives files after a set period | Storage limitation |
+| Data export and deletion tools | Supports client requests | Data subject rights |
+
+::bars Features European clients ask about most in a portal (illustrative) | Branding 30 | Mobile access 50 | E-signature 60 | EU hosting 80 | Security and MFA 90*
+
+## Hosting and sub-processors
+
+Clients increasingly ask where their data is stored. Many European firms prefer hosting within the EU or the European Economic Area, which can simplify questions about international transfers. Whatever you choose:
+
+- List every sub-processor, such as hosting, email delivery and e-signature providers
+- Put a data processing agreement in place with each one
+- Check where each provider stores and processes data
+- Record this in your records of processing activities
+
+If you use a provider outside the EEA, your legal adviser can confirm which transfer mechanism applies.
+
+### Retention and deletion in practice
+
+Storage limitation is one of the GDPR principles firms find hardest to apply, because documents pile up for years. A portal makes it manageable. Set a retention period for each document type, for example engagement letters, payroll files or tax returns, in line with your legal and professional obligations. The portal can then archive or delete files automatically when the period ends, and log what was removed. When a client relationship ends, a clear offboarding process should export what the client is entitled to receive and remove access for all their users. Review the retention settings once a year with your DPO, since legal requirements and your services may change.
+
+::image /photos/gdpr-client-portal-europe.webp | Security and access control are the foundation of a GDPR client portal
+
+## Features clients actually use
+
+Privacy is the foundation, but clients judge a portal by how easy it is.
+
+1. **Document requests.** A checklist of what the client needs to upload, with status.
+2. **Secure messaging.** Conversations linked to the client or project, not lost in email.
+3. **Shared reports and dashboards.** Monthly reports or embedded charts the client can view online.
+4. **E-signatures.** Engagement letters and approvals signed inside the portal.
+5. **Notifications.** Email alerts that say "you have a new document" without including the document itself.
+6. **Multilingual interface.** Useful for firms serving clients in several European countries.
+
+Our guides to [what a client portal is](/blog/what-is-a-client-portal), [client portal vs CRM](/blog/client-portal-vs-crm) and [client portals for CPA firms](/blog/client-portal-for-cpa-firms) cover more use cases.
+
+### Off-the-shelf or custom?
+
+Off-the-shelf portals are quick to start and suit standard document sharing. A custom portal makes sense when you need your own workflow, branding, integrations with your practice software or data dashboards inside the portal. Custom builds also let you decide exactly where data is hosted and how long it is kept.
+
+## A planning checklist
+
+- Define the users: clients, staff, external partners
+- List the data types, and mark special category data
+- Set retention periods for each document type
+- Choose hosting and sub-processors, and sign processing agreements
+- Decide on login method and multi-factor authentication
+- Plan the client onboarding email and help page
+- Test with a small group of clients before launch
+
+## Build a secure client portal with Hashtarg
+
+Hashtarg builds custom web portals for European firms that need secure document sharing, client dashboards and branded experiences, with privacy designed in from the start. We work with your DPO on hosting, access and retention choices. Explore our [custom web portal service](/custom-web-portals), see our [portfolio](/portfolio) or [request a quote](/get-a-quote?service=Web%20portals).`,
+    faq: ['Is a client portal more GDPR friendly than email? | Usually, yes. A portal can restrict access, log activity, encrypt files and delete them on schedule, which is hard to do with email attachments.', 'Does my client portal need EU hosting? | GDPR does not strictly require EU hosting, but transfers outside the EEA need an approved mechanism. Many firms choose EU hosting to simplify this. Ask your legal adviser.', 'What security features should a client portal have? | At a minimum, role-based access, multi-factor authentication, encryption in transit and at rest, audit logs and retention rules.', 'Can a client portal show reports and dashboards? | Yes. Custom portals can display monthly reports, charts or embedded dashboards alongside documents and messages.'],
+  },
+  {
+    slug: 'eu-funded-project-presentation-europe', t: 'EU funded project presentation: kick-off, review and results decks', c: 'Data', d: '2026-12-31', art: 'story', svc: 'Data to deck', img: '/photos/eu-funded-project-presentation-europe.webp', alt: 'Laboratory glassware, jars and flasks with blue liquid on a bright lab bench',
+    s: 'How to build EU funded project presentations for Horizon Europe and other programs: kick-off decks, review meeting slides, results and dissemination decks.',
+    key: ['EU funded projects need several kinds of decks: kick-off, periodic review, consortium meetings and results dissemination.', 'Review meeting slides should map progress to work packages, deliverables, milestones and KPIs in the grant agreement.', 'Turn partner spreadsheets into a single data source so every deck uses the same numbers.', 'Follow the visibility rules in your grant agreement, including the EU emblem and funding statement.', 'Dissemination decks should speak to non-experts, with plain language and clear visuals.'],
+    body: `Running an EU funded project means presenting constantly. There is the kick-off meeting with consortium partners, regular consortium meetings, review meetings with the project officer and reviewers, and conferences and workshops to share results. Each audience needs something different, yet the data usually lives in a dozen partner spreadsheets.
+
+This guide explains how to build clear EU funded project presentations for Horizon Europe and similar programs, and how to turn raw project data into decks reviewers can follow.
+
+> Requirements differ between programs and calls. Always follow your grant agreement, the program guidance and instructions from your project officer.
+
+## The four decks most EU projects need
+
+| Deck | Audience | Main purpose |
+| Kick-off deck | Consortium partners, sometimes the project officer | Align on objectives, roles, timeline and reporting |
+| Consortium meeting deck | Partners | Track progress, risks and next steps |
+| Review meeting deck | Project officer and external reviewers | Show progress against the grant agreement |
+| Dissemination deck | Industry, policy makers, the public | Share results and impact |
+
+## Building a kick-off deck
+
+The kick-off sets the tone for the whole project. Keep it practical.
+
+1. Project objectives in plain language
+2. Work packages, leads and key deliverables
+3. Gantt chart of the project timeline
+4. Governance: steering committee, decision rules, meeting rhythm
+5. Reporting calendar and internal deadlines
+6. Communication, dissemination and visibility rules
+7. Contacts and tools
+
+Our guide to building a [Gantt chart in Excel](/blog/gantt-chart-in-excel) helps with the timeline slide, and [timeline in PowerPoint](/blog/timeline-in-powerpoint) covers presentation options.
+
+## Review meeting slides that reviewers can follow
+
+Review meetings are where clear slides matter most. Reviewers compare what you say with what the grant agreement promised. Structure the deck so that mapping is easy.
+
+- **One overview slide** with each work package, its status and key results
+- **A deliverables table** showing planned and actual submission dates
+- **Milestones** with evidence of achievement
+- **KPIs** against targets from the proposal
+- **Deviations** explained honestly, with corrective actions
+- **Resources** used compared with plan, at a summary level
+
+::bars Where reviewers typically focus during a review meeting (illustrative) | Dissemination 30 | Resources 45 | Deviations 70 | Results vs objectives 90*
+
+::pair Avoid: Each partner presenting 20 slides in their own template, with different numbers for the same deliverables. | Prefer: One shared template, one data source for deliverables and KPIs, and a short section per work package led by the WP leader.
+
+## Turning partner data into one source
+
+The hardest part of EU project reporting is collecting data from partners in several countries. A simple approach:
+
+1. Create one structured workbook with tabs for deliverables, milestones, KPIs, dissemination activities and risks.
+2. Give each partner a defined set of rows or a simple form to fill in.
+3. Use Power Query to combine partner files, if each partner keeps their own.
+4. Build charts and tables for the deck from that workbook only.
+
+This keeps the review deck, periodic report and internal dashboards consistent.
+
+Set internal deadlines well before the review meeting. A common rhythm is a data cut-off, a consolidated draft from the coordinator, a review by work package leaders and a final dry run with the whole consortium. The dry run matters: it is where partners spot inconsistent numbers, overlong sections and missing evidence for milestones. Assign one person to own the numbers in the deck, so last-minute changes are made once in the source workbook and not on individual slides.
+
+### Charts that work for EU project data
+
+- **Deliverables:** a simple table or timeline showing planned and actual dates, with late items highlighted
+- **KPIs:** bullet or progress charts against the targets in the proposal
+- **Dissemination:** counts of publications, events and stakeholders reached, by period
+- **Budget:** a summary bar of planned versus used resources by partner or work package, without excessive detail
+
+Our guide to [turning Excel data into PowerPoint](/blog/turn-excel-data-into-powerpoint) shows how to make the step from data to slides.
+
+::image /photos/eu-funded-project-presentation-europe.webp | EU funded research and innovation projects need clear decks for partners, reviewers and the public
+
+### Visibility and branding rules
+
+EU grant agreements include visibility obligations. Typically, projects must display the EU emblem and an acknowledgment of funding, such as "Funded by the European Union", on communication materials, including presentations. Check your grant agreement and the program's guidance for the exact wording, disclaimer and placement. Build these into the master template so every partner uses them correctly.
+
+## Dissemination decks for non-experts
+
+Results decks for conferences, policy events or industry audiences need a different tone from review decks. The audience did not read your proposal and does not know your acronyms.
+
+- Start with the problem the project addresses and why it matters
+- Show results as outcomes, not as a list of deliverables
+- Use one strong visual per slide
+- Avoid internal acronyms and work package numbers
+- End with how people can use the results or get involved
+
+For more on presenting to large mixed audiences, see our [conference keynote slide design](/blog/conference-keynote-slide-design) guide.
+
+## Get your EU project decks built from raw data
+
+Hashtarg turns consortium spreadsheets, deliverable trackers and KPI tables into clear kick-off, review and dissemination decks for EU funded projects. We build a shared template with the required visibility elements, so every partner presents consistently. Explore our [raw data to boardroom deck service](/raw-data-to-boardroom-deck) or [request a quote](/get-a-quote?service=Data%20to%20deck).`,
+    faq: ['What should a Horizon Europe review meeting presentation include? | Typically an overview of work packages, deliverables and milestones against plan, KPIs, deviations with corrective actions and a summary of resources used. Follow your project officer\'s instructions.', 'Do EU project presentations need the EU emblem? | Grant agreements usually require the EU emblem and a funding acknowledgment on communication materials. Check your agreement for the exact rules.', 'How do we keep partner numbers consistent? | Use one structured workbook as the single source for deliverables, KPIs and activities, and build every deck and report from it.', 'Who should present at a review meeting? | Usually the coordinator gives the overview and each work package leader presents their section, using a shared template.'],
+  },
+  {
+    slug: 'investor-reporting-portal-europe', t: 'Investor reporting portal in Europe: build a secure LP portal for funds', c: 'Web portals', d: '2026-12-31', art: 'tools', svc: 'Web portals', img: '/photos/investor-reporting-portal-europe.webp', alt: 'Stockholm old town waterfront with a church spire under a purple evening sky',
+    s: 'How to build an investor reporting portal in Europe for VC, private equity and real estate funds: LP reports, capital accounts, documents, dashboards and GDPR.',
+    key: ['An investor reporting portal gives limited partners one secure place for reports, capital account statements, notices and documents.', 'European funds often align reporting with Invest Europe guidelines, and many international LPs also expect ILPA-style templates.', 'Interactive dashboards of portfolio performance reduce one-off investor questions.', 'GDPR, access control and audit logs matter, since portals hold personal and financial data about investors.', 'A custom portal can integrate with your fund administration data and match your brand.'],
+    body: `Venture capital, private equity and real estate funds across Europe send investors a steady stream of information: quarterly reports, capital calls, distribution notices, annual accounts, tax documents and ad hoc updates. When these go out by email, investors lose track of documents and the investor relations team answers the same questions repeatedly. An investor reporting portal fixes that.
+
+This guide explains what a European investor reporting portal should include and how to plan one.
+
+## What limited partners expect
+
+Institutional and private investors increasingly expect a professional digital experience. In practice, that means:
+
+- One login to see every fund and vehicle they invest in
+- Quarterly reports and annual accounts in one place
+- Capital account statements showing commitments, contributions, distributions and NAV
+- Capital call and distribution notices with clear dates and amounts
+- Key performance figures, such as IRR, TVPI and DPI, presented consistently
+- Secure download of tax and legal documents
+
+Many European funds follow the Invest Europe Investor Reporting Guidelines, and international LPs often ask for ILPA templates as well. Your portal should make it easy to publish reports in the formats your investors expect.
+
+## Core features of an investor portal
+
+| Feature | Purpose | Notes |
+| Investor dashboard | Overview of commitments, called capital, distributions and value | Data from fund administration |
+| Document library | Reports, notices, accounts, legal documents | Filter by fund, type and date |
+| Capital account statements | Per-investor statements by period | Generated or uploaded |
+| Notices and alerts | Capital calls, distributions, AGM invitations | Email alert without the document attached |
+| Portfolio pages | Company or asset updates, KPIs | Optional, depends on fund policy |
+| Admin tools | Upload, publish, manage access | Approval step before publishing |
+
+::bars Most requested investor portal features (illustrative) | Portfolio updates 40 | Notices and alerts 60 | Performance dashboard 75 | Document library 90*
+
+::pair Avoid: Emailing PDF reports to a distribution list and maintaining access in a spreadsheet that no one fully trusts. | Prefer: Publishing reports to a portal where each investor sees only their own funds, access is logged and alerts point to the secure document.
+
+## Data, security and GDPR
+
+Investor portals hold personal and financial data, so security is central.
+
+- **Granular access.** Investors should see only their own vehicles and statements. Advisers or family office staff may need delegated access.
+- **Multi-factor authentication** for every user.
+- **Audit logs** of logins, views and downloads, useful for compliance and for answering "did the investor receive this notice?"
+- **Retention and deletion rules** in line with your legal and regulatory obligations.
+- **Hosting choices.** Many European managers prefer EU hosting and document all sub-processors.
+
+> This article is general information, not legal or regulatory advice. Your compliance team and legal advisers should confirm GDPR, AIFMD and other requirements for your funds.
+
+::image /photos/investor-reporting-portal-europe.webp | European fund managers use investor portals to share reports, notices and performance data securely
+
+## Connecting the data
+
+The value of a portal depends on the data behind it. Most funds work with a fund administrator or a fund accounting system. A custom portal can:
+
+1. Import capital account data from the administrator's exports or API
+2. Calculate or display performance metrics consistently across funds
+3. Generate investor-specific statements from templates
+4. Embed charts or dashboards, for example built in Power BI, for portfolio analysis
+
+Agree on one definition for every metric before you publish it. IRR, TVPI and DPI can be calculated at fund level or investor level, gross or net of fees and carried interest, and with different treatment of recallable distributions. If the portal shows a figure that differs from the quarterly report, investors will ask why. Store the reporting date and the calculation basis next to each figure, and publish values only after the fund administrator and finance team have approved them for the period.
+
+### Multiple languages and currencies
+
+European funds often have investors in several countries and vehicles in more than one currency. A portal can show statements in the fund currency with clear labels, offer an English interface with local language options and present dates in an unambiguous format, such as 31 March 2027.
+
+If you are weighing a portal against a dashboard tool alone, our guide on [web portal vs Power BI](/blog/web-portal-vs-power-bi) explains the difference. For investor communications in general, see our [monthly investor update](/blog/monthly-investor-update) guide and [investor relations earnings presentation](/blog/investor-relations-earnings-presentation).
+
+### Off-the-shelf or custom?
+
+Several investor portal products exist, and they suit funds with standard needs. A custom portal is worth considering when you want your own brand and domain, need to combine several data sources, report across unusual structures such as co-investment vehicles, or want interactive dashboards that match your reporting style.
+
+## A rollout plan
+
+1. List the investor types, vehicles and documents you publish.
+2. Agree on the data sources and how often they update.
+3. Design the investor dashboard and document library.
+4. Set up access rules and test them with dummy investors.
+5. Migrate recent documents and statements.
+6. Pilot with a small group of investors.
+7. Launch with a clear onboarding email and help guide.
+
+## Build a secure investor portal with Hashtarg
+
+Hashtarg builds custom investor reporting portals for European funds, family offices and real estate managers, with secure document libraries, investor dashboards and data imports from your administrator. Explore our [custom web portal service](/custom-web-portals), see our [portfolio](/portfolio) or [book a call](/book) to discuss your fund.`,
+    faq: ['What is an investor reporting portal? | A secure website where fund investors log in to see reports, capital account statements, notices and performance data for the funds they invest in.', 'Do European funds use ILPA templates? | Many follow the Invest Europe Investor Reporting Guidelines, and international LPs often also request ILPA templates. Your portal can publish both.', 'Is an investor portal GDPR relevant? | Yes. It holds personal and financial data about investors, so access control, security, retention rules and processing agreements matter. Ask your compliance team.', 'Can an investor portal show live dashboards? | Yes. Custom portals can display performance charts and embed dashboards built from your fund administration data.'],
+  },
+  {
+    slug: 'gemini-in-google-slides', t: 'Gemini in Google Slides: create, edit and design presentations with AI', c: 'Google Slides', d: '2026-12-31', art: 'tools', svc: 'Google Slides', img: '/photos/gemini-in-google-slides.webp', alt: 'Top view of a white desk with a laptop, keyboard, tablet showing a chart, glasses and a calculator',
+    s: 'Gemini in Google Slides explained: generate full presentations from a prompt, match your brand style, edit whole decks, create images and know its limits.',
+    key: ['Gemini in Google Slides can now build a full, editable multi-slide presentation from a prompt and files in Drive.', 'It can match the style of an existing deck, which helps keep AI drafts closer to your brand.', 'Later updates let Gemini edit whole presentations at once, such as refreshing styles or condensing slides.', 'Access depends on your Google Workspace or Google AI plan, and some features launched in English first.', 'Gemini is best for drafts and edits. Story, data accuracy and final design still need a human check.'],
+    body: `Gemini in Google Slides has grown from a tool that generated single images into an assistant that can draft and edit whole presentations. For teams on Google Workspace, it can save hours on first drafts and repetitive formatting. It can also produce decks that look finished but say very little.
+
+This guide explains what Gemini in Google Slides can do in 2027, how to get better results and where a human designer still makes the difference.
+
+> Google updates Gemini features, plan availability and usage limits frequently. The details below reflect Google's announcements up to late 2026, so check the Google Slides Help Center and your admin console for what your account includes today.
+
+## What Gemini in Google Slides can do
+
+Google has added several capabilities to Gemini in Slides over 2025 and 2026:
+
+- **Create a full presentation from a prompt.** Describe the deck you need and Gemini builds a multi-slide presentation with native, editable slides.
+- **Use your files as sources.** You can ground the deck in documents, spreadsheets or presentations from Google Drive.
+- **Review an outline first.** Gemini may ask about length, tone and audience, then show an outline you can edit or approve before slides are created.
+- **Match an existing style.** Select an existing deck, such as your company template, and Gemini follows its look.
+- **Edit whole presentations.** With one prompt in the side panel you can update content across a deck, refresh visual styles in bulk or condense several slides into one.
+- **Generate and suggest images.** Create images from a prompt or get suggestions based on slide content.
+- **Rewrite text.** Make slide text more concise, more formal or better suited to a specific audience.
+
+::bars Where Gemini saves the most time in deck building (illustrative) | Final polish 15 | Data charts 25 | Image creation 55 | Rewriting text 70 | First draft 90*
+
+## Who can use it
+
+Availability depends on your plan. At launch, multi-slide creation was offered to Google Workspace Business and Enterprise Standard and Plus customers and to Google AI Pro and AI Ultra subscribers, with usage limits. Some features launched in English only. Check the Google Slides Help Center for the current availability on your account, since Google updates plans and limits often.
+
+## How to get better results from Gemini
+
+### 1. Give a real brief, not a topic
+
+"Make a presentation about our Q1 results" produces a generic deck. A better prompt states the audience, the goal and the key messages: "Create a 10-slide update for our leadership team. Goal: approve extra budget for the EMEA launch. Key points: revenue up 12 percent, churn stable, hiring behind plan. Use the attached Q1 report."
+
+### 2. Approve the outline carefully
+
+The outline step is where you control the story. Reorder sections, cut weak slides and add missing points before Gemini builds anything.
+
+### 3. Start from your brand template
+
+Point Gemini to your company deck so fonts, colors and layouts follow your template. Our guide to a [Google Slides template for your brand](/blog/google-slides-template-for-your-brand) explains how to build one.
+
+### 4. Check every number
+
+AI tools can misread tables or summarize figures incorrectly. Compare each number on the slides with the source file before sharing.
+
+### 5. Use bulk edits for consistency
+
+After the draft, ask Gemini to apply one font size for headlines, shorten all bullet points or align slide styles. This is where AI editing is especially useful.
+
+::pair Avoid: Accepting the first generated deck and sending it to a client because it looks polished. | Prefer: Using Gemini for the outline and first draft, then checking the story, the numbers and the design before anyone outside the team sees it.
+
+::image /photos/gemini-in-google-slides.webp | Gemini can draft and restyle Google Slides decks quickly, but the story and data still need a human check
+
+## Where Gemini falls short
+
+| Task | Gemini today | What still needs a human |
+| First draft | Fast and structured | Choosing what matters for this audience |
+| Charts | Can adjust and suggest | Building accurate charts from source data |
+| Brand consistency | Follows a reference deck | Fixing exceptions and spacing |
+| Images | Generates on request | Avoiding generic or off-brand visuals |
+| Persuasion | Generic structure | A clear argument and a strong ask |
+
+For high-stakes presentations, such as investor pitches, sales proposals or board decks, the gap matters. Our comparison of [AI presentation makers vs a designer](/blog/ai-presentation-makers-vs-designer) explains when to use each, and [Copilot in PowerPoint](/blog/copilot-in-powerpoint) covers the Microsoft equivalent.
+
+## A practical workflow for teams
+
+1. Write a short brief: audience, goal, three to five key messages, source files.
+2. Let Gemini build the outline and adjust it.
+3. Generate the deck using your brand template as the style reference.
+4. Replace generated charts with linked charts from Google Sheets where accuracy matters.
+5. Use bulk edits to tidy text and styles.
+6. Review the deck out loud, slide by slide.
+7. For important decks, hand the draft to a designer for the final story and polish.
+
+For more productivity techniques, see our [Google Slides tips](/blog/google-slides-tips).
+
+## Get the speed of Gemini and the finish of a designer
+
+Hashtarg works with teams that already use Gemini and other AI tools but need presentations that persuade. We turn AI drafts, reports and spreadsheets into clear, on-brand Google Slides decks with accurate linked charts and reusable templates. Explore our [Google Slides presentation service](/google-slides-presentation) or [request a quote](/get-a-quote?service=Google%20Slides).`,
+    faq: ['Can Gemini create a whole presentation in Google Slides? | Yes. Gemini in Google Slides can create a full, editable multi-slide presentation from a prompt, optionally using files from Google Drive as sources.', 'Is Gemini in Google Slides free? | It depends on your plan. Multi-slide creation launched for certain Google Workspace business plans and Google AI subscriptions, with usage limits. Check the Google Slides Help Center for your account.', 'Can Gemini use my company template? | You can select an existing deck for Gemini to match, so new slides follow its style. Check the result for spacing and layout exceptions.', 'Should I trust the numbers Gemini puts on slides? | Always check them against the source. AI tools can summarize or round figures incorrectly, which matters in financial and board presentations.'],
+  },
+  {
+    slug: 'link-sheets-chart-to-google-slides', t: 'Link a Google Sheets chart to Google Slides and keep it updated', c: 'Google Slides', d: '2026-12-31', art: 'tools', svc: 'Google Slides', img: '/photos/link-sheets-chart-to-google-slides.webp', alt: 'Printed report pages with a blue bar chart and a colorful pie chart next to a red folder and pens',
+    s: 'How to link a Google Sheets chart to Google Slides, update it in one click, link tables and ranges, fix update problems and build decks that refresh.',
+    key: ['Insert a linked chart with Insert, then Chart, then From Sheets, and keep Link to spreadsheet selected.', 'Update a single chart with the Update button on the chart, or all at once with Tools, then Linked objects, then Update all.', 'You can also link tables and cell ranges by copying from Sheets and choosing Link to spreadsheet when pasting.', 'Only people with edit access to the presentation and the spreadsheet can update linked objects.', 'Format and label charts in Google Sheets, since that is where the linked chart takes its design from.'],
+    body: `Monthly reports, sales updates and board decks often reuse the same charts with new numbers. Copying and pasting charts every month wastes time and creates errors. Google Slides solves this with linked charts: insert a chart from Google Sheets once, then update it with a click whenever the data changes.
+
+This guide shows how to link charts, tables and ranges from Google Sheets to Google Slides, how to update them and how to fix common problems.
+
+## How to insert a linked chart
+
+1. In Google Sheets, create your chart and give it a clear title and labels.
+2. Open your presentation in Google Slides and go to the slide where the chart belongs.
+3. Select Insert, then Chart, then From Sheets.
+4. Choose the spreadsheet and select Select.
+5. Click the chart you want.
+6. Keep Link to spreadsheet selected if you want the chart to update later. Clear it if you want a fixed snapshot.
+7. Select Import.
+
+The chart appears on the slide and can be resized and moved like any object.
+
+::pair Avoid: Taking a screenshot of a chart in Google Sheets and pasting it as an image every month. | Prefer: Inserting the chart from Sheets with Link to spreadsheet selected, so it updates in one click when the data changes.
+
+## How to update linked charts
+
+When the data in Google Sheets changes, the linked chart in Slides does not refresh by itself. You update it:
+
+- **One chart.** Select the chart on the slide and click Update in the top right corner of the chart.
+- **All linked objects.** Go to Tools, then Linked objects. A side panel lists every linked chart, table and slide in the presentation. Select Update all at the bottom, or update items one by one.
+
+If you do not see the Update button, the chart is either not linked or already up to date.
+
+> Linked charts show the data as it was at the last update. Before presenting or sending a deck, open Tools, then Linked objects, and check that nothing is waiting to be updated, so your slides never show last month's numbers by accident.
+
+You can also link whole slides from one presentation to another. Copy a slide, paste it into a different deck and choose Link slides. This is useful for a standard company overview or a disclaimer slide that many decks share, since you update the source slide once and refresh it everywhere.
+
+::bars Time to refresh a 15-chart monthly deck (illustrative) | Update all linked objects 5 | Update linked charts one by one 20 | Re-paste screenshots 60*
+
+### Linking tables and cell ranges
+
+Charts are not the only objects you can link. To link a table or range:
+
+1. In Google Sheets, select the cells and copy them.
+2. In Google Slides, paste.
+3. In the Paste table dialog, choose Link to spreadsheet, then Paste.
+
+The table updates in the same way as a chart. Format the cells in Google Sheets before copying, since number formats and alignment carry across.
+
+::image /photos/link-sheets-chart-to-google-slides.webp | Linked charts keep the numbers in your slides consistent with the source spreadsheet
+
+## Design tips for linked charts
+
+The linked chart takes its look from Google Sheets, so design it there.
+
+- **Set colors in Sheets.** Use the chart editor's Customize tab to match your brand colors.
+- **Write clear titles.** A chart title that states the point, such as "Revenue up 8 percent in Q2", helps the slide.
+- **Remove clutter.** Turn off unnecessary gridlines and legends where labels are clear.
+- **Keep one chart per tab.** A dedicated "Charts" tab in the spreadsheet makes the linked objects easy to find.
+- **Set the locale.** Under File, then Settings in Google Sheets, the locale controls number and date formats on the chart.
+
+For more on choosing the right chart, see our guides to [choosing the right chart](/blog/choose-the-right-chart) and [making a chart in Google Sheets](/blog/chart-in-google-sheets).
+
+## Common problems and fixes
+
+| Problem | Likely cause | Fix |
+| No Update button | Chart is not linked or already current | Re-insert with Link to spreadsheet selected |
+| Someone cannot update | They lack edit access to the slides or the sheet | Share edit access to both files |
+| Chart lost formatting | Formatting was changed in Slides | Make design changes in Google Sheets |
+| Wrong data range | Chart range in Sheets does not include new rows | Extend the range or use whole columns |
+| Link broken after copy | Spreadsheet was copied or moved without the chart | Relink to the correct spreadsheet |
+
+Google notes that importing and updating linked charts is available to collaborators with edit access to the document and the underlying spreadsheet.
+
+## Building a monthly deck that refreshes
+
+1. Create a reporting spreadsheet with a data tab and a charts tab.
+2. Build all charts on the charts tab, with fixed ranges that grow with new data.
+3. Insert each chart into the deck as a linked chart.
+4. Each month, paste or import new data into the data tab.
+5. Open the deck, go to Tools, then Linked objects, and select Update all.
+6. Update the headlines and commentary to match the new numbers.
+
+Combine this with a clean [one-page monthly report](/blog/one-page-monthly-report) layout and your monthly reporting can take minutes instead of hours.
+
+## Get a self-updating Google Slides deck
+
+Hashtarg builds Google Slides reporting decks linked to Google Sheets, so your monthly, quarterly and board updates refresh with one click. We design the spreadsheet, the charts and the slide template together. Explore our [Google Slides presentation service](/google-slides-presentation) or [request a quote](/get-a-quote?service=Google%20Slides).`,
+    faq: ['Do linked charts in Google Slides update automatically? | No. You update them manually with the Update button on the chart or with Tools, then Linked objects, then Update all.', 'Why can\'t I see the Update button on my chart? | The chart may not be linked, or it is already up to date. Re-insert it with Link to spreadsheet selected if needed.', 'Can I link a table from Google Sheets to Google Slides? | Yes. Copy the range in Sheets, paste it in Slides and choose Link to spreadsheet in the paste dialog.', 'Who can update linked charts? | People with edit access to both the presentation and the underlying spreadsheet.'],
+  },
+  {
+    slug: 'client-portal-features-checklist', t: 'Client portal features checklist: what to include in 2027', c: 'Web portals', d: '2026-12-31', art: 'rule', svc: 'Web portals', img: '/photos/client-portal-features-checklist.webp', alt: 'Top view of a tidy white desk with a laptop, keyboard, mouse, phone and a small plant',
+    s: 'A client portal features checklist for 2027: login and security, documents, messaging, dashboards, payments, integrations and admin tools, by priority.',
+    key: ['Start with the features clients use every week: secure login, documents, messages and status updates.', 'Security features such as multi-factor authentication, role-based access and audit logs are not optional.', 'Dashboards and reports inside the portal give clients a reason to log in regularly.', 'Integrations with your CRM, accounting or project tools prevent double data entry.', 'Prioritize features into must-have, should-have and later, and launch a focused first version.'],
+    body: `A client portal can transform how a business works with its customers. Clients find documents, updates and reports in one place, and your team spends less time on email. But portals often fail for one of two reasons: they launch with too few useful features, so clients ignore them, or with too many, so the project runs late and the portal feels complicated.
+
+This checklist covers the client portal features worth considering in 2027, grouped by area and priority, so you can plan a portal clients actually use.
+
+## How to use this checklist
+
+Mark each feature as must-have, should-have or later. A good first version usually includes the must-haves and a few should-haves. Everything else can come after launch, once you see how clients use the portal.
+
+Involve a few real clients early. Ask them which tasks they do with you most often, which documents they struggle to find and what they currently ask by email. Their answers usually show that a small number of features drive most of the value.
+
+> If your portal will hold personal, financial or health data, check the data protection and industry rules that apply in each country where your clients are, and involve your legal adviser or data protection officer before you finalize the feature list.
+
+::bars How often clients typically use portal features (illustrative) | Payments 30 | Messaging 55 | Reports and dashboards 65 | Status updates 75 | Documents 90*
+
+## Security and documents
+
+### 1. Login and security
+
+- Secure login with email and password, or single sign-on for business clients
+- Multi-factor authentication
+- Password reset and account recovery
+- Role-based access: client admin, client user, staff, external partner
+- Session timeouts and device management
+- Audit log of logins, views, downloads and changes
+- Encryption in transit and at rest
+
+These are must-haves for any portal holding business or personal data.
+
+### 2. Documents and files
+
+- Upload and download with drag and drop
+- Folders or tags by client, project and document type
+- Version history
+- Document requests with a checklist and due dates
+- Preview in the browser without downloading
+- Retention rules to archive or delete old files
+- E-signature for contracts and approvals
+
+## Communication and projects
+
+### 3. Communication
+
+- Secure messaging linked to a client, project or document
+- Email notifications that link to the portal instead of attaching files
+- Announcements to all clients or a group
+- Comments on documents and tasks
+
+::pair Avoid: A portal where clients receive files but still email questions about them, so the conversation splits between two places. | Prefer: Messaging and comments inside the portal, linked to the document or project, with email alerts that bring clients back to the portal.
+
+### 4. Projects, status and tasks
+
+- Project or case status with clear stages
+- Task lists for client and staff actions
+- Milestones and timelines
+- Approvals with a record of who approved what and when
+
+::image /photos/client-portal-features-checklist.webp | A focused client portal puts documents, messages and status in one place
+
+## Reports, payments and integrations
+
+### 5. Reports and dashboards
+
+Dashboards give clients a reason to log in regularly, not just when they need a file.
+
+- Monthly or quarterly reports published in the portal
+- Interactive charts of key metrics
+- Embedded dashboards from tools such as Power BI where licensing allows
+- Export to PDF or Excel
+- Filters by date range, location or product
+
+Our guide on [web portal vs Power BI](/blog/web-portal-vs-power-bi) explains when to build dashboards into the portal and when to use a BI tool.
+
+### 6. Billing and payments
+
+- Invoices and statements
+- Online payment by card or bank transfer
+- Payment status and reminders
+- Subscription or retainer details
+
+### 7. Integrations
+
+| System | What the integration does | Priority for most businesses |
+| CRM | Syncs clients and contacts | Must-have |
+| Accounting | Shows invoices and payment status | Should-have |
+| Project management | Syncs tasks and status | Should-have |
+| E-signature | Sends and stores signed documents | Should-have |
+| Data warehouse or BI | Feeds dashboards and reports | Later, unless reports are core |
+
+Integrations prevent your team from entering the same data twice. Our guide to [client portal vs CRM](/blog/client-portal-vs-crm) explains how the two fit together.
+
+## Admin, mobile and your first version
+
+### 8. Admin and branding
+
+- Admin dashboard to manage clients, users and permissions
+- Bulk invite and onboarding emails
+- Custom domain and your brand colors and logo
+- Templates for common document requests
+- Usage analytics: active clients, documents viewed, response times
+- Multilingual interface, if you serve clients in several countries
+
+### 9. Mobile and accessibility
+
+- Responsive design for phones and tablets
+- Accessible color contrast, keyboard navigation and screen reader support
+- Fast loading on slower connections
+
+### Choosing your first version
+
+A practical first release for many service businesses: secure login with multi-factor authentication, role-based access, documents with requests, messaging, notifications, project status, a simple report page and admin tools. Add payments, deeper integrations and dashboards in the next releases.
+
+For background, read [what is a client portal](/blog/what-is-a-client-portal) and our example of [client portals for CPA firms](/blog/client-portal-for-cpa-firms).
+
+## Plan and build your client portal with Hashtarg
+
+Hashtarg designs and builds custom client portals for service businesses worldwide, from secure document sharing to client dashboards and integrations. We help you prioritize features, launch a focused first version and grow it over time. Explore our [custom web portal service](/custom-web-portals), see our [portfolio](/portfolio) or [request a quote](/get-a-quote?service=Web%20portals).`,
+    faq: ['What features should a client portal have? | At minimum: secure login with multi-factor authentication, role-based access, document sharing, messaging, notifications and project or case status. Dashboards, payments and integrations often follow.', 'Should a client portal include dashboards? | Often, yes. Reports and dashboards give clients a reason to log in regularly and reduce one-off questions.', 'How many features should the first version have? | Launch with the must-haves and a few should-haves. Add more once you see how clients use the portal.', 'Can a client portal connect to my CRM? | Yes. Custom portals can sync clients and contacts with your CRM, and connect to accounting and project tools.'],
+  },
+  {
+    slug: 'how-to-present-data-in-a-presentation', t: 'How to present data in a presentation: a step-by-step guide', c: 'Data', d: '2026-12-31', art: 'story', svc: 'Data to deck', img: '/photos/how-to-present-data-in-a-presentation.webp', alt: 'Meeting room with a long wooden table, gray chairs, brick walls and a blank projector screen',
+    s: 'How to present data in a presentation: find the message, choose the right chart, write headlines that state the point, simplify visuals and handle questions.',
+    key: ['Start with the decision your audience must make, then choose only the data that supports it.', 'Write a headline for every data slide that states the conclusion, not just the topic.', 'Pick the chart that matches the question: change over time, comparison, composition or relationship.', 'Remove clutter and highlight the one number or line that matters.', 'Put detailed tables in an appendix and be ready to show them when questions come.'],
+    body: `Most presentations with data fail in the same way. The presenter shows every number they have, in charts that look like spreadsheet exports, and hopes the audience will find the point. Audiences rarely do. Presenting data well is not about showing more. It is about showing the right data, clearly, in service of one message.
+
+This guide walks through how to present data in a presentation, from raw numbers to slides that drive decisions.
+
+> A useful test for every data slide: if someone saw only this slide, with no presenter, would they understand what it means and why it matters? If not, the slide needs a clearer headline or a simpler chart.
+
+## Before you build any slides
+
+### Step 1: Start with the decision
+
+Before opening a spreadsheet, answer two questions:
+
+1. Who is the audience?
+2. What do you want them to decide or do after the presentation?
+
+A board deciding on budget needs different data from a sales team planning next quarter. Write the decision at the top of your notes and test every slide against it.
+
+### Step 2: Find the message in the data
+
+Explore the data first, then decide what it says. Look for:
+
+- **Change:** what went up or down, and by how much
+- **Comparison:** how one region, product or team differs from another
+- **Gap:** the difference between plan and actual, or target and current
+- **Driver:** what explains the change
+
+Summarize each finding in one sentence. Those sentences become your slide headlines. Keep only the findings that support the decision, and move interesting but irrelevant ones to the appendix. Our guide on how to [tell a story with a spreadsheet](/blog/tell-a-story-with-a-spreadsheet) goes deeper on this step.
+
+## Designing the data slides
+
+### Step 3: Choose the right chart
+
+| Question | Best chart types | Avoid |
+| How did it change over time? | Line chart, column chart | Pie chart |
+| How do items compare? | Bar chart sorted by value | 3D charts |
+| What is the composition? | Stacked bar, 100 percent bar, simple pie with few slices | Pies with many slices |
+| What explains the change? | Waterfall chart | Several separate charts |
+| Is there a relationship? | Scatter plot | Dual-axis charts without labels |
+| What is one key number? | Large number with context | A chart with one bar |
+
+For a fuller guide, see [choose the right chart](/blog/choose-the-right-chart).
+
+::pair Avoid: A slide titled "Q3 sales" with a 3D pie chart of twelve regions and a legend. | Prefer: A slide titled "Three regions drove 70 percent of Q3 growth" with a sorted bar chart and those three bars highlighted.
+
+### Step 4: Write headlines that state the point
+
+The headline is the most important part of a data slide. Compare:
+
+- Topic headline: "Customer churn"
+- Point headline: "Churn fell to 3 percent after the onboarding change"
+
+The second tells the audience what to see before they look at the chart. It also makes the deck readable when shared without you.
+
+### Step 5: Simplify the visual
+
+Remove everything that does not help the message:
+
+- Delete gridlines or make them very light
+- Remove the legend if you can label lines or bars directly
+- Round numbers to the precision the decision needs
+- Use one highlight color for the key data and gray for the rest
+- Start bar chart axes at zero
+
+::bars Elements to remove from a typical default chart (illustrative) | Axis title 20 | Border 35 | Legend 55 | Heavy gridlines 75 | 3D effect 90*
+
+::image /photos/how-to-present-data-in-a-presentation.webp | Data slides should be readable from the back of the room, with one clear message each
+
+### Step 6: Give numbers context
+
+A number alone means little. Always add a comparison: against last year, against target, against the market or per customer. "Revenue of €4.2 million" is a fact. "Revenue of €4.2 million, 8 percent above plan" is a message.
+
+## Structuring and delivering the presentation
+
+### Step 7: Structure the deck
+
+A reliable structure for data presentations:
+
+1. **Summary.** The answer first: key findings and the decision needed. See our [executive summary slide](/blog/executive-summary-slide) guide.
+2. **Context.** One slide on what was measured and why.
+3. **Findings.** One slide per finding, with a point headline and one chart.
+4. **Implications.** What the findings mean for the business.
+5. **Recommendation and next steps.**
+6. **Appendix.** Detailed tables, methodology and data sources.
+
+### Step 8: Prepare for questions
+
+Data presentations invite questions. Prepare by:
+
+- Putting detailed tables and breakdowns in the appendix
+- Knowing the source and date of every number
+- Preparing backup slides for the two or three likely deep dives
+- Being honest when data is incomplete or estimated
+
+When numbers are disappointing, say so in the headline and move straight to causes and actions. Audiences trust presenters who explain bad results clearly far more than those who hide them in small print.
+
+### Step 9: Keep it updatable
+
+If the presentation repeats monthly or quarterly, link charts to the source spreadsheet so you can refresh numbers instead of rebuilding slides. Our guide to [turning Excel data into PowerPoint](/blog/turn-excel-data-into-powerpoint) explains how.
+
+## Turn your raw data into a boardroom-ready deck
+
+Hashtarg turns spreadsheets, exports and reports into clear presentations for boards, investors, clients and leadership teams. We find the message in the data, build accurate native charts and design slides that lead to decisions. Explore our [raw data to boardroom deck service](/raw-data-to-boardroom-deck), see our [portfolio](/portfolio) or [request a quote](/get-a-quote?service=Data%20to%20deck).`,
+    faq: ['How do you present data in a presentation effectively? | Start with the decision your audience must make, choose only the data that supports it, use the right chart for each question and write headlines that state the conclusion.', 'How many charts should be on one slide? | Usually one. If you must compare two charts, make sure they share scales and the headline explains the comparison.', 'What is the best chart for presenting data? | It depends on the question. Line charts show change over time, sorted bar charts compare items and waterfall charts explain what drove a change.', 'Where should detailed data go in a presentation? | In an appendix. Keep main slides focused on findings and bring out appendix slides when questions arise.'],
+  },
+  {
+    slug: 'custom-web-portal-development-cost', t: 'Custom web portal development cost: typical prices and what drives them', c: 'Web portals', d: '2026-12-31', art: 'tools', svc: 'Web portals', img: '/photos/custom-web-portal-development-cost.webp', alt: 'Hand holding a pen over printed wireframe sketches of web and mobile screens',
+    s: 'How much does custom web portal development cost? Typical price ranges by portal type, the features that drive cost, ongoing costs and how to plan a budget.',
+    key: ['Custom web portal costs vary widely, from a few thousand dollars for a simple portal to six figures for complex platforms.', 'The main cost drivers are user roles, features, integrations, data and reporting, and security requirements.', 'Ongoing costs for hosting, maintenance, support and improvements should be part of the budget.', 'A focused first version with must-have features reduces risk and cost.', 'Compare quotes on the same scope, including design, testing, deployment and documentation.'],
+    body: `Businesses that outgrow email, spreadsheets and off-the-shelf tools often consider a custom web portal: a secure website where clients, partners or staff log in to access documents, data and workflows. The first question is usually cost. The honest answer is that it depends, but the factors that drive cost are predictable.
+
+This guide gives typical price ranges for custom web portal development, explains what drives them and shows how to plan a budget.
+
+> All figures are typical ranges in US dollars based on common market offers, not quotes. Prices vary by region, team, technology and scope, so use them for early planning only.
+
+## Typical custom portal cost ranges
+
+| Portal type | Typical scope | Typical range (USD) |
+| Simple client portal | Login, documents, messages, basic admin | $5,000 to $20,000 |
+| Reporting or dashboard portal | Login, role-based data views, charts, exports | $10,000 to $40,000 |
+| Workflow portal | Requests, approvals, status tracking, notifications, integrations | $25,000 to $80,000 |
+| Complex platform | Multiple user types, payments, many integrations, high security needs | $80,000 and above |
+
+Teams with lower rates, such as remote studios, often deliver at the lower end of each range. Agencies in high-cost cities and projects with strict compliance needs sit at the upper end.
+
+::bars Typical share of a portal project budget (illustrative) | Project management 10 | Testing 15 | Design 20 | Integrations 25 | Core development 30*
+
+## What drives the cost
+
+### Number of user roles
+
+Each role, such as client, staff, manager or partner, needs its own permissions, screens and testing. A portal with two roles costs much less than one with six.
+
+### Features
+
+Documents and messaging are relatively quick. Payments, e-signatures, scheduling, complex forms and approval workflows add time. Our [client portal features checklist](/blog/client-portal-features-checklist) helps you list and prioritize them.
+
+### Integrations
+
+Connecting to a CRM, accounting software, a data warehouse or a payment provider is often the most unpredictable part. Well-documented APIs are faster to integrate than legacy systems or file-based exchanges.
+
+### Data and reporting
+
+Portals that show live data, charts or dashboards need a data model, calculations and performance work. Embedding a BI tool can be quicker, but licensing affects ongoing costs. See [web portal vs Power BI](/blog/web-portal-vs-power-bi) for the trade-offs.
+
+### Security and compliance
+
+Multi-factor authentication, audit logs, encryption and access reviews are standard. Regulated sectors, such as healthcare, finance or legal, may need extra controls, documentation and testing.
+
+### Design
+
+A portal built on a clean component library costs less than a fully custom visual design. Either way, good user experience design reduces support requests later.
+
+### Data migration
+
+Moving existing documents, client records and history into the new portal takes time, especially when the data sits in shared drives, email folders or old systems. Decide early how much history to migrate. Many businesses move only active clients and recent documents, and archive the rest, which keeps the launch faster and the budget predictable.
+
+::pair Avoid: Asking for a quote with a one-line description such as "a client portal like our competitor's". | Prefer: Sending a short brief that lists user roles, must-have features, integrations, data needs and security requirements, so quotes are comparable.
+
+::image /photos/custom-web-portal-development-cost.webp | Wireframes and a clear feature list make portal cost estimates far more accurate
+
+## Ongoing costs to budget for
+
+A portal is not a one-time expense. Plan for:
+
+- **Hosting and infrastructure:** depends on traffic, storage and redundancy, often from tens to hundreds of dollars a month for small and mid-sized portals
+- **Maintenance:** security updates, dependency upgrades and bug fixes, often arranged as a monthly retainer
+- **Support:** help for users and admins
+- **Improvements:** new features once the portal is live
+- **Third-party services:** email delivery, e-signature, payment fees and BI licenses
+
+A common rule of thumb is to budget a meaningful share of the initial build cost each year for maintenance and improvements, but the right figure depends on how actively you develop the portal.
+
+## How to keep costs under control
+
+1. **Start with a focused first version.** Launch the must-have features, then add more based on real use. A smaller first release also gives you real feedback from users before you commit budget to advanced features that may not be needed.
+2. **Use proven building blocks.** Standard authentication, file storage and UI components reduce custom work.
+3. **Clarify integrations early.** Check API access and documentation before the project starts.
+4. **Prepare your data.** Clean, structured data reduces development time for dashboards and imports. Our guide to [cleaning data in Excel](/blog/clean-data-in-excel) is a good start.
+5. **Agree on acceptance criteria.** Define what "done" means for each feature.
+
+## Questions to ask when comparing quotes
+
+- Does the price include design, development, testing and deployment?
+- Who owns the code and the hosting accounts?
+- How are changes to scope priced?
+- What is included in maintenance and support after launch?
+- Which security measures are included by default?
+- What documentation and training do we receive?
+
+For background on portals in general, read [what is a client portal](/blog/what-is-a-client-portal).
+
+## Get a clear quote for your web portal
+
+Hashtarg designs and builds custom web portals for clients worldwide: client portals, reporting portals with dashboards and workflow tools, built in focused releases with transparent pricing. Share your brief and we will reply with a scoped estimate. Explore our [custom web portal service](/custom-web-portals), see our [portfolio](/portfolio) or [request a quote](/get-a-quote?service=Web%20portals).`,
+    faq: ['How much does a custom web portal cost? | Typical ranges run from about $5,000 to $20,000 for a simple client portal, $10,000 to $40,000 for a reporting portal and more for workflow portals and complex platforms. Scope drives the price.', 'How long does it take to build a web portal? | A focused first version often takes several weeks to a few months, depending on features, integrations and how quickly decisions and data are available.', 'What are the ongoing costs of a web portal? | Hosting, maintenance, support, improvements and third-party services such as email, e-signature and payments. Budget for them from the start.', 'Is a custom portal better than an off-the-shelf tool? | Off-the-shelf tools are faster for standard needs. A custom portal makes sense when you need your own workflow, integrations, dashboards or branding.'],
+  },
   {
     slug: 'ai-presentation-makers-vs-designer', t: 'AI presentation makers vs a professional designer: which to use in 2027', c: 'Presentations', d: '2026-12-31', art: 'tools', svc: 'PowerPoint', img: '/photos/ai-presentation-makers-vs-designer.webp', alt: 'Designer working on a laptop and drawing tablet next to printed color swatches and sketches',
     s: 'AI presentation makers vs a professional designer: what AI slide tools do well, where they fall short and when US teams should hire a presentation designer.',

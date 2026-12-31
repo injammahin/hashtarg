@@ -606,4 +606,206 @@ We only need anonymised or aggregated data for presentations. Please remove any 
 
 See healthcare examples in our [portfolio](/portfolio), explore our full [PowerPoint presentation design](/powerpoint-presentation) service, or [request a quote](/get-a-quote) today.`,
   },
+  {
+    svc: 'PowerPoint', slug: 'presentation-design-agency-usa', title: 'Presentation Design in the USA', heading: 'Presentation Design Agency for US Businesses, Startups and Teams',
+    text: 'PowerPoint and Google Slides design, pitch decks, Excel dashboards and Power BI reports for companies across the United States. Fast turnaround, US English and calls in your business hours.',
+    seoT: 'Presentation Design Agency USA | PowerPoint & Pitch Decks | Hashtarg', seoD: 'Presentation design agency for US companies: PowerPoint and Google Slides decks, pitch decks, Excel dashboards and Power BI reports. Delivered in 48 to 72 hours.',
+    cover: 'pp-nuvarelo', match: 'startup, fintech, saas, investor, sales', reads: ['pitch-deck-design-cost-usa', 'powerpoint-presentation-design-cost', 'outsource-powerpoint-design', 'freelancer-vs-agency-presentation-design', 'series-a-pitch-deck', 'power-bi-consultant-cost'],
+    points: ['Pitch decks for US investors and accelerators', 'Sales, board and conference presentations', 'Company templates for PowerPoint and Google Slides', 'Excel dashboards and financial models', 'Power BI reports connected to your data', 'Raw data turned into a boardroom deck'],
+    fit: ['Startups raising pre-seed to Series B', 'Sales and marketing teams', 'Consulting and professional services firms', 'Real estate and investment firms', 'Healthcare and life sciences', 'Nonprofits and associations'],
+    deliver: ['Editable PowerPoint or Google Slides file', 'PDF version for sending', 'Charts built from your own figures', 'Master slides and layouts for future decks', 'US Letter or 16:9 formats as needed', 'Three rounds of revisions'],
+    time: 'Most presentations and dashboards are delivered within 48 to 72 hours. Urgent requests can be arranged.', price: '',
+    faq: faq(
+      'Do you work with companies across the United States? | Yes. We work remotely with clients in every US state and time zone, and schedule calls during your business hours.',
+      'Is the work written in US English? | Yes. Slides, charts and copy use US spelling, number and date formats, and US currency.',
+      'How fast can you deliver a presentation? | Most decks are delivered within 48 to 72 hours, depending on the number of slides. Urgent requests can be arranged.',
+      'Can you sign an NDA before we share files? | Yes. Many clients share investor, financial or customer data, and we are happy to sign your NDA before any files are sent.',
+      'Do you also build dashboards and reports? | Yes. Besides presentations we build Excel dashboards, Power BI reports and custom web portals, and can turn the results into a deck.'),
+    about: `US companies hire a presentation design agency when a deck has to win something: an investment round, a major client, a board decision or a conference audience. Hashtarg designs those presentations and the data behind them, for startups, sales teams and executives across the United States.
+
+## What US clients ask us for
+
+- **Pitch decks** for pre-seed to Series B rounds, demo days and accelerator applications. See our [pitch deck design](/powerpoint-presentation/pitch-deck-design) service and our guide to [pitch deck design cost in the US](/blog/pitch-deck-design-cost-usa).
+- **Sales presentations** that move a buyer from problem to proposal, built on the [sales presentation design](/powerpoint-presentation/sales-presentation-design) method.
+- **Board and quarterly decks** that put the numbers and the decision first.
+- **Company templates** in PowerPoint and Google Slides, so every team presents the same way.
+- **Excel dashboards and Power BI reports** that leadership can read in minutes. See [Excel data analysis](/data-analysis-excel) and [Power BI reporting](/data-analysis-power-bi).
+
+## How we work with US teams
+
+1. **Brief:** send your current file, data or notes. A short call is scheduled in your time zone if needed.
+2. **Storyline:** we agree the structure and the key message of each slide before design begins.
+3. **Design:** custom slides on your brand, with native, editable charts built from your figures.
+4. **Revisions:** three rounds are included, and most projects are delivered within 48 to 72 hours.
+
+## Why an agency instead of a template
+
+A template gives you a look. An agency gives you a story, accurate charts and a file your team can keep using. Our article on [freelancer vs agency presentation design](/blog/freelancer-vs-agency-presentation-design) explains when each option makes sense.
+
+Explore our [portfolio](/portfolio), read about [PowerPoint presentation design](/powerpoint-presentation), or [request a free quote](/get-a-quote?service=PowerPoint).`,
+  },
+  {
+    svc: 'PowerPoint', slug: 'presentation-design-agency-uk', title: 'Presentation Design in the UK', heading: 'Presentation Design Agency for UK Businesses, Startups and Public-Sector Suppliers',
+    text: 'PowerPoint and Google Slides design, investor decks, tender presentations, Excel dashboards and Power BI reports for organizations across the United Kingdom. Calls in UK hours, prices in GBP.',
+    seoT: 'Presentation Design Agency UK | PowerPoint & Pitch Decks | Hashtarg', seoD: 'Presentation design agency for UK businesses: PowerPoint and Google Slides decks, SEIS and EIS pitch decks, tender presentations, Excel and Power BI. Quotes in GBP.',
+    cover: 'pp-fennimark-group', match: 'group, construction, finance, energy, logistics', reads: ['seis-eis-pitch-deck-uk', 'pitch-deck-design-cost-uk', 'public-sector-tender-presentation-uk', 'board-pack-presentation-uk', 'how-to-choose-presentation-design-agency-uk', 'power-bi-consultant-cost-uk', 'management-accounts-excel-template-uk', 'cash-flow-forecast-template-uk', 'client-portal-for-accountants-uk', 'crowdfunding-pitch-deck-uk'],
+    points: ['Investor decks for UK startups and scale-ups', 'Tender and bid presentations', 'Board and investor relations decks', 'Corporate templates in PowerPoint and Google Slides', 'Excel dashboards and management accounts packs', 'Power BI reports for finance and operations'],
+    fit: ['Startups raising SEIS, EIS or venture rounds', 'Suppliers bidding for public and private contracts', 'Professional services and consultancies', 'Property, construction and engineering firms', 'Charities and membership bodies', 'Finance, operations and marketing teams'],
+    deliver: ['Editable PowerPoint or Google Slides file', 'PDF version for sending or uploading', 'Charts built from your own figures in GBP', 'Master slides and brand layouts', '16:9 or A4 formats as needed', 'Three rounds of revisions'],
+    time: 'Most presentations and dashboards are delivered within 48 to 72 hours. Bid deadlines and urgent requests can be arranged.', price: '',
+    faq: faq(
+      'Do you work with companies in the UK? | Yes. We work remotely with clients across England, Scotland, Wales and Northern Ireland, and schedule calls in UK working hours.',
+      'Can you quote in pounds sterling? | Yes. We quote in GBP on request, and all charts and financial slides use your own figures and currency.',
+      'Can you use British English in the slides? | Yes. Our house style is US English, but we write your slides in British English spelling and date formats on request.',
+      'Do you help with tender and bid presentations? | Yes. We design shortlist and finalist presentations that follow the buyer\'s evaluation criteria, so the panel can score your answers easily.',
+      'Do you sign NDAs? | Yes. We are happy to sign your NDA before you share investor, financial or tender documents.'),
+    about: `UK organizations hire a presentation design agency when a deck carries real weight: an investor meeting, a tender shortlist, a board pack or a client pitch. Hashtarg designs those presentations, and the dashboards and reports behind them, for clients across the United Kingdom.
+
+## What UK clients ask us for
+
+- **Investor decks** for startups and scale-ups, including SEIS and EIS rounds, angel networks and venture funds. See our [pitch deck design](/powerpoint-presentation/pitch-deck-design) service.
+- **Tender and bid presentations** for shortlisted suppliers. Our guide to the [RFP finalist presentation](/blog/rfp-finalist-presentation) explains how to structure one around the scoring criteria.
+- **Board packs and investor relations decks** that lead with the decision and the key figures. Read [what to include in a board presentation](/blog/what-to-include-in-a-board-presentation).
+- **Corporate templates and company profiles**, so every office presents the same way. See [company profile design](/powerpoint-presentation/company-profile-design).
+- **Excel dashboards and Power BI reports** for management accounts, sales and operations. See [Excel data analysis](/data-analysis-excel) and [Power BI reporting](/data-analysis-power-bi).
+
+## How we work with UK teams
+
+1. **Brief:** send your file, data or bid documents. A call is scheduled in UK hours if needed.
+2. **Storyline:** we agree the structure and the key message of each slide before design.
+3. **Design:** slides on your brand, with editable charts in GBP and British English if you prefer it.
+4. **Revisions:** three rounds are included, and most projects are delivered within 48 to 72 hours.
+
+> Bid deadline coming up? Tell us the submission date when you request a quote, and we plan the work backwards from it.
+
+## British or American English
+
+Our house style is US English, but slides are your words, not ours. Tell us your preference and we use British spelling, date formats and terminology throughout the deck.
+
+Explore our [portfolio](/portfolio), read about [PowerPoint presentation design](/powerpoint-presentation), or [request a free quote](/get-a-quote?service=PowerPoint).`,
+  },
+  {
+    svc: 'PowerPoint', slug: 'presentation-design-agency-canada', title: 'Presentation Design in Canada', heading: 'Presentation Design Agency for Canadian Businesses, Startups and Nonprofits',
+    text: 'PowerPoint and Google Slides design, investor decks, bilingual presentations, Excel dashboards and Power BI reports for organizations across Canada. Calls in your time zone, figures in CAD.',
+    seoT: 'Presentation Design Agency Canada | PowerPoint & Pitch Decks | Hashtarg', seoD: 'Presentation design agency for Canadian businesses: PowerPoint and Google Slides, pitch decks, English and French versions, Excel dashboards and Power BI reports.',
+    cover: 'pp-quorvane-security', match: 'marketing, franchise, security, logistics, retail', reads: ['pitch-deck-design-cost-canada', 'investor-pitch-deck-canada', 'irap-funding-presentation-canada', 'bilingual-presentation-english-french-canada', 'agm-presentation-canada', 'power-bi-consultant-cost-canada', '13-week-cash-flow-forecast-canada', 'board-pack-from-raw-data-canada', 'client-portal-accounting-firms-canada', 'real-estate-listing-presentation-canada'],
+    points: ['Pitch decks for Canadian investors and accelerators', 'English and French versions of the same deck', 'Sales and company presentations', 'Templates for PowerPoint and Google Slides', 'Excel dashboards and financial models', 'Power BI reports for finance and operations'],
+    fit: ['Startups raising angel and venture rounds', 'Companies presenting to government programs and partners', 'Nonprofits and charities', 'Sales and marketing teams', 'Real estate and construction', 'Healthcare and technology firms'],
+    deliver: ['Editable PowerPoint or Google Slides file', 'Matching English and French layouts on request', 'PDF version for sending', 'Charts built from your own figures in CAD', 'Master slides and brand layouts', 'Three rounds of revisions'],
+    time: 'Most presentations and dashboards are delivered within 48 to 72 hours. Urgent requests can be arranged.', price: '',
+    faq: faq(
+      'Do you work with companies in Canada? | Yes. We work remotely with clients from Vancouver to Halifax and schedule calls in your time zone.',
+      'Can you make bilingual English and French decks? | Yes. We design matching English and French layouts. You provide or approve the French text, and we make sure both versions fit the design.',
+      'Can you quote in Canadian dollars? | Yes. We quote in CAD on request, and financial slides use your own figures and currency.',
+      'How fast can you deliver? | Most decks are delivered within 48 to 72 hours, depending on the number of slides.',
+      'Do you also build dashboards? | Yes. We build Excel dashboards, Power BI reports and custom web portals, and can turn the findings into a presentation.'),
+    about: `Canadian organizations hire a presentation design agency when a deck has to persuade: investors, a government program, a board or a major customer. Hashtarg designs those presentations, and the data work behind them, for clients across Canada.
+
+## What Canadian clients ask us for
+
+- **Pitch decks** for angel, venture and accelerator rounds. See our [pitch deck design](/powerpoint-presentation/pitch-deck-design) service and [how many slides a pitch deck needs](/blog/how-many-slides-pitch-deck).
+- **Bilingual presentations**, with matching English and French layouts that keep the same structure and charts.
+- **Sales and company presentations** that explain your offer in minutes. See [sales presentation design](/powerpoint-presentation/sales-presentation-design).
+- **Nonprofit and annual report decks** for boards, funders and members. Read our guide to the [nonprofit annual report presentation](/blog/nonprofit-annual-report-presentation).
+- **Excel dashboards and Power BI reports** for finance, sales and operations. See [Excel data analysis](/data-analysis-excel) and [Power BI reporting](/data-analysis-power-bi).
+
+## Designing bilingual decks
+
+French text is often longer than English, so a layout designed only for English can break when it is translated. We plan both versions together: text boxes, chart labels and tables are sized for the longer language, and both files share the same master slides.
+
+::pair Avoid: translating a finished English deck slide by slide | Prefer: designing both languages on one set of master slides
+
+## How we work with Canadian teams
+
+1. **Brief:** send your file, data or notes. A call is scheduled in your time zone if needed.
+2. **Storyline:** we agree the structure and the key message of each slide.
+3. **Design:** slides on your brand, with editable charts in CAD.
+4. **Revisions:** three rounds are included, and most projects are delivered within 48 to 72 hours.
+
+Explore our [portfolio](/portfolio), read about [PowerPoint presentation design](/powerpoint-presentation), or [request a free quote](/get-a-quote?service=PowerPoint).`,
+  },
+  {
+    svc: 'PowerPoint', slug: 'presentation-design-agency-australia', title: 'Presentation Design in Australia', heading: 'Presentation Design Agency for Australian Businesses, Startups and Tenderers',
+    text: 'PowerPoint and Google Slides design, investor decks, tender presentations, Excel dashboards and Power BI reports for organizations across Australia. Calls in AEST and other Australian time zones.',
+    seoT: 'Presentation Design Agency Australia | PowerPoint & Pitch Decks | Hashtarg', seoD: 'Presentation design agency for Australian businesses: PowerPoint and Google Slides decks, pitch decks, tender presentations, Excel dashboards and Power BI in AUD.',
+    cover: 'ba-01-marrowfield-thistle', match: 'real estate, construction, homes, energy, finance', reads: ['pitch-deck-australia', 'presentation-design-cost-australia', 'government-tender-presentation-australia', 'capability-statement-australia', 'real-estate-listing-presentation-australia', 'grant-application-presentation-australia', 'power-bi-consultant-cost-australia', 'xero-power-bi-dashboard-australia', 'nfp-board-report-google-slides-australia', 'client-portal-australia'],
+    points: ['Investor decks for Australian startups', 'Tender and capability presentations', 'Company profiles and corporate templates', 'Real estate and property presentations', 'Excel dashboards and cash flow reports', 'Power BI reports for finance and operations'],
+    fit: ['Startups raising angel and venture rounds', 'Suppliers bidding for government and corporate contracts', 'Property, construction and mining services', 'Professional services firms', 'Not-for-profits', 'Finance, sales and operations teams'],
+    deliver: ['Editable PowerPoint or Google Slides file', 'PDF version for sending or uploading', 'Charts built from your own figures in AUD', 'Master slides and brand layouts', '16:9 or A4 formats as needed', 'Three rounds of revisions'],
+    time: 'Most presentations and dashboards are delivered within 48 to 72 hours. Tender deadlines and urgent requests can be arranged.', price: '',
+    faq: faq(
+      'Do you work with companies in Australia? | Yes. We work remotely with clients in every state and territory and schedule calls in your local time.',
+      'Can you quote in Australian dollars? | Yes. We quote in AUD on request, and financial slides use your own figures and currency.',
+      'Can you use Australian English? | Yes. Our house style is US English, but we write your slides in Australian spelling and date formats on request.',
+      'Do you design tender presentations? | Yes. We design shortlist presentations and capability statements that follow the buyer\'s evaluation criteria.',
+      'How fast can you deliver? | Most decks are delivered within 48 to 72 hours. Tell us your deadline and we plan the work around it.'),
+    about: `Australian organizations hire a presentation design agency when a deck has to win: a funding round, a tender shortlist, a board decision or a major client. Hashtarg designs those presentations, and the dashboards behind them, for clients across Australia.
+
+## What Australian clients ask us for
+
+- **Pitch decks** for angel, venture and accelerator rounds. See our [pitch deck design](/powerpoint-presentation/pitch-deck-design) service.
+- **Tender presentations and capability statements** for government and corporate buyers. Our guide to the [RFP finalist presentation](/blog/rfp-finalist-presentation) explains how to present against the evaluation criteria.
+- **Company profiles and templates** that keep every office on brand. See [company profile design](/powerpoint-presentation/company-profile-design).
+- **Property and development presentations** for investors and buyers. See [real estate presentation design](/powerpoint-presentation/real-estate-presentation-design).
+- **Excel dashboards and Power BI reports** for cash flow, sales and operations. See [Excel data analysis](/data-analysis-excel) and [Power BI reporting](/data-analysis-power-bi).
+
+## Working across time zones
+
+Australian business hours overlap well with our working day, so questions asked in the morning are usually answered the same day. Calls are scheduled in AEST, ACST or AWST, whichever suits your team.
+
+## How we work with Australian teams
+
+1. **Brief:** send your file, data or tender documents.
+2. **Storyline:** we agree the structure and the key message of each slide.
+3. **Design:** slides on your brand, with editable charts in AUD and Australian English if you prefer it.
+4. **Revisions:** three rounds are included, and most projects are delivered within 48 to 72 hours.
+
+> Working towards the end of the financial year on 30 June? Book early: board, investor and budget decks cluster in May and June.
+
+Explore our [portfolio](/portfolio), read about [PowerPoint presentation design](/powerpoint-presentation), or [request a free quote](/get-a-quote?service=PowerPoint).`,
+  },
+  {
+    svc: 'PowerPoint', slug: 'presentation-design-agency-europe', title: 'Presentation Design in Europe', heading: 'Presentation Design Agency for European Companies, Startups and International Teams',
+    text: 'PowerPoint and Google Slides design, investor decks, multilingual presentations, Excel dashboards and Power BI reports for companies across Europe. Calls in CET and other European time zones, figures in EUR.',
+    seoT: 'Presentation Design Agency Europe | PowerPoint & Pitch Decks | Hashtarg', seoD: 'Presentation design agency for European companies: PowerPoint and Google Slides, investor decks, multilingual presentations, Excel dashboards and Power BI in EUR.',
+    cover: 'bi-kestrelrow-bank', match: 'bank, finance, insurance, capital, group', reads: ['pitch-deck-design-cost-europe', 'eic-accelerator-pitch-deck-europe', 'multilingual-presentations-europe', 'eu-ai-act-board-briefing-europe', 'trade-fair-presentation-germany', 'investor-pitch-deck-ireland', 'supervisory-board-report-germany', 'csrd-esg-dashboard-power-bi-europe', 'gdpr-compliant-power-bi-europe', 'investor-reporting-portal-europe'],
+    points: ['Investor decks for European startups and scale-ups', 'Multilingual versions of the same deck', 'Board and investor relations presentations', 'Corporate templates for international teams', 'Excel dashboards and financial reports', 'Power BI reports with privacy-conscious design'],
+    fit: ['Startups raising angel, venture and EU-funded rounds', 'International companies with teams in several countries', 'Consulting and professional services', 'Banking, insurance and fintech', 'Technology and SaaS companies', 'Finance, sales and operations teams'],
+    deliver: ['Editable PowerPoint or Google Slides file', 'Language versions on shared master slides', 'PDF version for sending', 'Charts built from your own figures in EUR or local currency', 'Master slides and brand layouts', 'Three rounds of revisions'],
+    time: 'Most presentations and dashboards are delivered within 48 to 72 hours. Urgent requests can be arranged.', price: '',
+    faq: faq(
+      'Do you work with companies across Europe? | Yes. We work remotely with clients across the EU, the UK, Switzerland and the Nordics, and schedule calls in your time zone.',
+      'Can you design decks in several languages? | Yes. We design language versions on shared master slides. You provide or approve the translated text, and we fit each version to the design.',
+      'Can you quote in euros? | Yes. We quote in EUR on request, and financial slides use your own figures and currency.',
+      'How do you handle confidential or personal data? | We work only with the data needed for the project, are happy to sign your NDA, and can work with anonymized or aggregated data for dashboards.',
+      'How fast can you deliver? | Most decks are delivered within 48 to 72 hours, depending on the number of slides.'),
+    about: `European companies hire a presentation design agency when a deck has to work across borders: an investor round, a group board meeting, a client pitch in several markets. Hashtarg designs those presentations, and the data work behind them, for clients across Europe.
+
+## What European clients ask us for
+
+- **Investor decks** for startups and scale-ups raising angel, venture or publicly funded rounds. Read [investor presentation vs pitch deck](/blog/investor-presentation-vs-pitch-deck) and see our [pitch deck design](/powerpoint-presentation/pitch-deck-design) service.
+- **Multilingual presentations**, with English, German, French, Dutch or other language versions on one set of master slides.
+- **Board and group presentations** that align several subsidiaries on one format. See our guide to the [quarterly board deck](/blog/board-deck-quarterly-board-meeting).
+- **Corporate templates** for international teams. See [PowerPoint template design](/powerpoint-presentation/template-design).
+- **Excel dashboards and Power BI reports**, designed with data minimization in mind. See [Excel data analysis](/data-analysis-excel) and [Power BI reporting](/data-analysis-power-bi).
+
+## Designing for several languages
+
+German and French text often runs longer than English, and number formats differ between countries (1,000.50 or 1.000,50). We size text boxes, tables and chart labels for the longest language and set number formats per version, so no slide breaks after translation.
+
+::pair Avoid: one English deck translated slide by slide | Prefer: language versions planned together on shared master slides
+
+## Data and privacy
+
+Dashboards often touch personal data. We work only with the data a report needs, can use aggregated or anonymized extracts, and sign your NDA before any files are shared. This is general information, not legal advice: your data protection officer decides what may be shared.
+
+## How we work with European teams
+
+1. **Brief:** send your file, data or notes. A call is scheduled in your time zone if needed.
+2. **Storyline:** we agree the structure and the key message of each slide.
+3. **Design:** slides on your brand, with editable charts in EUR or local currency.
+4. **Revisions:** three rounds are included, and most projects are delivered within 48 to 72 hours.
+
+Explore our [portfolio](/portfolio), read about [PowerPoint presentation design](/powerpoint-presentation), or [request a free quote](/get-a-quote?service=PowerPoint).`,
+  },
 ]

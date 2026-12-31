@@ -92,7 +92,10 @@ export function workFor(s, work) {
 // The service pages an article leads to: specialist pages that list it, then its main service. Most specific first.
 export function topicsFor(p, c) {
   const slug = slugOf(p), subs = subsOf(c), main = c.services.find(x => x.cat === p.svc) || c.services[0]
-  const l = [...subs.filter(x => x.reads?.includes(slug)), main, ...subs.filter(x => x.parent.path === main?.path)]
+  // A country article (…-uk, …-germany) leads to its country page first.
+  const land = (slug.match(/-(usa|uk|canada|australia|europe|germany|ireland|netherlands|france|spain|italy|nordics|sweden|denmark|norway|finland|belgium|switzerland|austria|poland|portugal)$/) || [])[1]
+  const geo = land && subs.find(x => x.slug.endsWith('-' + (['usa', 'uk', 'canada', 'australia'].includes(land) ? land : 'europe')))
+  const l = [geo, ...subs.filter(x => x.reads?.includes(slug)), main, ...subs.filter(x => x.parent.path === main?.path)]
   return l.filter((x, i) => x && l.findIndex(y => y?.path === x.path) === i).slice(0, 3)
 }
 export const readsFor = (s, posts) => { const l = (s.reads || []).map(r => posts.find(x => slugOf(x) === r)).filter(Boolean); return l.length ? l : posts.filter(x => x.svc === s.cat) }
@@ -101,6 +104,9 @@ const KEY = { '': 'home', '/services': 'services', '/portfolio': 'portfolio', '/
 export const pairs = l => (l || []).map(x => { const i = x.indexOf('|'); return i < 0 ? null : { q: x.slice(0, i).trim(), a: x.slice(i + 1).trim() } }).filter(Boolean)
 const ORG = SITE + '/#organization'
 export const AREAS = [['Country', 'United States'], ['Country', 'United Kingdom'], ['Country', 'Canada'], ['Country', 'Australia'], ['Place', 'Europe']].map(([t, name]) => ({ '@type': t, name }))
+// Country pages (…-uk, …-canada) are served to that country only.
+const GEO = { usa: ['Country', 'United States'], uk: ['Country', 'United Kingdom'], canada: ['Country', 'Canada'], australia: ['Country', 'Australia'], europe: ['Place', 'Europe'] }
+const areaOf = s => { const g = GEO[(s.slug || '').match(/-(usa|uk|canada|australia|europe)$/)?.[1]]; return g ? [{ '@type': g[0], name: g[1] }] : AREAS }
 const faqLd = l => l.length ? [{ '@type': 'FAQPage', mainEntity: l.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }] : []
 const crumbs = l => ({ '@type': 'BreadcrumbList', itemListElement: [['Home', '/'], ...l].map(([name, u], i) => ({ '@type': 'ListItem', position: i + 1, name, item: SITE + u })) })
 const org = c => ({ '@type': 'Organization', '@id': ORG, name: 'Hashtarg', alternateName: ['Hashtarg Agency', 'hashtarg.com'], legalName: 'Hashtarg', url: SITE + '/', logo: SITE + '/logo.png', image: SITE + '/og.jpg', email: c.site.email, foundingDate: '2022', description: c.seo.homeText, areaServed: AREAS, knowsAbout: c.services.map(s => s.title), slogan: 'From raw data to boardroom deck', contactPoint: { '@type': 'ContactPoint', contactType: 'sales', email: c.site.email, url: SITE + '/get-a-quote/', areaServed: ['US', 'GB', 'CA', 'AU', 'EU'], availableLanguage: 'English' }, sameAs: ['linkedin', 'instagram', 'facebook', 'x'].map(k => c.site[k]).filter(Boolean) })
@@ -118,7 +124,7 @@ export function metaFor(path, c) {
     org(c), crumbs([['Services', '/services/'], [s.title, s.path + '/']]), ...faqLd(pairs(s.faq))])
   const sp = !s && subsOf(c).find(x => x.path === p)
   if (sp) return make(sp.seoT || `${sp.title} | Hashtarg`, sp.seoD || sp.text, [
-    { '@type': 'Service', '@id': url + '#service', name: sp.heading || sp.title, serviceType: sp.title, description: sp.text, url, areaServed: AREAS, provider: { '@id': ORG }, isRelatedTo: { '@type': 'Service', name: sp.parent.title, url: SITE + sp.parent.path + '/' }, ...offer(sp.price), hasOfferCatalog: { '@type': 'OfferCatalog', name: sp.title, itemListElement: sp.fit.map(f => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: f } })) } },
+    { '@type': 'Service', '@id': url + '#service', name: sp.heading || sp.title, serviceType: sp.title, description: sp.text, url, areaServed: areaOf(sp), provider: { '@id': ORG }, isRelatedTo: { '@type': 'Service', name: sp.parent.title, url: SITE + sp.parent.path + '/' }, ...offer(sp.price), hasOfferCatalog: { '@type': 'OfferCatalog', name: sp.title, itemListElement: sp.fit.map(f => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: f } })) } },
     org(c), crumbs([['Services', '/services/'], [sp.parent.title, sp.parent.path + '/'], [sp.title, sp.path + '/']]), ...faqLd(pairs(sp.faq))])
   if (k) {
     const type = { about: 'AboutPage', contact: 'ContactPage', portfolio: 'CollectionPage', services: 'CollectionPage', blog: 'Blog' }[k] || 'WebPage'
