@@ -34,4 +34,4 @@ export function startAnalytics() {
   window.gtag('js', new Date()); window.gtag('config', GA)
   document.head.append(Object.assign(document.createElement('script'), { async: true, src: `https://www.googletagmanager.com/gtag/js?id=${GA}` }))
 }
-export const track = (name, p) => window.gtag?.('event', name, p)
+export const track = (name, p) => { window.gtag?.('event', name, p); import('./visits').then(m => m.act(name, p?.lead_type || '')) }

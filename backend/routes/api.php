@@ -5,6 +5,7 @@ use App\Http\Controllers\Api\BookingController;
 use App\Http\Controllers\Api\ContentController;
 use App\Http\Controllers\Api\QuoteController;
 use App\Http\Controllers\Api\UploadController;
+use App\Http\Controllers\Api\VisitorController;
 use Illuminate\Support\Facades\Route;
 use Laravel\Sanctum\Http\Middleware\EnsureFrontendRequestsAreStateful;
 
@@ -15,6 +16,7 @@ Route::withoutMiddleware(EnsureFrontendRequestsAreStateful::class)->group(functi
     Route::get('availability', [BookingController::class, 'availability'])->middleware('throttle:60,1');
     Route::post('bookings', [BookingController::class, 'store'])->middleware('throttle:leads');
     Route::post('quotes', [QuoteController::class, 'store'])->middleware('throttle:leads');
+    Route::post('track', [VisitorController::class, 'track'])->middleware('throttle:300,1');
 });
 
 Route::prefix('admin')->group(function () {
@@ -29,6 +31,7 @@ Route::prefix('admin')->group(function () {
         Route::post('uploads', [UploadController::class, 'store']);
 
         Route::get('requests', [BookingController::class, 'index']);
+        Route::get('visitors', [VisitorController::class, 'stats']);
         Route::put('availability', [BookingController::class, 'saveAvailability']);
         Route::patch('bookings/{booking:reference}', [BookingController::class, 'update']);
         Route::delete('bookings/{booking:reference}', [BookingController::class, 'destroy']);

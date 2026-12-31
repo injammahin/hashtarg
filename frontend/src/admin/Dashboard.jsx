@@ -3,17 +3,16 @@ import { motion, useReducedMotion } from 'framer-motion'
 import { Area, AreaChart, Bar, BarChart, CartesianGrid, Cell, LabelList, Pie, PieChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts'
 import Icon from '../components/Icon'
 import { useContent } from '../content/content'
-import { db, fmtTime } from '../booking/store'
+import { fmtTime } from '../booking/store'
 import { ST, Badge, short } from './Bookings'
-import { ask } from './Confirm'
 
-const AMB = 'var(--c1)', C4 = ['var(--c1)', 'var(--c2)', 'var(--c3)', 'var(--c4)'], DAY = 864e5
+export const AMB = 'var(--c1)'; export const C4 = ['var(--c1)', 'var(--c2)', 'var(--c3)', 'var(--c4)'], DAY = 864e5
 const HUE = { pending: C4[0], confirmed: C4[2], completed: C4[1], cancelled: 'var(--c0)' } // colour follows the status everywhere
-const tick = { fontSize: 13, fill: 'var(--mut)' }
-const Tip = ({ active, payload, label, unit = 'requests' }) => active && payload?.length ? <div className="tip"><small>{payload[0].payload.full || label || payload[0].name}</small><b>{payload[0].value} {unit}</b></div> : null
-const Card = ({ t, sub, k = 0, className = '', children }) => <motion.section className={`panel card2 ${className}`} initial={{ opacity: 0, y: 26 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: .7, delay: .08 * k, ease: [.16, 1, .3, 1] }}><header><h2>{t}</h2>{sub && <p>{sub}</p>}</header>{children}</motion.section>
+export const tick = { fontSize: 13, fill: 'var(--mut)' }
+export const Tip = ({ active, payload, label, unit = 'requests' }) => active && payload?.length ? <div className="tip"><small>{payload[0].payload.full || label || payload[0].name}</small><b>{payload[0].value} {unit}</b></div> : null
+export const Card = ({ t, sub, k = 0, className = '', children }) => <motion.section className={`panel card2 ${className}`} initial={{ opacity: 0, y: 26 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: .7, delay: .08 * k, ease: [.16, 1, .3, 1] }}><header><h2>{t}</h2>{sub && <p>{sub}</p>}</header>{children}</motion.section>
 
-function Donut({ data, unit, anim, center }) {
+export function Donut({ data, unit, anim, center }) {
   const total = data.reduce((a, d) => a + d.v, 0)
   return <div className="donut"><div><ResponsiveContainer width="100%" height={210}><PieChart>
     <Pie data={total ? data.filter(d => d.v) : [{ n: 'None', v: 1, c: 'var(--grid)' }]} dataKey="v" nameKey="n" innerRadius={68} outerRadius={96} paddingAngle={total ? 2 : 0} cornerRadius={3} startAngle={90} endAngle={-270} stroke="none" isAnimationActive={anim} animationBegin={250} animationDuration={1300}>{(total ? data.filter(d => d.v) : [{ c: 'var(--grid)', n: 0 }]).map(d => <Cell key={d.n} fill={d.c} />)}</Pie>
@@ -34,7 +33,7 @@ export default function Dashboard({ list, quotes = [], open, go }) {
     const heat = [1, 2, 3, 4, 5, 6, 0].map(w => [[0, 12], [12, 15], [15, 18], [18, 24]].map(([a, z]) => cur.filter(b => { const t = new Date(b.start), h = t.getHours(); return t.getDay() === w && h >= a && h < z }).length))
     return { cur, prev, bins, up, heat, hot: Math.max(1, ...heat.flat()), rate: [good(cur), good(prev)], cl: [new Set(cur.map(b => b.email)).size, new Set(prev.map(b => b.email)).size], next: Array.from({ length: 7 }, (_, i) => ({ l: i, v: up.filter(b => { const t = +new Date(b.start), a = new Date().setHours(0, 0, 0, 0) + i * DAY; return t >= a && t < a + DAY }).length })) }
   }, [list, days])
-  const sample = list.some(b => b.sample), diff = (a, b, s = '') => a - b === 0 ? 'No change from the previous period' : `${a > b ? '+' : ''}${a - b}${s} from the previous period`
+  const diff = (a, b, s = '') => a - b === 0 ? 'No change from the previous period' : `${a > b ? '+' : ''}${a - b}${s} from the previous period`
   const demand = services.map(s => ({ n: s.cat, v: d.cur.filter(b => b.services.includes(s.cat)).length })).sort((a, b) => b.v - a.v)
   const kpis = [['Consultation requests', d.cur.length, diff(d.cur.length, d.prev.length), 'v', d.bins], ['Confirmation rate', d.rate[0] + '%', diff(...d.rate, ' points'), 'ok', d.bins], ['Individual clients', d.cl[0], diff(...d.cl), 'cl', d.bins], ['Upcoming consultations', d.up.length, `${d.next.reduce((a, x) => a + x.v, 0)} in the next 7 days`, 'v', d.next]]
   const pend = list.filter(b => b.status === 'pending').length, enq = quotes.filter(q => q.kind === 'enquiry'), quo = quotes.filter(q => q.kind !== 'enquiry')
@@ -46,8 +45,6 @@ export default function Dashboard({ list, quotes = [], open, go }) {
     <div className="osum">{sum.map(([k, l, v, s, i], n) => <motion.button key={l} type="button" onClick={() => go(k)} initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: .45, delay: .04 * n, ease: [.16, 1, .3, 1] }}><span className="tile"><Icon n={i} s={20} /></span><span><small>{l}</small><b>{v}</b><em>{s}</em></span><Icon n="arrow" s={16} /></motion.button>)}</div>
     <div className="top"><div><h2>Consultation activity</h2><p>{pend ? <>{pend} {pend === 1 ? 'request is' : 'requests are'} awaiting confirmation. <button onClick={() => go('bookings')}>Review requests</button></> : 'No requests are awaiting confirmation.'}</p></div>
       <div className="seg" role="group" aria-label="Period">{[[30, '30 days'], [90, '90 days'], [364, '12 months']].map(([n, l]) => <button key={n} aria-pressed={days === n} onClick={() => setDays(n)}>{l}</button>)}</div></div>
-    {sample ? <p className="note">The dashboard includes sample bookings for demonstration. <button onClick={async () => await ask({ title: 'Remove the sample data?', text: 'All sample bookings will be deleted. Real bookings are kept.', yes: 'Remove' }) && db.removeSamples()}>Remove sample data</button></p>
-      : !list.length && <p className="note">There are no bookings yet, so the charts are empty. <button onClick={() => db.addSamples(services.map(s => s.cat))}>Add sample data to preview them</button></p>}
     <div className="kpis">{kpis.map(([l, v, s, key, data], k) => <Card key={l} t={l} k={k}><div className="kv"><b>{v}</b><div className="spark" aria-hidden="true"><ResponsiveContainer width="100%" height={46}><AreaChart data={data} margin={{ top: 3, bottom: 1, left: 0, right: 0 }}><Area type="monotone" dataKey={key} stroke={AMB} strokeWidth={2} fill={AMB} fillOpacity={.12} dot={false} isAnimationActive={anim} animationDuration={1400} animationBegin={200 + k * 120} /></AreaChart></ResponsiveContainer></div></div><small>{s}</small></Card>)}</div>
     <div className="g21">
       <Card k={3} t="Requests over time" sub={`New consultation requests in ${days > 100 ? 'four-week' : days > 60 ? 'one-week' : 'three-day'} periods`}><ResponsiveContainer width="100%" height={280}><AreaChart key={days} data={d.bins} margin={{ top: 10, right: 8, left: -22, bottom: 0 }}>

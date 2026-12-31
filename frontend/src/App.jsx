@@ -5,6 +5,7 @@ import Lenis from 'lenis'
 import { Nav, Footer, WhatsApp } from './components/Chrome'
 import { Prompts, Seo } from './components/Convert'
 import { startAnalytics, visit } from './lead'
+import { startVisits, view } from './visits'
 import Home from './pages/Home'
 import { boot } from './components/ui'
 import { useContent } from './content/content'
@@ -24,12 +25,13 @@ export default function App() {
 function Site() {
   const c = useContent(), { services } = c, loc = useLocation(), path = loc.pathname.replace(/\/+$/, '').toLowerCase()
   useEffect(() => {
-    history.scrollRestoration = 'manual'; visit(); startAnalytics()
+    history.scrollRestoration = 'manual'; visit(); startAnalytics(); startVisits()
     if (matchMedia('(prefers-reduced-motion: reduce)').matches) return
     const l = window.__lenis = new Lenis({ lerp: .16, autoRaf: true })
     return () => { l.destroy(); window.__lenis = null }
   }, [])
   useEffect(() => { requestAnimationFrame(() => setTimeout(() => { boot.on = false }, 600)) }, [])
+  useEffect(() => { view(loc.pathname) }, [loc.pathname])
   useEffect(() => { const t = setTimeout(() => { rest(); book(); loadBlog() }, 2500); return () => clearTimeout(t) }, [])
   const top = () => { window.__lenis?.scrollTo(0, { immediate: true, force: true }); window.scrollTo(0, 0) }
   return (
