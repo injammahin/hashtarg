@@ -3,7 +3,7 @@ import { SITE, slugOf, schema } from './md.js'
 
 // Editable in Admin > Search engines. Titles: about 60 characters. Descriptions: about 155 characters.
 export const seo = {
-  home: 'Presentation Design & Data Analysis Agency | Hashtarg', homeText: 'PowerPoint and Google Slides design, pitch decks, Excel dashboards and Power BI reports for businesses in the US, UK, Canada and Australia. Get a free quote.',
+  home: 'Hashtarg | Presentation Design & Data Analysis Agency', homeText: 'PowerPoint and Google Slides design, pitch decks, Excel dashboards and Power BI reports for businesses in the US, UK, Canada and Australia. Get a free quote.',
   services: 'Presentation Design, Excel & Power BI Services | Hashtarg', servicesText: 'PowerPoint, Google Slides and pitch deck design, Excel dashboards, Power BI consulting and custom client portals. One team for your data and your slides.',
   portfolio: 'Presentation Design Portfolio: Pitch Decks & Dashboards | Hashtarg', portfolioText: 'Browse pitch decks, sales presentations, company profiles, Excel dashboards and Power BI reports designed for clients in finance, real estate, healthcare and more.',
   about: 'About Hashtarg | Presentation Design & Data Agency', aboutText: 'Founded in 2022, Hashtarg is a presentation design and data analysis agency serving clients in the US, UK, Canada and Australia. 750+ projects delivered.',
@@ -103,7 +103,7 @@ const ORG = SITE + '/#organization'
 export const AREAS = [['Country', 'United States'], ['Country', 'United Kingdom'], ['Country', 'Canada'], ['Country', 'Australia'], ['Place', 'Europe']].map(([t, name]) => ({ '@type': t, name }))
 const faqLd = l => l.length ? [{ '@type': 'FAQPage', mainEntity: l.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }] : []
 const crumbs = l => ({ '@type': 'BreadcrumbList', itemListElement: [['Home', '/'], ...l].map(([name, u], i) => ({ '@type': 'ListItem', position: i + 1, name, item: SITE + u })) })
-const org = c => ({ '@type': 'Organization', '@id': ORG, name: 'Hashtarg', url: SITE + '/', logo: SITE + '/logo.png', image: SITE + '/og.jpg', email: c.site.email, foundingDate: '2022', description: c.seo.homeText, areaServed: AREAS, knowsAbout: c.services.map(s => s.title), slogan: 'From raw data to boardroom deck', contactPoint: { '@type': 'ContactPoint', contactType: 'sales', email: c.site.email, url: SITE + '/get-a-quote/', areaServed: ['US', 'GB', 'CA', 'AU', 'EU'], availableLanguage: 'English' }, sameAs: ['linkedin', 'instagram', 'facebook', 'x'].map(k => c.site[k]).filter(Boolean) })
+const org = c => ({ '@type': 'Organization', '@id': ORG, name: 'Hashtarg', alternateName: ['Hashtarg Agency', 'hashtarg.com'], legalName: 'Hashtarg', url: SITE + '/', logo: SITE + '/logo.png', image: SITE + '/og.jpg', email: c.site.email, foundingDate: '2022', description: c.seo.homeText, areaServed: AREAS, knowsAbout: c.services.map(s => s.title), slogan: 'From raw data to boardroom deck', contactPoint: { '@type': 'ContactPoint', contactType: 'sales', email: c.site.email, url: SITE + '/get-a-quote/', areaServed: ['US', 'GB', 'CA', 'AU', 'EU'], availableLanguage: 'English' }, sameAs: ['linkedin', 'instagram', 'facebook', 'x'].map(k => c.site[k]).filter(Boolean) })
 
 // A starting price such as "From $150" becomes an offer with a minimum price.
 const offer = t => { const n = parseFloat(String(t || '').replace(/[^\d.]/g, '')), cur = { '$': 'USD', '£': 'GBP', '€': 'EUR' }[(String(t).match(/[$£€]/) || [])[0]]; return n && cur ? { offers: { '@type': 'Offer', priceSpecification: { '@type': 'PriceSpecification', minPrice: n, priceCurrency: cur } } } : {} }
@@ -124,7 +124,7 @@ export function metaFor(path, c) {
     const type = { about: 'AboutPage', contact: 'ContactPage', portfolio: 'CollectionPage', services: 'CollectionPage', blog: 'Blog' }[k] || 'WebPage'
     const page = { '@type': type, '@id': url + '#page', url, name: c.seo[k], description: c.seo[k + 'Text'], isPartOf: { '@id': SITE + '/#website' }, inLanguage: 'en-US' }
     if (k === 'blog') page.blogPost = c.posts.map(x => ({ '@type': 'BlogPosting', headline: x.t, url: `${SITE}/blog/${slugOf(x)}/`, datePublished: x.d }))
-    const site = { '@type': 'WebSite', '@id': SITE + '/#website', url: SITE + '/', name: 'Hashtarg', inLanguage: 'en-US', publisher: { '@id': ORG } }
+    const site = { '@type': 'WebSite', '@id': SITE + '/#website', url: SITE + '/', name: 'Hashtarg', alternateName: ['Hashtarg Agency', 'hashtarg.com'], inLanguage: 'en-US', publisher: { '@id': ORG } }
     return make(c.seo[k], c.seo[k + 'Text'], [page, org(c), ...(k === 'home' ? [site, ...faqLd(pairs(c.seo.faq))] : [crumbs([[c.pages[k] || c.about.title, p + '/']])])])
   }
   if (p === '/privacy-policy') return make(c.seo.privacy, c.seo.privacyText, [crumbs([[c.legal.privacyTitle, p + '/']])])

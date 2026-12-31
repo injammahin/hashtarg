@@ -1,4 +1,6 @@
 // Small article parser, shared by the blog pages and the build step that writes static HTML for search engines.
+// Website pages end with a slash, as in the sitemap, so links never pass through a redirect.
+const slash = h => h.replace(/^(\/[^?#.]*[^/?#.])(?=[?#]|$)/, '$1/')
 export const slugify = s => (s || '').toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
 export const slugOf = p => p.slug || slugify(p.t)
 export const minutes = p => Math.max(1, Math.round((p.body ? [p.s, p.body, ...(p.faq || [])].join(' ').split(/\s+/).length : p.w || 0) / 200)) // w: word count sent while the text is not loaded
@@ -32,7 +34,7 @@ let published = null
 export const setPublished = slugs => { published = new Set(slugs) }
 export const inline = t => t.split(/(\*\*[^*]+\*\*|\*[^*]+\*|\[[^\]]+\]\([^)\s]+\))/).filter(Boolean).map(x => {
   const a = x.match(/^\[([^\]]+)\]\(([^)\s]+)\)$/)
-  if (a) return /^(\/|https?:|mailto:)/.test(a[2]) && !(published && /^\/blog\/[\w-]+\/?$/.test(a[2]) && !published.has(a[2].split('/')[2])) ? { k: 'a', t: a[1], h: a[2] } : { t: a[1] }
+  if (a) return /^(\/|https?:|mailto:)/.test(a[2]) && !(published && /^\/blog\/[\w-]+\/?$/.test(a[2]) && !published.has(a[2].split('/')[2])) ? { k: 'a', t: a[1], h: slash(a[2]) } : { t: a[1] }
   return x.startsWith('**') ? { k: 'b', t: x.slice(2, -2) } : /^\*[^*]+\*$/.test(x) ? { k: 'i', t: x.slice(1, -1) } : { t: x }
 })
 
