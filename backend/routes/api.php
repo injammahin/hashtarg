@@ -32,6 +32,7 @@ Route::prefix('admin')->group(function () {
 
         Route::get('requests', [BookingController::class, 'index']);
         Route::get('visitors', [VisitorController::class, 'stats']);
+        Route::get('visitors/log', [VisitorController::class, 'log']);
         Route::delete('visitors/{visit}', [VisitorController::class, 'destroy']);
         Route::put('availability', [BookingController::class, 'saveAvailability']);
         Route::patch('bookings/{booking:reference}', [BookingController::class, 'update']);

@@ -96,7 +96,6 @@ class VisitorController extends Controller
         $exits = $visits->map(fn ($l) => $l->last()->path)->countBy();
         $live = $shown(DB::table('page_views'))->where('updated_at', '>=', now()->subMinutes(self::LIVE))->orderByDesc('updated_at')->get($cols)->unique('visit');
         $liveAll = $live->isEmpty() ? collect() : DB::table('page_views')->whereIn('visit', $live->pluck('visit'))->get(['visit', 'created_at', 'seconds'])->groupBy('visit');
-        $ev = $events->groupBy('visit');
 
         return [
             'days' => $days,
@@ -111,10 +110,31 @@ class VisitorController extends Controller
             'actions' => $this->rank($events->pluck('name')),
             'live' => $live->map(fn ($v) => ['path' => $v->path, 'country' => $v->country, 'device' => $v->device, 'browser' => $v->browser, 'source' => $first[$v->visit]->source ?? $v->source,
                 'since' => CarbonImmutable::parse($liveAll[$v->visit]->min('created_at'), 'UTC')->toIso8601String(), 'pages' => $liveAll[$v->visit]->count()])->values(),
-            'log' => $visits->sortByDesc(fn ($l) => $l->max('updated_at'))->take(150)->map(fn ($l, $k) => [
-                'id' => $k, 'at' => CarbonImmutable::parse($l->first()->created_at, 'UTC')->toIso8601String(), 'secs' => (int) $l->sum('seconds'),
-                'country' => $l->first()->country, 'device' => $l->first()->device, 'browser' => $l->first()->browser, 'os' => $l->first()->os, 'source' => $l->first()->source,
-                'pages' => $l->map(fn ($v) => ['p' => $v->path, 's' => (int) $v->seconds, 'sc' => (int) $v->scroll])->values(),
+        ];
+    }
+
+    // Admin > Visit log. Visits in the period, newest first, 25 to a page.
+    public function log(Request $r)
+    {
+        $days = in_array((int) $r->query('days'), [1, 7, 30, 90], true) ? (int) $r->query('days') : 7;
+        $tz = in_array($r->query('tz'), timezone_identifiers_list(), true) ? $r->query('tz') : config('app.timezone');
+        $now = CarbonImmutable::now($tz);
+        $from = ($days === 1 ? $now->startOfDay() : $now->subDays($days - 1)->startOfDay())->utc();
+        $per = 25;
+        $base = fn () => DB::table('page_views')->where('created_at', '>=', $from)->where(fn ($w) => $w->whereNull('country')->orWhereNotIn('country', self::HIDE));
+        $total = $base()->distinct()->count('visit');
+        $last = max(1, (int) ceil($total / $per));
+        $page = min($last, max(1, (int) $r->query('page', 1)));
+        $ids = $base()->groupBy('visit')->selectRaw('visit, MAX(updated_at) AS t')->orderByDesc('t')->forPage($page, $per)->pluck('visit');
+        $visits = $ids->isEmpty() ? collect() : $base()->whereIn('visit', $ids)->orderBy('id')->get()->groupBy('visit');
+        $ev = $ids->isEmpty() ? collect() : DB::table('visit_events')->whereIn('visit', $ids)->where('created_at', '>=', $from)->orderBy('id')->get()->groupBy('visit');
+
+        return [
+            'total' => $total, 'page' => $page, 'pages' => $last, 'per' => $per,
+            'log' => $ids->filter(fn ($k) => isset($visits[$k]))->map(fn ($k) => [
+                'id' => $k, 'at' => CarbonImmutable::parse($visits[$k]->first()->created_at, 'UTC')->toIso8601String(), 'secs' => (int) $visits[$k]->sum('seconds'),
+                'country' => $visits[$k]->first()->country, 'device' => $visits[$k]->first()->device, 'browser' => $visits[$k]->first()->browser, 'os' => $visits[$k]->first()->os, 'source' => $visits[$k]->first()->source,
+                'pages' => $visits[$k]->map(fn ($v) => ['p' => $v->path, 's' => (int) $v->seconds, 'sc' => (int) $v->scroll])->values(),
                 'actions' => ($ev[$k] ?? collect())->map(fn ($e) => ['n' => $e->name, 'x' => $e->label, 'p' => $e->path])->values(),
             ])->values(),
         ];

@@ -32,7 +32,9 @@ class VisitorTest extends TestCase
         $r->assertJsonPath('now.visits', 1)->assertJsonPath('now.views', 2)->assertJsonPath('now.bounce', 0)
             ->assertJsonPath('landing.0.n', '/blog/excel-shortcuts')->assertJsonPath('exits.0.n', '/get-a-quote')
             ->assertJsonPath('countries.0.n', 'US')->assertJsonPath('actions.0.n', 'generate_lead')->assertJsonPath('live.0.pages', 2)
-            ->assertJsonPath('log.0.pages.1.p', '/get-a-quote')->assertJsonCount(7, 'series');
+            ->assertJsonCount(7, 'series');
+        $this->getJson('/api/admin/visitors/log?days=7&page=9&tz=America/New_York')->assertOk()
+            ->assertJsonPath('total', 1)->assertJsonPath('page', 1)->assertJsonPath('pages', 1)->assertJsonPath('log.0.pages.1.p', '/get-a-quote');
         $this->deleteJson('/api/admin/visitors/abcdefgh12')->assertNoContent();
         $this->assertDatabaseCount('page_views', 0);
         $this->assertDatabaseCount('visit_events', 0);

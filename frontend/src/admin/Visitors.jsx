@@ -6,7 +6,6 @@ import { api } from '../api'
 import { useContent } from '../content/content'
 import { subsOf } from '../content/seo'
 import { AMB, C4, Card, Donut, tick } from './Dashboard'
-import { ask } from './Confirm'
 
 // Admin > Visitors. The website's own cookieless log: live visitors, traffic, pages, sources and every visit step by step.
 const tz = Intl.DateTimeFormat().resolvedOptions().timeZone
@@ -14,12 +13,12 @@ const region = (() => { try { return new Intl.DisplayNames(['en'], { type: 'regi
 export const flag = c => c && /^[A-Z]{2}$/.test(c) ? c : '?'
 export const land = c => c && /^[A-Z]{2}$/.test(c) ? region?.of(c) || c : 'Unknown'
 export const dur = s => s < 60 ? `${s}s` : s < 3600 ? `${Math.floor(s / 60)}m ${String(s % 60).padStart(2, '0')}s` : `${Math.floor(s / 3600)}h ${Math.floor(s % 3600 / 60)}m`
-const SITES = [[/google\./, 'Google'], [/bing\./, 'Bing'], [/duckduckgo/, 'DuckDuckGo'], [/yahoo\./, 'Yahoo'], [/chatgpt|openai/, 'ChatGPT'], [/perplexity/, 'Perplexity'], [/linkedin|lnkd/, 'LinkedIn'], [/facebook|fb\./, 'Facebook'], [/instagram/, 'Instagram'], [/^t\.co$|twitter|x\.com/, 'X (Twitter)'], [/reddit/, 'Reddit'], [/pinterest/, 'Pinterest'], [/youtube/, 'YouTube'], [/whatsapp/, 'WhatsApp']]
-const src = s => SITES.find(([r]) => r.test(s || ''))?.[1] || (s || 'Direct').replace(/^www\./, '')
-const ACTS = { generate_lead: ['Requests sent', 'check'], quote_click: ['Quote clicks', 'brief'], booking_click: ['Booking clicks', 'call'], whatsapp: ['WhatsApp', 'mail'], email: ['Email', 'mail'], phone: ['Phone', 'call'], social: ['Social links', 'globe'], outbound: ['Other websites', 'arrow'] }
-const PERIODS = [[1, 'Today'], [7, '7 days'], [30, '30 days'], [90, '90 days']]
+export const SITES = [[/google\./, 'Google'], [/bing\./, 'Bing'], [/duckduckgo/, 'DuckDuckGo'], [/yahoo\./, 'Yahoo'], [/chatgpt|openai/, 'ChatGPT'], [/perplexity/, 'Perplexity'], [/linkedin|lnkd/, 'LinkedIn'], [/facebook|fb\./, 'Facebook'], [/instagram/, 'Instagram'], [/^t\.co$|twitter|x\.com/, 'X (Twitter)'], [/reddit/, 'Reddit'], [/pinterest/, 'Pinterest'], [/youtube/, 'YouTube'], [/whatsapp/, 'WhatsApp']]
+export const src = s => SITES.find(([r]) => r.test(s || ''))?.[1] || (s || 'Direct').replace(/^www\./, '')
+export const ACTS = { generate_lead: ['Requests sent', 'check'], quote_click: ['Quote clicks', 'brief'], booking_click: ['Booking clicks', 'call'], whatsapp: ['WhatsApp', 'mail'], email: ['Email', 'mail'], phone: ['Phone', 'call'], social: ['Social links', 'globe'], outbound: ['Other websites', 'arrow'] }
+export const PERIODS = [[1, 'Today'], [7, '7 days'], [30, '30 days'], [90, '90 days']]
 const ago = t => { const m = Math.round((Date.now() - +new Date(t)) / 60000); return m < 1 ? 'Just now' : m < 60 ? `${m} min` : `${Math.floor(m / 60)} h ${m % 60} min` }
-const when = t => new Date(t).toLocaleString('en-US', { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' })
+export const when = t => new Date(t).toLocaleString('en-US', { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' })
 
 function Rank({ rows, name = r => r.n, side, empty = 'No visits in this period yet.', k = 0 }) {
   const max = Math.max(1, ...rows.map(r => r.v))
@@ -28,8 +27,8 @@ function Rank({ rows, name = r => r.n, side, empty = 'No visits in this period y
 
 const Tip2 = ({ active, payload, label }) => active && payload?.length ? <div className="tip"><small>{label}</small>{payload.map(p => <b key={p.dataKey} style={{ display: 'block' }}>{p.value} {p.dataKey === 'v' ? 'visits' : 'page views'}</b>)}</div> : null
 
-export default function Visitors() {
-  const c = useContent(), [days, setDays] = useState(7), [d, setD] = useState(null), [err, setErr] = useState(''), [open, setOpen] = useState(null), [more, setMore] = useState(25), [again, setAgain] = useState(0), anim = !useReducedMotion()
+export default function Visitors({ go }) {
+  const c = useContent(), [days, setDays] = useState(7), [d, setD] = useState(null), [err, setErr] = useState(''), anim = !useReducedMotion()
   // Page titles instead of addresses, where the page is known.
   const names = useMemo(() => Object.fromEntries([['/', 'Home'], ...[...c.services, ...subsOf(c)].map(s => [s.path, s.title]), ...(c.posts || []).map(p => ['/blog/' + p.slug, p.t]),
     ['/services', 'Services'], ['/portfolio', 'Portfolio'], ['/about', 'About'], ['/contact', 'Contact'], ['/get-a-quote', 'Get a quote'], ['/book', 'Book a consultation'], ['/blog', 'Blog'], ['/privacy-policy', 'Privacy policy'], ['/terms-and-conditions', 'Terms and conditions']]), [c])
@@ -39,19 +38,14 @@ export default function Visitors() {
     const load = () => !document.hidden && api(`admin/visitors?days=${days}&tz=${encodeURIComponent(tz)}`, { quiet: true }).then(x => { if (!stop) { setD(x); setErr('') } }, e => !stop && setErr(e.message))
     load(); const n = setInterval(load, 30000); document.addEventListener('visibilitychange', load)
     return () => { stop = true; clearInterval(n); document.removeEventListener('visibilitychange', load) }
-  }, [days, again])
+  }, [days])
   const top = <div className="top"><div><h2>Visitor activity</h2><p className="livep"><span className={d?.live.length ? 'dot on' : 'dot'} />{d ? d.live.length ? <><b>{d.live.length}</b> {d.live.length === 1 ? 'person is' : 'people are'} on the website now</> : 'Nobody is on the website right now' : 'Loading'}<small>Updates every 30 seconds</small></p></div>
-    <div className="seg" role="group" aria-label="Period">{PERIODS.map(([n, l]) => <button key={n} aria-pressed={days === n} onClick={() => { setDays(n); setMore(25) }}>{l}</button>)}</div></div>
+    <div className="seg" role="group" aria-label="Period">{PERIODS.map(([n, l]) => <button key={n} aria-pressed={days === n} onClick={() => setDays(n)}>{l}</button>)}</div></div>
   if (!d) return <div className="dash vis">{top}{err ? <p className="err" role="alert">The visitor data could not be loaded. {err}</p> : <div className="vload"><span className="spin" /></div>}</div>
 
   const ch = (a, b, s = '', bad) => { const x = a - b; return <span className={x === 0 ? '' : (x > 0) !== !!bad ? 'up' : 'down'}>{x === 0 ? 'No change' : `${x > 0 ? '+' : ''}${x}${s}`}<em> from the previous period</em></span> }
   const { now: n, before: b } = d, per = days === 1 ? 'yesterday' : 'previous period'
   const kpis = [['Visits', n.visits, ch(n.visits, b.visits), 'v'], ['Page views', n.views, ch(n.views, b.views), 'p'], ['Average visit', dur(n.secs), ch(n.secs, b.secs, 's'), 'v'], ['Bounce rate', n.bounce + '%', ch(n.bounce, b.bounce, ' points', true), 'p']]
-  // For example your own visit from a phone that has not signed in to the admin panel.
-  const drop = async v => {
-    if (!await ask({ icon: 'trash', title: 'Remove this visit?', text: `The visit from ${land(v.country)} on ${when(v.at)} and its ${v.pages.length} page ${v.pages.length === 1 ? 'view' : 'views'} will be deleted from the visitor log.`, yes: 'Remove' })) return
-    try { await api('admin/visitors/' + v.id, { method: 'DELETE' }); setOpen(null); setAgain(x => x + 1) } catch (e) { ask({ icon: 'trash', title: 'The visit was not removed', text: e.message, yes: 'Close', only: true, safe: true }) }
-  }
   const acts = d.actions.reduce((o, a) => ({ ...o, [a.n]: a.v }), {})
   return <div className="dash vis">{top}
     {!n.visits && <p className="note">No visits have been recorded in this period yet. Visits appear here a few seconds after someone opens the website. Your own visits to the admin panel are not counted.</p>}
@@ -84,13 +78,7 @@ export default function Visitors() {
       <Card k={12} t="Devices" sub={d.browsers.length ? `Most used browser: ${d.browsers[0].n}` : 'Phone, tablet or computer'}><Donut key={days} anim={anim} unit="visits" center="visits" data={['Desktop', 'Mobile', 'Tablet'].map((x, i) => ({ n: x, v: d.devices.find(r => r.n === x)?.v || 0, c: C4[i] }))} /></Card>
     </div>
 
-    <Card k={13} t="Visit log" sub="Every visit in this period, newest first. Open a visit to see each page in order." className="vlog">{d.log.length ? <>
-      <div className="vrow vh" aria-hidden="true"><span>Started</span><span>Visitor</span><span>Came from</span><span>Pages</span><span>Time</span><span /></div>
-      {d.log.slice(0, more).map((v, i) => { const o = open === v.id + v.at; return <div key={v.id + v.at} className={o ? 'vitem open' : 'vitem'}>
-        <button className="vrow" aria-expanded={o} onClick={() => setOpen(o ? null : v.id + v.at)}><span>{when(v.at)}</span><span><span className="fl">{flag(v.country)}</span>{land(v.country)}<small>{v.device} · {v.browser} · {v.os}</small></span><span>{src(v.source)}</span><span>{v.pages.length}{v.actions.length > 0 && <em className="hot">{v.actions.length} {v.actions.length === 1 ? 'action' : 'actions'}</em>}</span><span>{dur(v.secs)}</span><Icon n="down" s={16} /></button>
-        {o && <motion.ol className="trail" initial={{ opacity: 0, height: 0 }} animate={{ opacity: 1, height: 'auto' }}>{v.pages.map((p, j) => <li key={j}><i>{j + 1}</i>{page(p.p)}<small>{dur(p.s)} · read {p.sc}%</small>{v.actions.filter(a => a.p === p.p).map((a, z) => <em key={z} className="hot">{ACTS[a.n]?.[0] || a.n}{a.x ? `: ${a.x}` : ''}</em>)}</li>)}{<li className="end"><i><Icon n="out" s={14} /></i><span className="pg"><b>Left the website</b></span><button type="button" className="btn line vdel" onClick={() => drop(v)}><Icon n="trash" s={16} />Remove this visit</button></li>}</motion.ol>}
-      </div> })}
-      {d.log.length > more && <button className="btn line more" onClick={() => setMore(more + 25)}>Show more visits</button>}</> : <p className="empty">No visits in this period yet.</p>}</Card>
+    <a className="btn line more vgo" href="/admin/visit-log" onClick={e => { e.preventDefault(); go?.('visit-log') }}>Open the visit log<Icon n="arrow" s={16} /></a>
     <p className="fine2">Counted without cookies or personal data. A visit lasts while the browser tab stays open. Search engine robots, the admin panel and any browser where you have signed in to the admin panel are not counted, and neither are visits from Bangladesh. Countries are estimated from the visitor's time zone.</p>
   </div>
 }

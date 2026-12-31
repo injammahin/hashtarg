@@ -435,3 +435,13 @@ html.adark body { background: var(--bg); }
 }
 .hot { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; vertical-align: middle; }
 .trail .vdel { margin-left: auto; height: 34px; padding: 0 12px; font-size: 13px; gap: 6px; }
+.vgo { margin: 4px auto 0; display: flex; gap: 8px; width: max-content; }
+.pager { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--line); }
+.pager small { color: var(--mut); font-size: 13px; }
+.pager div { display: flex; align-items: center; gap: 6px; }
+.pager button { min-width: 36px; height: 36px; padding: 0 10px; border: 1px solid var(--line); border-radius: 5px; background: var(--sf); color: var(--ink); font: inherit; font-size: 14px; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; transition: border-color .2s, background .2s; }
+.pager button:hover:not(:disabled) { border-color: var(--amber, #f5a300); }
+.pager button[aria-current] { background: var(--amber, #f5a300); border-color: var(--amber, #f5a300); color: #1a1206; font-weight: 600; }
+.pager button:disabled { opacity: .4; cursor: default; }
+.pager button:first-child svg { transform: rotate(90deg); } .pager button:last-child svg { transform: rotate(-90deg); }
+.pager span { color: var(--mut); padding: 0 2px; }

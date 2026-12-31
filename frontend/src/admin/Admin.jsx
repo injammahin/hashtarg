@@ -8,6 +8,7 @@ import { db, useLoad, refresh } from '../booking/store'
 import { api } from '../api'
 import Dashboard from './Dashboard'
 import Visitors from './Visitors'
+import VisitLog from './VisitLog'
 import Quotes from './Quotes'
 import TopBar from './TopBar'
 import Confirm, { ask } from './Confirm'
@@ -17,7 +18,7 @@ import '../booking/booking.css'
 import './admin.css'
 
 const NAV = [
-  ['', [['dashboard', 'Dashboard', 'dash'], ['visitors', 'Visitors', 'eye']]],
+  ['', [['dashboard', 'Dashboard', 'dash'], ['visitors', 'Visitors', 'eye'], ['visit-log', 'Visit log', 'clock']]],
   ['Requests', [['quotes', 'Quotations', 'brief'], ['bookings', 'Bookings', 'list'], ['calendar', 'Calendar', 'call'], ['availability', 'Availability', 'clock']]],
   ['Website content', [['home', 'Home page', 'home'], ['services', 'Services', 'build'], ['portfolio', 'Portfolio', 'image'], ['blog', 'Blog', 'doc'], ['reviews', 'Reviews', 'star'], ['about', 'About and figures', 'user'], ['pages', 'Page headings', 'list'], ['seo', 'Search engines', 'search'], ['legal', 'Legal pages', 'doc'], ['settings', 'Site settings', 'sliders']]],
 ]
@@ -25,6 +26,7 @@ const NAV = [
 const INFO = {
   dashboard: ['An overview of requests, bookings and published content.'],
   visitors: ['Who is on the website, how they found it, what they read and where they left.', '/'],
+  'visit-log': ['Every visit, newest first. Open a visit to see each page the visitor read, in order.', '/'],
   quotes: ['Quotation requests and enquiries sent from the website. Update the status as you reply.', '/get-a-quote'],
   bookings: ['Consultation requests. Open a booking to confirm, complete or cancel it.', '/book'],
   calendar: ['Booked consultations by date. Select a day to see its appointments.', '/book'],
@@ -127,7 +129,7 @@ function Shell({ tab, go, out, dark, setDark, ended }) {
         {err && !ended && REQ.includes(tab) && <p className="err" role="alert">Requests could not be loaded, so this page may be incomplete. {err.message} <button onClick={refresh}>Try again</button></p>}
         <header className="ahead"><span className="tile"><Icon n={page[2]} s={24} /></span><div>{grp && <small>{grp}</small>}<h1>{page[1]}</h1><p>{info[0]}</p></div>
           {info[1] && <a className="btn line" href={info[1]} target="_blank" rel="noreferrer"><Icon n="globe" s={18} />View on website</a>}</header>
-        {tab === 'dashboard' ? <Dashboard list={list} quotes={quotes} open={setId} go={go} /> : tab === 'visitors' ? <Visitors /> : <>
+        {tab === 'dashboard' ? <Dashboard list={list} quotes={quotes} open={setId} go={go} /> : tab === 'visitors' ? <Visitors go={go} /> : tab === 'visit-log' ? <VisitLog /> : <>
           {tab === 'quotes' ? <Quotes list={quotes} /> : tab === 'bookings' ? <Bookings list={list} open={setId} /> : tab === 'calendar' ? <Cal list={list} open={setId} /> : tab === 'availability' ? <Hours /> : <Content tab={tab} />}</>}
       </motion.div></main></div>
       <div className="bbar" role="navigation" aria-label="Quick links">{[['dashboard', 'Overview', 'dash'], ['quotes', 'Requests', 'brief'], ['bookings', 'Bookings', 'call'], ['home', 'Content', 'build']].map(([k, l, i]) => <button key={k} type="button" aria-current={tab === k || (k === 'home' && grp === 'Website content') ? 'page' : undefined} onClick={pick(() => go(k))}><span><Icon n={i} s={22} />{count(k) > 0 && <em>{count(k)}</em>}</span>{l}</button>)}
