@@ -7,7 +7,7 @@ import { useContent, src } from '../content/content'
 const Stars = ({ n = 5, s = 18 }) => <span className="stars" role="img" aria-label={`${n} out of 5 stars`}>{Array.from({ length: n }, (_, i) => <Icon key={i} n="star" s={s} />)}</span>
 // Client photo from the admin panel, or the same generic portrait for every client.
 const face = r => src(r.img) || '/avatars/1.svg'
-const Who = ({ r, children }) => <div className="who"><img className="face" src={face(r)} width="48" height="48" alt="" /><span><b>{r.a}</b>{r.l}</span>{children}</div>
+const Who = ({ r, children }) => <div className="who"><img className="face" src={face(r)} width="48" height="48" alt={r.a} /><span><b>{r.a}</b>{r.l}</span>{children}</div>
 const fillTo = (l, n) => l.length ? Array.from({ length: Math.max(n, l.length) }, (_, i) => l[i % l.length]) : []
 
 export default function Reviews({ children }) {

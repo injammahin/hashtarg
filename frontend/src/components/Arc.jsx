@@ -39,7 +39,7 @@ export default function Arc({ open }) {
   }, [n])
   return (
     <div className="arc" ref={box} aria-hidden="true"><div ref={ring}>
-      {Array.from({ length: n }, (_, i) => { const k = Math.floor(i * work.length / n) % work.length, w = work[k].img; return <img key={i} src={small(w)} srcSet={/^[\w-]+$/.test(w) ? `/work/t/${w}.webp 360w, ${small(w)} 720w` : undefined} sizes="(max-width: 760px) 120px, 340px" width="360" height="288" fetchpriority={i < 6 ? 'high' : 'low'} decoding="async" alt="" draggable="false" onClick={() => moved.current < 1 && open(k)} /> })}
+      {Array.from({ length: n }, (_, i) => { const k = Math.floor(i * work.length / n) % work.length, w = work[k].img; return <img key={i} src={small(w)} srcSet={/^[\w-]+$/.test(w) ? `/work/t/${w}.webp 360w, ${small(w)} 720w` : undefined} sizes="(max-width: 760px) 120px, 340px" width="360" height="288" fetchpriority={i < 6 ? 'high' : 'low'} decoding="async" alt={`${work[k].t}, ${work[k].c} project`} draggable="false" onClick={() => moved.current < 1 && open(k)} /> })}
     </div></div>
   )
 }

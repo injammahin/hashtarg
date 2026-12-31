@@ -18,7 +18,7 @@ export function Services() {
         {g > 0 && <div className="head"><Rise text={l.length > 1 ? home.portalTag : l[0].title} /><Reveal delay={.1}><p>{home.portalLine}</p></Reveal></div>}
         <div className="quad">{l.map((s, k) => (
           <Reveal key={s.path} delay={k % 2 * .1} className={k === 0 && l.length % 2 ? 'span2' : undefined}><Link to={s.path} className="card">
-            <Drift img={s.cover} /><Tile n={s.icon} />
+            <Drift img={s.cover} alt={`${s.title} by Hashtarg`} /><Tile n={s.icon} />
             <h2>{s.title}</h2><p>{s.text}</p><span className="more">{say(servicePage.explore, s)} <Icon n="arrow" s={17} /></span></Link></Reveal>
         ))}</div></section>)}
       <section className="wrap sec"><Process /></section><CTA /></>

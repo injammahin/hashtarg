@@ -32,7 +32,7 @@ function Deck({ list, open }) {
       <button type="button" className="pcards" onClick={() => open(w)} aria-label={`Open ${w.t}, ${w.d}`}>
         {list.map((x, i) => { const p = (i - cur + n) % n, at = p === n - 1 && n > 3 ? 4 : Math.min(p, 3); return (
           <motion.span key={x.img} initial={false} animate={PLACE[at]} transition={{ duration: .95, ease }} style={{ zIndex: at === 4 ? 9 : 8 - p }}>
-            <img src={src(x.img)} srcSet={small(x.img) !== src(x.img) ? `${small(x.img)} 720w, ${src(x.img)} 1300w` : undefined} sizes="(max-width: 960px) 80vw, 560px" width="1300" height="1040" alt="" decoding="async" />
+            <img src={src(x.img)} srcSet={small(x.img) !== src(x.img) ? `${small(x.img)} 720w, ${src(x.img)} 1300w` : undefined} sizes="(max-width: 960px) 80vw, 560px" width="1300" height="1040" alt={`${x.t}, ${x.c} project`} decoding="async" />
           </motion.span>) })}
       </button>
       <div className="pnow">

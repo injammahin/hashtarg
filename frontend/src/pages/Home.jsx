@@ -54,7 +54,7 @@ function Card({ s, k, more }) {
       <div><span className="tile big"><Icon n={s.icon} s={34} w={1.6} /></span><h3>{s.title}</h3><p>{s.text}</p>
         <ul className="ticks">{s.points.map(x => <li key={x}><Icon n="check" s={17} />{x}</li>)}</ul>
         <Link className="more" to={s.path}>{more} <Icon n="arrow" s={17} /></Link></div>
-      <Link to={s.path} tabIndex={-1} aria-hidden="true" className="cover"><Drift img={s.cover} /></Link>
+      <Link to={s.path} tabIndex={-1} aria-hidden="true" className="cover"><Drift img={s.cover} alt={`${s.title} by Hashtarg`} /></Link>
     </article>
   )
 }
@@ -82,7 +82,7 @@ function Own() {
       <div><Reveal><span className="wp-tag">{home.portalTag}</span></Reveal><Rise text={s.title} /><Reveal delay={.1}><p className="lead">{home.portalLine}</p><p>{s.text}</p>
         <ul className="ticks">{s.points.map(x => <li key={x}><Icon n="check" s={17} />{x}</li>)}</ul>
         <div className="row"><Btn to={s.path} kind="amber">{home.portalBtn}</Btn><Btn to={`/get-a-quote?service=${encodeURIComponent(s.cat)}`} kind="line">{site.quote}</Btn></div></Reveal></div>
-      <Reveal delay={.15} className="wp-vis"><Link to={s.path} tabIndex={-1} aria-hidden="true"><Drift img={s.cover} /></Link>{home.portalAi && <AiNote />}</Reveal>
+      <Reveal delay={.15} className="wp-vis"><Link to={s.path} tabIndex={-1} aria-hidden="true"><Drift img={s.cover} alt={`${s.title} by Hashtarg`} /></Link>{home.portalAi && <AiNote />}</Reveal>
     </div></section>))
 }
 export const AiNote = () => { const { home } = useContent(); return <div className="wp-ai"><span className="tile"><Icon n="ai" s={26} /></span><div><b>{home.portalAi}</b><p>{home.portalAiText}</p></div></div> }
