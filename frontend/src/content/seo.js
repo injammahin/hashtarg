@@ -10,8 +10,8 @@ export const seo = {
   contact: 'Contact Hashtarg | Presentation & Dashboard Experts', contactText: 'Discuss your presentation, pitch deck, Excel or Power BI project with Hashtarg. Send an inquiry or book a free 30-minute consultation in your time zone.',
   quote: 'Get a Free Presentation Design Quote | Hashtarg', quoteText: 'Request a free quote for PowerPoint, Google Slides, pitch deck, Excel or Power BI work. Answer a few short questions and get a clear scope, timeline and price.',
   book: 'Book a Free 30-Minute Consultation | Hashtarg', bookText: 'Choose a time for a free 30-minute consultation about your presentation, Excel or Power BI project. Meet by Google Meet, Zoom or WhatsApp.',
-  privacy: 'Privacy Policy | Hashtarg', privacyText: 'How Hashtarg collects, uses and protects the personal information and project files you share with us.',
-  terms: 'Terms and Conditions | Hashtarg', termsText: 'The terms for Hashtarg presentation design and data analysis services: quotations, payment, revisions, ownership and confidentiality.',
+  privacy: 'Privacy Policy | Hashtarg Presentation Design Agency', privacyText: 'How Hashtarg collects, uses and protects the personal information and project files you share with us.',
+  terms: 'Terms and Conditions | Hashtarg Presentation Design Agency', termsText: 'The terms for Hashtarg presentation design and data analysis services: quotations, payment, revisions, ownership and confidentiality.',
   notFound: 'Page not found | Hashtarg',
   blog: 'Presentation Design, Excel & Power BI Blog | Hashtarg', blogText: 'Practical guides to presentation design, pitch decks, sales decks, Excel dashboards, Power BI and data storytelling, written by the Hashtarg team.',
   faq: [
@@ -136,5 +136,6 @@ export function metaFor(path, c) {
   if (p === '/privacy-policy') return make(c.seo.privacy, c.seo.privacyText, [crumbs([[c.legal.privacyTitle, p + '/']])])
   if (p === '/terms-and-conditions') return make(c.seo.terms, c.seo.termsText, [crumbs([[c.legal.termsTitle, p + '/']])])
   const a = p.startsWith('/blog/') && c.posts.find(x => slugOf(x) === p.slice(6))
-  return a ? make(`${a.t} | Hashtarg`, a.s, null, { ld: schema(a), type: 'article', img: a.img, date: a.d }) : null
+  // The brand is added only while the title stays short enough to show in full on Google (about 65 characters).
+  return a ? make(`${a.t} | Hashtarg`.length <= 65 ? `${a.t} | Hashtarg` : a.t, a.s, null, { ld: schema(a), type: 'article', img: a.img, date: a.d }) : null
 }

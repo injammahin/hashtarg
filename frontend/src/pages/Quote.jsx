@@ -100,7 +100,7 @@ export default function Quote() {
         </form>
 
         <div className="qside"><div className="qsum">
-          <div className="qfan" aria-hidden="true"><AnimatePresence>{fan.map((w, k) => { const o = k - (fan.length - 1) / 2; return <motion.img key={w.img} src={small(w.img)} alt="" decoding="async" style={{ zIndex: k }} initial={{ opacity: 0, y: 70, rotate: 0, x: '-50%' }} animate={{ opacity: 1, y: Math.abs(o) * 8, rotate: o * 7, x: `${-50 + o * 27}%` }} exit={{ opacity: 0, y: 60 }} transition={{ duration: .6, delay: k * .05, ease }} /> })}</AnimatePresence></div>
+          <div className="qfan" aria-hidden="true"><AnimatePresence>{fan.map((w, k) => { const o = k - (fan.length - 1) / 2; return <motion.img key={w.img} src={small(w.img)} alt={`${w.t}, ${w.c} project`} decoding="async" style={{ zIndex: k }} initial={{ opacity: 0, y: 70, rotate: 0, x: '-50%' }} animate={{ opacity: 1, y: Math.abs(o) * 8, rotate: o * 7, x: `${-50 + o * 27}%` }} exit={{ opacity: 0, y: 60 }} transition={{ duration: .6, delay: k * .05, ease }} /> })}</AnimatePresence></div>
           <div className="qhead"><h2>{t.summary}</h2><span>{fill(t.count, { n, total: sum.length })}</span></div>
           <div className="qbar"><i style={{ transform: `scaleX(${n / sum.length})` }} /></div>
           <ul>{sum.map(([l, v, s, ic]) => <li key={l}><button type="button" onClick={() => go(s)} aria-label={`${l}: ${v || t.none}`}><Icon n={ic} s={22} /><span><small>{l}</small><b className={v ? '' : 'na'}>{v || t.none}</b></span>{v && <Icon n="check" s={16} />}</button></li>)}</ul>

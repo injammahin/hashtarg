@@ -11630,7 +11630,7 @@ Hashtarg builds Power BI and Excel dashboards and presentations for healthcare p
   },
   {
     slug: 'power-bi-consultant-cost', t: 'How much does a Power BI consultant cost? US pricing for small businesses', c: 'Power BI', d: '2026-12-29', art: 'tools', svc: 'Power BI', img: '/work/bi-tandriq-saas.webp', alt: 'Power BI sales dashboard built by a consultant',
-    s: 'What US small and mid-size businesses pay for Power BI consultants and dashboards in 2027: hourly rates, project prices, licensing costs and how to keep budgets under control.',
+    s: 'What US small and mid-size businesses pay for Power BI consultants in 2027: hourly rates, project prices, licensing costs and how to control the budget.',
     key: ['US Power BI consultants typically charge $75 to $200+ per hour, depending on experience and location.', 'A single dashboard project often costs $1,500 to $10,000; a full reporting solution more.', 'Data preparation, not visuals, is usually the largest part of the cost.', 'Licensing is separate: Power BI Pro is priced per user per month.', 'A clear scope and clean data sources reduce cost most.'],
     body: `Power BI is one of the most popular business intelligence tools for US small and mid-size businesses. It is affordable to license, but many teams need help to connect data, build a reliable model and design dashboards people actually use. That raises the question: what does a Power BI consultant cost?
 
@@ -12023,7 +12023,7 @@ Hashtarg designs annual report presentations, impact decks and donor presentatio
   },
   {
     slug: 'conference-keynote-slide-design', t: 'Conference keynote slide design: how to present on a big stage', c: 'Presentations', d: '2026-12-29', art: 'visuals', svc: 'PowerPoint', img: '/work/pp-excelsior-touring.webp', alt: 'Conference keynote slides designed for a large stage screen',
-    s: 'Design conference keynote slides that work on big screens: visual storytelling, text sizes, screen formats, video, speaker notes and technical checks before you go on stage.',
+    s: 'Design conference keynote slides that work on big screens: visual storytelling, text sizes, screen formats, video and technical checks before you go on stage.',
     key: ['Keynote slides support the speaker; they should never be a script.', 'Check the venue screen format and resolution early.', 'Use one idea per slide, very large text and full-screen images.', 'Embed video and fonts so nothing breaks on the event laptop.', 'Rehearse with the real slides on the real screen.'],
     body: `A conference keynote is a high-pressure moment. Hundreds or thousands of people, a huge screen, bright lights and a tight time slot. The slides have to work instantly and look professional, and they must never get in the way of the speaker.
 
