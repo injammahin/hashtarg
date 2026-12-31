@@ -90,6 +90,9 @@ export function workFor(s, work) {
   return [...pool.filter(hit), ...pool.filter(w => !hit(w) && w.c === s.cat)]
 }
 // The service pages an article leads to: specialist pages that list it, then its main service. Most specific first.
+// The search title of an article: the full title with the brand when it fits (about 65 characters), otherwise the part
+// before the colon with the brand, so it still differs from the heading on the page. Otherwise the full title.
+const postTitle = t => { const b = ' | Hashtarg', h = t.split(':')[0].trim(); return (t + b).length <= 65 ? t + b : h !== t && h.length >= 20 && (h + b).length <= 65 ? h + b : t + b }
 export function topicsFor(p, c) {
   const slug = slugOf(p), subs = subsOf(c), main = c.services.find(x => x.cat === p.svc) || c.services[0]
   // A country article (…-uk, …-germany) leads to its country page first.
@@ -137,5 +140,5 @@ export function metaFor(path, c) {
   if (p === '/terms-and-conditions') return make(c.seo.terms, c.seo.termsText, [crumbs([[c.legal.termsTitle, p + '/']])])
   const a = p.startsWith('/blog/') && c.posts.find(x => slugOf(x) === p.slice(6))
   // The brand is added only while the title stays short enough to show in full on Google (about 65 characters).
-  return a ? make(`${a.t} | Hashtarg`.length <= 65 ? `${a.t} | Hashtarg` : a.t, a.s, null, { ld: schema(a), type: 'article', img: a.img, date: a.d }) : null
+  return a ? make(postTitle(a.t), a.s, null, { ld: schema(a), type: 'article', img: a.img, date: a.d }) : null
 }
