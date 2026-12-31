@@ -6,6 +6,7 @@ import { api } from '../api'
 import { useContent } from '../content/content'
 import { subsOf } from '../content/seo'
 import { AMB, C4, Card, Donut, tick } from './Dashboard'
+import { ask } from './Confirm'
 
 // Admin > Visitors. The website's own cookieless log: live visitors, traffic, pages, sources and every visit step by step.
 const tz = Intl.DateTimeFormat().resolvedOptions().timeZone
@@ -28,7 +29,7 @@ function Rank({ rows, name = r => r.n, side, empty = 'No visits in this period y
 const Tip2 = ({ active, payload, label }) => active && payload?.length ? <div className="tip"><small>{label}</small>{payload.map(p => <b key={p.dataKey} style={{ display: 'block' }}>{p.value} {p.dataKey === 'v' ? 'visits' : 'page views'}</b>)}</div> : null
 
 export default function Visitors() {
-  const c = useContent(), [days, setDays] = useState(7), [d, setD] = useState(null), [err, setErr] = useState(''), [open, setOpen] = useState(null), [more, setMore] = useState(25), anim = !useReducedMotion()
+  const c = useContent(), [days, setDays] = useState(7), [d, setD] = useState(null), [err, setErr] = useState(''), [open, setOpen] = useState(null), [more, setMore] = useState(25), [again, setAgain] = useState(0), anim = !useReducedMotion()
   // Page titles instead of addresses, where the page is known.
   const names = useMemo(() => Object.fromEntries([['/', 'Home'], ...[...c.services, ...subsOf(c)].map(s => [s.path, s.title]), ...(c.posts || []).map(p => ['/blog/' + p.slug, p.t]),
     ['/services', 'Services'], ['/portfolio', 'Portfolio'], ['/about', 'About'], ['/contact', 'Contact'], ['/get-a-quote', 'Get a quote'], ['/book', 'Book a consultation'], ['/blog', 'Blog'], ['/privacy-policy', 'Privacy policy'], ['/terms-and-conditions', 'Terms and conditions']]), [c])
@@ -38,7 +39,7 @@ export default function Visitors() {
     const load = () => !document.hidden && api(`admin/visitors?days=${days}&tz=${encodeURIComponent(tz)}`, { quiet: true }).then(x => { if (!stop) { setD(x); setErr('') } }, e => !stop && setErr(e.message))
     load(); const n = setInterval(load, 30000); document.addEventListener('visibilitychange', load)
     return () => { stop = true; clearInterval(n); document.removeEventListener('visibilitychange', load) }
-  }, [days])
+  }, [days, again])
   const top = <div className="top"><div><h2>Visitor activity</h2><p className="livep"><span className={d?.live.length ? 'dot on' : 'dot'} />{d ? d.live.length ? <><b>{d.live.length}</b> {d.live.length === 1 ? 'person is' : 'people are'} on the website now</> : 'Nobody is on the website right now' : 'Loading'}<small>Updates every 30 seconds</small></p></div>
     <div className="seg" role="group" aria-label="Period">{PERIODS.map(([n, l]) => <button key={n} aria-pressed={days === n} onClick={() => { setDays(n); setMore(25) }}>{l}</button>)}</div></div>
   if (!d) return <div className="dash vis">{top}{err ? <p className="err" role="alert">The visitor data could not be loaded. {err}</p> : <div className="vload"><span className="spin" /></div>}</div>
@@ -46,6 +47,11 @@ export default function Visitors() {
   const ch = (a, b, s = '', bad) => { const x = a - b; return <span className={x === 0 ? '' : (x > 0) !== !!bad ? 'up' : 'down'}>{x === 0 ? 'No change' : `${x > 0 ? '+' : ''}${x}${s}`}<em> from the previous period</em></span> }
   const { now: n, before: b } = d, per = days === 1 ? 'yesterday' : 'previous period'
   const kpis = [['Visits', n.visits, ch(n.visits, b.visits), 'v'], ['Page views', n.views, ch(n.views, b.views), 'p'], ['Average visit', dur(n.secs), ch(n.secs, b.secs, 's'), 'v'], ['Bounce rate', n.bounce + '%', ch(n.bounce, b.bounce, ' points', true), 'p']]
+  // For example your own visit from a phone that has not signed in to the admin panel.
+  const drop = async v => {
+    if (!await ask({ icon: 'trash', title: 'Remove this visit?', text: `The visit from ${land(v.country)} on ${when(v.at)} and its ${v.pages.length} page ${v.pages.length === 1 ? 'view' : 'views'} will be deleted from the visitor log.`, yes: 'Remove' })) return
+    try { await api('admin/visitors/' + v.id, { method: 'DELETE' }); setOpen(null); setAgain(x => x + 1) } catch (e) { ask({ icon: 'trash', title: 'The visit was not removed', text: e.message, yes: 'Close', only: true, safe: true }) }
+  }
   const acts = d.actions.reduce((o, a) => ({ ...o, [a.n]: a.v }), {})
   return <div className="dash vis">{top}
     {!n.visits && <p className="note">No visits have been recorded in this period yet. Visits appear here a few seconds after someone opens the website. Your own visits to the admin panel are not counted.</p>}
@@ -82,9 +88,9 @@ export default function Visitors() {
       <div className="vrow vh" aria-hidden="true"><span>Started</span><span>Visitor</span><span>Came from</span><span>Pages</span><span>Time</span><span /></div>
       {d.log.slice(0, more).map((v, i) => { const o = open === v.id + v.at; return <div key={v.id + v.at} className={o ? 'vitem open' : 'vitem'}>
         <button className="vrow" aria-expanded={o} onClick={() => setOpen(o ? null : v.id + v.at)}><span>{when(v.at)}</span><span><span className="fl">{flag(v.country)}</span>{land(v.country)}<small>{v.device} · {v.browser} · {v.os}</small></span><span>{src(v.source)}</span><span>{v.pages.length}{v.actions.length > 0 && <em className="hot">{v.actions.length} {v.actions.length === 1 ? 'action' : 'actions'}</em>}</span><span>{dur(v.secs)}</span><Icon n="down" s={16} /></button>
-        {o && <motion.ol className="trail" initial={{ opacity: 0, height: 0 }} animate={{ opacity: 1, height: 'auto' }}>{v.pages.map((p, j) => <li key={j}><i>{j + 1}</i>{page(p.p)}<small>{dur(p.s)} · read {p.sc}%</small>{v.actions.filter(a => a.p === p.p).map((a, z) => <em key={z} className="hot">{ACTS[a.n]?.[0] || a.n}{a.x ? `: ${a.x}` : ''}</em>)}</li>)}{<li className="end"><i><Icon n="out" s={14} /></i><span className="pg"><b>Left the website</b></span></li>}</motion.ol>}
+        {o && <motion.ol className="trail" initial={{ opacity: 0, height: 0 }} animate={{ opacity: 1, height: 'auto' }}>{v.pages.map((p, j) => <li key={j}><i>{j + 1}</i>{page(p.p)}<small>{dur(p.s)} · read {p.sc}%</small>{v.actions.filter(a => a.p === p.p).map((a, z) => <em key={z} className="hot">{ACTS[a.n]?.[0] || a.n}{a.x ? `: ${a.x}` : ''}</em>)}</li>)}{<li className="end"><i><Icon n="out" s={14} /></i><span className="pg"><b>Left the website</b></span><button type="button" className="btn line vdel" onClick={() => drop(v)}><Icon n="trash" s={16} />Remove this visit</button></li>}</motion.ol>}
       </div> })}
       {d.log.length > more && <button className="btn line more" onClick={() => setMore(more + 25)}>Show more visits</button>}</> : <p className="empty">No visits in this period yet.</p>}</Card>
-    <p className="fine2">Counted without cookies or personal data. A visit lasts while the browser tab stays open. Search engine robots and the admin panel are not counted. Countries are estimated from the visitor's time zone.</p>
+    <p className="fine2">Counted without cookies or personal data. A visit lasts while the browser tab stays open. Search engine robots, the admin panel and any browser where you have signed in to the admin panel are not counted. Countries are estimated from the visitor's time zone.</p>
   </div>
 }

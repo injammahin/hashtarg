@@ -48,7 +48,7 @@ const ALL = NAV.flatMap(g => g[1]), REQ = ['dashboard', 'quotes', 'bookings', 'c
 export default function Admin() {
   const [user, setUser] = useState(), [ended, setEnded] = useState(false), ok = !!user, tab = useLocation().pathname.split('/')[2], nav = useNavigate()
   useEffect(() => { fullPosts() }, [])
-  useEffect(() => { if (user) loadAll().catch(() => {}) }, [user])
+  useEffect(() => { if (user) { loadAll().catch(() => {}); try { localStorage.setItem('hashtarg.admin', '1') } catch { /* storage blocked */ } } }, [user])
   useEffect(() => {
     const m = Object.assign(document.createElement('meta'), { name: 'robots', content: 'noindex' })
     document.head.append(m); return () => m.remove()

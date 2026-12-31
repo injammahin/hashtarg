@@ -32,5 +32,8 @@ class VisitorTest extends TestCase
             ->assertJsonPath('landing.0.n', '/blog/excel-shortcuts')->assertJsonPath('exits.0.n', '/get-a-quote')
             ->assertJsonPath('countries.0.n', 'US')->assertJsonPath('actions.0.n', 'generate_lead')->assertJsonPath('live.0.pages', 2)
             ->assertJsonPath('log.0.pages.1.p', '/get-a-quote')->assertJsonCount(7, 'series');
+        $this->deleteJson('/api/admin/visitors/abcdefgh12')->assertNoContent();
+        $this->assertDatabaseCount('page_views', 0);
+        $this->assertDatabaseCount('visit_events', 0);
     }
 }

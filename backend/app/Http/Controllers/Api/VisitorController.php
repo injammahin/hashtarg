@@ -106,12 +106,22 @@ class VisitorController extends Controller
             'live' => $live->map(fn ($v) => ['path' => $v->path, 'country' => $v->country, 'device' => $v->device, 'browser' => $v->browser, 'source' => $first[$v->visit]->source ?? $v->source,
                 'since' => CarbonImmutable::parse($liveAll[$v->visit]->min('created_at'), 'UTC')->toIso8601String(), 'pages' => $liveAll[$v->visit]->count()])->values(),
             'log' => $visits->sortByDesc(fn ($l) => $l->max('updated_at'))->take(150)->map(fn ($l, $k) => [
-                'id' => substr($k, 0, 6), 'at' => CarbonImmutable::parse($l->first()->created_at, 'UTC')->toIso8601String(), 'secs' => (int) $l->sum('seconds'),
+                'id' => $k, 'at' => CarbonImmutable::parse($l->first()->created_at, 'UTC')->toIso8601String(), 'secs' => (int) $l->sum('seconds'),
                 'country' => $l->first()->country, 'device' => $l->first()->device, 'browser' => $l->first()->browser, 'os' => $l->first()->os, 'source' => $l->first()->source,
                 'pages' => $l->map(fn ($v) => ['p' => $v->path, 's' => (int) $v->seconds, 'sc' => (int) $v->scroll])->values(),
                 'actions' => ($ev[$k] ?? collect())->map(fn ($e) => ['n' => $e->name, 'x' => $e->label, 'p' => $e->path])->values(),
             ])->values(),
         ];
+    }
+
+    // Admin. Removes one visit, for example the owner's own visit from another device.
+    public function destroy(string $visit)
+    {
+        abort_unless(preg_match('/^[A-Za-z0-9]{8,32}$/', $visit), 404);
+        DB::table('page_views')->where('visit', $visit)->delete();
+        DB::table('visit_events')->where('visit', $visit)->delete();
+
+        return response()->noContent();
     }
 
     private function sum(Collection $views): array

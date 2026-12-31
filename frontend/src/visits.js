@@ -3,6 +3,9 @@ import { ORIGIN } from './api'
 import { visit } from './lead'
 
 const URL_ = ORIGIN + '/api/track', off = typeof navigator === 'undefined' || navigator.webdriver
+// A browser where the admin has signed in is never counted, even after signing out.
+export const MINE = 'hashtarg.admin'
+const mine = () => { try { return localStorage.getItem(MINE) === '1' } catch { return false } }
 let sid = '', cur = null, shown = 0, seen = 0, deep = 0, last = ''
 
 const id = () => {
@@ -18,7 +21,7 @@ const scroll = () => { const h = document.documentElement, max = h.scrollHeight 
 
 // Called on every page change.
 export async function view(p) {
-  if (off || p === last || p.startsWith('/admin')) return
+  if (off || mine() || p === last || p.startsWith('/admin')) return
   ping(); last = p; seen = 0; shown = document.hidden ? 0 : Date.now(); deep = 0; cur = null
   const v = visit()
   try {
@@ -28,7 +31,7 @@ export async function view(p) {
 }
 
 // An action, such as a lead sent or a click on WhatsApp.
-export const act = (n, x = '') => { if (!off && !location.pathname.startsWith('/admin')) beacon({ k: 'e', p: location.pathname, n, x: String(x).slice(0, 200) }) }
+export const act = (n, x = '') => { if (!off && !mine() && !location.pathname.startsWith('/admin')) beacon({ k: 'e', p: location.pathname, n, x: String(x).slice(0, 200) }) }
 
 export function startVisits() {
   if (off) return
