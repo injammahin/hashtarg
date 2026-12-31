@@ -6,7 +6,7 @@ import { useContent } from '../content/content'
 import { subsOf } from '../content/seo'
 import { Card } from './Dashboard'
 import { ask } from './Confirm'
-import { ACTS, PERIODS, dur, flag, land, src, when } from './Visitors'
+import { ACTS, PERIODS, flag, land, src, when } from './Visitors'
 
 // Admin > Visit log. Every visit in the period, newest first, 25 to a page.
 const tz = Intl.DateTimeFormat().resolvedOptions().timeZone
@@ -43,10 +43,10 @@ export default function VisitLog() {
   const a = (d.page - 1) * d.per + 1, b = a + d.log.length - 1
   return <div className="dash vis">{top}
     <Card t="Every visit" sub="Newest first. Open a visit to see each page in order." className="vlog">{d.log.length ? <>
-      <div className="vrow vh" aria-hidden="true"><span>Started</span><span>Visitor</span><span>Came from</span><span>Pages</span><span>Time</span><span /></div>
+      <div className="vrow vh" aria-hidden="true"><span>Started</span><span>Visitor</span><span>Came from</span><span>Pages</span><span /></div>
       {d.log.map(v => { const o = open === v.id + v.at; return <div key={v.id + v.at} className={o ? 'vitem open' : 'vitem'}>
-        <button className="vrow" aria-expanded={o} onClick={() => setOpen(o ? null : v.id + v.at)}><span>{when(v.at)}</span><span><span className="fl">{flag(v.country)}</span>{land(v.country)}<small>{v.device} · {v.browser} · {v.os}</small></span><span>{src(v.source)}</span><span>{v.pages.length}{v.actions.length > 0 && <em className="hot">{v.actions.length} {v.actions.length === 1 ? 'action' : 'actions'}</em>}</span><span>{dur(v.secs)}</span><Icon n="down" s={16} /></button>
-        {o && <motion.ol className="trail" initial={{ opacity: 0, height: 0 }} animate={{ opacity: 1, height: 'auto' }}>{v.pages.map((p, j) => <li key={j}><i>{j + 1}</i>{pg(p.p)}<small>{dur(p.s)} · read {p.sc}%</small>{v.actions.filter(x => x.p === p.p).map((x, z) => <em key={z} className="hot">{ACTS[x.n]?.[0] || x.n}{x.x ? `: ${x.x}` : ''}</em>)}</li>)}<li className="end"><i><Icon n="out" s={14} /></i><span className="pg"><b>Left the website</b></span><button type="button" className="btn line vdel" onClick={() => drop(v)}><Icon n="trash" s={16} />Remove this visit</button></li></motion.ol>}
+        <button className="vrow" aria-expanded={o} onClick={() => setOpen(o ? null : v.id + v.at)}><span>{when(v.at)}</span><span><span className="fl">{flag(v.country)}</span>{land(v.country)}<small>{v.device} · {v.browser} · {v.os}</small></span><span>{src(v.source)}</span><span>{v.pages.length}{v.actions.length > 0 && <em className="hot">{v.actions.length} {v.actions.length === 1 ? 'action' : 'actions'}</em>}</span><Icon n="down" s={16} /></button>
+        {o && <motion.ol className="trail" initial={{ opacity: 0, height: 0 }} animate={{ opacity: 1, height: 'auto' }}>{v.pages.map((p, j) => <li key={j}><i>{j + 1}</i>{pg(p.p)}{v.actions.filter(x => x.p === p.p).map((x, z) => <em key={z} className="hot">{ACTS[x.n]?.[0] || x.n}{x.x ? `: ${x.x}` : ''}</em>)}</li>)}<li className="end"><i><Icon n="out" s={14} /></i><span className="pg"><b>Left the website</b></span><button type="button" className="btn line vdel" onClick={() => drop(v)}><Icon n="trash" s={16} />Remove this visit</button></li></motion.ol>}
       </div> })}
       {d.pages > 1 && <nav className="pager" aria-label="Visit log pages">
         <small>Showing {a}–{b} of {d.total}</small>
