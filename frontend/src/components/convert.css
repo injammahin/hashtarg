@@ -37,13 +37,13 @@
 .rel { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(18px, 2.4vw, 34px); } .rel span { display: block; overflow: hidden; } .rel img { display: block; width: 100%; aspect-ratio: 5 / 4; object-fit: cover; transition: transform 1.1s var(--ease); } .rel a:hover img { transform: scale(1.04); }
 .rel b { display: block; margin-top: 16px; font: 500 21px/1.3 var(--head); } .rel p { margin-top: 6px; font-size: 15px; color: var(--body); }
 .fcta { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 20px; margin-bottom: clamp(32px, 3.6vw, 52px); padding: 28px clamp(20px, 3vw, 40px); background: linear-gradient(100deg, #ffe3a3, #fff4dc); } .fcta b { display: block; font: 500 24px/1.3 var(--head); } .fcta .row { margin: 0; }
-.fbot { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px 28px; margin-top: clamp(28px, 3vw, 44px); padding-top: 22px; border-top: 1px solid var(--line); font-size: 14px; color: #6d6452; } .fbot nav { display: flex; flex-wrap: wrap; gap: 8px 26px; } .fbot a:hover { color: var(--deep); }
+.fbot { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px 28px; margin-top: clamp(28px, 3vw, 44px); padding-top: 22px; border-top: 1px solid var(--line); font-size: 14px; color: #6d6452; } .fbot nav { display: flex; flex-wrap: wrap; gap: 8px 26px; } .fbot a:hover { color: var(--deep); } .fbot .credit { font-size: 13px; } .fbot .credit a { font-weight: 600; }
 
 @media (max-width: 1000px) { .cta.two-col > .wrap, .faqs, .legal { grid-template-columns: minmax(0, 1fr); } .faqs > div:first-child, .legal nav { position: static; } .inl { grid-template-columns: auto 1fr; } .inl .btn { grid-column: 1 / -1; justify-content: center; } }
 @media (max-width: 760px) {
   .nudge, .wa { display: none !important; } .legal nav { display: none; } .rel, .lrow { grid-template-columns: 1fr; } .lsvc { grid-template-columns: 1fr 1fr; } .lform .btn { width: 100%; justify-content: center; }
   .mbar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 45; display: flex; gap: 8px; padding: 10px 14px calc(10px + env(safe-area-inset-bottom)); background: #fff; border-top: 1px solid #eadfc8; transform: translateY(110%); visibility: hidden; transition: transform .45s var(--ease), visibility .45s; } .mbar.on { transform: none; visibility: visible; }
-  .mbar .btn { flex: 1; justify-content: center; height: 48px; padding: 0 10px; font-size: 15px; } .mbar .sq { flex: none; width: 48px; height: 48px; font-size: 22px; } #root > footer { padding-bottom: 100px; }
+  .mbar .btn { flex: 1; justify-content: center; height: 48px; padding: 0 10px; font-size: 15px; } .mbar .sq { flex: none; width: 48px; height: 48px; font-size: 22px; } body #root > footer { padding-bottom: 100px; }
 }
 .sent { padding: 14px 18px; border: 1px solid #ecd9a8; background: #fff7e3; font-weight: 500; }
 /* pages that already close with the enquiry form do not repeat the invitation */

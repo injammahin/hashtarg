@@ -82,7 +82,9 @@ export function Footer() {
           <div className="soc">{social.filter(x => site[x[2]]).map(([i, l, h]) => <a key={l} className="sq" href={site[h]} target="_blank" rel="noreferrer" aria-label={l}><Brand i={i} /></a>)}</div></div>
       </div>
       {geo.length > 0 && <nav className="fspec" aria-label={site.footWhere}><h3>{site.footWhere}</h3><div>{geo.map(s => <Link key={s.path} to={s.path}>{s.title}</Link>)}</div></nav>}
-      <div className="fbot"><p>© {new Date().getFullYear()} {site.copyright}</p><nav aria-label="Legal"><Link to="/privacy-policy">{site.privacyLink}</Link><Link to="/terms-and-conditions">{site.termsLink}</Link></nav></div>
+      <div className="fbot"><p>© {new Date().getFullYear()} {site.copyright}</p>
+        {site.creditName && <p className="credit">{site.creditText} {site.creditUrl ? <a href={site.creditUrl} target="_blank" rel="noopener">{site.creditName}</a> : site.creditName}</p>}
+        <nav aria-label="Legal"><Link to="/privacy-policy">{site.privacyLink}</Link><Link to="/terms-and-conditions">{site.termsLink}</Link></nav></div>
     </div></footer>
   )
 }

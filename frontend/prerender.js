@@ -28,7 +28,7 @@ function pagesFor(c) {
   const svcList = ul(services.map(s => `${a(s.path + '/', s.title)}: ${esc(s.text)}${kidsOf(s).length ? ul(kidsOf(s).map(x => a(x.path + '/', x.title))) : ''}`)), postList = l => ul(l.map(x => a(`/blog/${slugOf(x)}/`, x.t)))
   const how = `<h2>${esc(p.process)}</h2>${ul(c.steps.map(s => `<b>${esc(s.t)}.</b> ${esc(s.d)}`))}`
   const top = `<nav>${[['/', c.site.copyright], ['/services/', c.site.navServices], ['/portfolio/', c.site.navPortfolio], ['/about/', c.site.navAbout], ['/blog/', c.site.navBlog], ['/contact/', c.site.navContact]].map(x => a(...x)).join(' ')}</nav>`
-  const end = `<footer><p>${esc(c.site.footer)}</p>${a('mailto:' + c.site.email, c.site.email)} ${a('/privacy-policy/', c.site.privacyLink)} ${a('/terms-and-conditions/', c.site.termsLink)}</footer>`
+  const end = `<footer><p>${esc(c.site.footer)}</p>${a('mailto:' + c.site.email, c.site.email)} ${a('/privacy-policy/', c.site.privacyLink)} ${a('/terms-and-conditions/', c.site.termsLink)}${c.site.creditName ? `<p>${esc(c.site.creditText)} ${c.site.creditUrl ? a(c.site.creditUrl, c.site.creditName) : esc(c.site.creditName)}</p>` : ''}</footer>`
   const main = (h1, text, body) => `${top}<main><h1>${esc(h1)}</h1><p>${esc(text)}</p>${body}</main>${end}`
 
   // The text of each page. It mirrors what visitors see once the page has loaded.
