@@ -21,7 +21,7 @@ const makeSprites = () => [INK, SAND, AMBER].map(col => Array.from({ length: 10 
   return c
 }))
 
-function Scene({ progress }) {
+function Scene({ progress, anchor }) {
   const cur = useRef(0), last = useRef(0)
   const ref = useCanvas((x, w, h, t) => {
     sprites ||= document.fonts.status === 'loaded' ? makeSprites() : null
@@ -30,7 +30,9 @@ function Scene({ progress }) {
     const p = cur.current, wide = w > 960
     const yaw = -.62 + p * 1.05 + Math.sin(t * .25) * .03, pitch = .5 - .12 * ss(p, .5, .85)
     const cy = Math.cos(yaw), sy = Math.sin(yaw), cp = Math.cos(pitch), sp = Math.sin(pitch)
-    const F = wide ? Math.min(w * .62, h * 1.15) : w * .8, ox = wide ? w * .645 : w / 2, oy = wide ? h * .56 : h * .36, rise = ss(p, .52, .8)
+    // On phones the chart fits between the heading and the steps and sits just above the steps; digits fade before reaching them.
+    const ol = anchor.current, hd = ol?.previousElementSibling, lim = wide ? h : ol?.offsetTop || h * .7, hb = hd ? hd.offsetTop + hd.offsetHeight : h * .2
+    const F = wide ? Math.min(w * .62, h * 1.15) : Math.max(w * .5, Math.min(w * .8, (lim - hb - 48) / .68)), ox = wide ? w * .645 : w / 2, oy = wide ? h * .56 : lim - 32 - F * .44, rise = ss(p, .52, .8)
     const proj = (X, Y, Z) => {
       const a = X * cy - Z * sy, b = X * sy + Z * cy, c = Y * cp + b * sp, e = -Y * sp + b * cp, k = F / (e + 3.1)
       return [ox + a * k, oy - c * k, k, e]
@@ -51,7 +53,7 @@ function Scene({ progress }) {
       }
       const a = 1 - ss(p, .5 + q.lag, .66 + q.lag)
       if (a > .01) {
-        const s = b[2] * .085; x.globalAlpha = a * Math.min(1, Math.max(.18, 1.15 - (b[3] + 1.2) * .38))
+        const s = b[2] * .085; x.globalAlpha = a * Math.min(1, Math.max(.18, 1.15 - (b[3] + 1.2) * .38)) * (wide ? 1 : Math.min(1, Math.max(0, (lim - 8 - b[1]) / 40)))
         x.drawImage(sprites[q.hot ? 2 : q.ph > 3 ? 0 : 1][q.d], b[0] - s / 2, b[1] - s / 2, s, s)
       }
     }
@@ -68,11 +70,11 @@ function Step({ s, k, p }) {
 
 function Pinned() {
   const { steps, home } = useContent()
-  const r = useRef(null), { scrollYProgress: p } = useScroll({ target: r, offset: ['start start', 'end end'] })
+  const r = useRef(null), ol = useRef(null), { scrollYProgress: p } = useScroll({ target: r, offset: ['start start', 'end end'] })
   return (
-    <section className="story3d" ref={r}><div className="pin"><Scene progress={p} />
+    <section className="story3d" ref={r}><div className="pin"><Scene progress={p} anchor={ol} />
       <div className="wrap"><Rise text={home.story} />
-        <ol>{steps.slice(0, 3).map((s, k) => <Step key={k} s={s} k={k} p={p} />)}</ol>
+        <ol ref={ol}>{steps.slice(0, 3).map((s, k) => <Step key={k} s={s} k={k} p={p} />)}</ol>
         <div className="rail" aria-hidden="true"><motion.i style={{ scaleX: p }} /></div></div>
     </div></section>
   )

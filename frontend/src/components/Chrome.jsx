@@ -14,6 +14,9 @@ const social = [['faLinkedinIn', 'LinkedIn', 'linkedin'], ['faInstagram', 'Insta
 // The first two applications of a service, as one short line.
 export const fits = s => s.fit.slice(0, 2).map((x, i) => i ? x.toLowerCase() : x).join(', ')
 const Logo = ({ name }) => <img src="/logo.png" width="892" height="210" alt={name} className="logo" />
+// The phone menu fades in, then its groups rise one after another.
+const SHEET = { hidden: { opacity: 0, y: -10 }, show: { opacity: 1, y: 0, transition: { duration: .3, staggerChildren: .06, delayChildren: .05 } }, exit: { opacity: 0, y: -10, transition: { duration: .2 } } }
+const PART = { hidden: { opacity: 0, y: 14 }, show: { opacity: 1, y: 0, transition: { duration: .5, ease: [.16, 1, .3, 1] } } }
 
 export function Nav() {
   const c = useContent(), { services, site, labels, servicePage: t } = c, subs = subsOf(c).filter(s => !isGeo(s))
@@ -32,7 +35,7 @@ export function Nav() {
     return () => { window.__lenis?.start(); removeEventListener('keydown', k) }
   }, [open])
   return (
-    <header className={`nav ${sc || open ? 'on' : ''}`}>
+    <header className={`nav ${sc || open ? 'on' : ''} ${open ? 'open' : ''}`}>
       <div className="wrap">
         <Link to="/" aria-label={site.copyright}><Logo name={site.copyright} /></Link>
         <nav aria-label="Main">
@@ -50,11 +53,13 @@ export function Nav() {
         <button className={`burger ${open ? 'x' : ''}`} onClick={() => setOpen(!open)} aria-expanded={open} aria-label={labels.menu}><i /><i /></button>
       </div>
       <AnimatePresence>{open && (
-        <motion.div className="sheet" data-lenis-prevent initial={{ opacity: 0, y: -12 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -12 }} transition={{ duration: .3 }}>
-          {services.map(s => <Link key={s.path} to={s.path}><span className="tile"><Icon n={s.icon} s={26} /></span>{s.title}</Link>)}
-          {subs.length > 0 && <div className="ssub"><small>{t.specialTag}</small><div>{subs.map(s => <Link key={s.path} to={s.path}>{s.title}</Link>)}</div></div>}
-          <hr />{links(site).map(([l, h]) => <Link key={h} to={h}>{l}</Link>)}
-          <Btn to="/get-a-quote" kind="line">{site.quote}</Btn><Btn to="/book" kind="amber" icon="call">{site.book}</Btn>
+        <motion.div className="sheet" data-lenis-prevent variants={SHEET} initial="hidden" animate="show" exit="exit">
+          <motion.div variants={PART}><small className="mlab">{site.navServices}</small>
+            <div className="smain">{services.map(s => <NavLink key={s.path} to={s.path}><span className="tile"><Icon n={s.icon} s={24} /></span><span><b>{s.title}</b><small>{fits(s)}</small></span><Icon n="arrow" s={16} /></NavLink>)}</div></motion.div>
+          {subs.length > 0 && <motion.div variants={PART} className="ssub"><small className="mlab">{t.specialTag}</small><div>{subs.map(s => <NavLink key={s.path} to={s.path}>{s.title}</NavLink>)}</div></motion.div>}
+          <motion.div variants={PART} className="slinks">{links(site).map(([l, h]) => <NavLink key={h} to={h}>{l}<Icon n="arrow" s={16} /></NavLink>)}</motion.div>
+          <motion.div variants={PART} className="scta"><Btn to="/get-a-quote" kind="line">{site.quote}</Btn><Btn to="/book" kind="amber" icon="call">{site.book}</Btn></motion.div>
+          <motion.div variants={PART} className="ssoc"><a className="mail" href={`mailto:${site.email}`}>{site.email}</a>{social.filter(x => site[x[2]]).map(([i, l, h]) => <a key={l} className="sq" href={site[h]} target="_blank" rel="noreferrer" aria-label={l}><Brand i={i} /></a>)}</motion.div>
         </motion.div>
       )}</AnimatePresence>
     </header>
