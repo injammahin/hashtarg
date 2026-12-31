@@ -168,7 +168,7 @@ export default {
   site: { email: 'info@hashtarg.com', whatsapp: '', waLabel: 'WhatsApp us', waText: 'Hello Hashtarg, I would like to discuss a project.', footer: 'From raw data to boardroom deck. Data analysis, presentation design and custom web portals for businesses worldwide.', book: 'Schedule a consultation', quote: 'Get a quote',
     footTitle: 'Have a presentation, report or portal to prepare?', footText: 'Tell us about your project and receive a clear scope and timeline.', askTitle: 'Not sure where to begin?', askText: 'Discuss your project with us for 30 minutes, free of charge.', askBtn: 'Choose a time',
     linkedin: 'https://www.linkedin.com/company/hashtarg/', instagram: 'https://www.instagram.com/_hashtarg_', facebook: 'https://www.facebook.com/profile.php?id=61592447143190', x: 'https://x.com/_hashtarg_',
-    navServices: 'Services', navPortfolio: 'Portfolio', navAbout: 'About', navBlog: 'Blog', navContact: 'Contact', footServices: 'Services', footCompany: 'Company', footContact: 'Contact',
+    navServices: 'Services', navPortfolio: 'Portfolio', navAbout: 'About', navBlog: 'Blog', navContact: 'Contact', footServices: 'Services', footCompany: 'Company', footContact: 'Contact', footWhere: 'Where we work',
     privacyLink: 'Privacy policy', termsLink: 'Terms and conditions', copyright: 'Hashtarg', freeBtn: 'Free consultation', waAria: 'Contact Hashtarg on WhatsApp',
     consent: 'May we use analytics cookies to understand how this website is used?', decline: 'Decline', accept: 'Accept' },
   // Labels and messages of the forms.

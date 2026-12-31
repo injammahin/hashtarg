@@ -109,7 +109,10 @@ const ORG = SITE + '/#organization'
 export const AREAS = [['Country', 'United States'], ['Country', 'United Kingdom'], ['Country', 'Canada'], ['Country', 'Australia'], ['Place', 'Europe']].map(([t, name]) => ({ '@type': t, name }))
 // Country pages (…-uk, …-canada) are served to that country only.
 const GEO = { usa: ['Country', 'United States'], uk: ['Country', 'United Kingdom'], canada: ['Country', 'Canada'], australia: ['Country', 'Australia'], europe: ['Place', 'Europe'] }
-const areaOf = s => { const g = GEO[(s.slug || '').match(/-(usa|uk|canada|australia|europe)$/)?.[1]]; return g ? [{ '@type': g[0], name: g[1] }] : AREAS }
+const geoOf = s => GEO[(s.slug || '').match(/-(usa|uk|canada|australia|europe)$/)?.[1]]
+// Country pages are listed in the footer, not in the Services menu.
+export const isGeo = s => !!geoOf(s)
+const areaOf = s => { const g = geoOf(s); return g ? [{ '@type': g[0], name: g[1] }] : AREAS }
 const faqLd = l => l.length ? [{ '@type': 'FAQPage', mainEntity: l.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }] : []
 const crumbs = l => ({ '@type': 'BreadcrumbList', itemListElement: [['Home', '/'], ...l].map(([name, u], i) => ({ '@type': 'ListItem', position: i + 1, name, item: SITE + u })) })
 const org = c => ({ '@type': 'Organization', '@id': ORG, name: 'Hashtarg', alternateName: ['Hashtarg Agency', 'hashtarg.com'], legalName: 'Hashtarg', url: SITE + '/', logo: SITE + '/logo.png', image: SITE + '/og.jpg', email: c.site.email, foundingDate: '2022', description: c.seo.homeText, areaServed: AREAS, knowsAbout: c.services.map(s => s.title), slogan: 'From raw data to boardroom deck', contactPoint: { '@type': 'ContactPoint', contactType: 'sales', email: c.site.email, url: SITE + '/get-a-quote/', areaServed: ['US', 'GB', 'CA', 'AU', 'EU'], availableLanguage: 'English' }, sameAs: ['linkedin', 'instagram', 'facebook', 'x'].map(k => c.site[k]).filter(Boolean) })

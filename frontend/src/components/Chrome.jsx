@@ -4,7 +4,7 @@ import { motion, AnimatePresence } from 'framer-motion'
 import Brand from './Brand'
 import Icon from './Icon'
 import { Btn } from './ui'
-import { subsOf } from '../content/seo'
+import { subsOf, isGeo } from '../content/seo'
 import { useContent } from '../content/content'
 
 const links = site => [[site.navAbout, '/about'], [site.navPortfolio, '/portfolio'], [site.navBlog, '/blog'], [site.navContact, '/contact']]
@@ -16,7 +16,7 @@ export const fits = s => s.fit.slice(0, 2).map((x, i) => i ? x.toLowerCase() : x
 const Logo = ({ name }) => <img src="/logo.png" width="892" height="210" alt={name} className="logo" />
 
 export function Nav() {
-  const c = useContent(), { services, site, labels, servicePage: t } = c, subs = subsOf(c)
+  const c = useContent(), { services, site, labels, servicePage: t } = c, subs = subsOf(c).filter(s => !isGeo(s))
   const [open, setOpen] = useState(false), [sc, setSc] = useState(false), { pathname } = useLocation()
   useEffect(() => {
     const f = () => setSc(scrollY > 16)
@@ -70,7 +70,8 @@ export const WhatsApp = () => {
 }
 
 export function Footer() {
-  const c = useContent(), { services, site, servicePage: t } = c, subs = subsOf(c)
+  const c = useContent(), { services, site, servicePage: t } = c, all = subsOf(c), subs = all.filter(s => !isGeo(s)), geo = all.filter(isGeo)
+  const chips = (h, list) => list.length > 0 && <nav className="fspec" aria-label={h}><h3>{h}</h3><div>{list.map(s => <Link key={s.path} to={s.path}>{s.title}</Link>)}</div></nav>
   return (
     <footer><div className="wrap">
       <div className="fcta"><div><b>{site.footTitle}</b>{site.footText}</div><div className="row"><Btn to="/get-a-quote">{site.quote}</Btn><Btn to="/book" kind="line" icon="call">{site.book}</Btn></div></div>
@@ -81,7 +82,7 @@ export function Footer() {
         <div><h3>{site.footContact}</h3><a href={`mailto:${site.email}`}>{site.email}</a><Link to="/get-a-quote">{site.quote}</Link><Link to="/book">{site.book}</Link>
           <div className="soc">{social.filter(x => site[x[2]]).map(([i, l, h]) => <a key={l} className="sq" href={site[h]} target="_blank" rel="noreferrer" aria-label={l}><Brand i={i} /></a>)}</div></div>
       </div>
-      {subs.length > 0 && <nav className="fspec" aria-label={t.specialTag}><h3>{t.specialTag}</h3><div>{subs.map(s => <Link key={s.path} to={s.path}>{s.title}</Link>)}</div></nav>}
+      {chips(t.specialTag, subs)}{chips(site.footWhere, geo)}
       <div className="fbot"><p>© {new Date().getFullYear()} {site.copyright}</p><nav aria-label="Legal"><Link to="/privacy-policy">{site.privacyLink}</Link><Link to="/terms-and-conditions">{site.termsLink}</Link></nav></div>
     </div></footer>
   )
