@@ -1,0 +1,35 @@
+{
+ "pitch-deck-design": [
+  "demo-day-pitch-deck",
+  "monthly-investor-update"
+ ],
+ "sales-presentation-design": [
+  "customer-case-study-presentation",
+  "rfp-finalist-presentation",
+  "product-launch-presentation"
+ ],
+ "company-profile-design": [
+  "brand-guidelines-presentation"
+ ],
+ "template-design": [
+  "brand-guidelines-presentation",
+  "copilot-in-powerpoint"
+ ],
+ "redesign": [
+  "ai-presentation-makers-vs-designer",
+  "consulting-style-slides"
+ ],
+ "conference-presentation-design": [
+  "product-launch-presentation",
+  "training-presentation-design"
+ ],
+ "dashboard-design": [
+  "inventory-dashboard-excel",
+  "kpi-examples-small-business",
+  "sales-forecast-in-excel"
+ ],
+ "financial-dashboard-design": [
+  "microsoft-fabric-for-small-business",
+  "marketing-dashboard-power-bi"
+ ]
+}

@@ -5,6 +5,3716 @@
 // ::image name-or-address | Caption        an image from /public/work or any address
 export default [
   {
+    slug: 'ai-presentation-makers-vs-designer', t: 'AI presentation makers vs a professional designer: which to use in 2027', c: 'Presentations', d: '2026-12-31', art: 'tools', svc: 'PowerPoint', img: '/photos/ai-presentation-makers-vs-designer.webp', alt: 'Designer working on a laptop and drawing tablet next to printed color swatches and sketches',
+    s: 'AI presentation makers vs a professional designer: what AI slide tools do well, where they fall short and when US teams should hire a presentation designer.',
+    key: ['AI presentation makers are fast at first drafts, layouts and placeholder visuals, not at deciding what your audience needs to hear.', 'A professional designer adds story structure, accurate native charts and a template your team can reuse.', 'Use AI for internal updates, brainstorming and rough drafts where speed matters more than polish.', 'Hire a designer for investor, sales, board and conference decks where one weak slide can cost a deal.', 'The best workflow often combines both: AI for the draft, a designer for the story, data and final finish.'],
+    body: `AI presentation makers have gone from novelty to everyday tool. Copilot in PowerPoint, Gemini in Google Slides, Gamma, Beautiful.ai, Canva and a long list of newer apps promise a full deck from one prompt. For many US teams the question is no longer whether to use AI, but when it is enough and when a professional presentation designer is still worth paying for.
+
+This guide compares the two honestly, so you can pick the right option for each deck instead of defaulting to one for everything.
+
+## What AI presentation makers do well
+
+AI slide tools are genuinely useful. Used well, they save hours on the parts of deck building that are repetitive.
+
+- **First drafts in minutes.** Give a prompt or a document and you get a sequence of slides with headings and bullet points.
+- **Layout suggestions.** Most tools pick a layout for each slide so you are not starting from a blank canvas.
+- **Rewriting and summarizing.** They can shorten long paragraphs, change the tone or turn notes into bullet points.
+- **Placeholder images and icons.** Generated or stock visuals fill gaps quickly.
+- **Speaker notes.** Several tools draft notes from slide content, which helps a nervous presenter prepare.
+
+For an internal team update, a brainstorming session or a first pass at structure, that is often all you need.
+
+## Where AI slide tools fall short
+
+The limits show up as soon as a deck has to persuade someone with money, authority or a choice to make.
+
+### 1. They do not know your audience
+
+An AI tool cannot tell that your CFO cares about payback period, or that a procurement panel scores on a published rubric. It produces a generic structure. Deciding what to cut, what to lead with and what to leave for the appendix is still human judgment.
+
+### 2. Charts and numbers need checking
+
+AI tools can misread tables, round inconsistently or create a chart that looks right but uses the wrong series. Some output charts as images instead of native, editable charts. In a board or investor deck, one wrong number damages trust in every other slide.
+
+### 3. Brand consistency drifts
+
+Even with a brand kit or template, generated slides often mix fonts, spacing and colors. Fixing that across 30 slides can take as long as building them properly.
+
+### 4. Everyone's deck starts to look the same
+
+Popular AI templates are recognizable. Investors and buyers who see many decks notice when yours looks like the default output.
+
+::pair Avoid: Sending an AI-generated deck straight to a client because it looks finished at first glance. | Prefer: Using AI for the draft, then checking every number, headline and chart before anyone outside the company sees it.
+
+## AI presentation maker vs designer: side-by-side
+
+| Factor | AI presentation maker | Professional designer |
+| Speed to first draft | Minutes | 2 to 5 business days |
+| Story and structure | Generic sequence | Built around your audience and goal |
+| Charts and data | Needs careful checking | Native, editable and checked |
+| Brand consistency | Varies by tool and template | Locked into a master template |
+| Typical cost | Subscription, often included in tools you already pay for | Typical ranges of a few hundred to several thousand dollars per deck |
+| Best for | Internal updates, drafts, brainstorming | Investor, sales, board and conference decks |
+
+::bars Where a designer adds the most value (illustrative) | Internal update 20 | Training deck 45 | Sales deck 75 | Board deck 80 | Investor pitch 90*
+
+> AI is a fast writer of first drafts. It is not yet a reliable editor of what matters, and in high-stakes decks, editing is the job.
+
+## When AI alone is enough
+
+Use an AI presentation maker on its own when:
+
+- The audience is internal and already knows the context
+- The deck will be used once and not reused as a template
+- Speed matters more than polish, such as a same-day status update
+- The content is mostly text and there are no important numbers
+
+Even then, read every slide out loud before you present. If a headline does not make sense spoken, it will not make sense on screen.
+
+::image /photos/ai-presentation-makers-vs-designer.webp | AI can draft the slides, but a designer decides the story, the hierarchy and the visual system
+
+## When to hire a presentation designer
+
+Bring in a professional when the deck has to win something:
+
+1. **Fundraising.** Investors compare your deck with many others. Story, traction charts and clarity decide whether you get a second meeting. See our guide to [pitch decks investors remember](/blog/pitch-deck-investors-remember).
+2. **Sales and proposals.** A deck that is built around the buyer's problem outperforms a generic company overview. Our [sales presentation design](/powerpoint-presentation/sales-presentation-design) service focuses on exactly that.
+3. **Board and leadership meetings.** Directors need consistent metrics, clear decisions and no surprises.
+4. **Conferences and keynotes.** Large screens and live audiences punish clutter.
+5. **Templates your whole company will use.** A master template is used thousands of times, so getting it right once pays back quickly.
+
+## The hybrid workflow most teams should use
+
+You do not have to choose one or the other. A practical approach:
+
+1. Use AI to turn your notes or report into a rough slide outline.
+2. Cut it down to the slides that serve one clear goal.
+3. Write a headline for each slide that states the point, not just the topic.
+4. Hand the outline, the data and your brand files to a designer.
+5. Have the designer rebuild the charts natively and lock the result into a reusable template.
+
+This keeps AI doing the fast, cheap part and puts human time where it changes the outcome. If you go this route, our guide on [how to brief a presentation designer](/blog/how-to-brief-a-presentation-designer) shows what to send. For more on choosing who to hire, read [freelancer vs agency for presentation design](/blog/freelancer-vs-agency-presentation-design).
+
+## Get the speed of AI and the finish of a designer
+
+Hashtarg works with US teams that already use AI tools but need decks that persuade. We turn AI drafts, reports and spreadsheets into clear, on-brand PowerPoint and Google Slides presentations with native charts and reusable templates. Explore our [PowerPoint presentation design service](/powerpoint-presentation), see examples in our [portfolio](/portfolio) or [request a quote](/get-a-quote?service=PowerPoint) and we will reply within one business day.`,
+    faq: ['Can AI replace a presentation designer? | For quick internal decks, often yes. For investor, sales, board and conference decks, AI is best used for the first draft, with a designer handling story, data accuracy and brand consistency.', 'Which AI presentation maker is best? | It depends on where you work. Copilot fits teams on Microsoft 365, Gemini fits Google Workspace, and standalone tools such as Gamma or Beautiful.ai suit quick web-based decks. Always check the output before sharing.', 'Is it cheaper to use AI than hire a designer? | Upfront, yes, since many teams already pay for AI tools. But time spent fixing charts, branding and structure is a real cost, and for high-stakes decks a designer often saves money overall.', 'Can a designer improve a deck that AI created? | Yes. Many clients send an AI draft as the brief. A designer restructures it, rebuilds charts natively and applies a consistent template.'],
+  },
+  {
+    slug: 'copilot-in-powerpoint', t: 'Copilot in PowerPoint: what it can and cannot do for business decks', c: 'Presentations', d: '2026-12-31', art: 'tools', svc: 'PowerPoint', img: '/photos/copilot-in-powerpoint.webp', alt: 'Open laptop on a clean white desk next to a pen holder',
+    s: 'Copilot in PowerPoint explained for US business users: creating decks from prompts and files, editing with Copilot, brand kits, limits and when to get help.',
+    key: ['Copilot in PowerPoint can draft a deck from a prompt or an existing file, rewrite text, summarize slides and draft speaker notes.', 'Edit with Copilot, earlier called Agent Mode, can plan and carry out multi-step changes across a presentation.', 'Brand kits and your own templates help Copilot stay on brand, but results still need checking.', 'Copilot does not know which story will persuade your audience, and charts and numbers must be verified.', 'Features depend on your Microsoft 365 plan, license and rollout, so check what your account includes.'],
+    body: `Copilot in PowerPoint is now part of everyday work for many US companies on Microsoft 365. It can build a draft deck from a prompt, turn a Word document into slides and tidy up a messy presentation. It also has real limits, especially for decks that go to investors, customers or the board.
+
+This guide explains what Copilot in PowerPoint can do for business presentations, where it falls short and how to get the best results from it.
+
+> Microsoft updates Copilot often and features roll out in stages. What you see depends on your Microsoft 365 plan, your Copilot license and your admin settings. Check Microsoft's current documentation for your account.
+
+## What Copilot in PowerPoint can do
+
+### Create a presentation from a prompt or a file
+
+You can ask Copilot for a presentation on a topic, or point it to an existing file such as a Word document or PDF and have it turn the content into slides. This is useful for converting long reports into a first draft deck. Our guide to [turning a Word report into a presentation](/blog/turn-word-report-into-presentation) covers the manual side of that job.
+
+### Edit with Copilot
+
+Microsoft's newer editing experience, earlier called Agent Mode, lets you describe a multi-step change in plain language. Copilot plans the steps, makes the edits across slides and shows you the result to review. Examples include restructuring a section, adding an agenda or making the tone more formal.
+
+### Stay closer to your brand
+
+Organizations can set up brand kits and point Copilot to their own templates and sample slides, so new content uses approved layouts, colors and assets. The better your master template, the better this works. See [how to build a PowerPoint template for teams](/blog/powerpoint-template-for-teams).
+
+### Rewrite, summarize and add notes
+
+Copilot can shorten text, change the tone, summarize a long deck into key points and draft speaker notes. This is one of its most reliable uses.
+
+### Generate images
+
+Copilot can create images for slides. They are useful for concept visuals, but check that they fit your brand and do not show anything misleading.
+
+## What Copilot in PowerPoint cannot do well
+
+::pair Avoid: Asking Copilot to "make a pitch deck" and sending the result. | Prefer: Giving Copilot your outline, data and template, then reviewing every slide as if a colleague wrote it.
+
+- **Choose the story.** Copilot follows your prompt. It does not know that your buyer is worried about switching costs, or that your board wants a decision on hiring.
+- **Guarantee correct numbers.** It can misread tables or summarize figures loosely. Every number on a slide must be checked against the source.
+- **Design strong data slides.** A chart that states one clear message, with the right chart type and a highlighted data point, still needs human judgment. Pick the chart type that matches the message before you ask Copilot to style it.
+- **Fix a weak template.** If your template has poor layouts, Copilot will use them faithfully.
+- **Replace rehearsal.** Speaker notes help, but delivery still needs practice.
+
+## Copilot task guide
+
+| Task | How well Copilot handles it | What you still do |
+| First draft from a document | Good | Cut slides and sharpen headlines |
+| Rewriting and shortening text | Very good | Check the meaning did not change |
+| Summarizing a long deck | Good | Confirm the summary matches the data |
+| Charts from data | Mixed | Rebuild or verify charts natively |
+| Applying brand layouts | Good with a strong template | Fix spacing and exceptions |
+| Investor or board storyline | Weak | Decide the message and order |
+
+::bars Time saved by task (illustrative) | Rewriting text 80 | Speaker notes 70 | First draft 60 | Summaries 55 | Data slides 25
+
+::image /photos/copilot-in-powerpoint.webp | Copilot speeds up the draft; your judgment decides what goes in front of the audience
+
+## How to get better results from Copilot in PowerPoint
+
+1. **Start with your template.** Open a file based on your company template before asking Copilot to create slides.
+2. **Give it a source.** Point Copilot to a specific document rather than asking for a topic from scratch. Output grounded in your content is more accurate.
+3. **Be specific in prompts.** Include the audience, goal, number of slides and tone, for example "8 slides for our CFO recommending we renew the vendor contract".
+4. **Write action titles yourself.** Ask Copilot for drafts, then rewrite each headline so it states the takeaway. Our guide to [consulting-style slides](/blog/consulting-style-slides) explains action titles.
+5. **Check every number.** Compare charts and figures to the original spreadsheet before sharing.
+6. **Review on the big screen.** Present in Slide Show view to catch text that is too small.
+
+## Do you need a Copilot license?
+
+Copilot features vary between consumer Microsoft 365 plans, business plans and the paid Microsoft 365 Copilot license, and some features that use your work files, emails and meetings require the paid license. Microsoft has changed plans and pricing several times, so check Microsoft's current plan pages or ask your IT admin rather than relying on older articles.
+
+## When to bring in a presentation designer
+
+Copilot is a strong assistant for drafts and edits. For decks where the outcome matters, such as a fundraise, a major sale, a board meeting or a keynote, many US teams pair Copilot with a professional designer. The designer builds the master template Copilot uses, turns key data into clear native charts and shapes the story. Read our comparison of [AI presentation makers vs a designer](/blog/ai-presentation-makers-vs-designer) for more.
+
+## Make Copilot work with a better template
+
+Hashtarg designs PowerPoint templates and high-stakes decks for US companies, built so Copilot and your team can produce on-brand slides quickly. See our [PowerPoint template design](/powerpoint-presentation/template-design) service, or [request a quote](/get-a-quote?service=PowerPoint) and we will reply within one business day.`,
+    faq: ['Can Copilot in PowerPoint create a full presentation? | Yes. It can draft a presentation from a prompt or from an existing file such as a Word document. Treat the result as a first draft and review the story, numbers and design.', 'Does Copilot use my company template? | It can. Starting from your template, and using a brand kit where your organization has one, helps Copilot use your approved layouts, colors and assets.', 'Is Copilot in PowerPoint accurate with numbers? | Not always. It can misread or loosely summarize data, so check every figure and chart against the source before sharing.', 'Which Microsoft 365 plan includes Copilot in PowerPoint? | It depends on your plan and license, and Microsoft updates its plans regularly. Check Microsoft current plan pages or ask your IT administrator.'],
+  },
+  {
+    slug: 'monthly-investor-update', t: 'Monthly investor update: template, structure and examples for 2027', c: 'Presentations', d: '2026-12-31', art: 'story', svc: 'Data to deck', img: '/photos/monthly-investor-update.webp', alt: 'Printed business report with colorful bar and line charts on a wooden desk',
+    s: 'How to write a monthly investor update: a simple template, the metrics to include, how to share bad news and examples US startup founders can use in 2027.',
+    key: ['A monthly investor update keeps investors informed, builds trust and makes your next raise easier.', 'Use the same structure every month: headline, key metrics, wins, challenges, asks and cash position.', 'Show the same metrics in the same order so investors can spot trends at a glance.', 'Share bad news early and with a plan; surprises damage trust more than misses.', 'A specific ask, such as an intro or a hire, turns investors into active helpers.'],
+    body: `A monthly investor update is one of the simplest habits a startup founder can build, and one of the most valuable. It keeps existing investors informed, invites their help and creates a written record of progress that makes the next fundraise easier. Many US founders know they should send one but struggle with what to include.
+
+This guide gives you a practical template, the metrics to include and examples you can adapt.
+
+> This article is general information for founders. It is not legal, tax or investment advice. Check any disclosure questions with your attorney, especially if you have many investors or are raising.
+
+## Why send a monthly investor update?
+
+- **Trust.** Investors who hear from you regularly are less anxious and more supportive when things go wrong.
+- **Help.** A clear ask gives investors an easy way to open doors, recommend hires or share advice.
+- **Future rounds.** Existing investors often lead or join follow-on rounds. A track record of updates shows you execute.
+- **Your own clarity.** Writing the update forces you to look at the numbers every month.
+
+## A simple monthly investor update template
+
+Keep the same structure every month. Consistency is what makes updates fast to read.
+
+1. **Headline.** One or two sentences on the month, good or bad.
+2. **Key metrics.** The same 4 to 6 numbers every month, with the change from last month.
+3. **Wins.** Customers signed, product launches, key hires.
+4. **Challenges.** What went wrong or is behind plan, and what you are doing about it.
+5. **Asks.** Specific requests, such as introductions to named companies or candidates for a role.
+6. **Cash and runway.** Cash in bank, monthly burn and months of runway.
+
+| Section | What to include | Length |
+| Headline | The one thing to know this month | 1 to 2 sentences |
+| Key metrics | Revenue, growth, burn, runway, plus 1 to 2 product metrics | 4 to 6 numbers |
+| Wins | Up to 3 highlights | Short bullets |
+| Challenges | Up to 3 issues with your plan | Short bullets |
+| Asks | 1 to 3 specific requests | Short bullets |
+| Cash and runway | Cash, burn, runway in months | 3 numbers |
+
+## Which metrics to include
+
+Choose metrics that match your business model and keep them fixed. Typical examples:
+
+- **SaaS:** MRR or ARR, net new MRR, churn, net revenue retention, burn and runway
+- **Marketplace:** gross merchandise value, take rate, repeat buyers, burn and runway
+- **Consumer:** active users, retention, conversion to paid, burn and runway
+- **Hardware or deep tech:** milestones hit, pilot customers, burn and runway
+
+Always show the prior month next to the current one. A small chart of the last 6 to 12 months for your main metric tells the story better than a paragraph. Our guide to [presenting financial data to non-finance people](/blog/present-financial-data-to-non-finance-people) shows how to keep it simple.
+
+::bars Example MRR trend in thousands (illustrative) | Jul 42 | Aug 46 | Sep 51 | Oct 55 | Nov 61 | Dec 68*
+
+::image /photos/monthly-investor-update.webp | A short monthly update with the same charts every month makes trends easy to spot
+
+## How to share bad news in an investor update
+
+Every startup has bad months. How you report them matters more than the miss itself.
+
+::pair Avoid: Leaving a lost customer or missed target out and hoping it recovers next month. | Prefer: Stating the miss in one line, explaining why and saying what you are changing.
+
+A useful formula: **what happened, why, what we are doing, what we need.** For example: "We lost our second-largest customer after their acquisition. Revenue fell 8 percent. We are focusing sales on two similar accounts in pipeline and would value intros to heads of operations in logistics." For more on this, read [how to present bad results to leadership](/blog/present-bad-results-to-leadership).
+
+## Monthly investor update examples
+
+### Example headline, good month
+
+"December was our best month yet: MRR grew 11 percent to $68K and we signed our first enterprise customer. Runway is 19 months."
+
+### Example headline, tough month
+
+"A slower month. MRR was flat at $55K as two deals slipped to January. We have cut paid acquisition spend and extended runway to 16 months."
+
+### Example asks
+
+- "Intros to VP Finance at mid-market healthcare companies in Texas"
+- "Referrals for a senior backend engineer, remote US"
+- "Advice from anyone who has negotiated a channel partnership with a large distributor"
+
+The examples above are illustrative and not real company results.
+
+## Email, PDF or slides?
+
+Most founders send the update as a short email with a few embedded charts. Quarterly, many also send a short deck or join a call, which overlaps with a [board deck for a quarterly meeting](/blog/board-deck-quarterly-board-meeting). Keep the monthly version short: if it takes more than five minutes to read, it is too long.
+
+If your numbers live in spreadsheets, building the same charts every month is where time goes. A clean template linked to your data, such as an [Excel KPI dashboard](/blog/kpi-dashboard-in-excel), cuts the work to minutes.
+
+## Turn your monthly numbers into an update investors read
+
+Hashtarg helps US founders turn spreadsheets into clear investor updates, board decks and dashboards that refresh each month. Explore our [raw data to boardroom deck service](/raw-data-to-boardroom-deck) or our [pitch deck design service](/powerpoint-presentation/pitch-deck-design), and [request a quote](/get-a-quote?service=Data%20to%20deck) to get a fixed price within one business day.`,
+    faq: ['What should a monthly investor update include? | A short headline, 4 to 6 key metrics with month-on-month change, wins, challenges, specific asks, and cash and runway.', 'How long should an investor update be? | Short enough to read in under five minutes. Most strong updates fit in one email with a few small charts.', 'Should I send updates when the month is bad? | Yes. Consistent updates in good and bad months build trust. State the issue, the cause and your plan.', 'Do investor updates need to be a slide deck? | No. Most are emails. Many founders add a short deck quarterly or ahead of a board meeting.'],
+  },
+  {
+    slug: 'demo-day-pitch-deck', t: 'Demo day pitch deck: how to win in a short pitch', c: 'Presentations', d: '2026-12-31', art: 'pitch', svc: 'PowerPoint', img: '/photos/demo-day-pitch-deck.webp', alt: 'Empty auditorium with rows of seats facing a lit stage',
+    s: 'How to build a demo day pitch deck that works in a short pitch: slide order, design for big screens, timing and follow-up for US accelerator founders.',
+    key: ['A demo day pitch is short, so every slide must carry one idea the room can read in a few seconds.', 'Lead with a clear one-line description and your strongest proof, usually traction.', 'Design for a large screen and a distracted audience: big type, one chart per slide, high contrast.', 'Your demo day deck is not your full investor deck; keep a longer version for follow-up meetings.', 'Rehearse to the exact time limit and plan the follow-up before you go on stage.'],
+    body: `Demo day is one of the biggest moments in an accelerator program. You get a few minutes on stage in front of a room full of investors, many of whom will see dozens of companies that day. Your demo day pitch deck has one job: make the right investors want a follow-up meeting.
+
+This guide covers the slide order, design rules and rehearsal habits that help founders win in a short pitch. Check your own program's format, since time limits and rules vary.
+
+## How a demo day pitch is different
+
+A demo day pitch is not a shorter version of your full investor meeting. The conditions are different:
+
+- **Time is very short.** Many programs give a few minutes or less per company.
+- **The audience is distracted.** Investors are taking notes, checking phones and comparing you with the last company.
+- **The screen is large and far away.** Small text and dense charts become unreadable.
+- **There are no questions.** You cannot clarify a confusing slide.
+
+So the goal is not to explain everything. It is to be memorable and clear enough that investors write your name down. For the longer conversation, read our guide on [investor presentations vs pitch decks](/blog/investor-presentation-vs-pitch-deck).
+
+## The demo day pitch deck structure
+
+Keep it to roughly one slide per 15 to 30 seconds. A common, effective order:
+
+1. **Title and one-liner.** Company name and a plain sentence: what you do and for whom.
+2. **Traction.** Lead with your strongest proof if you have it: revenue, growth, pilots, waitlist.
+3. **Problem.** One sharp, relatable problem with a specific customer in mind.
+4. **Solution and product.** One screenshot or short demo moment, not a feature list.
+5. **Market.** Why this is big, in one simple visual.
+6. **Business model.** How you make money, in one line.
+7. **Team.** Why you are the people to win this.
+8. **The ask.** Round size, what it funds and how to reach you.
+
+| Slide | Time | The one thing the audience should remember |
+| One-liner | 15 sec | What you do, for whom |
+| Traction | 20 to 30 sec | It is working |
+| Problem | 15 to 20 sec | The pain is real |
+| Solution | 20 to 30 sec | You solve it simply |
+| Market | 15 sec | It is big enough |
+| Model | 10 to 15 sec | You make money |
+| Team | 15 sec | You can execute |
+| Ask | 10 to 15 sec | How to follow up |
+
+If you have strong traction, show it early. Investors decide quickly whether to pay attention.
+
+## Design rules for a demo day deck
+
+::pair Avoid: Five bullet points and a dense market-sizing chart on one slide. | Prefer: One large statement or one simple chart with a highlighted number.
+
+- **Big type.** Headlines large enough to read from the back of the room. Our [10-20-30 rule guide](/blog/10-20-30-rule-presentations) gives a useful baseline for font sizes.
+- **One idea per slide.** If a slide needs two sentences to explain, split it.
+- **One chart, one message.** Show the growth curve and highlight the latest number.
+- **High contrast.** Projectors and LED walls wash out pale colors.
+- **Minimal text.** The audience should listen to you, not read.
+- **16:9 format.** Check the venue's screen ratio and test your file on the actual setup if possible.
+
+::bars Audience attention on a slide (illustrative) | Text-heavy slide 30 | Chart with legend 50 | One big number 85*
+
+::image /photos/demo-day-pitch-deck.webp | Design every slide to be read from the back row of a large room
+
+> On demo day, clarity beats completeness. Investors who are interested will ask for the full deck.
+
+## Rehearsal and delivery
+
+1. **Write a script, then cut it.** Read it aloud with a timer. Most first drafts run long.
+2. **Rehearse to the exact limit.** Practice until you finish comfortably inside the time, not right on it.
+3. **Know your first and last lines by heart.** Nerves peak at the start, and the ending is what people remember.
+4. **Plan for failure.** Have a video backup if you do a live demo.
+5. **Get feedback from outsiders.** Ask someone who does not know your company to repeat your one-liner afterward.
+
+### Common demo day mistakes
+
+- **Too many slides.** Founders often try to squeeze their full investor deck into a few minutes and end up rushing every point.
+- **A vague one-liner.** If the room cannot say what you do after the first slide, the rest of the pitch works much harder.
+- **Unreadable charts.** A detailed financial chart that looks fine on a laptop becomes a blur on a stage screen.
+- **No clear ask.** Investors should know the round size and how to contact you without searching for it.
+- **Ignoring the format.** Check the file type, aspect ratio and deadline your program requires, and send the final file early.
+
+## The follow-up deck
+
+Demo day creates interest; the follow-up meeting closes it. Prepare a fuller deck of around 12 to 20 slides with financials, competition and a detailed roadmap. Our guides on [how many slides a pitch deck needs](/blog/how-many-slides-pitch-deck) and the [Series A pitch deck](/blog/series-a-pitch-deck) cover what to include. Also prepare a short teaser PDF you can email within hours of the event, while investors still remember you.
+
+## Get a demo day deck that stands out
+
+Hashtarg designs demo day and investor decks for US founders, including stage-ready versions, follow-up decks and email teasers in PowerPoint, Google Slides and PDF. See our [pitch deck design service](/powerpoint-presentation/pitch-deck-design) or [book a call](/book) to talk through your timeline.`,
+    faq: ['How many slides should a demo day pitch deck have? | It depends on the time limit, but a common guide is about one slide per 15 to 30 seconds, so a short pitch usually needs 8 to 12 slides.', 'Should I lead with traction on demo day? | If your traction is strong, yes. Showing early that the business is working earns attention for the rest of the pitch.', 'Is a demo day deck the same as my investor deck? | No. The demo day deck is built for a stage and a short time slot. Keep a fuller deck for follow-up meetings.', 'Should I do a live demo? | Only if it is fast and reliable. Always have a recorded backup in case the venue Wi-Fi or your app fails.'],
+  },
+  {
+    slug: 'consulting-style-slides', t: 'Consulting-style slides: action titles, structure and charts', c: 'Presentations', d: '2026-12-31', art: 'rule', svc: 'PowerPoint', img: '/photos/consulting-style-slides.webp', alt: 'Team around a table reviewing printed pie and bar charts',
+    s: 'How to make consulting-style slides: action titles, pyramid structure, clean charts and a ghost deck process US business teams can use for clearer decks.',
+    key: ['Consulting-style slides put the conclusion in the title, so a reader understands the deck from the titles alone.', 'Structure the deck top-down: answer first, then the supporting arguments, then the evidence.', 'Each slide makes one point, and every chart on it proves that point.', 'A ghost deck of titles and sketches agreed early saves days of rework.', 'Consistent sources, footnotes and formatting make the deck credible and easy to audit.'],
+    body: `Consulting-style slides have a reputation for being dense, but the best ones are extremely clear. Large consulting firms train their teams to write slides that a busy executive can understand by reading only the titles. The same techniques work for any US business team that needs to persuade leadership, clients or a board.
+
+This guide explains the core ideas: action titles, top-down structure, clean charts and the ghost deck process.
+
+## What makes a slide "consulting style"
+
+- **Action titles.** The title is a full sentence that states the conclusion.
+- **One point per slide.** Everything on the slide supports the title.
+- **Evidence-based.** Charts, data and sources back every claim.
+- **Top-down logic.** The answer comes first, followed by the reasons.
+- **Consistent format.** Same fonts, colors, chart styles and footnote positions on every slide.
+
+## Action titles: the most important habit
+
+A topic title tells the reader what the slide is about. An action title tells them what to conclude.
+
+::pair Avoid: "Q3 regional sales" as the slide title. | Prefer: "West region drove most of Q3 growth while the Northeast declined for the second quarter."
+
+Rules for strong action titles:
+
+1. Write a complete sentence with a verb.
+2. Keep it to one or two lines.
+3. Make it specific: name the metric, segment or time period.
+4. Make sure the chart or content below actually proves it.
+
+The **title test**: read only the titles of your deck in order. If they tell a complete, logical story, the structure works. If not, fix the titles before touching design. Our guide to the [executive summary slide](/blog/executive-summary-slide) applies the same idea to the first slide.
+
+## Top-down structure
+
+Consulting decks usually follow a pyramid: the main recommendation first, then three or so supporting arguments, each backed by evidence. This respects the reader's time. An executive who reads only the first slide still gets the answer.
+
+| Layer | What it contains | Example |
+| Answer | The recommendation | Expand into Texas in Q2 |
+| Arguments | 2 to 4 reasons | Demand, margins, low competition |
+| Evidence | Data per argument | Market size, unit economics, competitor map |
+| Appendix | Detail and backup | Methodology, full tables |
+
+A simple test is to ask, for each slide, "Which argument does this support?" If the answer is none, move it to the appendix or cut it.
+
+> If an executive reads only the titles, they should still leave with the right decision.
+
+## Charts that prove the point
+
+Consulting-style charts are plain on purpose. The goal is to make the message obvious.
+
+- **Pick the chart for the message.** Comparison: bar chart. Trend over time: line or column. Composition: stacked bar or waterfall. See [how to choose the right chart](/blog/choose-the-right-chart).
+- **Highlight the key data.** Use one accent color for the bar or line that matters and gray for the rest.
+- **Label directly.** Put values and labels on the chart rather than in a separate legend where possible.
+- **Remove clutter.** Light or no gridlines, no 3D, no shadows.
+- **Source every chart.** A short source line at the bottom builds trust.
+
+::bars Revenue growth by region, percent (illustrative) | Northeast 2 | Midwest 6 | South 9 | West 18*
+
+### Footnotes and sources
+
+Consulting decks are built to be audited. Put a short source line under every chart, for example the system, report name and date range. Use footnotes for definitions, such as how you calculate churn or which customers are included. Keep them in the same position and size on every slide. This makes the deck easy to check and much harder to dismiss, because anyone who doubts a number can see exactly where it came from. It also protects the presenter: when a senior reader asks a question in the meeting, the answer is already on the slide.
+
+Waterfall charts are a consulting favorite for explaining how one number changed into another, such as a budget bridge. Our [budget vs actual report guide](/blog/budget-vs-actual-report-excel) shows how to build one in Excel.
+
+::image /photos/consulting-style-slides.webp | Printed charts that each prove a single point make reviews faster
+
+## The ghost deck process
+
+Consultants rarely start by designing slides. They start with a **ghost deck**: a sequence of slides with draft action titles and rough sketches of the chart or content each will need.
+
+1. Write the storyline as a list of action titles.
+2. Sketch each slide on paper or in empty PowerPoint slides.
+3. Note the data needed to prove each title.
+4. Review the ghost deck with the decision-maker before doing the analysis.
+5. Fill in the data, then refine the titles to match what the numbers actually show.
+
+This catches structural problems in an hour instead of after a week of formatting.
+
+## Common mistakes with consulting-style decks
+
+- **Too much text.** Action titles do not mean action paragraphs. Keep body text short.
+- **Titles that overclaim.** If the data shows a correlation, do not write "caused".
+- **Inconsistent formatting.** Charts copied from different sources with different fonts look careless.
+- **No appendix.** Detail that supports the story belongs at the back, not crammed into main slides.
+
+For more pitfalls, see [common PowerPoint design mistakes](/blog/common-powerpoint-design-mistakes).
+
+## Get consulting-quality slides without the consulting bill
+
+Hashtarg builds consulting-style decks for US companies: action titles, clean native charts and a master template your team can reuse. We can also [redesign an existing presentation](/powerpoint-presentation/redesign) into this format. Explore our [PowerPoint presentation design service](/powerpoint-presentation) or [request a quote](/get-a-quote?service=PowerPoint).`,
+    faq: ['What is an action title? | A slide title written as a full sentence that states the conclusion, such as "Churn fell after the onboarding change", instead of a topic like "Churn".', 'What is a ghost deck? | A draft deck of action titles and rough sketches, created before the analysis is finished, so the storyline can be agreed early.', 'Are consulting-style slides too dense for most audiences? | They do not have to be. The key ideas, one point per slide, clear titles and simple charts, make any deck easier to read.', 'Which chart do consultants use most? | Simple bar and column charts are the most common, with waterfall charts for explaining changes between two values.'],
+  },
+  {
+    slug: 'brand-guidelines-presentation', t: 'Brand guidelines presentation: what to include and how to design it', c: 'Presentations', d: '2026-12-31', art: 'colour', svc: 'PowerPoint', img: '/photos/brand-guidelines-presentation.webp', alt: 'Fanned color swatch guide showing a wide range of printed color samples',
+    s: 'What to include in a brand guidelines presentation: logo, color, typography, voice, imagery and slide templates, plus how to make the guide easy to use.',
+    key: ['A brand guidelines presentation shows people how to use your brand correctly, not just what it looks like.', 'Core sections: brand story, logo, color, typography, imagery, voice and examples.', 'Give exact color codes for print and screen, and show approved color combinations.', 'Include do and do not examples; they are easier to follow than written rules.', 'Ship a matching PowerPoint or Google Slides template so teams apply the brand every day.'],
+    body: `A brand guidelines presentation, often called a brand book or style guide, explains how your brand should look and sound everywhere it appears. For many US companies it is delivered as a PowerPoint or PDF deck that new hires, agencies and partners can browse quickly. A good one prevents stretched logos, off-brand colors and decks that look like five different companies made them.
+
+This guide covers what to include and how to design the presentation so people actually use it.
+
+## Why a presentation format works
+
+Many brands publish guidelines as a website or a long PDF. A slide deck has advantages:
+
+- It is easy to share, present to teams and update.
+- Each slide can focus on one rule with a clear example.
+- It can live next to the PowerPoint or Google Slides template people use every day.
+
+For larger organizations, a short presentation version for everyday users plus a detailed reference for designers often works best.
+
+## What to include in a brand guidelines presentation
+
+| Section | What it covers | Typical slides |
+| Brand story | Mission, values, audience, positioning | 2 to 4 |
+| Logo | Versions, clear space, minimum size, misuse | 4 to 6 |
+| Color | Primary and secondary palettes, codes, ratios | 3 to 5 |
+| Typography | Fonts, hierarchy, fallbacks for Office and Google | 2 to 4 |
+| Imagery | Photo style, illustration, icons | 2 to 4 |
+| Voice and tone | How the brand writes, with examples | 2 to 3 |
+| Applications | Slides, documents, social, email signature | 3 to 6 |
+| Contacts and files | Where to download assets, who approves | 1 |
+
+### Logo
+
+Show every approved version: full color, one color, reversed on dark backgrounds and any icon-only mark. Define clear space and a minimum size. Then show misuse examples: stretched, recolored, rotated, placed on busy photos.
+
+### Color
+
+List each color with its codes for screen and print, typically HEX and RGB for digital use and CMYK and any spot color reference for print. Show proportions, for example a mostly neutral palette with one accent. Include approved text and background combinations that meet accessibility contrast guidelines. Our article on [dashboard color best practice](/blog/dashboard-colour-best-practice) explains why limited palettes read better.
+
+::bars Example color usage ratio, percent (illustrative) | Neutrals 60 | Primary 30 | Accent 10*
+
+### Typography
+
+Name the brand fonts and the hierarchy: headline, subheading, body and captions with sizes. Critically, name **fallback fonts** for PowerPoint and Google Slides. If your brand font is not installed on a colleague's computer, slides fall back to a default font and break the layout. Choose fallbacks that are widely available, or embed fonts where your software and license allow.
+
+### Imagery and icons
+
+Describe the photo style with examples: natural light or studio, people or products, color or black and white. Add an icon set and rules for illustration.
+
+### Voice and tone
+
+Show a few before and after rewrites. "We're excited to announce" versus "New: faster reporting for your team" teaches more than adjectives like "friendly but expert".
+
+::image /photos/brand-guidelines-presentation.webp | Exact color codes and approved combinations keep every deck and document consistent
+
+## Show rules with do and do not examples
+
+::pair Avoid: A paragraph explaining that the logo needs adequate clear space. | Prefer: The logo shown with a marked clear-space zone, next to a red-crossed example of a crowded logo.
+
+People skim brand guides. Visual examples, labeled clearly, are faster to understand and harder to misread. Put a "do" and "do not" side by side for the logo, colors, typography and slide layouts.
+
+> Brand guidelines fail when they describe the brand but do not make it easy to use. Templates and examples do the real work.
+
+## Include presentation templates
+
+The place most brands break down is everyday slides. Sales, HR and finance teams build hundreds of decks a year, often by copying old files. Pair your guidelines with a locked master template:
+
+1. Set theme colors and fonts in the slide master so they appear in every menu.
+2. Build layouts for the slides people actually make: title, agenda, section, text and image, chart, team, quote and closing.
+3. Add sample charts already styled in brand colors.
+4. Include a short "how to use this template" slide at the start.
+
+Read our guides to [building a PowerPoint template for teams](/blog/powerpoint-template-for-teams) and a [Google Slides template for your brand](/blog/google-slides-template-for-your-brand) for step-by-step detail.
+
+## Keep the guidelines current
+
+Assign an owner, add a version number and date on the cover, and review the deck at least once a year or after any rebrand. Store the latest version in one shared location and remove old copies.
+
+When you update a color, font or logo, update the presentation templates at the same time. Otherwise teams keep building slides on the old version for years. A short change log slide at the end of the guidelines, listing what changed and when, helps agencies and partners catch up quickly. It is also worth sending a brief note to the teams who make the most slides, usually sales, marketing and HR, whenever a new version is published, with a link to the new template.
+
+## Get a brand guidelines deck and templates that people use
+
+Hashtarg designs brand guidelines presentations and matching PowerPoint and Google Slides templates for US companies, so your brand looks consistent in every meeting. See our [template design service](/powerpoint-presentation/template-design), browse our [portfolio](/portfolio) or [request a quote](/get-a-quote?service=PowerPoint).`,
+    faq: ['What should a brand guidelines presentation include? | Brand story, logo usage, color palette with codes, typography, imagery, voice and tone, application examples and where to find the files.', 'How long should brand guidelines be? | Many everyday brand guides run 20 to 40 slides. Larger brands often keep a detailed designer reference separately.', 'Should brand guidelines include a PowerPoint template? | Yes. A matching template is the easiest way to get teams to apply the brand in everyday presentations.', 'What color codes should brand guidelines list? | Usually HEX and RGB for screens and CMYK, plus any spot color reference, for print.'],
+  },
+  {
+    slug: 'product-launch-presentation', t: 'Product launch presentation: a guide to structure, story and slides', c: 'Presentations', d: '2026-12-31', art: 'story', svc: 'PowerPoint', img: '/photos/product-launch-presentation.webp', alt: 'Empty round display podium on a soft cream background, ready for a new product',
+    s: 'How to create a product launch presentation: structure, story, slides for internal teams, customers and press, plus design tips for US product launches.',
+    key: ['Most launches need more than one deck: internal enablement, customer-facing and, where relevant, a press or event version.', 'Start with the customer problem, not the feature list.', 'Show the product working with real screenshots or a short demo, not mockup clichés.', 'Give each audience a clear next step: sell it, buy it, try it or write about it.', 'Reuse one visual system across all launch decks so the launch feels consistent.'],
+    body: `A product launch presentation is how you explain something new to the people who need to sell it, buy it or talk about it. Whether you are launching new software, a consumer product or a service, the quality of the launch deck affects how quickly the market understands why the product matters.
+
+This guide covers the different launch decks you may need, a proven structure and the design choices that make launch slides work.
+
+## The decks a product launch usually needs
+
+| Deck | Audience | Goal | Typical length |
+| Internal launch deck | Sales, support, marketing | Explain, enable and align | 15 to 30 slides |
+| Customer presentation | Prospects and existing customers | Show value and drive adoption | 10 to 15 slides |
+| Event or keynote version | Conference or webinar audience | Excite and inform | 10 to 20 slides |
+| Press or partner briefing | Journalists, analysts, partners | Explain news and context | 8 to 12 slides |
+
+Building all of them from one shared story and visual system saves time and keeps messaging consistent.
+
+## A product launch presentation structure
+
+1. **The problem.** What is hard, slow or expensive for your customer today? Use a specific scenario.
+2. **What is changing.** A market shift, new technology or customer expectation that makes now the right time.
+3. **Introducing the product.** Name, one-line description and the core benefit.
+4. **How it works.** Three to five key capabilities, each tied to a customer outcome.
+5. **Proof.** Beta results, pilot feedback or testimonials you have permission to use.
+6. **Pricing and availability.** Plans, dates and regions, where appropriate for the audience.
+7. **Next step.** Book a demo, start a trial, pre-order, or for internal teams, the sales plan.
+
+::pair Avoid: Twelve slides of features, each with a screenshot and five bullets. | Prefer: Three outcomes the customer cares about, each shown with one focused screenshot.
+
+## Lead with the story, not the specs
+
+Feature lists are easy to write and hard to remember. A strong launch story follows a simple arc: the customer's world before, the turning point and the world after. Specifications belong in a later slide or a product sheet.
+
+Write a one-sentence launch message first, for example: "Our new scheduling tool lets clinic managers fill canceled appointments automatically." Every slide should support that sentence. Test it with people outside the product team, such as a salesperson or a friendly customer, and ask them to explain the product back to you. If they describe a feature instead of a benefit, simplify the message before you design a single slide.
+
+> If your audience can repeat your launch message in one sentence after the presentation, the deck worked.
+
+## Design tips for launch slides
+
+- **Real product visuals.** Clean screenshots or photos of the actual product, cropped to the part that matters.
+- **One message per slide.** Launch audiences are seeing many new things at once.
+- **Big moments.** Use a full-screen visual or a single statement for the reveal.
+- **Consistent visual system.** The same colors, type and image style across the event deck, website and sales deck.
+- **Short demo videos.** Embed a short clip instead of relying on live software, with a backup file.
+
+::image /photos/product-launch-presentation.webp | A simple, focused reveal slide gives the new product the stage
+
+## The internal launch deck: enable the team
+
+Sales and support teams are often the first audience. Their deck should answer:
+
+- Who is this for, and who is it not for?
+- What problem does it solve and how do we explain it in one line?
+- How does it compare with competitors and our existing products?
+- What objections will we hear and how do we answer them?
+- Pricing, packaging, launch dates and who to contact with questions
+
+Many US companies roll this into a [sales kickoff presentation](/blog/sales-kickoff-presentation) or a dedicated enablement session. Our guide to [sales presentation structure](/blog/sales-presentation-structure) helps turn it into the customer version.
+
+### Measure launch readiness
+
+Before launch day, check readiness across teams. A simple chart in the internal deck keeps everyone honest.
+
+::bars Launch readiness by team, percent complete (illustrative) | Product 95 | Marketing 85 | Sales training 70* | Support docs 60
+
+Anything well below target a week before launch should get an owner and a date.
+
+### Plan the deck timeline
+
+Launch decks are often finished in a rush because the product changes until the last minute. A practical schedule is to agree the launch message and storyline several weeks ahead, build the design system and master slides next, then drop in final screenshots, pricing and dates as late as possible. Keep a single owner for the source deck so that every team works from the same version. When the product or pricing changes, update the source deck first, then the derived versions for sales, events and partners.
+
+## Presenting the launch at an event
+
+If you are launching on stage or in a webinar, design for the room: large type, dark or high-contrast backgrounds for bright stages and minimal text. Our guides to [conference keynote slide design](/blog/conference-keynote-slide-design) and [webinar presentation design](/blog/webinar-presentation-design) cover the details.
+
+## Launch with decks that match the product
+
+Hashtarg designs launch presentations for US companies: internal enablement decks, customer presentations and event-ready keynote slides built on one consistent visual system. See our [conference presentation design](/powerpoint-presentation/conference-presentation-design) and [sales presentation design](/powerpoint-presentation/sales-presentation-design) services, or [request a quote](/get-a-quote?service=PowerPoint).`,
+    faq: ['What should a product launch presentation include? | The customer problem, why now, the product introduction, how it works, proof, pricing and availability, and a clear next step.', 'How many slides is a product launch deck? | Customer versions often run 10 to 15 slides. Internal enablement decks are longer, often 15 to 30 slides including competitive and objection-handling detail.', 'Should I do a live demo at a launch? | A short live demo can be powerful, but always have a recorded video backup in case of technical problems.', 'Do I need separate decks for sales and customers? | Usually yes. Internal decks include pricing strategy, competitors and objections that do not belong in a customer-facing presentation.'],
+  },
+  {
+    slug: 'customer-case-study-presentation', t: 'Customer case study presentation: how to build one that sells', c: 'Presentations', d: '2026-12-31', art: 'story', svc: 'PowerPoint', img: '/photos/customer-case-study-presentation.webp', alt: 'Close-up of a handshake across a desk with printed charts and a tablet',
+    s: 'How to build a customer case study presentation that sells: structure, results slides, quotes, approvals and design tips for US B2B sales and marketing teams.',
+    key: ['A case study presentation proves that customers like your prospect got a real result.', 'Use a simple structure: customer, challenge, solution, results, quote and next step.', 'Put the result in the headline and make numbers specific, sourced and approved.', 'Match the case study to the prospect by industry, size or problem.', 'Always get written customer approval before naming them or sharing their results.'],
+    body: `Prospects believe customers more than they believe vendors. A customer case study presentation turns one customer's experience into proof that your product or service works. For US B2B sales teams, a well-built case study deck is often the slide set that moves a deal from "interesting" to "let's talk pricing".
+
+This guide covers the structure, the results slide, quotes, approvals and design choices that make case study presentations persuasive.
+
+## Why case study presentations work
+
+- **Social proof.** Buyers want to see that someone like them has already taken the risk.
+- **Specific results.** A concrete outcome is more convincing than a list of features.
+- **Easy to share.** A champion inside the buying company can forward a short deck to colleagues who were not in the meeting.
+- **Lower perceived risk.** Many purchases need sign-off from finance, IT or legal. A documented result helps your champion defend the decision internally.
+
+## The customer case study presentation structure
+
+A short, focused structure works best. Many case study decks fit in 5 to 8 slides, or 1 to 3 slides when embedded in a larger sales deck.
+
+1. **The headline result.** Lead with the outcome, for example "Regional distributor cut month-end reporting from five days to one".
+2. **The customer.** Industry, size, location and who you worked with.
+3. **The challenge.** What was not working, in the customer's own terms.
+4. **The solution.** What you did or what they implemented, kept brief.
+5. **The results.** Two to four specific, measured outcomes.
+6. **The quote.** One short quote from a named person, with permission.
+7. **Next step.** How the prospect can get a similar result.
+
+The example headline above is illustrative. Use only real, approved results in your own decks.
+
+| Slide | Purpose | Tip |
+| Headline result | Hook | Put the number in the title |
+| Customer | Relevance | Match the prospect's industry or size |
+| Challenge | Empathy | Use the customer's words |
+| Solution | Credibility | Keep it to one slide |
+| Results | Proof | Two to four specific metrics |
+| Quote | Trust | Short, named and approved |
+| Next step | Action | Make it easy to say yes |
+
+## Build a results slide that convinces
+
+The results slide does the heavy lifting. Make it specific and visual.
+
+::pair Avoid: "Significant time savings and improved efficiency." | Prefer: "Monthly report prep fell from 5 days to 1 day after automating the data refresh."
+
+- **Before and after.** A simple comparison chart is easy to grasp.
+- **Specific units.** Hours, dollars, percent, days.
+- **Context.** Over what time period, and measured how?
+- **Source.** Note whether figures come from the customer, your system data or a survey.
+
+::bars Report preparation time in days, before vs after (illustrative) | Before 5 | After 1*
+
+For more ways to show results clearly, see [how to choose the right chart](/blog/choose-the-right-chart) and [how to present survey results](/blog/present-survey-results).
+
+> Specific beats impressive. A modest, believable number persuades more than a large claim nobody can check.
+
+::image /photos/customer-case-study-presentation.webp | Case studies help buyers picture the result before they sign
+
+## Customer quotes and approvals
+
+A good quote sounds like a real person and supports the result. Keep it to one or two sentences. Attribute it with name, title and company only when the customer has agreed.
+
+Before you publish or present any case study:
+
+- Get **written approval** from the customer for the content, their name and logo.
+- Confirm any numbers with them.
+- Check whether their contract or industry has confidentiality requirements; regulated sectors such as healthcare and finance often do.
+- If they cannot be named, use an anonymized version such as "a mid-size US logistics company", and do not include details that could identify them.
+
+## Match the case study to the prospect
+
+Build a small library of case studies by industry, company size and use case. Before a meeting, pick the one or two closest to your prospect. A case study from the same industry or with the same problem is far more persuasive than your most famous logo.
+
+Keep each case study as a set of master slides in your sales deck template so reps can insert them without reformatting. Our [sales presentation structure guide](/blog/sales-presentation-structure) and [quarterly business review presentation guide](/blog/quarterly-business-review-presentation) show where they fit.
+
+### Formats for different stages of the deal
+
+The same case study can be packaged in different ways depending on where the buyer is:
+
+- **Early stage.** A single slide with the headline result and the customer profile, inserted into the first sales meeting.
+- **Evaluation.** The full 5 to 8 slide version, shared with the wider buying group.
+- **Final decision.** A reference call with the customer, if they agree, supported by the case study deck.
+- **Follow-up email.** A one-page PDF that a champion can forward internally without editing.
+
+## Design tips
+
+- One message per slide, with the result in the title
+- Real photos or product screenshots, not generic stock images
+- Customer logo only with permission
+- Consistent template across all case studies so they look like one program
+- A one-page PDF version for email follow-up
+
+## Turn customer wins into sales slides
+
+Hashtarg designs case study presentations and full sales decks for US B2B companies, built in your brand with clear results charts and reusable layouts. See our [sales presentation design service](/powerpoint-presentation/sales-presentation-design) or [request a quote](/get-a-quote?service=PowerPoint) and we will reply within one business day.`,
+    faq: ['How long should a case study presentation be? | Standalone case study decks often run 5 to 8 slides. Inside a sales deck, 1 to 3 slides per case study is usually enough.', 'Do I need permission to use a customer name? | Yes. Get written approval for the customer name, logo, quotes and results before presenting or publishing a case study.', 'What if the customer cannot be named? | Use an anonymized description such as industry and size, and remove details that could identify them.', 'Which results should a case study show? | Two to four specific, measured outcomes, such as time saved, cost reduced or revenue gained, with the time period and source.'],
+  },
+  {
+    slug: 'training-presentation-design', t: 'Training presentation design: employee training slides people remember', c: 'Google Slides', d: '2026-12-31', art: 'visuals', svc: 'Google Slides', img: '/photos/training-presentation-design.webp', alt: 'Rows of empty seats in a training room',
+    s: 'Training presentation design tips for US teams: structure, visuals, interaction and accessibility for employee training slides in Google Slides or PowerPoint.',
+    key: ['Good training presentations are built around what learners must be able to do afterward.', 'Break content into short modules with one skill each and a quick check at the end.', 'Use visuals, step-by-step screenshots and real examples instead of text-heavy slides.', 'Build in interaction: questions, scenarios and short exercises every few minutes.', 'Design for accessibility and reuse: readable type, alt text, captions and an editable template.'],
+    body: `Employee training presentations are some of the most-viewed slides in any company, and often the least loved. Onboarding, compliance, software rollouts and safety training all rely on decks that people sit through, sometimes more than once. Good training presentation design makes the difference between content people forget by lunch and skills they actually use.
+
+This guide covers how to structure, design and deliver training slides in Google Slides or PowerPoint.
+
+## Start with learning objectives
+
+Before you open Google Slides, write down what learners must be able to **do** after the session. Use action verbs: "submit an expense report", "identify a phishing email", "set up a new client in the CRM".
+
+Then build every slide around those objectives. If a slide does not help someone do one of them, it belongs in a reference document, not the training.
+
+It also helps to know your learners. New hires need context and vocabulary; experienced staff learning a new system mainly need the steps that changed. Ask a few people from the target group what they find confusing today. Their answers usually point to the slides that deserve the most design effort, such as a tricky approval step or a screen with many options.
+
+## A training presentation structure that works
+
+1. **Welcome and why it matters.** One slide on the benefit to the learner, not the company.
+2. **Objectives.** Three to five things they will be able to do.
+3. **Modules.** Short sections, each teaching one skill.
+4. **Practice.** A scenario, exercise or quiz after each module.
+5. **Recap.** The key steps on one slide.
+6. **Resources.** Where to find help, job aids and contacts.
+
+| Module part | Purpose | Typical slides |
+| Concept | Explain the idea simply | 1 to 2 |
+| Demonstration | Show the steps | 2 to 5 |
+| Practice | Learner tries it | 1 to 2 |
+| Check | Quick question or scenario | 1 |
+
+::pair Avoid: Sixty slides of policy text read aloud word for word. | Prefer: Short modules with a real scenario, a step-by-step demo and a quick check.
+
+## Visual design for training slides
+
+- **Screenshots with callouts.** For software training, use clean screenshots with numbered callouts showing the order of clicks.
+- **One step per slide.** Complex processes are easier to follow when broken down.
+- **Icons and simple diagrams.** Show processes as flows rather than paragraphs.
+- **Consistent layouts.** Learners should recognize concept, demo and practice slides by their look.
+- **Readable type.** Large body text, high contrast and no more than a few short lines per slide.
+
+::bars Suggested minimum font sizes in points for a shared screen | Footnotes 14 | Body text 20 | Subheadings 28 | Titles 36*
+
+These sizes are a practical starting point for shared screens and projectors, not a fixed standard.
+
+::image /photos/training-presentation-design.webp | Design training slides for the back row and for learners joining remotely
+
+## Build in interaction
+
+Attention fades quickly when people only listen. Add interaction every few minutes:
+
+- **Questions.** "What would you do next?" before revealing the answer.
+- **Scenarios.** A realistic case with a decision point.
+- **Polls.** Google Slides supports audience Q&A in presenter view, and tools in Google Meet or Microsoft Teams can run polls.
+- **Hands-on practice.** For software, give learners a sandbox to try steps during the session.
+
+> People remember what they practice, not what they are told. Design the practice first and build slides around it.
+
+## Accessibility and remote learners
+
+Training must work for everyone, including remote staff and people with disabilities. Practical steps:
+
+- Add alt text to images in Google Slides (right-click the image and choose Alt text) or PowerPoint.
+- Use strong color contrast and do not rely on color alone to convey meaning.
+- Turn on captions when presenting; Google Slides and PowerPoint both offer live captions.
+- Share the slides in advance or afterward so learners can review at their own pace.
+- Record sessions for people in other time zones.
+
+### Measure whether the training worked
+
+Attendance is not the same as learning. Plan a simple check for each objective: a short quiz, a practical task or a manager observation a few weeks later. For software training, look at whether people use the feature correctly after the session, for example fewer support tickets on the same topic. Ask learners for quick feedback on what was unclear and fix those slides first. Over time, this turns a one-off deck into a training program that improves with every session.
+
+## Make training decks easy to update
+
+Policies, software and processes change. A training deck built on a clean template is far cheaper to maintain:
+
+1. Create a master template with layouts for concept, demo, practice and recap slides.
+2. Store one source deck in a shared drive and link to it rather than emailing copies.
+3. Put a version date on the title slide.
+4. Keep detailed policy text in a linked document, not on slides.
+
+Google Slides makes shared editing easy for distributed teams. Our guides to [Google Slides vs PowerPoint](/blog/google-slides-vs-powerpoint) and a [Google Slides template for your brand](/blog/google-slides-template-for-your-brand) help you choose and set up the right tool. For general slide habits, see [common PowerPoint design mistakes](/blog/common-powerpoint-design-mistakes).
+
+## Get training decks your team will remember
+
+Hashtarg designs employee training presentations and reusable templates in Google Slides and PowerPoint for US companies, from onboarding to software rollouts. Explore our [Google Slides presentation service](/google-slides-presentation) or [PowerPoint presentation service](/powerpoint-presentation), and [request a quote](/get-a-quote?service=Google%20Slides).`,
+    faq: ['How long should a training presentation be? | It depends on the topic, but short modules of about 10 to 20 minutes, each with practice, are easier to follow than one long session.', 'Should training slides be text-heavy so people can review them later? | No. Keep slides visual and put detailed text in a linked handout or reference document.', 'Is Google Slides good for training presentations? | Yes. It is easy to share and edit across teams, supports live captions and audience Q&A, and works well for remote training.', 'How do I make training slides accessible? | Use large, high-contrast text, add alt text to images, avoid relying on color alone and turn on captions when presenting.'],
+  },
+  {
+    slug: 'rfp-finalist-presentation', t: 'RFP finalist presentation: how to win the shortlist pitch', c: 'Presentations', d: '2026-12-31', art: 'pitch', svc: 'PowerPoint', img: '/photos/rfp-finalist-presentation.webp', alt: 'Empty conference room with a long wooden table and black chairs',
+    s: 'How to win an RFP finalist presentation: structure the shortlist pitch around scoring criteria, prove your approach, handle Q&A and design slides that win.',
+    key: ['An RFP finalist presentation is scored, so structure it around the evaluation criteria in the RFP.', 'Open with the client\'s goals and your understanding of their situation, not your company history.', 'Bring the people who will actually do the work and give each a clear role.', 'Show proof: relevant case studies, a concrete plan and how you manage risk.', 'Follow every instruction on format, time and attendees; noncompliance can cost points.'],
+    body: `Being shortlisted after a request for proposal (RFP) means your written response did its job. The finalist presentation, sometimes called orals, is where the decision is often made. Evaluators want to meet the team, test your understanding and see whether your plan holds up under questions.
+
+This guide covers how US companies can structure an RFP finalist presentation, design the slides and prepare the team to win the shortlist pitch.
+
+> Public sector and regulated procurements have strict rules on communication, format and content. Always follow the RFP and any instructions from the procurement officer, and involve your contracts or legal team where needed.
+
+## Understand how you will be scored
+
+Most RFPs publish evaluation criteria and sometimes weights, for example technical approach, experience, team, price and value. The finalist presentation is often scored against the same criteria. Re-read them and build your presentation around them. If the RFP includes specific questions or scenarios for the finalist session, answer each one explicitly and label it on the slide so evaluators can tick it off. Review any clarifications issued during the procurement, as they often reveal what the panel cares about most.
+
+::pair Avoid: Opening with fifteen minutes of company history, offices and awards. | Prefer: Opening with the client's goals, then walking through your approach in the order of their scoring criteria.
+
+| Typical criterion | What evaluators want to see | Slide to include |
+| Understanding of needs | You listened and understood | Their goals and challenges in their words |
+| Technical approach | A clear, realistic plan | Approach overview and timeline |
+| Experience | You have done this before | Two or three relevant case studies |
+| Team | The right people, available | Team slide with roles and time commitment |
+| Risk management | You anticipated problems | Key risks and mitigations |
+| Value | Price makes sense for what they get | Value summary, if price is in scope |
+
+## A finalist presentation structure
+
+1. **Their goals.** Restate the client's objectives and success measures.
+2. **Our understanding.** Key challenges you heard, including any from Q&A or site visits.
+3. **Our approach.** The plan in phases, with what happens in each.
+4. **Timeline and milestones.** A simple visual timeline. Our guide to a [timeline in PowerPoint](/blog/timeline-in-powerpoint) shows how.
+5. **Team.** The named people who will do the work and their roles.
+6. **Proof.** Relevant case studies with specific results. See [customer case study presentations](/blog/customer-case-study-presentation).
+7. **Risks and mitigations.** Show you have thought ahead.
+8. **Why us, summarized.** Three reasons tied to their criteria.
+9. **Questions.** Leave plenty of time.
+
+## Design slides for an evaluation panel
+
+- **Use their language.** Mirror terms from the RFP so evaluators can map your slides to their scoring sheet.
+- **Action titles.** Each title states the point, such as "Phased rollout keeps all sites operational during migration". See [consulting-style slides](/blog/consulting-style-slides).
+- **Readable from across the table.** Panels often view on a meeting room screen or video call.
+- **Print-friendly.** Some panels ask for printed copies; check that your slides work in black and white.
+- **Consistent with your written response.** Contradictions between the proposal and the presentation raise doubts.
+
+::bars Where finalist presentation time usually goes (illustrative) | Their goals 10 | Approach 30* | Team 15 | Proof 15 | Questions 30
+
+::image /photos/rfp-finalist-presentation.webp | Finalist presentations happen across the table: design for a small, focused panel
+
+## Prepare the team
+
+Evaluators are often judging the people as much as the slides.
+
+1. **Bring the delivery team.** The project lead who will run the work should present, not only senior sales staff.
+2. **Assign clear roles.** Each presenter owns specific sections and questions.
+3. **Rehearse transitions.** Handoffs between speakers should be smooth and brief.
+4. **Run a mock Q&A.** Have colleagues play the panel and ask hard questions on price, risk and staffing.
+5. **Time it.** Stay inside the allotted time with room for questions.
+
+> Panels often decide in the Q&A. A team that answers directly and consistently shows it can be trusted with the work.
+
+## Government and public sector pitches
+
+For federal, state and local government work, follow the solicitation exactly, including attendee limits, page or slide limits and whether price may be discussed. A clear [government capability statement](/blog/government-capability-statement) is a useful companion piece, but the finalist presentation should focus on this specific requirement.
+
+### Common reasons finalists lose
+
+- **Generic content.** A standard company deck with the client's logo added on the cover suggests you did not listen.
+- **Missing the criteria.** Evaluators cannot score what they cannot find. If a criterion is not clearly addressed, it may score low.
+- **The wrong people.** If the team in the room is not the team doing the work, panels notice.
+- **Weak answers.** Vague or inconsistent answers to questions on staffing, timeline or price undermine an otherwise strong pitch.
+- **Running over time.** Cutting into the question period removes the part of the meeting many panels value most.
+
+## After the presentation
+
+Send any follow-up only through permitted channels, answer outstanding questions precisely and, win or lose, ask for a debrief. Feedback from evaluators is the best way to improve your next shortlist pitch.
+
+## Walk into the shortlist with a winning deck
+
+Hashtarg designs RFP finalist presentations and proposal decks for US companies, structured around evaluation criteria with clear timelines, team slides and case studies. See our [sales presentation design service](/powerpoint-presentation/sales-presentation-design), the wider [PowerPoint presentation service](/powerpoint-presentation), or [book a call](/book) to talk through your deadline.`,
+    faq: ['What is an RFP finalist presentation? | A presentation, sometimes called orals, given by shortlisted bidders to the evaluation panel after written proposals are reviewed.', 'How should I structure an RFP finalist presentation? | Start with the client goals, then cover your approach, timeline, team, proof and risks, following the order of the evaluation criteria where possible, and leave time for questions.', 'Who should present at an RFP finalist meeting? | The people who will actually deliver the work, especially the project lead, supported by a senior sponsor.', 'Can I discuss price in the finalist presentation? | Only if the RFP allows it. Follow the solicitation instructions and ask the procurement contact if unclear.'],
+  },
+  {
+    slug: 'copilot-in-excel', t: 'Copilot in Excel: practical uses for business reporting in 2027', c: 'Excel', d: '2026-12-31', art: 'tools', svc: 'Excel', img: '/photos/copilot-in-excel.webp', alt: 'Robotic hand reaching toward a glowing blue network of connected points, suggesting AI assistance',
+    s: 'Copilot in Excel for business reporting: what it does well, where it needs checking, and practical prompts US teams can use for monthly reports and dashboards.',
+    key: ['Copilot in Excel works best on clean data stored as an Excel table with clear column headers.', 'Use it to explore data, draft formulas, build pivot tables and charts, and summarize trends, then check the result.', 'Agent-style editing can now build multi-step workbooks, which makes review even more important.', 'Copilot does not replace a reporting design: someone still has to define the KPIs, the layout and the story.', 'Treat every number Copilot gives you as a draft until you have traced it back to the source.'],
+    body: `Microsoft has put Copilot at the center of Excel. For many US businesses that already pay for Microsoft 365, the question is no longer whether to try it but how to use it without creating reports nobody trusts. This guide covers the practical uses of Copilot in Excel for business reporting, the prompts that work, and the checks you should never skip.
+
+## What Copilot in Excel can do today
+
+Copilot in Excel is an AI assistant built into the Excel app on Windows, Mac and the web. Depending on your plan and update channel, you will see some or all of these capabilities:
+
+- **Chat about your data.** Ask questions such as "Which region grew fastest last quarter?" and get an answer with the working shown.
+- **Formula suggestions.** Describe the column you want ("days between order date and ship date") and Copilot proposes a formula you can insert.
+- **Pivot tables and charts.** Ask for a summary by month and product and Copilot builds it on a new sheet.
+- **Highlighting and sorting.** Ask it to flag overdue invoices or the top ten customers by revenue.
+- **Multi-step editing.** Microsoft has rolled out an agent-style mode in which Copilot plans and builds a larger piece of work, such as a model with several sheets, using native Excel features you can inspect and edit.
+- **The COPILOT function.** In builds where it is available, a worksheet function lets you send a natural language prompt that references cells, which is useful for classifying or summarizing text such as survey comments.
+
+Availability depends on your licence (business Microsoft 365 Copilot or an eligible consumer plan) and on where the file is stored. Files saved in OneDrive or SharePoint give the best results.
+
+## Five practical uses for business reporting
+
+| Task | Example prompt | What to check |
+| Monthly sales summary | Summarize revenue by month and region and show the change versus last month | That returns and credits are treated the way your finance team defines revenue |
+| Formula help | Add a column with the number of days each invoice is overdue | Blank dates and invoices that are already paid |
+| Variance analysis | Compare actual to budget by department and highlight variances over 10% | That the budget and actual columns are the same period |
+| Text classification | Group these customer comments into five themes | A sample of rows read by a person |
+| Chart drafts | Create a line chart of weekly orders for the last 12 weeks | Axis start, labels and the chart title |
+
+### 1. First-pass analysis
+
+The fastest win is exploration. Point Copilot at a new export from your CRM or accounting system and ask what stands out. It will often find the same things an analyst would look at first: biggest movers, outliers and missing values. Use this to decide where to dig, not as the final answer.
+
+### 2. Formulas you would otherwise search for
+
+Many people use Copilot as a formula tutor. Ask for an XLOOKUP, a SUMIFS with three conditions or a date calculation, read the explanation, then insert it. If you want to learn the difference between lookup functions, see [XLOOKUP vs VLOOKUP](/blog/xlookup-vs-vlookup) and our guide to [using AI to write Excel formulas](/blog/ai-to-write-excel-formulas).
+
+### 3. Pivot tables for recurring reports
+
+Copilot can build pivot tables from a plain request. For a report you run every month, ask once, then keep the pivot and refresh it with new data rather than asking Copilot again each time. Consistency matters more than speed in recurring reporting. Our guide to [pivot tables for business reports](/blog/excel-pivot-tables-for-business-reports) shows how to set them up so they refresh cleanly.
+
+### 4. Commentary drafts
+
+Ask Copilot to describe the three biggest changes this month in plain English. The draft is a good starting point for the commentary box on a dashboard or the summary slide in a board pack. Edit it so it says why something changed, which Copilot usually cannot know.
+
+### 5. Cleaning text columns
+
+Messy product names, inconsistent state abbreviations and free-text categories slow down every report. Copilot can propose a cleaned column or a mapping. Check a sample, then lock the logic into a formula or Power Query step so it repeats reliably.
+
+::image /photos/copilot-in-excel.webp | AI assistance speeds up the first draft; a person still owns the final numbers
+
+## Where Copilot in Excel needs supervision
+
+Copilot is fast, but it can misread a column, pick the wrong date field or quietly exclude rows. Microsoft itself advises against using AI output where accuracy and reproducibility are critical without review.
+
+::pair Avoid: Pasting a Copilot answer straight into a board report because it looks right. | Prefer: Tracing each key number back to the source rows, then locking the logic into formulas or a pivot.
+
+> A useful rule: if a number will be seen by a lender, an investor or the IRS, a person must be able to explain how it was calculated without asking Copilot.
+
+Common problems we see when reviewing AI-built workbooks:
+
+- Hard-coded values where a formula should be, so the report breaks next month
+- Totals that double count because subtotal rows were included in the data
+- Charts with a truncated axis that exaggerates a small change
+- New sheets with no naming or structure, so nobody else can maintain the file
+
+::bars Time spent on a monthly report, hours (illustrative) | Manual 12 | Copilot draft plus review 6* | Automated template 2
+
+The chart above shows the pattern many teams report rather than measured data: Copilot halves the effort, but a well-built template with Power Query removes most of the work entirely.
+
+## How to set up your data so Copilot works well
+
+1. **Format data as a table** (Insert > Table, or Ctrl+T) with one header row and no merged cells.
+2. **Use clear column names** such as "Invoice Date" and "Net Revenue" rather than "Col1" or "Amt".
+3. **Keep one record per row** and avoid blank rows or subtotals inside the data.
+4. **Store the file in OneDrive or SharePoint** so Copilot can access it.
+5. **Separate raw data from reports.** One sheet for data, one for calculations, one for the dashboard.
+
+These steps also make the workbook easier for any analyst to maintain. Our guide to [cleaning data in Excel](/blog/clean-data-in-excel) goes further.
+
+## Copilot plus a proper reporting design
+
+Copilot answers questions. It does not decide which questions your leadership team should see every month, how the dashboard should be laid out, or which KPI goes at the top. That design work is what turns a workbook into a report people use.
+
+Hashtarg builds Excel reporting templates and dashboards for US businesses that are ready for Copilot: clean tables, documented formulas and a layout that answers the key questions on one screen. See our [Excel data analysis service](/data-analysis-excel) and [Excel dashboard design](/data-analysis-excel/dashboard-design), or [request a quote](/get-a-quote?service=Excel) and we will reply within one business day.`,
+    faq: ['Do I need a special licence for Copilot in Excel? | Yes. Copilot in Excel requires a Microsoft 365 Copilot licence for business users or an eligible Microsoft 365 consumer plan. Features vary by plan and update channel.', 'Is Copilot in Excel accurate? | It is usually helpful but not always right. It can misread columns or exclude rows, so check key numbers against the source data before you share them.', 'Can Copilot build a dashboard for me? | It can draft pivot tables, charts and even multi-sheet workbooks. A dashboard people rely on still needs a clear KPI list, layout and review by someone who knows the business.', 'Does my data need to be in a table? | It works best when data is formatted as an Excel table with clear headers, one record per row and no merged cells or subtotals.'],
+  },
+  {
+    slug: 'excel-vs-google-sheets-for-business', t: 'Excel vs Google Sheets for business: which to use in 2027', c: 'Excel', d: '2026-12-31', art: 'tools', svc: 'Excel', img: '/photos/excel-vs-google-sheets-for-business.webp', alt: 'Printed bar and line charts on a desk beside a laptop, with a hand holding a pen',
+    s: 'Excel vs Google Sheets for business: a practical comparison of data limits, collaboration, automation, reporting and cost to help US teams pick the right tool.',
+    key: ['Google Sheets wins on real-time collaboration, sharing and simple browser-based work.', 'Excel wins on large data, Power Query, the Data Model, advanced charts and Power BI integration.', 'Many US businesses use both: Sheets for shared trackers, Excel for finance and reporting.', 'The real cost is usually the time spent maintaining messy files, not the licence.', 'Choose by workload: data size, who edits, how often it refreshes and where it is presented.'],
+    body: `Excel vs Google Sheets is one of the most common software questions small and mid-size businesses in the US ask. Both are capable spreadsheet tools, both are included in the office suites most companies already pay for, and both can produce a good report. The right choice depends on what you are doing with the data, not on which brand is better.
+
+This guide compares the two for business use and gives a simple rule for deciding.
+
+## Excel vs Google Sheets at a glance
+
+| Feature | Microsoft Excel | Google Sheets |
+| Included with | Microsoft 365 | Google Workspace |
+| Maximum size | 1,048,576 rows by 16,384 columns per sheet | 10 million cells per spreadsheet |
+| Real-time co-editing | Yes, for files in OneDrive or SharePoint | Yes, and it is the core design |
+| Data import and transformation | Power Query, with repeatable steps | IMPORTRANGE, connectors and Apps Script |
+| Data modeling | Data Model and Power Pivot on desktop | Limited; Connected Sheets for BigQuery |
+| AI assistant | Copilot | Gemini |
+| Automation | VBA, Office Scripts, Power Automate | Apps Script, macros |
+| Link to BI | Native with Power BI | Native with Looker Studio |
+| Offline use | Full desktop app | Offline mode in Chrome |
+
+## When Google Sheets is the better choice
+
+Google Sheets was built for the browser and for sharing. It is the natural choice when:
+
+- **Many people edit the same file at once**, such as a sales pipeline tracker, a content calendar or an event sign-up list.
+- **Your team works in Google Workspace** and lives in Gmail, Drive and Google Slides.
+- **You share with outside people** who may not have a Microsoft licence.
+- **The data is modest in size** and the calculations are straightforward.
+- **You want lightweight automation** with Apps Script or form responses flowing into a sheet.
+
+Sheets also pairs well with Google Slides. Charts can be linked into a deck and updated with a click, which is handy for weekly team updates. See our guide to [making a chart in Google Sheets](/blog/chart-in-google-sheets) for the steps.
+
+## When Excel is the better choice
+
+Excel remains the standard in US finance, accounting and operations teams for good reasons. Choose it when:
+
+- **The data is large.** Exports with hundreds of thousands of rows are routine in Excel, especially when loaded to the Data Model.
+- **You refresh the same report every month.** Power Query records each cleaning step so next month takes a click, not an afternoon. Our guide to [automating monthly reports with Power Query](/blog/automate-monthly-reports-power-query) shows how.
+- **You build financial models.** Scenario analysis, data tables, Goal Seek and complex formulas are more mature in Excel, and lenders, investors and auditors usually expect an Excel file.
+- **You plan to move to Power BI.** Excel and Power BI share Power Query and the same modeling approach, so the work carries over.
+- **You need precise print and PDF layouts** for board packs or client reports.
+
+::image /photos/excel-vs-google-sheets-for-business.webp | The tool matters less than a clear report layout and reliable numbers
+
+## Collaboration, performance and cost
+
+### Collaboration and version control
+
+Both tools now support real-time co-editing and version history. The difference is in habit. Google Sheets files live in the cloud by default, so there is usually one copy. Excel files are often emailed as attachments, which leads to "Budget_v7_FINAL_revised.xlsx".
+
+::pair Avoid: Emailing Excel files back and forth and merging changes by hand. | Prefer: Storing the workbook in OneDrive or SharePoint and sharing a link, exactly as you would with Google Sheets.
+
+> If your team struggles with versions, the fix is usually a storage rule, not a new spreadsheet tool.
+
+### Performance with larger data
+
+Google Sheets can slow down well before its 10 million cell limit if the file is full of volatile formulas, IMPORTRANGE links or conditional formatting. Excel on desktop handles larger files, and the Data Model compresses data so a workbook can summarize millions of rows that never appear on a sheet.
+
+::bars Comfortable working size, rows of transactional data (illustrative) | Google Sheets 100000 | Excel worksheet 500000 | Excel Data Model 5000000*
+
+These figures are illustrative rules of thumb, not product limits. Real performance depends on column count, formulas and the computer.
+
+### Cost for a US business
+
+For most companies, cost is not the deciding factor because the tool comes with the office suite you already use. Microsoft 365 business plans include Excel, and Google Workspace plans include Sheets. If you run both suites, the cost question becomes which subscription you can drop.
+
+The hidden cost is maintenance. A badly structured file in either tool will absorb hours every month. A well-built template with clear inputs, calculations and outputs pays back quickly.
+
+## A simple decision rule
+
+1. **If it is a shared list or tracker** that many people update, use Google Sheets.
+2. **If it is a model, a monthly report or a large dataset**, use Excel.
+3. **If it feeds a dashboard**, use the tool that matches your BI platform: Excel for Power BI, Sheets for Looker Studio.
+4. **If the output is a presentation**, use the tool that matches your deck: Excel with PowerPoint, Sheets with Google Slides.
+
+Still unsure? Our comparison of [Google Slides vs PowerPoint](/blog/google-slides-vs-powerpoint) follows the same logic for presentations, and [Power BI vs Excel](/blog/power-bi-vs-excel) helps if you are outgrowing spreadsheets altogether.
+
+## Get a spreadsheet that works in either tool
+
+Hashtarg builds business spreadsheets, trackers and dashboards in Excel and Google Sheets for US companies, with clean structure, documented formulas and a layout ready to present. See our [Excel data analysis service](/data-analysis-excel) or [request a quote](/get-a-quote?service=Excel) and tell us which tool your team uses.`,
+    faq: ['Is Google Sheets as good as Excel for business? | For shared trackers and moderate data, yes. For large data, repeatable monthly reporting, financial models and Power BI integration, Excel is usually stronger.', 'Can Google Sheets open Excel files? | Yes. Sheets can open and edit .xlsx files, though some features such as Power Query, the Data Model and VBA macros do not carry over.', 'Which is better for collaboration? | Google Sheets was designed for real-time collaboration. Excel offers the same co-editing when files are stored in OneDrive or SharePoint and shared as a link.', 'Should a small business use Excel or Google Sheets? | Use the one that matches your office suite for everyday work, and choose Excel for finance, forecasting and reports that need to refresh every month.'],
+  },
+  {
+    slug: 'microsoft-fabric-for-small-business', t: 'Microsoft Fabric explained for small and mid-size businesses', c: 'Power BI', d: '2026-12-31', art: 'tools', svc: 'Power BI', img: '/photos/microsoft-fabric-for-small-business.webp', alt: 'Rows of server racks with blue lights in a clean data center aisle',
+    s: 'Microsoft Fabric explained for small and mid-size businesses: what it is, how it relates to Power BI, how capacity licensing works and when it is worth it.',
+    key: ['Microsoft Fabric is an all-in-one analytics platform that includes Power BI, data pipelines, a data lake and warehousing.', 'It is billed by capacity (F SKUs) on Azure, from small F2 capacities upward, with pay-as-you-go or reserved pricing.', 'On capacities below F64, people who view shared Power BI content generally still need a Power BI Pro or Premium Per User licence.', 'Many small businesses still only need Power BI Pro and well-built datasets.', 'Fabric makes sense when you have several data sources, growing volume and someone to own the data platform.'],
+    body: `If you use Power BI, you have probably seen Microsoft Fabric appear in the menus, the admin portal and sales emails. For a small or mid-size US business the obvious questions are: what is it, do we need it, and what will it cost? This guide explains Microsoft Fabric in plain terms and helps you decide whether it belongs in your stack.
+
+## What is Microsoft Fabric?
+
+Microsoft Fabric is a software-as-a-service analytics platform that brings several data tools into one place, with one storage layer and one billing model. Microsoft made it generally available in late 2023 and has added to it steadily since. Its main parts are:
+
+- **OneLake:** a single data lake for the whole organization, so different tools read the same copy of the data.
+- **Data Factory:** pipelines and dataflows that pull data from sources such as SQL databases, files and SaaS apps.
+- **Data Engineering and Data Science:** notebooks and Spark for larger transformations and machine learning.
+- **Data Warehouse and lakehouse:** SQL-based storage for structured, modeled data.
+- **Real-Time Intelligence:** for streaming and event data.
+- **Databases:** operational SQL databases that live inside Fabric.
+- **Power BI:** the reporting layer, which is now part of Fabric.
+
+In other words, Power BI is one workload inside Fabric. You can still buy and use Power BI on its own.
+
+::image /photos/microsoft-fabric-for-small-business.webp | Fabric moves data storage, pipelines and reporting onto one shared capacity
+
+## How Fabric licensing works
+
+Fabric is paid for by **capacity** rather than by feature. You buy a Fabric capacity (an F SKU) in Azure, and all the Fabric workloads in the workspaces assigned to it share that compute. The smallest is F2, and sizes double from there (F4, F8, F16 and so on).
+
+Key points for a smaller business:
+
+- **Pay-as-you-go or reserved.** Pay-as-you-go can be paused when you are not using it; a reservation lowers the rate in exchange for a commitment.
+- **Power BI licences still matter.** People who publish and share Power BI content need a Power BI Pro (or Premium Per User) licence. On capacities smaller than F64, people who only view shared reports generally also need a Pro licence.
+- **There is a trial.** Microsoft offers a Fabric trial capacity so you can test before paying.
+
+Prices change and vary by region, so check the official Azure pricing page for Microsoft Fabric and the Power BI pricing page for current figures. Microsoft also publishes a capacity estimator.
+
+> This is general information, not licensing advice. Confirm your exact licence needs with Microsoft or your Microsoft partner before you buy.
+
+## Power BI Pro alone vs Power BI with Fabric
+
+| Need | Power BI Pro is usually enough | Fabric is worth considering |
+| Data sources | A few: accounting, CRM, spreadsheets | Many systems, APIs and files |
+| Data volume | Fits comfortably in Pro dataset limits | Large or fast-growing history |
+| Transformations | Power Query in Power BI Desktop | Shared pipelines, notebooks, SQL |
+| Users | Mostly internal, all with Pro | Many viewers, possibly with a larger capacity |
+| Team | One analyst or an outside partner | Someone who can own a data platform |
+| Refresh | Scheduled refresh a few times a day | Frequent or near real-time data |
+
+::bars Typical platform complexity by company stage (illustrative) | Spreadsheets 1 | Power BI Pro 3* | Power BI plus Fabric 6 | Custom data warehouse 9
+
+## When Fabric makes sense (and when it does not)
+
+### You have outgrown spreadsheets and single datasets
+
+If several Power BI reports each pull the same data from the same sources with their own Power Query steps, you end up with duplicated logic and inconsistent numbers. Fabric lets you build the pipeline once, store clean tables in OneLake, and point every report at them.
+
+### You combine many systems
+
+A typical US mid-size company might have QuickBooks or NetSuite, HubSpot or Salesforce, a payroll system, Shopify and a few spreadsheets. Bringing these together reliably is the job Fabric is built for.
+
+### You want one bill and one place for data
+
+For a company that would otherwise stitch together a separate data warehouse, an ETL tool and Power BI, a single Fabric capacity can be simpler to manage.
+
+### When you probably do not need Fabric yet
+
+- Your reports are built from one or two sources and refresh fine today.
+- Nobody on the team will own pipelines, security and capacity monitoring.
+- Your main problem is that dashboards are hard to read, not that data is hard to move.
+
+::pair Avoid: Buying a data platform because a vendor demo looked impressive. | Prefer: Fixing the dashboards and data model first, then adding Fabric when a specific problem needs it.
+
+In our experience, many smaller businesses get more value from a clean Power BI data model and a well-designed set of dashboards than from new infrastructure. See [Power BI dashboard examples by department](/blog/power-bi-dashboard-examples-by-department) and our guide to [connecting QuickBooks to Power BI](/blog/quickbooks-to-power-bi-dashboard) for what that can look like.
+
+## A sensible path to Fabric
+
+1. **Start with Power BI Pro** and get your key dashboards right.
+2. **Document the data sources** and the transformations each report uses.
+3. **Run a Fabric trial** on one workload, such as centralizing finance data in a lakehouse.
+4. **Measure capacity use** with Microsoft's monitoring tools before choosing a size.
+5. **Scale only when needed**, and keep the reporting layer focused on decisions.
+
+If cost is your main question, our guide to [Power BI dashboard cost](/blog/power-bi-dashboard-cost) covers what US businesses typically spend on the reporting side.
+
+## Get help with Power BI and Fabric
+
+Hashtarg designs Power BI dashboards and data models for US companies, from a single finance dashboard to multi-source reporting built on Fabric. See our [Power BI data analysis service](/data-analysis-power-bi) and [financial dashboard design](/data-analysis-power-bi/financial-dashboard-design), or [book a call](/book) to talk through whether Fabric fits your business.`,
+    faq: ['Is Microsoft Fabric the same as Power BI? | No. Power BI is the reporting part of Fabric. Fabric adds data pipelines, a shared data lake (OneLake), warehousing, notebooks and real-time analytics on one capacity.', 'Do small businesses need Microsoft Fabric? | Many do not. If your reports come from a few sources and refresh reliably with Power BI Pro, Fabric can wait until you have more data sources or volume.', 'How is Microsoft Fabric priced? | By capacity, using F SKUs bought in Azure, either pay-as-you-go or reserved. Prices vary by region and change over time, so check the official Azure pricing page.', 'Do I still need Power BI Pro licences with Fabric? | Usually yes. Publishers need Pro or Premium Per User, and on capacities below F64 viewers of shared content generally do too. Confirm with Microsoft or a partner.'],
+  },
+  {
+    slug: 'sales-forecast-in-excel', t: 'How to build a sales forecast in Excel (step by step, 2027)', c: 'Excel', d: '2026-12-31', art: 'tools', svc: 'Excel', img: '/photos/sales-forecast-in-excel.webp', alt: 'Close-up of a green line chart with time labels on a white screen',
+    s: 'How to build a sales forecast in Excel step by step: prepare monthly data, use Forecast Sheet, FORECAST.ETS and a pipeline method, then present it clearly.',
+    key: ['Start with at least two years of clean monthly sales history in an Excel table.', 'Forecast Sheet and FORECAST.ETS handle trend and seasonality with very little setup.', 'For B2B sales, combine a statistical forecast with a weighted pipeline forecast.', 'Always show a range, not a single number, and state your assumptions.', 'Compare forecast to actual every month and adjust the method, not just the numbers.'],
+    body: `A sales forecast is the starting point for hiring plans, inventory, cash flow and the budget. Most US small and mid-size businesses build theirs in Excel, and Excel has strong built-in forecasting tools that many people never use. This guide shows how to build a sales forecast in Excel step by step, from preparing data to presenting the result.
+
+## Step 1: Prepare your sales history
+
+A good forecast needs clean history. Export sales from your accounting system, CRM or ecommerce platform and summarize it by month.
+
+1. Create two columns: **Month** (a real date, such as the first day of each month) and **Sales**.
+2. Include at least 24 months if you can, so Excel can detect seasonality.
+3. Make sure there are no missing months. If a month genuinely had zero sales, enter 0.
+4. Select the data and press **Ctrl+T** to format it as a table.
+
+If your export is messy, see our guide to [cleaning data in Excel](/blog/clean-data-in-excel) first.
+
+| Month | Sales |
+| 1/1/2025 | 84,200 |
+| 2/1/2025 | 79,650 |
+| 3/1/2025 | 91,300 |
+| ... | ... |
+| 12/1/2026 | 118,400 |
+
+The numbers above are placeholders to show the layout.
+
+## Build the forecast in Excel
+
+There are two ways to build the numbers: the Forecast Sheet tool for a quick result, and forecasting functions for a forecast that sits inside your own model. Most businesses use both, then add pipeline data if they sell B2B.
+
+### Step 2: Use Forecast Sheet for a quick forecast
+
+Desktop Excel includes a Forecast Sheet tool that builds a forecast table and chart in seconds.
+
+1. Select both columns of your history.
+2. Go to **Data > Forecast Sheet**.
+3. Choose a line or column chart and set the **Forecast End** date, for example 12 months ahead.
+4. Open **Options** to set the confidence interval (95% is the default) and confirm seasonality is detected automatically.
+5. Click **Create**. Excel adds a new sheet with the forecast, lower and upper confidence bounds and a chart.
+
+Forecast Sheet uses exponential smoothing (the ETS algorithm), which handles trend and repeating seasonal patterns well.
+
+::image /photos/sales-forecast-in-excel.webp | A forecast chart should show history, the forecast line and a confidence range
+
+### Step 3: Build the forecast with formulas
+
+For a forecast that lives inside your own model, use the functions directly.
+
+- **FORECAST.ETS** predicts a future value with trend and seasonality: =FORECAST.ETS(target_date, sales_range, month_range)
+- **FORECAST.ETS.CONFINT** returns the margin for the confidence interval, so you can show a low and high case.
+- **FORECAST.LINEAR** fits a straight line and suits steady businesses without strong seasonality.
+- **TREND** returns linear trend values for a series of future dates.
+
+Tips that save time:
+
+- Use absolute references or table references for the history ranges so you can fill the formula down.
+- Keep the forecast on a separate sheet from the raw data.
+- Label forecast months clearly, for example with a different fill color.
+
+### Step 4: Add a pipeline forecast for B2B sales
+
+Statistical methods only know the past. If you sell to businesses with a sales pipeline, add a weighted pipeline forecast based on what is actually in your CRM.
+
+| Stage | Win probability | Pipeline value | Weighted value |
+| Qualified | 10% | $400,000 | $40,000 |
+| Proposal | 30% | $250,000 | $75,000 |
+| Negotiation | 60% | $120,000 | $72,000 |
+| Verbal commit | 90% | $50,000 | $45,000 |
+
+The probabilities above are examples. Use your own historical win rates by stage. Calculate the weighted value with a simple formula (value multiplied by probability) and sum it by expected close month with SUMIFS.
+
+::pair Avoid: Using rep-entered probabilities that nobody has checked against real win rates. | Prefer: Setting stage probabilities from your last 12 to 24 months of closed deals.
+
+### Step 5: Combine methods and show a range
+
+A strong forecast for leadership usually shows three cases:
+
+- **Base case:** the ETS forecast adjusted for known pipeline
+- **Low case:** the lower confidence bound or a conservative pipeline view
+- **High case:** the upper bound or a stretch pipeline view
+
+::bars Next quarter sales scenarios, $000 (illustrative) | Low case 310 | Base case 355* | High case 400
+
+> State your assumptions on the same page as the forecast: price changes, new products, hires and anything that did not exist in the history.
+
+## Step 6: Track forecast vs actual
+
+Add an **Actual** column next to the forecast and a variance column. Review it every month and calculate a simple accuracy measure, such as the average absolute percentage error over the last six months. If the forecast misses in the same direction three months in a row, the method or assumptions need to change. Our [budget vs actual report guide](/blog/budget-vs-actual-report-excel) shows a layout that works for this.
+
+Also watch for one-off events in the history, such as a large one-time order or a month when a store was closed. They distort trend and seasonality. Either remove them from the history used for the forecast or note them, and keep the original data untouched in the raw data sheet.
+
+## Presenting the forecast
+
+The people who use the forecast rarely want to see the workbook. Give them:
+
+1. A line chart with history, forecast and the range shaded
+2. One sentence that states the expected number and the main assumption
+3. A short table of the three cases
+4. What would change the forecast
+
+For tips on charts, see [how to choose the right chart](/blog/choose-the-right-chart). If you are building a full model for investors, [our startup financial model guide](/blog/startup-financial-model-excel) explains how sales forecasts feed the rest.
+
+## Get a forecast model built for you
+
+Hashtarg builds sales forecasting models and Excel dashboards for US businesses, with clean inputs, transparent formulas and charts ready for the board deck. See our [Excel data analysis service](/data-analysis-excel) and [Excel dashboard design](/data-analysis-excel/dashboard-design), or [request a quote](/get-a-quote?service=Excel).`,
+    faq: ['How much history do I need for an Excel sales forecast? | Aim for at least 24 months of monthly data so Excel can detect seasonality. With less history, use FORECAST.LINEAR or a pipeline-based method.', 'What is the best forecasting function in Excel? | FORECAST.ETS is the most versatile because it handles both trend and seasonality. FORECAST.LINEAR suits steady data without seasonal patterns.', 'Where is Forecast Sheet in Excel? | In desktop Excel, select your dates and values, then go to Data > Forecast Sheet. It creates a new sheet with the forecast table and chart.', 'How accurate is an Excel sales forecast? | It depends on your data and business. Show a range rather than one number, and compare forecast to actual every month to improve the method.'],
+  },
+  {
+    slug: 'inventory-dashboard-excel', t: 'Inventory dashboard in Excel for small businesses (with formulas)', c: 'Excel', d: '2026-12-31', art: 'visuals', svc: 'Excel', img: '/photos/inventory-dashboard-excel.webp', alt: 'Large warehouse with tall shelving and rows of yellow storage bins and cardboard boxes',
+    s: 'Build an inventory dashboard in Excel for a small business: the KPIs to track, the formulas for reorder points and stock value, and a layout your team will use.',
+    key: ['An inventory dashboard should answer three questions: what to reorder, what is not selling and what stock is worth.', 'Keep one item master table and one transactions table, then calculate everything from them.', 'Reorder point equals average daily usage times lead time in days, plus safety stock.', 'Use conditional formatting so items below reorder point stand out at a glance.', 'Refresh from your POS or ecommerce export with Power Query instead of copying and pasting.'],
+    body: `For many small businesses in the US, inventory is the largest asset on the balance sheet and the easiest place to lose cash. Too little stock means lost sales; too much ties up money in boxes on a shelf. An inventory dashboard in Excel gives owners and managers a clear view without paying for a full inventory system. This guide covers the KPIs, the data structure, the formulas and a layout that works.
+
+## What an inventory dashboard should show
+
+A useful inventory dashboard answers three questions every week:
+
+1. **What do we need to reorder now?**
+2. **What is not selling and tying up cash?**
+3. **What is our inventory worth, and is it growing?**
+
+Everything else is detail. Start with these and add more only if someone will act on it.
+
+## The key inventory KPIs
+
+| KPI | Formula | What it tells you |
+| Stock on hand | Opening stock plus receipts minus sales and adjustments | Units available today |
+| Inventory value | Units on hand multiplied by unit cost | Cash tied up in stock |
+| Reorder point | Average daily usage multiplied by lead time days, plus safety stock | When to place an order |
+| Days of supply | Units on hand divided by average daily usage | How long stock will last |
+| Inventory turnover | Cost of goods sold divided by average inventory value | How fast stock sells |
+| Sell-through rate | Units sold divided by units received in the period | How well new stock moves |
+| Dead stock | Items with no sales in a set period, such as 90 days | Cash to recover |
+
+## Set up the data
+
+Good dashboards come from good structure. Build two tables, each formatted with **Ctrl+T**:
+
+- **Items:** SKU, description, category, supplier, unit cost, lead time in days, safety stock
+- **Transactions:** date, SKU, type (receipt, sale, adjustment) and quantity, with sales as negative numbers
+
+From these, a calculation sheet works out stock and usage per SKU. Keep the dashboard on its own sheet with no raw data on it.
+
+::pair Avoid: One giant sheet where people overwrite stock counts by hand. | Prefer: An item list plus a transaction log, with stock on hand always calculated.
+
+### The formulas you need
+
+Assuming your tables are called Items and Trans:
+
+- **Stock on hand:** =SUMIFS(Trans[Qty], Trans[SKU], [@SKU])
+- **Units sold in the last 90 days:** =-SUMIFS(Trans[Qty], Trans[SKU], [@SKU], Trans[Type], "Sale", Trans[Date], ">="&TODAY()-90)
+- **Average daily usage:** units sold in the last 90 days divided by 90
+- **Reorder point:** =[@AvgDailyUsage]*[@LeadTimeDays]+[@SafetyStock]
+- **Reorder flag:** =IF([@OnHand]<=[@ReorderPoint], "Reorder", "")
+- **Days of supply:** =IFERROR([@OnHand]/[@AvgDailyUsage], "No sales")
+- **Last sale date:** =MAXIFS(Trans[Date], Trans[SKU], [@SKU], Trans[Type], "Sale")
+
+XLOOKUP pulls supplier and cost details into other sheets. If you are new to it, our guide to [XLOOKUP vs VLOOKUP](/blog/xlookup-vs-vlookup) explains the syntax.
+
+> Safety stock is a judgment call. Start with a simple rule, such as a few days of average usage for each item, and adjust it for items with long or unreliable lead times.
+
+::image /photos/inventory-dashboard-excel.webp | The dashboard turns shelves of stock into a short reorder list and a dead-stock list
+
+## Lay out the dashboard
+
+A good layout for one screen:
+
+1. **Top row: four KPI cards.** Inventory value, items to reorder, dead stock value and average days of supply.
+2. **Left: reorder list.** A filtered table of SKUs where the reorder flag is set, sorted by days of supply.
+3. **Right: inventory value by category.** A bar chart, sorted largest first.
+4. **Bottom: slow movers.** Items with no sale in 90 days and their value.
+
+::bars Inventory value by category, $000 (illustrative) | Accessories 42 | Apparel 118* | Footwear 76 | Home goods 31
+
+Use conditional formatting to color reorder rows and days of supply under a threshold. Keep colors to one accent and gray, as explained in our guide to [dashboard color best practice](/blog/dashboard-colour-best-practice). For layouts from other areas of the business, see [Excel dashboard examples for small businesses](/blog/excel-dashboard-examples-small-business).
+
+## Keep it up to date automatically
+
+Most small businesses get sales and stock data from Shopify, Square, QuickBooks or a warehouse system as CSV exports. Instead of pasting them in every week:
+
+1. Save each export into one folder.
+2. Use **Data > Get Data > From File > From Folder** in Power Query to combine them.
+3. Clean the columns once (dates, SKUs, quantities) and load the result to the Transactions table.
+4. Next week, drop the new file in the folder and click **Refresh All**.
+
+Our guide to [automating monthly reports with Power Query](/blog/automate-monthly-reports-power-query) walks through this in more detail.
+
+### When to move beyond Excel
+
+Excel handles inventory dashboards well for hundreds or a few thousand SKUs. Consider Power BI or a dedicated inventory system when you have several locations, need real-time stock, or many people need different views. Until then, a clean Excel dashboard is fast, cheap and easy to change.
+
+Whichever tool you use, schedule a regular physical count. Even a good dashboard drifts from reality when damaged goods, returns and miscounts are not recorded. Cycle counting a few categories each week is easier than one large annual count, and each correction becomes an adjustment row in the transaction log so the history stays complete.
+
+## Get an inventory dashboard built
+
+Hashtarg designs Excel inventory and operations dashboards for US small businesses, connected to your existing exports and ready to refresh. See our [Excel dashboard design service](/data-analysis-excel/dashboard-design) and [Excel data analysis](/data-analysis-excel), or [request a quote](/get-a-quote?service=Excel).`,
+    faq: ['Can I track inventory in Excel? | Yes. For a small business with hundreds or a few thousand SKUs, an item table, a transaction log and a dashboard sheet work well, especially when refreshed with Power Query.', 'How do I calculate a reorder point in Excel? | Multiply average daily usage by supplier lead time in days and add safety stock, then flag items where stock on hand is at or below that number.', 'What KPIs should an inventory dashboard include? | Inventory value, items to reorder, days of supply, inventory turnover, sell-through rate and dead stock value.', 'When should I switch from Excel to inventory software? | When you have several locations, need real-time stock levels, or many users are updating stock at the same time.'],
+  },
+  {
+    slug: 'marketing-dashboard-power-bi', t: 'Marketing dashboard in Power BI: GA4, ad spend and CRM in one view', c: 'Power BI', d: '2026-12-31', art: 'visuals', svc: 'Power BI', img: '/photos/marketing-dashboard-power-bi.webp', alt: 'Marketing analytics screen showing click-through rate, cost per conversion and quality score tiles',
+    s: 'Build a marketing dashboard in Power BI that combines GA4, Google Ads, Meta ads and CRM data, with the KPIs, data model and layout US marketing teams need.',
+    key: ['A marketing dashboard should connect spend to pipeline and revenue, not just clicks.', 'GA4, ad platforms and the CRM each define conversions differently, so agree definitions first.', 'Use a shared date table and a channel mapping table to join the sources.', 'Lead with cost per lead, cost per opportunity and revenue by channel, then add detail pages.', 'Automate refresh so the dashboard is trusted every Monday morning.'],
+    body: `Most US marketing teams have data in at least four places: Google Analytics 4, Google Ads, Meta Ads Manager and a CRM such as HubSpot or Salesforce. Each tool has its own dashboard and its own idea of a conversion. A marketing dashboard in Power BI brings them together so you can answer the question leadership actually asks: what are we getting for our marketing spend?
+
+## What a marketing dashboard should answer
+
+Before you connect anything, agree the questions:
+
+1. How much did we spend by channel and campaign?
+2. How many leads, opportunities and customers did each channel produce?
+3. What did each lead and each customer cost?
+4. Which channels produce revenue, not just traffic?
+5. What changed this week or month, and why?
+
+### The core marketing KPIs
+
+| KPI | Calculation | Source |
+| Spend | Sum of cost | Google Ads, Meta, LinkedIn exports |
+| Sessions and engaged sessions | From analytics | GA4 |
+| Conversion rate | Conversions divided by sessions | GA4 |
+| Leads | New contacts that meet your lead definition | CRM |
+| Cost per lead (CPL) | Spend divided by leads | Ads plus CRM |
+| Cost per opportunity | Spend divided by new opportunities | Ads plus CRM |
+| Customer acquisition cost (CAC) | Sales and marketing cost divided by new customers | Finance plus CRM |
+| Pipeline and revenue by source | Sum of opportunity value by original source | CRM |
+| Return on ad spend (ROAS) | Attributed revenue divided by ad spend | Ads or CRM |
+
+## Getting the data into Power BI
+
+### GA4
+
+There are three common routes. Power BI has a Google Analytics connector, though many teams find it limited for GA4. GA4 can export event data to Google BigQuery, which Power BI connects to directly; this is the most flexible route for larger sites. Third-party connectors also load GA4 data into Power BI or a database on a schedule. Choose based on data volume and budget.
+
+### Ad platforms
+
+Google Ads, Meta and LinkedIn data usually arrive through a third-party connector or a scheduled export to a folder, SharePoint or a database. A daily table of date, campaign, impressions, clicks, spend and platform conversions is enough for most dashboards.
+
+### CRM
+
+Power BI has connectors for Salesforce and Dynamics 365, and HubSpot data can be loaded through its API, a connector or a data warehouse sync. You need contacts or leads with create date and original source, and opportunities or deals with stage, amount and close date.
+
+### Build a simple data model
+
+The data model is what makes the dashboard trustworthy.
+
+- **Date table:** one shared calendar that every fact table relates to.
+- **Channel mapping table:** maps UTM source and medium values, ad platforms and CRM source values to one list of channels such as Paid Search, Paid Social, Organic, Email and Referral.
+- **Fact tables:** ad spend by day and campaign, GA4 sessions and conversions by day and channel, CRM leads and opportunities.
+
+::pair Avoid: Comparing platform-reported conversions from Google and Meta side by side as if they were the same thing. | Prefer: Counting leads and revenue in the CRM, and using platform conversions only to optimize within each platform.
+
+> Attribution is never perfect. Pick one clear rule, such as first-touch source in the CRM, write it on the dashboard and use it consistently.
+
+## Lay out the dashboard
+
+### Page 1: Executive summary
+
+- KPI cards for spend, leads, CPL, opportunities and pipeline for the month, each with the change versus last month
+- A clustered bar chart of spend and pipeline by channel
+- A line chart of weekly leads against target
+- A short text box with the main insight
+
+::bars Cost per lead by channel, $ (illustrative) | Paid search 85 | Paid social 62* | Webinars 48 | Trade shows 210
+
+### Page 2: Channel and campaign detail
+
+A matrix by channel and campaign with spend, clicks, leads, CPL and opportunities, with conditional formatting on CPL.
+
+### Page 3: Website and content
+
+GA4 sessions, engagement and conversion rate by landing page and source, so the content team can see which pages turn visitors into leads.
+
+::image /photos/marketing-dashboard-power-bi.webp | Detail pages can carry platform metrics; the first page should show cost per lead and pipeline
+
+For more layout ideas, see [Power BI dashboard examples by department](/blog/power-bi-dashboard-examples-by-department) and [Power BI visuals executives actually read](/blog/power-bi-visuals-executives-read).
+
+## Refresh and governance
+
+- Schedule refresh in the Power BI service, at least daily for spend and leads.
+- Use a gateway for on-premises or file sources if needed.
+- Keep the channel mapping table in a shared location that marketing ops can update.
+- Show a "data as of" date on every page.
+
+If the report becomes slow as data grows, our guide to [fixing a slow Power BI report](/blog/power-bi-report-slow-fix) covers the usual causes.
+
+## Presenting marketing results
+
+A dashboard is the source; leadership often still wants a short monthly update. Pull the summary page into a few slides with one message per slide. Our [marketing KPI examples](/blog/kpi-examples-small-business) can help you choose what to show.
+
+## Get a marketing dashboard built
+
+Hashtarg builds Power BI marketing dashboards for US companies that connect GA4, ad platforms and CRM data into one trusted view. See our [Power BI data analysis service](/data-analysis-power-bi) or [request a quote](/get-a-quote?service=Power%20BI) and we will reply within one business day.`,
+    faq: ['Can Power BI connect to GA4? | Yes. Common routes are the Google Analytics connector, the GA4 export to BigQuery with Power BI connected to BigQuery, or a third-party connector. BigQuery is the most flexible for larger sites.', 'How do I combine ad data and CRM data in Power BI? | Load each source as its own table, relate them through a shared date table and a channel mapping table, and count leads and revenue from the CRM.', 'What KPIs belong on a marketing dashboard? | Spend, leads, cost per lead, opportunities, cost per opportunity, pipeline and revenue by channel, plus conversion rate from GA4.', 'Why do Google Ads and my CRM show different conversions? | They count different things and use different attribution windows. Use CRM counts for business results and platform data for in-platform optimization.'],
+  },
+  {
+    slug: 'hr-dashboard-power-bi', t: 'HR dashboard in Power BI: metrics, design and privacy', c: 'Power BI', d: '2026-12-31', art: 'visuals', svc: 'Power BI', img: '/photos/hr-dashboard-power-bi.webp', alt: 'Overhead view of a team around a wooden table with laptops, tablets and notebooks',
+    s: 'Build an HR dashboard in Power BI: the people metrics to track, the formulas for turnover and time to fill, a clear layout, and how to protect employee data.',
+    key: ['An HR dashboard should cover headcount, hiring, turnover, absence and cost, in that order of priority.', 'Define each metric in writing, especially turnover, before building visuals.', 'Track headcount over time with a snapshot or an effective-date model, not just a current list.', 'Use row-level security and hide groups so small that individuals could be identified.', 'Pair the numbers with a short commentary so leaders know what to do.'],
+    body: `People are the biggest cost for most US businesses, yet HR data often lives in a payroll system, an applicant tracking system and a few spreadsheets that nobody combines. An HR dashboard in Power BI gives leadership a clear, regular view of headcount, hiring and retention. This guide covers the metrics, the data model, the design and the privacy controls you need.
+
+## The HR metrics that matter
+
+| Metric | Common calculation | Question it answers |
+| Headcount | Active employees on a date | How big is the team? |
+| FTE | Sum of scheduled hours divided by full-time hours | What capacity do we have? |
+| New hires | Employees with a start date in the period | Are we growing as planned? |
+| Turnover rate | Separations in the period divided by average headcount | Are we losing people? |
+| Voluntary turnover | Voluntary separations divided by average headcount | Are people choosing to leave? |
+| First-year turnover | Leavers with under 12 months of tenure divided by hires | Is onboarding working? |
+| Time to fill | Days from requisition opened to offer accepted | How fast do we hire? |
+| Absence rate | Unplanned absence hours divided by scheduled hours | Is absence a problem? |
+| Labor cost | Salary, overtime, benefits and taxes | What do people cost? |
+
+Definitions vary between companies. Write yours down, agree them with HR and finance, and show them on the dashboard or in a tooltip.
+
+> This article is general information. Employment data is sensitive and may be covered by federal and state rules. Check your obligations with HR, legal or compliance professionals before sharing people data.
+
+## The data you need
+
+- **Employee table:** employee ID, department, location, job level, manager, hire date, termination date, termination reason (voluntary or involuntary), employment type.
+- **Recruiting table:** requisition ID, department, open date, offer date, start date, source.
+- **Time and absence:** scheduled and absence hours by employee and period.
+- **Payroll summary:** cost by department and month, preferably aggregated.
+
+Most HR and payroll systems used in the US can export these, and some have APIs or connectors. Use the employee ID, not names, as the key between tables, and keep department and location values consistent so the same team is not split across two spellings.
+
+### Build headcount over time correctly
+
+The most common mistake in HR dashboards is using a current employee list to show trends. It only tells you who is here today. To show headcount by month you need either:
+
+1. **Monthly snapshots** of active employees, appended each month, or
+2. **An effective-date model**, where a DAX measure counts employees whose hire date is on or before the date and whose termination date is blank or after it.
+
+The second method lets you see headcount on any date from one table. With a proper date table, the measure is short and reliable, and it is the basis for average headcount and turnover.
+
+::pair Avoid: Calculating turnover from a current employee list, which hides everyone who has left. | Prefer: Using hire and termination dates with a date table so headcount and turnover work for any period.
+
+## Design the dashboard
+
+### Page 1: People overview
+
+- KPI cards: headcount, net change this quarter, turnover rate (rolling 12 months), open roles
+- Line chart: headcount by month for the last 24 months
+- Bar chart: headcount by department, sorted
+- Short commentary box
+
+::bars Rolling 12-month turnover by department, % (illustrative) | Operations 22* | Sales 18 | Finance 9 | Engineering 11
+
+### Page 2: Hiring
+
+Open requisitions by department, time to fill by role family, hires by source and offer acceptance rate.
+
+### Page 3: Retention
+
+Voluntary vs involuntary turnover, first-year turnover, and leavers by tenure band. Show tenure bands rather than individual names.
+
+::image /photos/hr-dashboard-power-bi.webp | An HR dashboard helps leaders plan teams; it should never expose individual records to the wrong people
+
+For more department examples, see [Power BI dashboard examples by department](/blog/power-bi-dashboard-examples-by-department). For visual choices, our guide to [choosing the right chart](/blog/choose-the-right-chart) applies here too.
+
+## Protect employee data
+
+HR dashboards need stronger controls than most reports.
+
+- **Row-level security (RLS):** managers see only their own team; HR sees everyone. Define roles in Power BI Desktop and assign people or groups in the service.
+- **Minimum group size:** hide or combine groups with very few people so nobody can work out an individual's pay, absence or reason for leaving.
+- **Aggregate pay data:** show cost by department, not salaries by person, unless the audience genuinely needs it.
+- **Limit export:** turn off export of underlying data for sensitive reports.
+- **Separate workspaces:** keep HR content in a workspace with tightly controlled access.
+
+## Presenting HR data to leadership
+
+Leaders want to know what is happening and what to do about it. A good monthly people update has three parts: the headline numbers, the one or two trends that need attention, and the actions planned. Our guide to [presenting bad results to leadership](/blog/present-bad-results-to-leadership) helps when the trend is going the wrong way, and [KPI examples for small businesses](/blog/kpi-examples-small-business) lists HR metrics alongside other departments.
+
+## Get an HR dashboard built
+
+Hashtarg designs secure Power BI HR dashboards for US organizations, with agreed metric definitions, row-level security and a layout leaders can read in two minutes. See our [Power BI data analysis service](/data-analysis-power-bi) or [book a call](/book) to discuss your HR data.`,
+    faq: ['What should an HR dashboard include? | Headcount and FTE, new hires, turnover rate (total and voluntary), first-year turnover, time to fill, absence rate and labor cost by department.', 'How do I calculate turnover rate in Power BI? | Divide separations in the period by average headcount for the same period. Use hire and termination dates with a date table so the measure works for any time range.', 'How do I keep HR data secure in Power BI? | Use row-level security, restrict workspace access, hide very small groups, aggregate pay data and turn off export of underlying data where appropriate.', 'Can Power BI connect to my HR system? | Many HR and payroll systems offer exports, APIs or connectors. Where none exist, scheduled CSV exports to SharePoint or a folder work well.'],
+  },
+  {
+    slug: 'kpi-examples-small-business', t: 'KPI examples for small businesses by department (2027 guide)', c: 'Data', d: '2026-12-31', art: 'rule', svc: 'Data to deck', img: '/photos/kpi-examples-small-business.webp', alt: 'Laptop on a glass desk showing a dashboard with area charts and KPI figures',
+    s: 'KPI examples for small businesses by department: finance, sales, marketing, operations, customer service and HR, with simple formulas and tips on choosing them.',
+    key: ['Pick 5 to 7 company-level KPIs and 3 to 5 per department; more than that rarely gets used.', 'Every KPI needs a definition, an owner, a target and a review rhythm.', 'Mix leading indicators (pipeline, leads) with lagging ones (revenue, profit).', 'Cash and gross margin matter more to most small businesses than vanity metrics.', 'Put the KPIs on one page and review them at the same meeting every month.'],
+    body: `Key performance indicators (KPIs) are the handful of numbers that tell you whether a business is on track. For small businesses in the US, the hard part is not finding KPIs but choosing a short list that people will actually look at and act on. This guide gives KPI examples by department, with simple formulas, and explains how to turn them into a monthly report.
+
+## What makes a good KPI
+
+A good KPI is:
+
+- **Tied to a goal.** If it moves, someone knows whether that is good or bad.
+- **Clearly defined.** Everyone calculates it the same way.
+- **Owned.** One person is responsible for it.
+- **Timely.** Available soon enough to act on.
+- **Few in number.** Five to seven at company level is plenty.
+
+::pair Avoid: A dashboard with 40 metrics that nobody can summarize. | Prefer: Six company KPIs on one page, each with a target, a trend and an owner.
+
+## KPI examples by department
+
+The lists below are starting points. Pick the few that match your goals for the year and leave the rest out.
+
+### Finance KPIs
+
+| KPI | Formula |
+| Revenue growth | (This period revenue minus prior period revenue) divided by prior period revenue |
+| Gross margin | (Revenue minus cost of goods sold) divided by revenue |
+| Net profit margin | Net income divided by revenue |
+| Operating cash flow | Cash from operations for the period |
+| Cash runway | Cash balance divided by average monthly net burn |
+| Days sales outstanding (DSO) | Accounts receivable divided by revenue, multiplied by days in the period |
+| Budget variance | Actual minus budget, in dollars and percent |
+
+> These are general business definitions, not accounting or tax advice. Your CPA may define some measures differently for your financial statements.
+
+### Sales KPIs
+
+- **New revenue or bookings** by month and by rep
+- **Pipeline value** and **pipeline coverage** (pipeline divided by target)
+- **Win rate:** deals won divided by deals closed (won plus lost)
+- **Average deal size:** revenue won divided by deals won
+- **Sales cycle length:** average days from opportunity created to closed won
+- **Customer retention rate** for repeat-purchase businesses
+
+### Marketing KPIs
+
+- **Leads** and **qualified leads** by channel
+- **Cost per lead:** marketing spend divided by leads
+- **Customer acquisition cost (CAC):** sales and marketing cost divided by new customers
+- **Website conversion rate:** conversions divided by sessions
+- **Return on ad spend:** attributed revenue divided by ad spend
+
+Our [marketing dashboard in Power BI](/blog/marketing-dashboard-power-bi) guide shows how to bring these together.
+
+### Operations KPIs
+
+- **On-time delivery rate:** orders delivered on or before the promised date divided by all orders
+- **Order fulfillment time:** average days from order to shipment
+- **Inventory turnover:** cost of goods sold divided by average inventory value
+- **Stockout rate:** items out of stock divided by active items
+- **Capacity utilization:** actual output divided by maximum possible output
+
+See the [inventory dashboard in Excel](/blog/inventory-dashboard-excel) for formulas.
+
+### Customer service KPIs
+
+- **First response time** and **resolution time**
+- **Customer satisfaction (CSAT):** share of satisfied responses in a post-interaction survey
+- **Net Promoter Score (NPS):** percent promoters minus percent detractors
+- **Repeat contact rate:** tickets from customers who contacted you about the same issue before
+
+### HR KPIs
+
+- **Headcount** and **FTE**
+- **Turnover rate:** separations divided by average headcount
+- **Time to fill** open roles
+- **Revenue per employee:** revenue divided by average headcount
+- **Absence rate**
+
+More detail is in our [HR dashboard in Power BI](/blog/hr-dashboard-power-bi) guide.
+
+::image /photos/kpi-examples-small-business.webp | A one-page KPI dashboard keeps the monthly meeting focused on a few numbers
+
+## Choosing your top company KPIs
+
+Most small businesses do well with a short list like this:
+
+1. Revenue vs target
+2. Gross margin
+3. Cash balance and runway
+4. New customers or bookings
+5. Customer retention or repeat rate
+6. One operational measure that matters most in your industry
+
+::bars How many KPIs a monthly leadership page can carry (illustrative) | 3 KPIs 60 | 6 KPIs 95* | 12 KPIs 70 | 30 KPIs 25
+
+The chart is illustrative, showing the common pattern rather than measured results: too few KPIs miss important signals, and too many are ignored.
+
+## Turning KPIs into a monthly report
+
+- Put all company KPIs on one page, each with actual, target, prior period and a small trend line.
+- Use one color to flag what is off target; keep everything else neutral.
+- Add two or three sentences of commentary: what changed and what you will do.
+- Keep department detail on separate pages.
+
+Our guide to the [one-page monthly report](/blog/one-page-monthly-report) walks through the build.
+
+Set a review rhythm and keep it. A short monthly meeting where each owner explains their number, the reason it moved and the next action does more than any dashboard design. Revisit the KPI list once a year: retire measures nobody uses and add one for any new goal. If a KPI has been green for twelve months and nobody discusses it, it may belong on a department page rather than the company page.
+
+Finally, keep the definitions in one place, such as a short glossary tab in the workbook. When a new manager joins or a number looks odd, the definition settles the question quickly.
+
+## Get your KPIs into one clear report
+
+Hashtarg turns raw business data into KPI dashboards and monthly leadership decks for US small and mid-size businesses. See our [raw data to boardroom deck service](/raw-data-to-boardroom-deck) and [Excel dashboard design](/data-analysis-excel/dashboard-design), or [request a quote](/get-a-quote?service=Data%20to%20deck).`,
+    faq: ['How many KPIs should a small business track? | Five to seven company-level KPIs is usually enough, with three to five more for each department. More than that is rarely reviewed or acted on.', 'What is the most important KPI for a small business? | It depends on the business, but cash, gross margin and revenue against target matter to almost every small company.', 'What is the difference between a KPI and a metric? | A metric is any number you measure. A KPI is a metric tied to a key goal, with a target and an owner, that you review regularly.', 'Where should I track small business KPIs? | Excel works well for most small businesses. Power BI suits companies with several data sources or many people who need access.'],
+  },
+  {
+    slug: 'client-portal-vs-crm', t: 'Client portal vs CRM: what is the difference and which you need', c: 'Web portals', d: '2026-12-31', art: 'tools', svc: 'Web portals', img: '/photos/client-portal-vs-crm.webp', alt: 'Two business people shaking hands across a table in an office, faces out of frame',
+    s: 'Client portal vs CRM explained: what each does, who uses it, how they work together and how US service businesses decide which one to build or buy first.',
+    key: ['A CRM is an internal tool for your team to manage leads, deals and customer history.', 'A client portal is an external, secure website where your clients log in to see files, status and reports.', 'Most service businesses eventually need both, connected so data flows from the CRM to the portal.', 'Choose a CRM first if your problem is winning and tracking clients; a portal first if it is serving them.', 'Security, roles and a clean client experience matter more in a portal than feature count.'],
+    body: `US service businesses, from CPA firms and agencies to property managers and consultancies, often hear two terms used as if they were the same: CRM and client portal. They are not. One is for your team; the other is for your clients. Understanding the difference saves you from buying the wrong software or building something nobody uses.
+
+## Client portal vs CRM in one sentence
+
+A **CRM (customer relationship management system)** helps your team track and manage relationships with prospects and clients. A **client portal** is a secure, branded website where your clients log in to see their information, share files and track progress.
+
+### Side-by-side comparison
+
+| Aspect | CRM | Client portal |
+| Main users | Your sales, account and service teams | Your clients |
+| Purpose | Manage leads, deals, contacts and activity | Give clients secure self-service access |
+| Typical features | Pipeline, contacts, email tracking, tasks, reporting | Login, file sharing, project status, invoices, reports, messages |
+| Data direction | Internal records of every interaction | A filtered view of what each client may see |
+| Examples of use | Forecasting sales, assigning follow-ups | Downloading tax documents, approving deliverables |
+| Biggest risk | Poor adoption by your team | Showing one client another client's data |
+
+## What a CRM does
+
+A CRM is the system of record for customer relationships. Popular options in the US include Salesforce, HubSpot, Zoho CRM, Pipedrive and Microsoft Dynamics 365. A CRM typically:
+
+- Stores contacts, companies and their history
+- Tracks leads and deals through a sales pipeline
+- Logs emails, calls and meetings
+- Assigns tasks and reminders to your team
+- Reports on pipeline, win rates and revenue
+
+Clients never log in to your CRM. It is built for internal use, and its value depends on your team entering activity consistently. A CRM that is only half updated gives a misleading pipeline, so adoption, training and a simple process matter as much as the software you choose.
+
+## What a client portal does
+
+A client portal is the front door your clients use. It typically includes:
+
+- **Secure login** with roles, so each client sees only their own data
+- **Document exchange** for contracts, statements, tax forms or deliverables
+- **Project or case status** so clients do not need to email for updates
+- **Reports and dashboards**, such as monthly performance or financial summaries
+- **Invoices and payments**
+- **Messages and approvals**
+
+For a deeper overview, see [what is a client portal](/blog/what-is-a-client-portal) and our example for [client portals for CPA firms](/blog/client-portal-for-cpa-firms).
+
+::image /photos/client-portal-vs-crm.webp | A CRM helps you win and manage the client; a portal improves the experience of working with you
+
+## How they work together
+
+In a well-run business, the CRM and the portal are connected. When a deal closes in the CRM, a portal account is created. When a project status changes, the portal updates. When a client uploads a document, it is linked to their record in the CRM.
+
+::pair Avoid: Giving clients a login to an internal tool, or emailing sensitive files as attachments. | Prefer: A dedicated portal that shows each client a safe, filtered view of data kept in your CRM and other systems.
+
+> Some CRMs offer a basic customer portal add-on. It can be a good start, but it is often limited in branding, layout and the reports you can show.
+
+## Which do you need first?
+
+::bars Hours a month spent answering client status emails (illustrative) | Email only 20* | Shared folder 12 | Client portal 4
+
+Ask what is costing you the most today:
+
+- **Leads slipping through the cracks, no pipeline view, follow-ups missed:** start with a CRM.
+- **Clients emailing for updates, files scattered across email, a dated client experience:** start with a client portal.
+- **Both:** pick a CRM you will keep for years, then build a portal that reads from it.
+
+### Buy or build a client portal?
+
+Off-the-shelf portals are quick to set up and suit standard needs such as file sharing. A custom portal makes sense when:
+
+- You want to show clients interactive reports or dashboards from your own data
+- Your workflow is specific to your industry
+- Branding and client experience are part of how you win business
+- You need to connect several systems, such as a CRM, accounting and project management
+
+For reporting-heavy portals, our comparison of a [web portal vs Power BI](/blog/web-portal-vs-power-bi) explains when to embed dashboards and when to build pages.
+
+### Security essentials for any portal
+
+- Role-based access so each client sees only their own records
+- Multi-factor authentication for logins
+- Encryption in transit and at rest
+- Audit logs of who viewed or downloaded what
+- Clear data retention rules
+
+Plan the client experience as carefully as the security. A portal that is confusing to use will be ignored, and clients will go back to email. Keep the home page simple: what is new, what needs their action and where their documents are.
+
+If you handle regulated data such as health or tax information, check your obligations with a compliance professional before choosing a platform.
+
+## Get a client portal built
+
+Hashtarg builds custom client portals for US service businesses, with secure logins, dashboards, document exchange and integration with your CRM. See our [custom web portal service](/custom-web-portals) and [portfolio](/portfolio), or [request a quote](/get-a-quote?service=Web%20portals).`,
+    faq: ['Is a client portal the same as a CRM? | No. A CRM is an internal tool your team uses to manage leads and clients. A client portal is a secure website your clients log in to for files, status and reports.', 'Can a CRM have a client portal? | Some CRMs offer portal add-ons with basic features. Businesses that want branded dashboards, custom workflows or several connected systems often build a dedicated portal.', 'Do small businesses need a client portal? | Service businesses that exchange documents, share reports or field frequent status questions usually benefit, because a portal saves time and improves the client experience.', 'Should I buy a CRM or a client portal first? | Start with a CRM if winning and tracking clients is the problem. Start with a portal if serving existing clients is where time is lost.'],
+  },
+  {
+    slug: 'data-visualization-best-practices', t: 'Data visualization best practices for business reports (2027)', c: 'Data', d: '2026-12-31', art: 'visuals', svc: 'Data to deck', img: '/photos/data-visualization-best-practices.webp', alt: 'Printed charts and graphs on a dark desk beside a laptop, with a hand writing in a notebook',
+    s: 'Data visualization best practices for business reports: pick the right chart, write message titles, use color with purpose and design for decisions, not looks.',
+    key: ['Start with the message, then choose the chart that shows it most simply.', 'Write chart titles that state the finding, not just the topic.', 'Use one highlight color and gray for everything else.', 'Start bar chart axes at zero and label data directly instead of relying on legends.', 'Check charts for accessibility: contrast, color blindness and readable text sizes.'],
+    body: `Most business reports do not fail because the data is wrong. They fail because the reader cannot see what matters. Good data visualization fixes that. Whether you work in Excel, Power BI, PowerPoint or Google Slides, the same best practices apply. This guide covers the principles that make business charts clear, honest and persuasive.
+
+## Plan the chart
+
+### 1. Start with the message
+
+Before opening any tool, write one sentence that says what the chart should show. For example: "Online sales overtook in-store sales in October." That sentence decides the chart type, the highlight and the title.
+
+::pair Avoid: Making a chart of everything in the table and hoping a pattern appears. | Prefer: Writing the finding first, then building only the chart that proves it.
+
+### 2. Choose the simplest chart that works
+
+| What you want to show | Best chart | Avoid |
+| Change over time | Line chart | Pie chart, 3D column |
+| Comparison across categories | Bar chart, sorted | Unsorted columns, radar |
+| Part of a whole (few parts) | Stacked bar or a simple pie with 2 to 4 slices | Pie with 10 slices |
+| Actual vs target | Bar with target marker, bullet chart | Gauge with many colors |
+| Relationship between two measures | Scatter plot | Dual-axis line chart without care |
+| Contribution to a change | Waterfall chart | Several separate bar charts |
+
+Horizontal bar charts are underrated. They fit long category names and are easy to read. For more detail, see [how to choose the right chart](/blog/choose-the-right-chart).
+
+### 3. Write titles that say something
+
+A topic title like "Revenue by region" makes the reader do the work. A message title like "West region drove 60% of growth this quarter" tells them what to see. This is one of the habits of consulting-style slides and it works just as well on dashboards. A good test: if someone reads only the titles of your report, do they get the story?
+
+## Design it clearly
+
+### 4. Use color with purpose
+
+- **One highlight color** for the data point that carries the message
+- **Gray** for context and everything else
+- **Consistent meaning:** if blue is "this year" on one chart, it is "this year" everywhere
+- **Red and green sparingly**, and never as the only way to show good or bad, because red-green color blindness is common
+
+Our guide to [dashboard color best practice](/blog/dashboard-colour-best-practice) goes deeper.
+
+::bars Sales by channel, $000 (illustrative) | Retail 420 | Wholesale 310 | Online 560* | Marketplace 140
+
+The chart above is a simple example of the principle: one highlighted bar, the rest neutral, so the eye goes straight to the point.
+
+### 5. Keep charts honest
+
+- **Start bar and column axes at zero.** Bars encode length, so a cut axis exaggerates differences. Line charts can use a tighter range when the change is what matters, but label the axis clearly.
+- **Use consistent scales** across small multiples so readers can compare.
+- **Avoid 3D effects**, which distort size.
+- **Show the time period and source** under the chart.
+- **Label estimates and forecasts** so nobody mistakes them for actuals.
+
+> If a chart could mislead a reader who only glances at it, fix the chart, even if every number is technically correct.
+
+::image /photos/data-visualization-best-practices.webp | Simple, well-labeled charts are faster to read than decorated ones
+
+### 6. Remove clutter
+
+Every element should earn its place. Remove or lighten:
+
+- Heavy gridlines (use light gray or none)
+- Chart borders and background fills
+- Legends, when you can label the lines or bars directly
+- Decimal places nobody needs
+- Duplicate labels and axis titles that state the obvious
+
+## Fit the reader and the setting
+
+### 7. Design for the reader and the setting
+
+A chart on a printed board pack, a laptop dashboard and a conference screen all need different treatment.
+
+- **Slides:** one chart and one message per slide, large text, fewer data points. See our guide to [turning Excel data into PowerPoint](/blog/turn-excel-data-into-powerpoint).
+- **Dashboards:** the most important number top left, filters to the side, details below. See [Power BI visuals executives actually read](/blog/power-bi-visuals-executives-read).
+- **Printed reports:** more detail is fine, but keep titles and highlights consistent.
+
+### 8. Make charts accessible
+
+- Text large enough to read: on slides, labels of at least about 18 points are a sensible minimum
+- Strong contrast between text and background
+- Patterns or direct labels as well as color
+- Alt text for charts in documents and web pages that describes the key finding
+
+## A quick checklist before you share
+
+1. Does the title state the finding?
+2. Is this the simplest chart type for the message?
+3. Is there one clear highlight?
+4. Do bar axes start at zero?
+5. Is clutter removed and are labels direct?
+6. Are the period, units and source shown?
+7. Would it still make sense in grayscale?
+
+Build these checks into a shared template. When every report uses the same fonts, colors, chart styles and title format, readers learn where to look, and your team spends less time formatting and more time on the analysis. A template also makes it easier to keep standards when several people contribute to one report.
+
+## Get charts and reports that people read
+
+Hashtarg turns raw data and spreadsheets into clear dashboards and boardroom-ready decks for US companies. See our [raw data to boardroom deck service](/raw-data-to-boardroom-deck) and [Power BI data analysis](/data-analysis-power-bi), or [request a quote](/get-a-quote?service=Data%20to%20deck).`,
+    faq: ['What are the basic rules of data visualization? | State the message first, choose the simplest chart, write a title that says the finding, use one highlight color, start bar axes at zero and remove clutter.', 'Which chart is best for showing change over time? | A line chart is usually best for trends over time. Use a column chart when there are only a few periods to compare.', 'Should I use pie charts in business reports? | Only for a part-to-whole view with two to four slices. For more categories, a sorted bar chart is easier to read.', 'How do I make charts accessible? | Use strong contrast, readable text sizes, direct labels or patterns as well as color, and add alt text that states the key finding.'],
+  },
+  {
+    slug: 'budget-spreadsheet-2027', t: 'How to make a budget spreadsheet for 2027 in Excel and Google Sheets', c: 'Excel', d: '2026-12-31', art: 'tools', svc: 'Excel', img: '/photos/budget-spreadsheet-2027.webp', alt: 'Desk with a calculator, ring binders, a notebook, a pencil and reading glasses ready for budgeting',
+    s: 'How to make a budget spreadsheet for 2027 in Excel or Google Sheets, step by step: a transactions log, categories, SUMIFS formulas, a monthly view and charts.',
+    key: ['A good budget spreadsheet has three tabs: transactions, categories and a monthly summary.', 'Log every transaction once and let SUMIFS do the totals, so you never retype numbers.', 'A month key column such as 2027-01 makes monthly reports simple in Excel and Google Sheets.', 'Conditional formatting shows overspending at a glance without extra work.', 'The same structure scales from a household budget to a small business budget.'],
+    body: `January is when most Americans sit down to plan their money for the year, and a spreadsheet is still the most flexible way to do it. Budgeting apps come and go, change their pricing or lock your data in. A budget spreadsheet in Excel or Google Sheets is yours, works offline and can grow with you.
+
+This guide shows how to build a budget spreadsheet for 2027 from scratch. The steps work in Microsoft Excel (Microsoft 365, 2021 or later) and in Google Sheets. Where the two differ, we say so.
+
+> This article is general information about building a spreadsheet, not financial advice. For decisions about debt, savings or investments, talk to a qualified financial professional.
+
+## Step 1: Plan three tabs
+
+Before typing a single number, create three sheets and name them:
+
+| Tab | What goes in it | How often you touch it |
+| Transactions | One row per expense or income item | Every week |
+| Categories | Your category list and the monthly budget for each | Once a year, then small tweaks |
+| Summary | Formulas only: budget vs actual by month | Never typed into, only read |
+
+This separation is the single most important design decision. Data goes in one place, settings in another and reports in a third. It is the same rule we use when we build business reporting, and it is why a well-structured file stays usable all year.
+
+## Step 2: Build the transactions log
+
+On the Transactions tab, add these headers in row 1: **Date, Description, Category, Amount, Type, Month**.
+
+1. Enter dates as real dates (for example 1/3/2027), not text.
+2. Record expenses and income as positive numbers and use the Type column (Expense or Income) to tell them apart. Positive numbers make every later formula simpler.
+3. In the Month column, add a helper formula in F2: =TEXT(A2,"yyyy-mm"). This turns 1/3/2027 into 2027-01, which is easy to group by.
+4. In Excel, click any cell in the data and press Ctrl+T (Cmd+T on a Mac) to turn it into a table. Formulas and formatting then extend automatically to new rows. In Google Sheets, either copy the Month formula down or use a single array formula in F2: =ARRAYFORMULA(IF(A2:A="","",TEXT(A2:A,"yyyy-mm"))).
+
+### Add a category dropdown
+
+Typos are the enemy of a budget. "Grocery", "Groceries" and "groceries " are three different categories to a formula. Use a dropdown instead:
+
+- **Excel:** select the Category column, go to Data > Data Validation, choose List and point the source to the category list on your Categories tab.
+- **Google Sheets:** select the column, go to Data > Data validation, add a rule, choose "Dropdown (from a range)" and select the category list.
+
+## Step 3: Set up categories and monthly targets
+
+On the Categories tab, list your categories in column A and the monthly budget in column B. Typical household categories include housing, utilities, groceries, transportation, insurance, debt payments, savings, dining out, subscriptions, health and gifts. Keep the list short enough to use, usually 12 to 20 lines.
+
+A popular starting framework is the 50/30/20 guideline: roughly half of take-home pay for needs, 30 percent for wants and 20 percent for savings and extra debt payments. Treat it as a starting point, not a rule, and adjust to your real costs.
+
+::pair Avoid: Forty tiny categories you stop updating by February. | Prefer: Twelve to twenty clear categories you can fill in within ten minutes a week.
+
+## Step 4: Write the summary formulas
+
+On the Summary tab, put category names in column A (you can reference them with =Categories!A2) and the months of 2027 across row 1 as text keys: 2027-01, 2027-02 and so on through 2027-12.
+
+In B2, enter this formula and fill it across and down:
+
+=SUMIFS(Transactions!$D:$D,Transactions!$C:$C,$A2,Transactions!$F:$F,B$1)
+
+It adds every amount where the category matches the row and the month key matches the column. The dollar signs lock the right parts of the reference so the formula copies correctly. The same formula works in Excel and Google Sheets.
+
+Then add three more columns at the right:
+
+- **Year to date:** =SUM(B2:M2)
+- **Annual budget:** =Categories!B2*12
+- **Remaining:** =O2-N2 (annual budget minus year to date, adjusting to your columns)
+
+For total income per month, use a second SUMIFS on the Type column: =SUMIFS(Transactions!$D:$D,Transactions!$E:$E,"Income",Transactions!$F:$F,B$1). Net cash flow is income minus the sum of expenses for that month.
+
+::bars Example monthly spend by category (illustrative) | Housing 1800 | Groceries 650 | Transportation 420 | Utilities 260 | Dining out 310*
+
+## Step 5: Make overspending visible
+
+Numbers alone are easy to ignore. Add conditional formatting so problems jump out:
+
+1. Select the monthly actuals on the Summary tab.
+2. **Excel:** Home > Conditional Formatting > New Rule > "Use a formula to determine which cells to format". **Google Sheets:** Format > Conditional formatting > "Custom formula is".
+3. Enter =B2>Categories!$B2 and choose a soft red fill. In Google Sheets, references to another sheet inside conditional formatting need INDIRECT, so use =B2>INDIRECT("Categories!B"&ROW()) instead.
+
+Finally, insert a simple chart. A clustered column chart of budget vs actual for the current month, or a line chart of net cash flow across the year, tells you more in five seconds than the whole table. If you are unsure which chart to use, see our guide on [choosing the right chart](/blog/choose-the-right-chart).
+
+::image /photos/budget-spreadsheet-2027.webp | A simple desk setup is all you need to keep a 2027 budget up to date each week
+
+### Habits that keep a budget spreadsheet alive
+
+- **Update weekly, not daily.** Many banks let you download transactions as CSV. Paste them into the Transactions tab once a week and assign categories.
+- **Never type over formulas.** Protect the Summary tab (Review > Protect Sheet in Excel, Data > Protect sheets and ranges in Google Sheets).
+- **Review once a month.** Compare budget vs actual and adjust next month's targets rather than abandoning the plan.
+- **Keep one file per year.** Copy the file in December, clear the transactions and start fresh.
+
+The same logic of budget vs actual is what finance teams use every month. If you want to see how it looks in a business setting, read our guide to [budget vs actual reports in Excel](/blog/budget-vs-actual-report-excel), or go further with a [debt payoff spreadsheet](/blog/debt-payoff-spreadsheet) or a [grocery budget tracker](/blog/grocery-budget-tracker).
+
+## When a template is not enough
+
+A personal budget is a great first project. Businesses, though, quickly outgrow a single file: several bank accounts, departments, a forecast, investors asking for monthly numbers. That is where a professionally built spreadsheet or dashboard pays for itself.
+
+Hashtarg builds custom Excel and Google Sheets models, budget trackers and dashboards for US businesses, with clean structure, protected formulas and charts your team can read. See our [Excel and data analysis service](/data-analysis-excel) or our [dashboard design work](/data-analysis-excel/dashboard-design), and [request a quote](/get-a-quote?service=Excel) for a fixed price.`,
+    faq: ['Is Excel or Google Sheets better for a budget spreadsheet? | Both work well. Google Sheets is free and easy to share with a partner, while Excel offers tables, Power Query for bank imports and stronger offline use. The formulas in this guide work in both.', 'What formula do I use to total spending by category? | Use SUMIFS, for example =SUMIFS(Transactions!D:D,Transactions!C:C,A2,Transactions!F:F,B1), which adds amounts that match both the category and the month.', 'How many budget categories should I have? | Most people do well with 12 to 20 categories. Fewer is easier to maintain, and you can always split a category later.', 'Is this financial advice? | No. This is general information on building a spreadsheet. For personal financial decisions, speak to a qualified financial professional.'],
+  },
+  {
+    slug: 'football-squares-spreadsheet', t: 'How to make a football squares pool sheet in Excel or Google Sheets', c: 'Excel', d: '2026-12-31', art: 'tools', svc: 'Excel', img: '/photos/football-squares-spreadsheet.webp', alt: 'American football lineman in a red uniform and gold helmet crouched at the line of scrimmage',
+    s: 'Make a football squares pool sheet in Excel or Google Sheets for the big game: a 10 by 10 grid, random digits with RANDARRAY and a formula to find each winner.',
+    key: ['A football squares sheet is a 10 by 10 grid with the digits 0 to 9 across the top and down the side.', 'Fill the squares first, then draw random numbers so nobody can pick a favorable square.', 'RANDARRAY with SORTBY in Excel, or SORT in Google Sheets, shuffles the digits in one formula.', 'Freeze the random numbers with paste values so they do not change again.', 'An INDEX and MATCH formula on the last digit of each score finds the winning square.'],
+    body: `Every February, offices, families and friend groups across the United States run a football squares pool for the big game. The classic version is a poster board with a hand-drawn grid. A spreadsheet version is faster, easier to share and does the winner math for you.
+
+This guide shows how to build a football squares sheet in Excel or Google Sheets, step by step, with formulas that randomize the numbers and find the winner each quarter.
+
+> Rules on sports pools differ by state and by workplace. Check your local laws and your employer's policy before running a pool that involves money. This guide covers only the spreadsheet.
+
+## How football squares works
+
+The grid has 100 squares: ten columns for one team and ten rows for the other. People claim squares by writing their names in them. After all 100 squares are taken, the digits 0 to 9 are drawn at random for the top row and again for the side column.
+
+At the end of each quarter, take the last digit of each team's score. If the home team has 17 and the away team has 10, the winning square is where column 7 meets row 0. Common payouts are at the end of each quarter, with a larger share for the final score.
+
+## Step 1: Build the grid
+
+1. Open a new sheet. In A1, type the away team name followed by "(side)" so everyone knows which team the row digits belong to.
+2. In B1, type the home team name and merge B1:K1 (Excel: Home > Merge & Center; Google Sheets: Format > Merge cells).
+3. Row 2, from B2 to K2, will hold the home team digits.
+4. Column A, from A3 to A12, will hold the away team digits.
+5. The 100 squares live in B3:K12.
+
+Format the grid so it reads like the real thing:
+
+- Set all columns B to K to the same width and rows 3 to 12 to the same height so the squares are square.
+- Add all borders (Home > Borders > All Borders in Excel; the borders button in Google Sheets).
+- Center the text and turn on wrap text so longer names fit.
+
+| Range | Purpose |
+| B1 | Home team label |
+| B2:K2 | Random digits for the home team |
+| A3:A12 | Random digits for the away team |
+| B3:K12 | 100 squares for names |
+| N2:Q6 | Score entry and winners by quarter |
+
+## Step 2: Let people claim squares
+
+Share the file and let people type their names into empty squares. Track progress with two quick formulas:
+
+- **Squares taken:** =COUNTA(B3:K12)
+- **Squares left:** =100-COUNTA(B3:K12)
+
+If you collect entries, a small side table with name, number of squares and paid (a checkbox) keeps the admin honest. In Google Sheets use Insert > Checkbox. In current Excel for Microsoft 365, use Insert > Checkbox as well.
+
+To count how many squares one person holds: =COUNTIF(B3:K12,"Jordan").
+
+::pair Avoid: Drawing the numbers before the squares are filled, so early players pick the best digits. | Prefer: Filling all 100 squares first, then drawing the numbers in front of everyone.
+
+## Step 3: Randomize the numbers
+
+Once the grid is full, draw the digits. Both apps can shuffle 0 to 9 in a single formula.
+
+**Excel (Microsoft 365 or 2021 and later):**
+
+- In B2: =TRANSPOSE(SORTBY(SEQUENCE(10,1,0),RANDARRAY(10)))
+- In A3: =SORTBY(SEQUENCE(10,1,0),RANDARRAY(10))
+
+**Google Sheets:**
+
+- In B2: =TRANSPOSE(SORT(SEQUENCE(10,1,0),RANDARRAY(10),TRUE))
+- In A3: =SORT(SEQUENCE(10,1,0),RANDARRAY(10),TRUE)
+
+SEQUENCE(10,1,0) creates the digits 0 to 9, RANDARRAY gives each a random number, and sorting by those random numbers shuffles the digits. TRANSPOSE turns the column into a row for the top of the grid.
+
+### Freeze the draw
+
+RANDARRAY recalculates every time the sheet changes, so the numbers will keep moving. Right after the draw, select B2:K2, copy it, and paste as values (Excel: Home > Paste > Values; Google Sheets: Edit > Paste special > Values only). Do the same for A3:A12. Take a screenshot of the result and share it so everyone sees the draw is final.
+
+::image /photos/football-squares-spreadsheet.webp | Squares pay out on the last digit of each team's score at the end of every quarter
+
+## Step 4: Find the winner automatically
+
+Set up a small score table to the right of the grid, for example:
+
+| Quarter | Home score | Away score | Winner |
+| Q1 | 7 | 3 | formula |
+| Q2 | 14 | 10 | formula |
+| Q3 | 17 | 13 | formula |
+| Final | 24 | 20 | formula |
+
+If the table sits in columns N to Q, with headers in row 2 and the first quarter in row 3, the winner formula in cell Q3 is:
+
+=INDEX($B$3:$K$12,MATCH(MOD(P3,10),$A$3:$A$12,0),MATCH(MOD(O3,10),$B$2:$K$2,0))
+
+MOD(score,10) returns the last digit of the score. The first MATCH finds the away team's digit down the side, the second finds the home team's digit across the top, and INDEX returns the name in that square. Wrap it in IFERROR(...,"") so it stays blank until scores are entered. The formula works the same way in Excel and Google Sheets.
+
+Add conditional formatting to highlight the current winning square. Select B3:K12 and use a custom formula such as =AND(B$2=MOD($O$6,10),$A3=MOD($P$6,10)) to color the final-score winner.
+
+::bars Payout split example (illustrative) | Q1 20 | Halftime 20 | Q3 20 | Final 40*
+
+### Make it look like a real game-day board
+
+A little design goes a long way. Use the two team colors for the header rows, a light gray for the number cells and plenty of white space. Freeze the top two rows and first column (View > Freeze) so the digits stay visible on phones. If you are sharing on a TV at a party, zoom to 150 percent and hide gridlines outside the board.
+
+For more ideas on making spreadsheets readable, see [how to make a chart in Google Sheets](/blog/chart-in-google-sheets) and [Excel shortcuts that save hours](/blog/excel-shortcuts). If you are also running a bracket later in the season, our [college basketball bracket tracker guide](/blog/basketball-bracket-google-sheets) uses the same techniques.
+
+## From game-day fun to business-grade spreadsheets
+
+The skills behind a squares sheet, clean grids, lookup formulas, randomization and conditional formatting, are the same ones behind serious business tools like sales trackers and KPI boards.
+
+Hashtarg designs custom spreadsheets and dashboards for US companies in Excel and Google Sheets: structured, protected and easy for anyone on your team to use. Explore our [Excel and data analysis service](/data-analysis-excel) or our [dashboard design service](/data-analysis-excel/dashboard-design), and [get a fixed quote](/get-a-quote?service=Excel).`,
+    faq: ['How do I randomize numbers for a football squares grid in Google Sheets? | Use =SORT(SEQUENCE(10,1,0),RANDARRAY(10),TRUE) for the side and wrap it in TRANSPOSE for the top row. Then paste the results as values so they stop changing.', 'How do I find the winning square with a formula? | Use INDEX and MATCH on the last digit of each score, which MOD(score,10) returns. The formula looks up the away digit down the side and the home digit across the top.', 'Why do my random numbers keep changing? | RANDARRAY recalculates whenever the sheet changes. Copy the cells and paste them as values right after the draw.', 'Is a football squares pool legal? | It depends on your state and on workplace rules, especially when money is involved. Check local laws before running one.'],
+  },
+  {
+    slug: 'basketball-bracket-google-sheets', t: 'Build a college basketball bracket tracker in Google Sheets', c: 'Excel', d: '2026-12-31', art: 'tools', svc: 'Excel', img: '/photos/basketball-bracket-google-sheets.webp', alt: 'Basketball dropping through a white net under an arena backboard with a dark crowd behind',
+    s: 'Build a college basketball bracket tracker in Google Sheets: picks tabs, a results tab, scoring by round with SUMPRODUCT and a live leaderboard for your group.',
+    key: ['Keep one tab for results, one tab per player and one leaderboard tab.', 'Give every game a fixed ID and round number so formulas can compare picks with results.', 'SUMPRODUCT scores each bracket in one formula, with more points for later rounds.', 'SORT or QUERY turns the scores into a live leaderboard that updates as results come in.', 'Data validation dropdowns stop players from picking a team that is not in the game.'],
+    body: `Each March, millions of Americans fill out brackets for the college basketball tournament. Bracket apps are fine for a quick entry, but they rarely let you set your own scoring, add custom side games or see the math. A Google Sheets bracket tracker does all of that, and everyone in your office or family group can watch the leaderboard update live.
+
+This guide walks through building a bracket tracker in Google Sheets. The same approach works in Excel with minor changes, which we note along the way.
+
+> If your group plays for money, check your state's laws and your workplace policy first. This guide covers only how to build the spreadsheet.
+
+## How the tracker is structured
+
+Drawing a pretty bracket diagram in a spreadsheet is possible but fiddly. For scoring, a simple list of games works far better. You can always add a visual bracket later that reads from the list.
+
+| Tab | Contents |
+| Games | One row per game: game ID, round, region, team A, team B |
+| Results | The winner of each game as it is played |
+| Picks | One column per player with their predicted winner for each game |
+| Leaderboard | Scores, ranks and a chart |
+
+The main field has 63 games after the opening-round play-in games: 32 in the first round, 16 in the second, 8 in the regional semifinals, 4 in the regional finals, 2 national semifinals and the championship.
+
+## Step 1: Set up the Games tab
+
+In the Games tab, add headers in row 1: **Game ID, Round, Region, Team A, Team B, Points**.
+
+1. Number the games from 1 to 63 in column A. Fixed IDs are what make every later formula work.
+2. Enter the round number (1 to 6) in column B.
+3. Fill in the first-round matchups with seeds, for example "(1) Team name".
+4. Later-round teams are unknown until games are played. Leave them blank or use a formula that pulls the winner of the feeder games from the Results tab.
+5. In the Points column, use a lookup on the round. A common scoring system doubles each round: 1, 2, 4, 8, 16 and 32 points. A quick formula in F2 is =2^(B2-1).
+
+::bars Points per correct pick by round (doubling system) | R1 1 | R2 2 | R3 4 | R4 8 | Semis 16 | Final 32*
+
+These are definitions of the scoring scheme, not data. Many groups add upset bonuses, for example extra points equal to the seed difference when a lower seed wins. Decide the rules before anyone submits picks.
+
+## Step 2: Collect picks with dropdowns
+
+On the Picks tab, put the game IDs in column A and one player per column from column B onward, with names in row 1.
+
+To stop typos and impossible picks, add a dropdown to each cell that only allows the two teams in that game:
+
+1. Select the picks for game 1 in row 2.
+2. Go to Data > Data validation > Add rule.
+3. Choose "Dropdown (from a range)" and select Games!D2:E2.
+4. Repeat for each game. If you copy a validated row down to the next game, check that the dropdown range moved to the matching row.
+
+An easier alternative for large groups is a Google Form with one question per game, linked to a response sheet. Each response row becomes one bracket, and you can transpose it onto the Picks tab with =TRANSPOSE().
+
+::pair Avoid: Free-text picks where "UConn", "Connecticut" and "UCONN" all mean the same team. | Prefer: Dropdowns that only accept the exact team names from the Games tab.
+
+## Step 3: Record results
+
+On the Results tab, list game IDs in column A and type or select the winner in column B as each game ends. Add the same two-team dropdown here.
+
+To fill later rounds automatically, the Team A and Team B cells on the Games tab can point to Results. For example, if the winners of games 1 and 2 meet in game 33, Games!D34 can be =Results!B2 and Games!E34 can be =Results!B3. Map each later game to its two feeder games once and the bracket flows on its own.
+
+::image /photos/basketball-bracket-google-sheets.webp | A shared tracker lets everyone watch the leaderboard change after every final buzzer
+
+## Step 4: Score every bracket and rank the players
+
+On the Leaderboard tab, list the player names in column A. Each player's picks sit in a column on the Picks tab, so one approach is to put the same column letter in a helper cell. A cleaner option is to use INDEX with MATCH on the player name.
+
+For a player in A2, the score formula is:
+
+=SUMPRODUCT((INDEX(Picks!$B$2:$Z$64,0,MATCH(A2,Picks!$B$1:$Z$1,0))=Results!$B$2:$B$64)*(Results!$B$2:$B$64<>"")*Games!$F$2:$F$64)
+
+How it works:
+
+- INDEX with a row number of 0 returns the entire picks column for that player.
+- Comparing it with the results column gives TRUE where the pick was right.
+- Multiplying by (Results<>"") ignores games not yet played.
+- Multiplying by the Points column weights later rounds more heavily, and SUMPRODUCT adds it all up.
+
+This exact formula also works in Excel.
+
+Add two more useful columns:
+
+- **Correct picks:** the same formula without the Points multiplier.
+- **Max possible:** current score plus the points still available for teams the player picked who are still alive. This is more advanced; a simple version adds the points of unplayed games where the picked team has not been eliminated.
+
+### Build a live leaderboard
+
+In a separate area, sort the players by score:
+
+=SORT(A2:B30,2,FALSE)
+
+Or use QUERY for a cleaner result that skips blank rows:
+
+=QUERY(A2:B30,"select A, B where A is not null order by B desc",0)
+
+Add a rank column with =RANK(B2,$B$2:$B$30) and a bar chart of scores (Insert > Chart, then pick a bar chart). Conditional formatting with a color scale on the score column makes the leaders stand out instantly. For chart tips, see [how to make a chart in Google Sheets](/blog/chart-in-google-sheets).
+
+Share the file as view-only for players and keep edit access for the person entering results. In Google Sheets, you can also protect the Results tab under Data > Protect sheets and ranges.
+
+## The same skills, applied to your business
+
+A bracket tracker uses lookup formulas, weighted scoring, validation and a live ranking. Swap teams for sales reps or stores and you have a sales leaderboard; swap rounds for months and you have a KPI tracker. Our guides to [Excel vs Google Sheets for business](/blog/excel-vs-google-sheets-for-business) and [the football squares sheet](/blog/football-squares-spreadsheet) show more of these techniques.
+
+Hashtarg builds custom Google Sheets and Excel trackers, leaderboards and dashboards for US teams, designed so anyone can update them without breaking a formula. See our [Excel and data analysis service](/data-analysis-excel) and [dashboard design](/data-analysis-excel/dashboard-design), or [request a quote](/get-a-quote?service=Excel).`,
+    faq: ['How do I score a bracket in Google Sheets? | Give each game an ID and a point value, then use SUMPRODUCT to compare each player\'s picks with the results, ignore unplayed games and multiply by the points.', 'What is a common bracket scoring system? | Many groups double the points each round: 1, 2, 4, 8, 16 and 32. Some add upset bonuses based on the seed difference.', 'Can I collect bracket picks with Google Forms? | Yes. Create one question per game, link the form to a sheet and transpose each response onto your picks tab.', 'Does this tracker work in Excel? | Yes. The SUMPRODUCT, INDEX and MATCH formulas work the same way. For the leaderboard, use SORT in Excel 365 instead of QUERY.'],
+  },
+  {
+    slug: 'tax-season-document-organizer', t: 'Tax season 2027: organize your tax documents with a spreadsheet', c: 'Excel', d: '2026-12-31', art: 'rule', svc: 'Excel', img: '/photos/tax-season-document-organizer.webp', alt: 'Tax form on a clipboard next to a calendar, a magnifying glass and loose papers on a dark desk',
+    s: 'Tax season 2027 spreadsheet guide: organize your tax documents in Excel or Google Sheets with a checklist, due dates, file links and a progress tracker.',
+    key: ['The federal filing deadline for 2026 individual returns is Thursday, April 15, 2027.', 'A tax document organizer lists every form you expect, who sends it and whether it has arrived.', 'Checkboxes, COUNTIF and conditional formatting show what is still missing at a glance.', 'Link each row to the scanned file so your tax preparer gets everything in one handoff.', 'This is organization help, not tax advice; confirm details with the IRS or a CPA.'],
+    body: `Tax season stress rarely comes from the math. It comes from hunting for a missing 1099 in March, digging through email for a donation receipt or discovering in April that a brokerage statement never arrived. A simple spreadsheet fixes most of that.
+
+This guide shows how to build a tax document organizer in Excel or Google Sheets for the 2027 filing season (covering the 2026 tax year).
+
+> This article is general information about organizing documents, not tax or legal advice. Tax rules and deadlines can change, and individual situations differ. Confirm details at IRS.gov or with a CPA or enrolled agent.
+
+## Key 2027 dates to put in your sheet
+
+According to the IRS filing-season calendar and major tax software publishers, the key federal dates for 2026 individual returns are:
+
+| Date | What happens |
+| Late January 2027 | The IRS typically starts accepting returns (the exact date is announced each year) |
+| February 1, 2027 | Usual deadline for employers and many payers to send W-2 and many 1099 forms (January 31 falls on a Sunday) |
+| Thursday, April 15, 2027 | Federal filing and payment deadline for most individual returns |
+| October 15, 2027 | Filing deadline if you request an extension with Form 4868 |
+
+An extension gives you more time to file, not more time to pay. State deadlines often match the federal date, but not always, and disaster-area relief can move dates for specific regions. Check your state tax agency and IRS.gov.
+
+## Step 1: Create the document checklist
+
+Open a new sheet and add these headers: **Document, Form type, Issuer, Expected by, Received, Date received, File link, Notes**.
+
+Then list every document you expect. Last year's return is the best guide: each W-2, 1099 and 1098 on it will probably appear again. Common items include:
+
+- **Income:** W-2 from each employer, 1099-NEC or 1099-K for freelance and platform income, 1099-INT and 1099-DIV from banks and brokerages, 1099-B for investment sales, 1099-R for retirement distributions, SSA-1099 for Social Security.
+- **Deductions and credits:** 1098 mortgage interest statement, 1098-T tuition statement, 1098-E student loan interest, charitable donation receipts, child care provider details.
+- **Health:** Form 1095-A if you had Marketplace coverage, HSA forms 1099-SA and 5498-SA.
+- **Other:** prior-year return, estimated tax payment confirmations, property tax bills.
+
+Not every item applies to everyone. Delete what you do not need.
+
+::pair Avoid: A folder of unnamed PDFs called "scan001" to "scan047". | Prefer: One spreadsheet row per document with a consistent file name such as 2026_1099-INT_BankName.pdf and a link.
+
+## Step 2: Add checkboxes and dates
+
+1. Select the Received column.
+2. **Google Sheets:** Insert > Checkbox. **Excel for Microsoft 365:** Insert > Checkbox. In older Excel versions, use a data validation list with Yes and No instead.
+3. Format Expected by and Date received as dates.
+4. In Date received you can type the date manually, or press Ctrl+; (semicolon) to insert today's date, which works in both Excel and Google Sheets on Windows. On a Mac, Excel uses Ctrl+; and Google Sheets uses Cmd+;.
+
+### Add a progress tracker
+
+At the top of the sheet, add a small summary:
+
+- **Documents expected:** =COUNTA(A2:A50)
+- **Received:** =COUNTIF(E2:E50,TRUE)
+- **Progress:** =IFERROR(COUNTIF(E2:E50,TRUE)/COUNTA(A2:A50),0), formatted as a percentage
+- **Still missing:** =COUNTA(A2:A50)-COUNTIF(E2:E50,TRUE)
+
+If you used Yes and No instead of checkboxes, replace TRUE with "Yes".
+
+::bars Document checklist progress example (illustrative) | Income forms 6 | Deduction forms 3 | Health forms 1 | Received 7*
+
+## Step 3: Highlight overdue documents
+
+Conditional formatting turns the sheet into a to-do list.
+
+1. Select A2:H50.
+2. **Excel:** Home > Conditional Formatting > New Rule > Use a formula. **Google Sheets:** Format > Conditional formatting > Custom formula is.
+3. Enter =AND($E2=FALSE,$D2<>"",$D2<TODAY()) and pick a light red fill.
+4. Add a second rule, =$E2=TRUE, with a light green fill.
+
+Now any document that should have arrived but has not turns red. If a form is late, contact the issuer; many banks and brokerages post tax forms in their online account before the paper copy arrives.
+
+::image /photos/tax-season-document-organizer.webp | Keep forms, the calendar and your checklist in one place so nothing is missed in April
+
+## Step 4: Link to your files
+
+Scan or download each document and store it in one folder, such as a Google Drive or OneDrive folder called Taxes 2026. Then link each row:
+
+- **Google Sheets:** select the cell, press Ctrl+K (Cmd+K on Mac) and paste the Drive link.
+- **Excel:** select the cell, press Ctrl+K (Cmd+K on Mac) and choose the file or paste the OneDrive link.
+
+Or use a formula: =HYPERLINK("https://drive.google.com/...","Open").
+
+Be careful with sharing. Tax documents contain Social Security numbers and account details. Keep the folder private, use strong passwords with two-factor authentication and share only with your tax preparer through a secure method they recommend.
+
+### Optional: add a deductible expense log
+
+If you itemize or run a side business, a second tab for expenses helps. Use the same structure as any budget log: Date, Vendor, Category, Amount, Receipt link. Then total by category with =SUMIFS(D:D,C:C,"Charitable") and similar formulas. Our [side hustle income tracker](/blog/side-hustle-income-tracker) and [budget spreadsheet guide](/blog/budget-spreadsheet-2027) show this step by step.
+
+Whether a given expense is deductible depends on current tax law and your situation, so let your tax professional make that call.
+
+## For businesses: from tax folder to finance dashboard
+
+Small businesses face the same problem at a larger scale: invoices, payroll reports, 1099s to issue and receive, and quarterly numbers the CPA needs. A structured workbook or dashboard turns that into a routine instead of a scramble. See how teams [automate monthly reports with Power Query](/blog/automate-monthly-reports-power-query) or set up a [client portal for CPA firms](/blog/client-portal-for-cpa-firms).
+
+Hashtarg builds custom Excel and Google Sheets trackers and finance dashboards for US businesses, from document checklists to full budget vs actual reporting. Explore our [Excel and data analysis service](/data-analysis-excel) or [financial dashboard design](/data-analysis-power-bi/financial-dashboard-design), and [request a quote](/get-a-quote?service=Excel).`,
+    faq: ['When is the tax filing deadline in 2027? | For most 2026 federal individual returns, the deadline is Thursday, April 15, 2027. An extension with Form 4868 moves the filing date to October 15, 2027, but not the payment date. Confirm at IRS.gov.', 'When should W-2 and 1099 forms arrive? | Employers and many payers must send them by January 31, which moves to February 1 in 2027 because January 31 is a Sunday. Some brokerage forms arrive later.', 'How do I track which tax documents I still need? | List every expected form in a spreadsheet with a Received checkbox, then use COUNTIF to count what has arrived and conditional formatting to flag overdue items.', 'Is this tax advice? | No. It is general information about organizing documents. For advice on your return, contact a CPA, an enrolled agent or the IRS.'],
+  },
+  {
+    slug: 'goal-and-habit-tracker-excel', t: 'Goal and habit tracker in Excel for 2027 (with streak formulas)', c: 'Excel', d: '2026-12-31', art: 'visuals', svc: 'Excel', img: '/photos/goal-and-habit-tracker-excel.webp', alt: 'Open ring-bound planner on a white table beside a jar of pens and a vase of pink carnations',
+    s: 'Build a goal and habit tracker in Excel for 2027: a daily grid with SEQUENCE dates, checkboxes, completion rates, streak formulas and a color heatmap.',
+    key: ['Track goals and habits on separate tabs: goals change slowly, habits change daily.', 'One SEQUENCE formula fills a full month of dates across the top of the grid.', 'COUNTIF gives completion rates and a helper row calculates your current and longest streak.', 'A color scale turns the grid into a heatmap you can read in a second.', 'Keep the tracker small; three to six habits beat fifteen you abandon.'],
+    body: `New Year's resolutions are one of the most searched topics in the US every January, and most of them fade by February. One reason is that progress is invisible. A goal and habit tracker in Excel makes it visible: every checked box, every streak, every percentage point.
+
+This guide shows how to build a 2027 goal and habit tracker in Excel. It works in Excel for Microsoft 365 and Excel 2021 or later, and nearly everything also works in Google Sheets.
+
+## Plan the workbook
+
+Use two tabs:
+
+| Tab | Purpose | Update frequency |
+| Goals | Yearly and quarterly goals with a target, current value and progress bar | Weekly |
+| Habits | A daily grid with one row per habit and one column per day | Daily |
+
+Goals are outcomes, such as "Save $3,000" or "Read 20 books". Habits are the daily actions that drive them, such as "Walk 30 minutes" or "Read 20 pages". Tracking both keeps the daily work connected to the bigger picture.
+
+::pair Avoid: Fifteen habits on day one and an empty grid by week three. | Prefer: Three to six habits you can check off in under a minute a day.
+
+## Step 1: Build the goals tab
+
+Add headers: **Goal, Category, Target, Current, Progress, Deadline, Status**.
+
+- **Progress:** =MIN(D2/C2,1), formatted as a percentage.
+- **Status:** =IF(E2>=1,"Done",IF(F2<TODAY(),"Overdue","In progress")).
+
+### Add in-cell progress bars
+
+Select the Progress column, then go to Home > Conditional Formatting > Data Bars and pick a solid fill. Excel draws a bar inside each cell proportional to the value. In Google Sheets, use =SPARKLINE(E2,{"charttype","bar";"max",1}) in a neighboring column for the same effect.
+
+## Step 2: Build the habit grid
+
+On the Habits tab:
+
+1. In B1, enter the first day of the month, for example 1/1/2027.
+2. In C2, enter: =SEQUENCE(1,DAY(EOMONTH(B1,0)),B1). This spills every date of the month across row 2. EOMONTH finds the last day of the month and DAY turns it into the number of days, so February gets 28 columns and January gets 31.
+3. Format row 2 with a custom number format of d so only the day number shows. In C1, add =TEXT(C2#,"ddd") to show day names such as Mon and Tue above each date. In Google Sheets, use =ARRAYFORMULA(TEXT(C2:AG2,"ddd")) instead, because the # spill reference is Excel only.
+4. List your habits in A3:A8.
+5. Fill the grid C3:AG8 with checkboxes (Insert > Checkbox in Excel for Microsoft 365 and in Google Sheets). In older Excel versions, type an x instead.
+
+Make a copy of the tab for each month, or put all twelve months on one long sheet if you prefer scrolling.
+
+> The formulas in this guide assume the layout described: start date in B1, dates in row 2 from C2, habits in A3:A8. If you move things, adjust the references to match.
+
+### Add completion rates
+
+At the end of each habit row, in columns AH to AJ, add:
+
+- **Days done (AH3):** =COUNTIF(C3:AG3,TRUE) (or "x" if you type an x)
+- **Days so far (AI3):** =MAX(0,MIN(TODAY(),EOMONTH($B$1,0))-$B$1+1)
+- **Completion rate (AJ3):** =IFERROR(AH3/AI3,0), formatted as a percentage
+
+Days so far stops the rate from looking low on the 3rd of the month, because it only counts days that have passed.
+
+::bars Example habit completion rates, January (illustrative) | Walk 30 min 84 | Read 20 pages 71 | No phone after 10pm 52 | Drink water 90*
+
+## Step 3: Calculate streaks
+
+Streaks are motivating, and Excel can count them with a helper row.
+
+1. Below the grid, leave a blank row and build a helper block in rows 11 to 16, one helper row per habit (you can hide it later).
+2. In C11, enter: =IF(C3=TRUE,1,0).
+3. In D11, enter: =IF(D3=TRUE,C11+1,0), fill it across to the end of the month, then fill C11:AG11 down to row 16.
+
+Each helper cell now shows the running streak on that day: it adds one when the habit is done and resets to zero when it is missed.
+
+- **Longest streak:** =MAX(C11:AG11)
+- **Current streak:** =INDEX(C11:AG11,MIN(DAY(TODAY()),COUNT(C2:AG2))) on the tab for the current month
+
+If you prefer a single formula in Excel 365, SCAN can build the running streak without a helper row: =SCAN(0,C3:AG3,LAMBDA(a,v,IF(v,a+1,0))). Wrap it in MAX for the longest streak. SCAN and LAMBDA also exist in Google Sheets.
+
+::image /photos/goal-and-habit-tracker-excel.webp | A planner on paper or a grid in Excel: the point is to see progress every day
+
+## Step 4: Turn the grid into a heatmap
+
+Checkboxes are useful but a heatmap is more motivating.
+
+1. Select the helper streak rows or a numeric version of the grid (1 for done, 0 for missed).
+2. Go to Home > Conditional Formatting > Color Scales and pick a white-to-green scale.
+3. For the checkbox grid itself, add a rule with the formula =C3=TRUE and a green fill.
+
+Keep colors calm: one accent color for done and a neutral gray for missed. Red for every missed day turns a motivator into a guilt machine. Our guide to [dashboard color best practice](/blog/dashboard-colour-best-practice) explains why restrained palettes work better.
+
+### Add a simple dashboard tab
+
+A one-screen summary helps you review each week:
+
+- Completion rate per habit as a bar chart
+- Longest streak per habit
+- Goal progress bars pulled from the Goals tab
+- A line chart of daily completion across the month (the count of habits done each day, =COUNTIF(C3:C8,TRUE) per column)
+
+This is the same approach we use for business KPI boards. See [how to build a KPI dashboard in Excel](/blog/kpi-dashboard-in-excel) and [KPI examples for small businesses](/blog/kpi-examples-small-business) for the professional version.
+
+## From personal goals to team KPIs
+
+A habit tracker is a tiny KPI system: targets, actuals, rates, trends and visual cues. Businesses need the same thing for sales, operations and finance, usually with live data and more people involved.
+
+Hashtarg designs custom Excel dashboards and goal trackers for US teams, from simple scorecards to full KPI dashboards connected to your data. See our [dashboard design service](/data-analysis-excel/dashboard-design) and our [Excel and data analysis work](/data-analysis-excel), or [get a quote](/get-a-quote?service=Excel).`,
+    faq: ['How do I make a habit tracker in Excel? | Put habits in rows and dates across the top using =SEQUENCE(1,DAY(EOMONTH(B1,0)),B1), add checkboxes in the grid, then use COUNTIF for completion and a helper row for streaks.', 'How do I calculate a streak in Excel? | Use a helper row where each cell adds one to the previous cell when the habit is done and resets to zero when it is missed, then take the MAX for the longest streak.', 'Can I use checkboxes in Excel? | Yes. Excel for Microsoft 365 has Insert > Checkbox, which stores TRUE or FALSE in the cell. In older versions, type an x and count it with COUNTIF.', 'Does this tracker work in Google Sheets? | Almost entirely. Google Sheets has checkboxes, SEQUENCE, COUNTIF, SCAN and conditional formatting, and SPARKLINE for progress bars.'],
+  },
+  {
+    slug: 'wedding-budget-spreadsheet', t: 'Wedding budget spreadsheet: categories, formulas and a free layout', c: 'Excel', d: '2026-12-31', art: 'rule', svc: 'Excel', img: '/photos/wedding-budget-spreadsheet.webp', alt: 'Two gold wedding rings on a dark wooden box surrounded by warm glowing string lights',
+    s: 'Build a wedding budget spreadsheet in Excel or Google Sheets: the categories to include, formulas for estimates vs actuals, deposits, balances and due dates.',
+    key: ['Start from a total you are comfortable with, then split it across categories as percentages.', 'Track estimate, actual, deposit paid and balance due for every vendor line.', 'Cost per guest shows how each extra invitation changes the budget.', 'A payment schedule with due dates prevents surprise balances in the final month.', 'Keep a contingency line for the costs nobody plans for.'],
+    body: `The weeks between the holidays and Valentine's Day are peak engagement season in the US, and wedding planning searches climb right after. One of the first tools every couple needs is a wedding budget spreadsheet. It turns a big, emotional number into a plan you can actually manage.
+
+This guide shows how to build one in Excel or Google Sheets, with the categories to include and the formulas that do the hard work.
+
+> This is general information about building a spreadsheet, not financial advice. Wedding costs vary widely by region, season and guest count, so base your numbers on real quotes from local vendors.
+
+## Step 1: Set the total and the guest count first
+
+Before you list a single vendor, agree on two numbers at the top of the sheet:
+
+- **Total budget** in B1, for example the amount you and any contributing family members have committed.
+- **Estimated guest count** in B2.
+
+Then add **Cost per guest** in B3: =B1/B2. This one number is the most useful reality check in wedding planning, because food, drink, rentals, invitations and favors all scale with the guest list.
+
+## Step 2: Choose your categories
+
+Use a short list of main categories, each with vendor lines underneath. A typical structure:
+
+| Category | Example lines |
+| Venue and rentals | Ceremony site, reception venue, tables, chairs, linens |
+| Food and drink | Catering, bar service, cake or desserts |
+| Photo and video | Photographer, videographer, prints or album |
+| Attire and beauty | Dress, suit, alterations, hair and makeup |
+| Music and entertainment | Band or DJ, ceremony musicians |
+| Flowers and decor | Bouquets, centerpieces, lighting |
+| Stationery | Save the dates, invitations, postage, signage |
+| Rings | Wedding bands |
+| Planning and admin | Planner or coordinator, marriage license, officiant |
+| Transportation and lodging | Shuttles, guest blocks |
+| Gifts and favors | Wedding party gifts, guest favors |
+| Contingency | Unexpected costs |
+
+Add a **Target %** column next to each category and set a starting split. Venue and food are usually the largest shares, but the right split depends on your priorities. A couple who cares most about photos should give that line more room and trim somewhere else.
+
+::bars Example budget split by category, percent (illustrative) | Venue and food 45* | Photo and video 12 | Attire and beauty 9 | Flowers and decor 9 | Music 7 | Other 13 | Contingency 5
+
+## Step 3: Build the vendor table
+
+On a Details tab, add these headers: **Category, Item, Vendor, Estimate, Actual, Deposit paid, Balance due, Due date, Paid in full, Notes**.
+
+Key formulas, assuming row 2 is the first item:
+
+- **Balance due (G2):** =IF(E2="",D2,E2)-F2. Uses the actual price if you have it, otherwise the estimate, and subtracts the deposit.
+- **Variance:** =E2-D2 in an extra column, positive when you are over the estimate.
+- **Paid in full (I2):** a checkbox (Insert > Checkbox in Google Sheets and Excel for Microsoft 365) or a Yes and No dropdown in older Excel.
+
+Use a dropdown for the Category column (Data > Data Validation in Excel, Data > Data validation in Google Sheets) that points to your category list, so the totals add up correctly.
+
+::pair Avoid: Tracking only the quoted price and forgetting tax, service charges, gratuities and delivery fees. | Prefer: Asking vendors for an all-in quote and adding a separate line for tips and fees.
+
+## Step 4: Summarize by category
+
+Keep the total budget in B1 of the Summary tab and start the category table in row 5, with Category in column A and Target % in column B. Then add:
+
+- **Budget (C5):** =$B$1*B5
+- **Estimated (D5):** =SUMIFS(Details!D:D,Details!A:A,A5)
+- **Actual (E5):** =SUMIFS(Details!E:E,Details!A:A,A5)
+- **Remaining (F5):** =C5-MAX(D5,E5). The MAX picks the larger of estimate and actual, which keeps the remaining figure conservative.
+
+At the bottom, total each column with SUM, and add **Deposits paid so far** with =SUM(Details!F:F) and **Balances still owed** with =SUMIFS(Details!G:G,Details!I:I,FALSE).
+
+Conditional formatting makes the sheet honest. Select the Remaining column and add a rule "Cell value is less than 0" with a red fill. Any category that is over budget lights up.
+
+::image /photos/wedding-budget-spreadsheet.webp | Rings are one line in the budget; the spreadsheet keeps every other line in view
+
+## Step 5: Add a payment schedule
+
+Most vendors take a deposit at booking and the balance close to the date. Missing a due date can cost a late fee or, worse, the booking.
+
+1. Sort or filter the Details tab by Due date.
+2. Add a rule to highlight upcoming payments: =AND($I2=FALSE,$H2<>"",$H2-TODAY()<=14) with an amber fill for anything due within two weeks.
+3. Add a monthly cash view: in a small table with months in column A (as the first day of each month), use =SUMIFS(Details!G:G,Details!H:H,">="&A2,Details!H:H,"<="&EOMONTH(A2,0),Details!I:I,FALSE) to see how much is due each month.
+
+This view helps you plan savings month by month instead of facing a large total in the last few weeks.
+
+### Link the guest list to the budget
+
+Guest count drives cost, so link it. On a Guests tab, list names, household, RSVP status and meal choice. Then:
+
+- **Confirmed guests:** =COUNTIF(Guests!C:C,"Yes")
+- **Catering estimate:** confirmed guests multiplied by the per-person price from your caterer.
+
+Point the catering line's Estimate cell to that calculation and the whole budget updates as RSVPs come in. For more on presenting numbers clearly, see [how to tell a story with a spreadsheet](/blog/tell-a-story-with-a-spreadsheet). If you are planning finances for the year more broadly, our [2027 budget spreadsheet guide](/blog/budget-spreadsheet-2027) and [debt payoff spreadsheet](/blog/debt-payoff-spreadsheet) use the same techniques.
+
+### Tips for sharing the budget
+
+- Share the Google Sheet or the OneDrive file with your partner and planner, and protect the Summary tab so formulas are not overwritten.
+- Keep vendor contracts as links in the Notes column.
+- Review the sheet together every two weeks; it keeps money conversations short and factual.
+
+## Need a custom planner or tracker?
+
+Wedding planners, venues and event companies often juggle dozens of client budgets at once. A well-built template, with protected formulas, client-friendly summaries and a clean design, saves hours on every event.
+
+Hashtarg designs custom Excel and Google Sheets templates and dashboards for US businesses, including event and project budget trackers. See our [Excel and data analysis service](/data-analysis-excel) or [dashboard design](/data-analysis-excel/dashboard-design), and [request a quote](/get-a-quote?service=Excel).`,
+    faq: ['What categories should a wedding budget spreadsheet include? | Common categories are venue and rentals, food and drink, photo and video, attire and beauty, music, flowers and decor, stationery, rings, planning and admin, transportation, gifts and a contingency line.', 'How do I calculate the balance due to each vendor? | Use =IF(Actual="",Estimate,Actual)-Deposit so the sheet uses the final price when you have it and the estimate until then.', 'How much should I keep for contingency? | Many planners suggest setting aside a small percentage for unexpected costs. The right amount depends on your budget and how firm your quotes are.', 'Is Google Sheets or Excel better for a wedding budget? | Google Sheets is easier to share with a partner and planner in real time. Excel works well if you prefer a desktop file. The formulas are the same.'],
+  },
+  {
+    slug: 'job-search-tracker-spreadsheet', t: 'Job search tracker spreadsheet: track every application in 2027', c: 'Excel', d: '2026-12-31', art: 'tools', svc: 'Excel', img: '/photos/job-search-tracker-spreadsheet.webp', alt: 'Clipboard with a blank resume checklist beside an open silver laptop and a white pen on a marble desk',
+    s: 'Build a job search tracker spreadsheet in Excel or Google Sheets: an application log, status dropdowns, follow-up reminders and a funnel that shows what works.',
+    key: ['Log every application in one row with the company, role, date, source and status.', 'A status dropdown keeps the data clean so COUNTIF can measure your funnel.', 'A follow-up formula flags applications with no response after a set number of days.', 'Tracking the source of each application shows which channels lead to interviews.', 'Keep contacts and interview notes in the same file so nothing gets lost.'],
+    body: `January is one of the busiest months of the year for job searching in the US. New budgets open, hiring plans restart and many people decide it is time for a change. If you apply to more than a handful of roles, you need a system. A job search tracker spreadsheet is simple, free and far more flexible than most apps.
+
+This guide shows how to build one in Excel or Google Sheets, with formulas that remind you to follow up and show which parts of your search are working.
+
+## What to track
+
+Create a sheet called Applications with these headers:
+
+| Column | Example | Why it matters |
+| Company | Northwind Co. | Avoid applying twice |
+| Role | Data Analyst | Group by role type |
+| Link | Job posting URL | Postings often disappear |
+| Source | Referral, LinkedIn, company site | Learn which channels work |
+| Date applied | 1/12/2027 | Drives follow-up reminders |
+| Status | Applied, Screen, Interview, Offer, Rejected, Withdrawn | Measures your funnel |
+| Next step | Send thank-you note | Keeps momentum |
+| Next step date | 1/20/2027 | Sorts your to-do list |
+| Contact | Recruiter name and email | Faster follow-up |
+| Salary range | As listed | Compare offers |
+| Notes | Interview questions, impressions | Prepare for later rounds |
+
+Save the job description text as well, either pasted in Notes or saved as a PDF and linked. Postings are often taken down after a few weeks, and you will want to reread them before an interview.
+
+## Step 1: Add dropdowns for Status and Source
+
+Clean categories make the formulas work.
+
+- **Excel:** select the Status column, go to Data > Data Validation, choose List and type Applied,Screen,Interview,Offer,Rejected,Withdrawn.
+- **Google Sheets:** select the column, go to Data > Data validation > Add rule, choose Dropdown and enter the same options. You can assign a color to each option, which turns the column into an instant status board.
+
+Do the same for Source.
+
+> COUNTIF counts exact text, so a status typed as "Interveiw" simply disappears from your numbers. Keep the dropdown list fixed and never type a status by hand.
+
+In Excel, also press Ctrl+T (Cmd+T on Mac) to convert the range into a table so new rows pick up formatting and formulas automatically.
+
+::pair Avoid: A status column full of free text such as "waiting", "heard back?" and "2nd round maybe". | Prefer: A fixed dropdown list, with details in the Notes column.
+
+## Step 2: Add follow-up reminders
+
+Add a column called **Follow up** with this formula in row 2 (assuming Date applied is in E and Status in F):
+
+=IF(AND(F2="Applied",E2<>"",TODAY()-E2>=7),"Follow up","")
+
+Any application still at Applied after seven days shows "Follow up". Change the 7 to whatever interval suits your field.
+
+Then add a conditional formatting rule to highlight the whole row:
+
+1. Select the data range, for example A2:L200.
+2. **Excel:** Home > Conditional Formatting > New Rule > Use a formula. **Google Sheets:** Format > Conditional formatting > Custom formula is.
+3. Enter =$L2="Follow up" (adjust the column letter) and choose a light amber fill.
+
+Add a second rule for upcoming next steps: =AND($H2<>"",$H2-TODAY()<=2,$H2>=TODAY()) with a light blue fill.
+
+::image /photos/job-search-tracker-spreadsheet.webp | A resume, a laptop and one tracker: everything about your search in a single place
+
+## Step 3: Build a funnel summary
+
+On a Summary tab, measure how your search is performing:
+
+- **Total applications:** =COUNTA(Applications!A2:A500)
+- **Reached screen or later:** =COUNTIF(Applications!F:F,"Screen")+COUNTIF(Applications!F:F,"Interview")+COUNTIF(Applications!F:F,"Offer")
+- **Interviews:** =COUNTIF(Applications!F:F,"Interview")+COUNTIF(Applications!F:F,"Offer")
+- **Response rate:** reached screen or later divided by total applications
+
+Because the status only holds the latest stage, an application that moved from Interview to Rejected drops out of these counts. If you want an exact funnel, add date columns for each stage (Screen date, Interview date) and count non-blank dates instead with COUNTA or COUNTIFS.
+
+::bars Example search funnel (illustrative) | Applications 60 | Screens 14 | Interviews 7 | Offers 2*
+
+### Which sources work best?
+
+Make a small table with each source in column A and use:
+
+- **Applications by source:** =COUNTIF(Applications!D:D,A2)
+- **Interviews by source:** =COUNTIFS(Applications!D:D,A2,Applications!F:F,"Interview")+COUNTIFS(Applications!D:D,A2,Applications!F:F,"Offer")
+
+If referrals produce most of your interviews, that is where to spend your time. A bar chart of interviews by source makes the answer obvious; our guide on [making a chart in Google Sheets](/blog/chart-in-google-sheets) covers the steps.
+
+## Step 4: Keep a contacts and interview log
+
+Add two more tabs:
+
+- **Contacts:** name, company, role, how you met, last contact date and next touchpoint. Use the same follow-up formula idea to flag people you have not contacted in 30 days.
+- **Interviews:** date, company, interviewer, questions asked, your answers and what to improve.
+
+Interview notes are gold for later rounds and for future searches. If an interview includes a presentation, see our guide to the [job interview presentation](/blog/job-interview-presentation), and brush up with [Excel shortcuts that save hours](/blog/excel-shortcuts) if the role involves spreadsheets.
+
+### Tips that make the tracker stick
+
+- **Update the sheet the moment you apply.** It takes 30 seconds then and 30 minutes to reconstruct later.
+- **Review weekly.** Sort by Next step date and work from the top.
+- **Use the Notes column for tailoring.** Record which resume version you sent.
+- **Protect your data.** The sheet may contain recruiter emails and salary details, so keep sharing private.
+
+## Trackers for teams and recruiters
+
+The same structure, a clean log, dropdown statuses, reminders and a funnel, is how recruiting teams and sales teams manage pipelines. When the volume grows, a properly designed tracker or dashboard keeps everyone on the same page.
+
+Hashtarg builds custom Excel and Google Sheets trackers and pipeline dashboards for US businesses, including hiring and sales pipelines. See our [Excel and data analysis service](/data-analysis-excel) and [dashboard design](/data-analysis-excel/dashboard-design), or [request a quote](/get-a-quote?service=Excel).`,
+    faq: ['What should a job search tracker include? | Company, role, posting link, source, date applied, status, next step, next step date, contact, salary range and notes. Save the job description too, since postings often disappear.', 'How do I get a reminder to follow up in a spreadsheet? | Use a formula such as =IF(AND(F2="Applied",TODAY()-E2>=7),"Follow up","") and add conditional formatting to highlight those rows.', 'How do I measure my job search response rate? | Count applications that reached a screen or later stage with COUNTIF and divide by total applications. Stage date columns give a more exact funnel.', 'Is Google Sheets good for a job search tracker? | Yes. It is free, works on your phone and its dropdown chips can be color coded by status.'],
+  },
+  {
+    slug: 'side-hustle-income-tracker', t: 'Side hustle income and expense tracker spreadsheet for 2027', c: 'Excel', d: '2026-12-31', art: 'rule', svc: 'Excel', img: '/photos/side-hustle-income-tracker.webp', alt: 'Open laptop on a wooden desk beside a blank notebook with a black pen',
+    s: 'Build a side hustle income and expense tracker in Excel or Google Sheets: income by platform, expenses by category, monthly profit and a 1099 checklist.',
+    key: ['Log every payment and every business expense on the day it happens, with a receipt link.', 'SUMIFS by month and category turns the log into a monthly profit report.', 'A tax set-aside column helps you avoid a surprise bill, but ask a professional for the right rate.', 'A 1099 checklist tab lets you match platform forms to your own records.', 'This is general information, not tax advice; confirm the rules with the IRS or a CPA.'],
+    body: `Freelancing, reselling, rideshare, delivery, content creation, tutoring: millions of Americans earn money on the side. Most of them only think about record keeping when tax forms arrive. A simple income and expense tracker in Excel or Google Sheets keeps the numbers clean all year and makes tax season far less stressful.
+
+This guide shows how to build a side hustle tracker with formulas for monthly profit, expense categories and a checklist for 1099 forms.
+
+> This article is general information about organizing records, not tax, legal or accounting advice. Rules on self-employment income, deductions, 1099 reporting thresholds and estimated taxes change and depend on your situation. Check IRS.gov and talk to a CPA or enrolled agent.
+
+## Step 1: Set up the transaction log
+
+Create a sheet called Log with these headers: **Date, Type, Platform or client, Category, Description, Amount, Payment method, Receipt link, Month**.
+
+- **Type** is a dropdown with Income and Expense.
+- **Category** is a dropdown. For income, use the platform or service line. For expenses, use groups such as Supplies, Software, Phone and internet, Advertising, Fees, Equipment, Mileage and Other.
+- **Amount** is always positive; the Type column tells you which way it goes.
+- **Month** is a helper: =TEXT(A2,"yyyy-mm").
+
+In Excel, press Ctrl+T (Cmd+T on Mac) to make it a table. In Google Sheets, use Data > Data validation for the dropdowns.
+
+Use a separate bank account or card for the side business if you can. It makes the log easier to fill in and the records cleaner.
+
+::pair Avoid: Mixing personal and business purchases on one card and sorting it out in April. | Prefer: A dedicated account for the side hustle and a weekly ten-minute update of the log.
+
+## Step 2: Record platform fees properly
+
+Many platforms pay you the net amount after fees. For accurate records, consider logging the gross amount as income and the platform fee as a separate expense line. The gross figure is often what appears on the platform's tax form, so this makes reconciliation much easier later. Your tax professional can confirm how to treat fees in your case.
+
+## Step 3: Build a monthly profit summary
+
+On a Summary tab, put the months of 2027 in column A as text keys (2027-01 through 2027-12). Then add:
+
+- **Income:** =SUMIFS(Log!$F:$F,Log!$B:$B,"Income",Log!$I:$I,A2)
+- **Expenses:** =SUMIFS(Log!$F:$F,Log!$B:$B,"Expense",Log!$I:$I,A2)
+- **Profit:** =B2-C2
+- **Year to date profit:** =SUM($D$2:D2)
+
+| Month | Income | Expenses | Profit | YTD profit |
+| 2027-01 | formula | formula | =B2-C2 | =SUM($D$2:D2) |
+| 2027-02 | formula | formula | =B3-C3 | =SUM($D$2:D3) |
+
+Add a line or column chart of monthly profit. Seasonal patterns, such as busy holiday months for resellers, become clear quickly.
+
+::bars Example monthly profit (illustrative) | Jan 420 | Feb 380 | Mar 610 | Apr 550 | May 720* | Jun 640
+
+### Expenses by category
+
+A second table lists each expense category with =SUMIFS(Log!$F:$F,Log!$B:$B,"Expense",Log!$D:$D,A15). Sorting it shows where the money goes. If software subscriptions are your second largest cost, that is a quick place to save.
+
+## Step 4: Add a tax set-aside column
+
+Side hustle income is generally taxable, and self-employed people may owe self-employment tax in addition to income tax. Many people set aside a portion of each payment so the bill is not a surprise.
+
+Add a cell called **Set-aside rate** (for example in Summary!H1) and a column **Set aside** with =D2*$H$1. Ask a tax professional what rate makes sense for you; it depends on your total income, deductions and state.
+
+If you expect to owe tax, you may need to make quarterly estimated payments. The IRS explains the rules and due dates in its guidance for Form 1040-ES. Add the due dates to your sheet once you have confirmed them for 2027.
+
+::image /photos/side-hustle-income-tracker.webp | A laptop, a notebook and a weekly habit of updating the log is all most side hustles need
+
+## Step 5: Create a 1099 checklist
+
+Depending on how you are paid, you may receive forms such as:
+
+- **1099-NEC** from clients who paid you for services as a nonemployee
+- **1099-K** from payment apps, marketplaces or card processors
+- **1099-MISC** for certain other payments
+
+Reporting thresholds for these forms have changed more than once in recent years, so you may or may not receive a form for a given platform. Either way, income is generally reportable whether or not a form arrives. Check the current rules at IRS.gov.
+
+On a 1099 tab, list each platform or client with columns: **Payer, Form expected, Received, Amount on form, Amount in my log, Difference**. For the log total use =SUMIFS(Log!F:F,Log!C:C,A2,Log!B:B,"Income") and for the difference =D2-E2. A large difference usually means fees, refunds or a payment recorded in the wrong year, and it is better to find that in February than after you file. Our [tax season document organizer](/blog/tax-season-document-organizer) shows how to track the forms themselves.
+
+### Keep receipts linked
+
+Save receipts as PDFs or photos in a cloud folder and paste the link in the Receipt link column (Ctrl+K or Cmd+K inserts a link in both Excel and Google Sheets). The IRS expects you to keep records that support your income and deductions, and a linked log is the easiest way to do that.
+
+## Grow from side hustle to small business
+
+When the side hustle becomes a business, the spreadsheet grows too: multiple products, a sales forecast, cash flow and maybe investors or a lender asking for reports. See our guides to an [Excel cash flow dashboard](/blog/excel-cash-flow-dashboard), a [sales forecast in Excel](/blog/sales-forecast-in-excel) and [KPI examples for small businesses](/blog/kpi-examples-small-business).
+
+Hashtarg builds custom Excel and Google Sheets trackers, profit reports and dashboards for US small businesses and freelancers. See our [Excel and data analysis service](/data-analysis-excel) or [dashboard design](/data-analysis-excel/dashboard-design), and [request a quote](/get-a-quote?service=Excel).`,
+    faq: ['How do I track side hustle income and expenses in a spreadsheet? | Log every payment and expense in one table with date, type, category and amount, then use SUMIFS by month and category to build a monthly profit summary.', 'Will I get a 1099 for my side hustle? | It depends on how you are paid and on current IRS thresholds, which have changed in recent years. Income is generally reportable even without a form. Check IRS.gov or ask a tax professional.', 'How much should I set aside for taxes from a side hustle? | It depends on your total income, deductions and state. A CPA or enrolled agent can suggest a rate, which you can then add to your tracker.', 'Is this tax advice? | No. It is general information about record keeping. For advice on your situation, consult the IRS or a qualified tax professional.'],
+  },
+  {
+    slug: 'excel-shortcuts', t: 'Excel shortcuts that save hours: Windows and Mac list for 2027', c: 'Excel', d: '2026-12-31', art: 'tools', svc: 'Excel', img: '/photos/excel-shortcuts.webp', alt: 'Hands typing on a laptop keyboard at a bright white desk',
+    s: 'The Excel shortcuts that save the most time, for Windows and Mac: navigation, selection, formulas, formatting and tables, with tips to learn them fast.',
+    key: ['Navigation shortcuts such as Ctrl+Arrow save the most time because you use them all day.', 'Ctrl+T, AutoSum and F4 speed up the core work of building formulas and tables.', 'Many Mac shortcuts use Cmd where Windows uses Ctrl, but not all of them.', 'On Windows, pressing Alt shows key tips that reach almost any ribbon command.', 'Learn three shortcuts a week rather than trying to memorize a list of fifty.'],
+    body: `Most people use Excel with the mouse, and most people spend far longer in Excel than they need to. A handful of keyboard shortcuts cut repetitive clicking and scrolling dramatically, especially for anyone who works with large lists, reports or financial models.
+
+This list focuses on the shortcuts that save the most time in real work, for Excel on Windows and on Mac. They apply to Excel for Microsoft 365 and recent versions.
+
+> On a Mac laptop, keys such as F2 and F4 may need the fn key, and some macOS system shortcuts can override Excel. If a shortcut does nothing, check System Settings > Keyboard or Excel's own shortcut settings.
+
+## Move around without scrolling
+
+| Action | Windows | Mac |
+| Jump to the edge of the data | Ctrl+Arrow | Cmd+Arrow |
+| Go to cell A1 | Ctrl+Home | Ctrl+Home (fn+Ctrl+Left Arrow on laptops) |
+| Next worksheet | Ctrl+Page Down | Option+Right Arrow |
+| Previous worksheet | Ctrl+Page Up | Option+Left Arrow |
+| Find | Ctrl+F | Cmd+F |
+| Find and replace | Ctrl+H | Ctrl+H |
+| Go to a cell or range | F5 or Ctrl+G | Ctrl+G |
+
+Ctrl+Arrow (Cmd+Arrow on Mac) is the single most valuable shortcut on this page. In a list of 20,000 rows, it gets you to the bottom in one keystroke instead of thirty seconds of scrolling. It stops at the first blank cell, which also makes it a quick way to find gaps in your data.
+
+## Select data fast
+
+| Action | Windows | Mac |
+| Extend selection to the edge of the data | Ctrl+Shift+Arrow | Cmd+Shift+Arrow |
+| Select the entire column | Ctrl+Space | Ctrl+Space |
+| Select the entire row | Shift+Space | Shift+Space |
+| Select all (current region, then sheet) | Ctrl+A | Cmd+A |
+
+Combine them: click the first cell of a column and press Ctrl+Shift+Down Arrow to select the whole column of data, however long it is.
+
+::pair Avoid: Dragging the mouse down thousands of rows and overshooting. | Prefer: Ctrl+Shift+Arrow to select exactly to the last filled cell.
+
+## Build formulas and tables faster
+
+| Action | Windows | Mac |
+| Create a table | Ctrl+T | Cmd+T |
+| Turn filters on or off | Ctrl+Shift+L | Cmd+Shift+F |
+| AutoSum | Alt+= | Cmd+Shift+T |
+| Cycle absolute and relative references while editing | F4 | Cmd+T or F4 |
+| Edit the active cell | F2 | Ctrl+U |
+| Fill down | Ctrl+D | Cmd+D |
+| Fill right | Ctrl+R | Cmd+R |
+| New line inside a cell | Alt+Enter | Option+Return |
+| Paste Special | Ctrl+Alt+V | Ctrl+Cmd+V |
+| Flash Fill | Ctrl+E | Data > Flash Fill |
+
+A few notes:
+
+- **Ctrl+T** converts a range into a table. Tables expand automatically, keep formulas consistent and make charts and pivot tables update when you add rows. It is the foundation of almost every good Excel workbook.
+- **F4** while editing a formula cycles a reference through A1, $A$1, A$1 and $A1. Outside edit mode, F4 on Windows repeats your last action, which is handy for repeated formatting.
+- **Alt+=** inserts a SUM of the cells above or to the left. Select a block of numbers plus an empty row and column, press Alt+=, and Excel adds all the totals at once.
+- **Paste Special** lets you paste values only, which is how you freeze formula results.
+
+::bars Time to reach the last row of 20,000 (illustrative, seconds) | Scrolling 30 | Scroll bar drag 8 | Ctrl+Down Arrow 1*
+
+## Format in seconds
+
+| Action | Windows | Mac |
+| Format Cells dialog | Ctrl+1 | Cmd+1 |
+| Currency format | Ctrl+Shift+$ | Ctrl+Shift+$ |
+| Percent format | Ctrl+Shift+% | Ctrl+Shift+% |
+| Bold | Ctrl+B | Cmd+B |
+| Insert today's date | Ctrl+; | Ctrl+; |
+| Insert the current time | Ctrl+Shift+; | Cmd+; |
+
+Ctrl+1 opens the full Format Cells dialog, where custom number formats live. Custom formats such as 0.0,,"M" (to show 1,250,000 as 1.3M) make dashboards much easier to read.
+
+::image /photos/excel-shortcuts.webp | Hands on the keyboard: the fastest Excel users rarely reach for the mouse
+
+### Insert, delete and undo
+
+| Action | Windows | Mac |
+| Insert cells, rows or columns | Ctrl+Shift+Plus | Cmd+Shift+Plus |
+| Delete cells, rows or columns | Ctrl+Minus | Cmd+Minus |
+| Undo | Ctrl+Z | Cmd+Z |
+| Redo | Ctrl+Y | Cmd+Y |
+| Open a dropdown or filter list | Alt+Down Arrow | Option+Down Arrow |
+
+Select a full row with Shift+Space and press Ctrl+Shift+Plus to insert a row above it in one move.
+
+### The Windows ribbon trick
+
+On Windows, press and release Alt and letters appear over every ribbon tab and button. Then type the letters in sequence. Alt, H, O, I autofits column width; Alt, A, M opens Remove Duplicates; Alt, N, V inserts a pivot table. You do not need to memorize them: the key tips appear on screen as you go.
+
+## How to actually learn them
+
+1. **Pick three shortcuts a week.** Start with Ctrl+Arrow, Ctrl+Shift+Arrow and Ctrl+T.
+2. **Force yourself to use them.** When you reach for the mouse, stop and use the shortcut instead.
+3. **Print this table** or keep it on a second screen for a month.
+4. **Add the next three** once the first set is automatic.
+
+Shortcuts pair well with good structure. Our guides to [cleaning data in Excel](/blog/clean-data-in-excel), [XLOOKUP vs VLOOKUP](/blog/xlookup-vs-vlookup) and [pivot tables for business reports](/blog/excel-pivot-tables-for-business-reports) build on the same skills.
+
+## When shortcuts are not enough
+
+Shortcuts make you faster at manual work. The bigger time saving is removing the manual work altogether: automated imports, formulas that update themselves and dashboards that refresh with one click.
+
+Hashtarg builds custom Excel workbooks, automated reports and dashboards for US businesses, so your team spends time on decisions rather than copy and paste. See our [Excel and data analysis service](/data-analysis-excel) and [dashboard design](/data-analysis-excel/dashboard-design), or [request a quote](/get-a-quote?service=Excel).`,
+    faq: ['What is the most useful Excel shortcut? | Ctrl+Arrow on Windows (Cmd+Arrow on Mac), which jumps to the edge of your data. Combined with Shift it selects to the edge as well.', 'What is the AutoSum shortcut on a Mac? | Cmd+Shift+T in Excel for Mac. On Windows it is Alt+=.', 'How do I make a reference absolute with the keyboard? | While editing a formula, press F4 on Windows, or Cmd+T or F4 on a Mac, to cycle between relative and absolute references.', 'Why does an Excel shortcut not work on my Mac? | Function keys may need the fn key, and macOS or other apps may use the same shortcut. Check your keyboard settings.'],
+  },
+  {
+    slug: 'ai-to-write-excel-formulas', t: 'How to use ChatGPT and AI to write Excel formulas (with prompts)', c: 'Excel', d: '2026-12-31', art: 'tools', svc: 'Excel', img: '/photos/ai-to-write-excel-formulas.webp', alt: 'Laptop in a dark room with green and purple code glowing on the screen',
+    s: 'How to use ChatGPT, Copilot and other AI to write Excel formulas: prompts that work, real formula examples and how to check the answer before you trust it.',
+    key: ['AI writes better formulas when you describe the exact layout: sheet names, columns, rows and the result you want.', 'Always say which app and version you use, because Excel 365, older Excel and Google Sheets differ.', 'Test every AI formula on a few rows where you already know the answer.', 'Ask the AI to explain the formula step by step, so you can maintain it later.', 'Do not paste confidential data into public AI tools; describe the structure instead.'],
+    body: `Asking AI to write a spreadsheet formula is one of the most popular everyday uses of tools like ChatGPT, Microsoft Copilot and Google Gemini. It works remarkably well, as long as you give the AI the right information and check what it gives back.
+
+This guide shows how to prompt AI for Excel and Google Sheets formulas, with examples of real formulas and a simple process for checking them.
+
+## Which AI tool to use
+
+| Tool | Where it works | Best for |
+| ChatGPT and similar chat assistants | In a browser or app, separate from Excel | Writing and explaining formulas from a description |
+| Copilot in Excel | Inside Excel, with an eligible Microsoft 365 plan | Formulas, summaries and charts based on the data in your workbook |
+| Gemini in Google Sheets | Inside Sheets, with an eligible Google Workspace or Google One plan | Formulas, tables and analysis in Sheets |
+
+A chat assistant does not see your file unless you upload it, so you describe the structure. Built-in assistants read the workbook directly, which saves typing but is subject to your organization's data policies. Our guide to [Copilot in Excel](/blog/copilot-in-excel) covers the built-in option in more detail.
+
+## The five things every formula prompt needs
+
+1. **The app and version.** "Excel for Microsoft 365", "Excel 2016" or "Google Sheets". Functions such as XLOOKUP, FILTER and TEXTSPLIT do not exist in older Excel versions.
+2. **The layout.** Sheet names, which columns hold what, where the headers are and how many rows there are.
+3. **The goal in plain English.** What should the formula return, and in which cell?
+4. **An example.** "For row 2, the answer should be 450."
+5. **Edge cases.** What should happen with blanks, errors or text where a number should be?
+
+::pair Avoid: "Write a formula to look up the price." | Prefer: "Excel 365. Sheet Orders has product codes in column B starting at B2. Sheet Prices has codes in A2:A500 and prices in B2:B500. In Orders!C2, return the price, or Not found if the code is missing."
+
+## Example prompts and the formulas they produce
+
+### Look up a value
+
+**Prompt:** the example above.
+
+**Result:** =XLOOKUP(B2,Prices!$A$2:$A$500,Prices!$B$2:$B$500,"Not found")
+
+XLOOKUP works in Excel for Microsoft 365, Excel 2021 and later, and in Google Sheets. For older Excel, ask for an INDEX and MATCH version: =IFERROR(INDEX(Prices!$B$2:$B$500,MATCH(B2,Prices!$A$2:$A$500,0)),"Not found"). Our [XLOOKUP vs VLOOKUP guide](/blog/xlookup-vs-vlookup) explains the difference.
+
+### Sum with several conditions
+
+**Prompt:** "Google Sheets. Column A has dates, column B has region, column D has sales. Total sales for the West region in January 2027."
+
+**Result:** =SUMIFS(D:D,B:B,"West",A:A,">="&DATE(2027,1,1),A:A,"<"&DATE(2027,2,1))
+
+### Split names
+
+**Prompt:** "Excel 365. A2 contains names like Smith, John. Return the first name in B2 without spaces."
+
+**Result:** =TRIM(TEXTAFTER(A2,","))
+
+In Google Sheets, a working alternative is =TRIM(INDEX(SPLIT(A2,","),1,2)).
+
+### Filter a list
+
+**Prompt:** "Excel 365. Data in A1:D200 with headers. Show all rows where column D is over 1,000, sorted by column D from largest to smallest."
+
+**Result:** =SORT(FILTER(A2:D200,D2:D200>1000),4,-1)
+
+In Google Sheets, the sort order argument is TRUE or FALSE, so use =SORT(FILTER(A2:D200,D2:D200>1000),4,FALSE).
+
+### Count unique customers
+
+**Prompt:** "Count unique customer names in B2:B500, ignoring blanks."
+
+**Result in Excel 365:** =COUNTA(UNIQUE(FILTER(B2:B500,B2:B500<>"")))
+
+**Result in Google Sheets:** =COUNTUNIQUE(B2:B500)
+
+::image /photos/ai-to-write-excel-formulas.webp | AI can draft the formula in seconds; checking it is still your job
+
+## How to check an AI formula before you trust it
+
+AI assistants can produce formulas that look right and are wrong: a reference off by one row, a function that does not exist in your version or a condition that silently excludes data. Build a habit of checking.
+
+1. **Test on known rows.** Pick three to five rows where you can work out the answer by hand. Compare.
+2. **Test the edge cases.** Blank cells, zero values, text in number columns and duplicates.
+3. **Ask for an explanation.** "Explain this formula step by step." If the explanation does not match what you wanted, the formula is probably wrong too.
+4. **Use Evaluate Formula.** In Excel on Windows, Formulas > Evaluate Formula steps through the calculation.
+5. **Check totals.** If a SUMIFS result is part of a total, make sure all the parts add back to the overall total.
+
+::bars How a formula gets to correct (illustrative, minutes) | Write from scratch 20 | AI draft 2 | Testing and fixing 6*
+
+> The time saved comes from the draft, not from skipping the test. A wrong number in a report costs far more than six minutes of checking.
+
+## Privacy and good practice
+
+- **Do not paste confidential data** such as customer lists, salaries or financials into public AI tools. Describe the structure and use made-up sample rows instead.
+- **Follow your company's AI policy.** Many organizations allow only approved tools such as Copilot within their Microsoft 365 tenant.
+- **Keep formulas readable.** Ask the AI to use LET to name parts of long formulas, for example =LET(sales,D2:D200,region,B2:B200,SUM(FILTER(sales,region="West"))). LET works in Excel 365 and Google Sheets.
+- **Save good prompts.** A short library of prompts for your common tasks saves time for the whole team.
+
+### Prompts for bigger jobs
+
+AI is also useful beyond single formulas:
+
+- "Suggest a structure for a monthly sales report workbook with raw data, lookup tables and a summary tab."
+- "Write a Power Query step to remove blank rows and split column A by commas."
+- "Explain what this formula does" (paste an inherited formula you do not understand).
+
+For larger projects such as dashboards, financial models or automated reports, AI speeds up parts of the work, but structure, testing and design still decide whether the result is trusted. See [AI presentation makers vs a designer](/blog/ai-presentation-makers-vs-designer) for the same question applied to slides.
+
+## Get expert help with complex spreadsheets
+
+When a workbook drives real decisions, such as pricing, forecasts or board reporting, it pays to have it built properly: clear structure, tested formulas and documentation.
+
+Hashtarg builds and fixes custom Excel and Google Sheets workbooks and dashboards for US businesses, using AI where it helps and expert checking everywhere. See our [Excel and data analysis service](/data-analysis-excel) and [dashboard design](/data-analysis-excel/dashboard-design), or [request a quote](/get-a-quote?service=Excel).`,
+    faq: ['Can ChatGPT write Excel formulas? | Yes. It writes and explains formulas well when you describe your app version, layout, goal and an example. Always test the result on rows where you know the answer.', 'What is the best prompt for an Excel formula? | Include the app and version, sheet and column layout, the cell where the result goes, an example of the expected answer and what to do with blanks or errors.', 'Is Copilot in Excel better than ChatGPT for formulas? | Copilot works inside your workbook and reads your data directly, which saves describing it. A chat assistant works anywhere but needs a clear description of the structure.', 'Is it safe to paste my spreadsheet into ChatGPT? | Avoid pasting confidential data into public tools. Describe the structure with sample rows instead and follow your company AI policy.'],
+  },
+  {
+    slug: 'gantt-chart-in-excel', t: 'How to make a Gantt chart in Excel: step-by-step guide for 2027', c: 'Excel', d: '2026-12-31', art: 'tools', svc: 'Excel', img: '/photos/gantt-chart-in-excel.webp', alt: 'Whiteboard divided into columns with orange and blue sticky notes used to plan project tasks',
+    s: 'How to make a Gantt chart in Excel, step by step: set up task dates, build a stacked bar chart, hide the start bars and keep the schedule up to date.',
+    key: ['A Gantt chart in Excel is a stacked bar chart with the start-date bars hidden.', 'You only need three columns to begin: task, start date and duration in days.', 'Reverse the category order so the first task sits at the top of the chart.', 'Set the axis minimum to your project start so the bars do not float far to the right.', 'For a schedule the team updates every week, a conditional formatting grid is often easier to maintain.'],
+    body: `A Gantt chart is the simplest way to show who does what, and when. Project managers, marketing teams, construction firms and event planners across the US use them to explain a schedule at a glance. Excel has no one-click Gantt chart, but you can build a clean one in about ten minutes with a standard stacked bar chart.
+
+This guide walks through two methods that work in current Excel for Microsoft 365, Excel 2021 and Excel 2024 on Windows and Mac: the classic chart method and a conditional formatting grid.
+
+## Step 1: Set up your project data
+
+Start with a simple table. Put each task on its own row, with a start date and a duration in days. Add an end date column if you want it for reference.
+
+| Task | Start date | Duration (days) | End date |
+| Kickoff and brief | 1/4/2027 | 3 | 1/6/2027 |
+| Research | 1/7/2027 | 10 | 1/16/2027 |
+| Design | 1/14/2027 | 12 | 1/25/2027 |
+| Build | 1/26/2027 | 15 | 2/9/2027 |
+| Review and launch | 2/10/2027 | 5 | 2/14/2027 |
+
+Calculate the duration with a formula instead of typing it. If your start date is in B2 and the end date is in D2, use =D2-B2+1 to count both the first and last day. If you only want working days, use =NETWORKDAYS(B2,D2), which skips weekends and can also skip a list of holidays.
+
+> Format the start and end columns as dates. Excel stores dates as serial numbers, and the chart relies on that to place each bar.
+
+## Step 2: Insert a stacked bar chart
+
+1. Select the Task and Start date columns, including the headers.
+2. Go to **Insert**, open the bar chart menu and choose **Stacked Bar** (the horizontal one, not Stacked Column).
+3. Right-click the chart and choose **Select Data**.
+4. Under Legend Entries (Series), click **Add**. Set the series name to the Duration header and the series values to the duration cells.
+5. Click OK. You now have two stacked series: Start date and Duration.
+
+If Excel plotted your dates oddly, open Select Data again and check that the horizontal axis labels point to the task names and that Start date is the first series in the list.
+
+## Step 3: Turn it into a Gantt chart
+
+### Hide the start-date bars
+
+Click any bar in the Start date series, right-click and choose **Format Data Series**. Under Fill, select **No fill**, and under Border, select **No line**. The bars become invisible, so each Duration bar now appears to float from its start date.
+
+### Put the first task at the top
+
+Excel lists bar chart categories from the bottom up. Right-click the task names on the vertical axis, choose **Format Axis**, and tick **Categories in reverse order**. Task one now sits at the top, as readers expect.
+
+### Remove the empty space on the left
+
+The horizontal axis probably starts at a date long before your project. Click the dates along the top or bottom, open **Format Axis**, and under Bounds set the Minimum to your project start. Excel expects the serial number here. To find it, copy your first start date into a spare cell and format it as General: 1/4/2027 becomes a five-digit number you can paste into the Minimum box. Set the Maximum the same way for the final date.
+
+::image /photos/gantt-chart-in-excel.webp | Planning in columns on a whiteboard is the paper version of a Gantt chart
+
+### Tidy the design
+
+- Narrow the gaps: in Format Data Series for Duration, set Gap Width to around 40 to 60 percent.
+- Use one strong color for normal tasks and a second color for the critical path or overdue work.
+- Delete the legend, since the chart only has one visible series.
+- Add a vertical line or a text label for today, a launch date or a key milestone.
+
+::pair Avoid: Rainbow bars, 3D effects and a legend that explains nothing. | Prefer: One calm color, one highlight color for what matters and clear task names.
+
+## Method 2: A Gantt chart with conditional formatting
+
+A chart looks polished in a report, but a grid is often easier for a team to update every week. Put your tasks, start and end dates in columns A to C, then put one date per column across row 1, starting in E1.
+
+1. Select the grid area, for example E2:AZ20.
+2. Go to **Home**, **Conditional Formatting**, **New Rule**, and choose **Use a formula to determine which cells to format**.
+3. Enter =AND(E$1>=$B2,E$1<=$C2) and pick a fill color.
+4. Narrow the columns and rotate the date headers so the timeline fits on screen.
+
+The dollar signs matter: they lock the date row and the start and end columns, so one rule works across the whole grid. Add a second rule such as =E$1=TODAY() with a border color to mark today.
+
+| Method | Best for | Watch out for |
+| Stacked bar chart | Reports, slides and client updates | Axis bounds need resetting when dates change |
+| Conditional formatting grid | Weekly team tracking | Wide sheets on long projects |
+| Excel Gantt template | A quick start | Templates can be hard to adapt to your brand |
+
+::bars Typical setup time for each method (illustrative) | Template 5 | Stacked bar chart 15* | Formatting grid 20 | Linked dashboard 120
+
+You can also search for a Gantt template in Excel through **File**, **New**. Templates are a fine starting point, but check how the formulas work before you rely on them.
+
+## Make the Gantt chart useful for leadership
+
+A Gantt chart is a communication tool, not only a schedule. A few habits make it far more useful in a meeting:
+
+- Group tasks into phases and show phase rows in bold.
+- Add a % complete column and shade the finished part of each bar.
+- Keep task names short and use the same verbs throughout.
+- Show only the next 6 to 12 weeks in a meeting deck, and keep the full plan in the workbook.
+
+If you present the plan in PowerPoint, paste the chart as a linked object so it updates when the workbook changes. Our guide on how to [turn Excel data into PowerPoint](/blog/turn-excel-data-into-powerpoint) explains the options, and [choosing the right chart](/blog/choose-the-right-chart) helps when a timeline is not the right visual at all. For broader reporting, see how a [KPI dashboard in Excel](/blog/kpi-dashboard-in-excel) can sit alongside the schedule.
+
+## Need a project tracker built for your team?
+
+Hashtarg builds Excel trackers and dashboards for US businesses: Gantt views that update from a task list, progress roll-ups by phase and owner, and summary sheets ready to paste into a board or client deck. See our [Excel data analysis service](/data-analysis-excel) and [Excel dashboard design](/data-analysis-excel/dashboard-design), or [request a quote](/get-a-quote?service=Excel) and we will reply within one business day.`,
+    faq: ['Does Excel have a built-in Gantt chart? | Not as a chart type. You build one from a stacked bar chart with the start-date series hidden, or start from a Gantt template found under File, New.', 'Why are my Gantt bars upside down? | Bar charts list categories from the bottom up. Format the vertical axis and tick Categories in reverse order.', 'How do I show only working days? | Calculate duration with NETWORKDAYS, which skips weekends and optional holidays. The chart itself still draws calendar days.', 'Can I make a Gantt chart in Google Sheets? | Yes. The same stacked bar approach works, and some Google Workspace plans also offer a timeline view for date-based tables.'],
+  },
+  {
+    slug: 'google-slides-tips', t: 'Google Slides tips and tricks for better presentations in 2027', c: 'Google Slides', d: '2026-12-31', art: 'tools', svc: 'Google Slides', img: '/photos/google-slides-tips.webp', alt: 'Open laptop with a blank screen on a white desk in a bright office',
+    s: 'Practical Google Slides tips and tricks: edit the theme once, align like a designer, link live charts from Sheets, present with confidence and share safely.',
+    key: ['Set fonts, colors and layouts once in Slide, Edit theme instead of formatting every slide.', 'Use Arrange, Align and Distribute plus guides to make slides look professionally designed.', 'Insert charts from Google Sheets so numbers update with one click.', 'Presenter view gives you speaker notes, the next slide and a timer.', 'Check sharing settings and version history before you send a deck outside the company.'],
+    body: `Google Slides is the default presentation tool for many US startups, schools and teams that live in Google Workspace. It is easy to start, but most decks never use the features that make slides look consistent and save hours of formatting. These Google Slides tips and tricks focus on what actually changes the result in a client meeting or an all-hands.
+
+## Build on the theme, not on individual slides
+
+The most important Google Slides tip is also the least used: edit the theme once and let every slide inherit it.
+
+1. Open **Slide**, then **Edit theme**.
+2. Click the top thumbnail (the theme itself) to set fonts, title sizes and background for every layout.
+3. Click individual layouts below it to adjust title slides, section headers and content layouts.
+4. Use **Theme colors** in the theme editor so your brand colors appear in every color menu.
+
+When layouts are right, team members choose **Slide**, **Apply layout** instead of dragging text boxes around. If a deck already looks inconsistent, select the slides and use **Slide**, **Apply layout** again to snap content back into place, then reset any stray text with **Format**, **Clear formatting** (Ctrl + backslash).
+
+> A shared theme is what makes 20 people's slides look like one company. Our guide to a [Google Slides template for your brand](/blog/google-slides-template-for-your-brand) covers this in depth.
+
+## Align and space like a designer
+
+Slides look professional when edges line up and gaps are equal. Google Slides has the tools built in:
+
+- **Arrange, Align**: line up selected objects by left, center, right, top, middle or bottom.
+- **Arrange, Distribute**: make the gaps between three or more objects identical.
+- **View, Guides**: add custom guides for your margins and drag them into place.
+- **Smart guides**: the red lines that appear while dragging show when objects match centers or spacing.
+- Hold **Shift** while resizing to keep proportions, and hold **Alt** (Option on Mac) while dragging to turn off the snapping guides.
+
+::pair Avoid: Eyeballing positions slide by slide and hoping they match. | Prefer: Fixed margins with guides, plus Align and Distribute on every slide with more than two objects.
+
+### Keyboard shortcuts that speed up layout
+
+| Action | Windows / ChromeOS | Mac |
+| New slide | Ctrl + M | Ctrl + M |
+| Duplicate selected object | Ctrl + D | Cmd + D |
+| Group objects | Ctrl + Alt + G | Cmd + Option + G |
+| Start presenting | Ctrl + F5 | Cmd + Enter |
+| Insert or edit link | Ctrl + K | Cmd + K |
+| Show all shortcuts | Ctrl + / | Cmd + / |
+
+The shortcut list (Ctrl + /) is searchable, so you never need to memorize more than a handful.
+
+## Better images and visuals
+
+- **Crop to a shape**: select an image, click the small arrow next to the crop icon and pick a circle or rounded rectangle.
+- **Replace image**: right-click and choose Replace image to keep size and position while swapping the picture.
+- **Format options**: adjust transparency, brightness and drop shadows without leaving Slides.
+- **Alt text**: right-click an image and add alt text so screen readers can describe it.
+- **Video**: Insert, Video lets you set a start and end time for YouTube clips and choose whether they autoplay.
+
+::image /photos/google-slides-tips.webp | A clean slide, like a clean desk, makes the one important thing easy to see
+
+## Charts that stay up to date
+
+Instead of pasting screenshots of numbers, use **Insert**, **Chart**, **From Sheets** and pick a chart from a Google Sheets file. The chart stays linked: when the data changes, an **Update** button appears on the chart in Slides, and you can update all linked objects from **Tools**, **Linked objects**.
+
+Keep charts readable in a presentation: one message per chart, a headline that states the finding and no more than five or six colors. If you need help building the chart itself, see [how to make a chart in Google Sheets](/blog/chart-in-google-sheets).
+
+::bars Where formatting time usually goes in a team deck (illustrative) | Fixing fonts 30 | Aligning objects 25 | Rebuilding charts 30* | Finding images 15
+
+## Present with confidence
+
+- **Presenter view**: click the arrow next to Slideshow and choose Presenter view to see notes, the next slide and a timer.
+- **Laser pointer**: press L while presenting to switch the cursor to a laser pointer that draws attention to one number or label.
+- **Captions**: turn on captions in the presentation toolbar when presenting to a room or a recorded call.
+- **Present in a meeting**: in Google Meet, present a tab rather than your whole screen so notifications stay private.
+- **Offline**: turn on offline access in Google Drive settings before you travel, so your deck opens without Wi-Fi.
+
+### Before you share the final deck
+
+Before sending a deck to a client or investor, check **Share** settings: Viewer access for most recipients, Commenter for reviewers, and no edit access for anyone outside the team. Use **File**, **Version history** to name a final version so you can return to it. When you need a fixed file, use **File**, **Download** as PDF or PowerPoint, and review the PowerPoint copy, since some fonts and animations may change.
+
+Choosing between the two tools? Read our comparison of [Google Slides vs PowerPoint](/blog/google-slides-vs-powerpoint), and if you are fundraising, our guide to a [Google Slides pitch deck for startups](/blog/google-slides-pitch-deck-startups).
+
+## Want slides that look designed, not assembled?
+
+Hashtarg designs Google Slides presentations and branded themes for US businesses: sales decks, investor updates and company templates your team can edit with confidence. See our [Google Slides presentation service](/google-slides-presentation), browse the [portfolio](/portfolio) or [request a quote](/get-a-quote?service=Google%20Slides).`,
+    faq: ['Where is the master slide in Google Slides? | Open Slide, then Edit theme. The top thumbnail controls every layout, and the layouts below it control individual slide types.', 'Can Google Slides charts update automatically? | Charts inserted from Google Sheets stay linked. When the data changes, click Update on the chart or use Tools, Linked objects to update all of them.', 'How do I see speaker notes while presenting? | Choose Presenter view from the arrow next to the Slideshow button. Your notes, the next slide and a timer open in a separate window.', 'Will my Google Slides deck look the same in PowerPoint? | Mostly, but fonts, some animations and linked charts can change. Always review the downloaded file before sending it.'],
+  },
+  {
+    slug: 'powerpoint-tips-and-tricks', t: 'PowerPoint tips and tricks for 2027: 20 ways to make better slides', c: 'Presentations', d: '2026-12-31', art: 'tools', svc: 'PowerPoint', img: '/photos/powerpoint-tips-and-tricks.webp', alt: 'Empty conference room with rows of chairs facing a projector screen',
+    s: 'PowerPoint tips and tricks for 2027: Slide Master, Designer, Morph, the Selection Pane, Speaker Coach and shortcuts for faster, clearer slides.',
+    key: ['Set fonts, colors and layouts in the Slide Master before you build slides.', 'Align, Distribute and the Selection Pane fix most messy slides in minutes.', 'Morph and Zoom add movement with purpose, without distracting animations.', 'Rehearse with Speaker Coach and use B, W and slide-number shortcuts while presenting.', 'Compress pictures and check accessibility before you send the file.'],
+    body: `PowerPoint is still the standard for business presentations in the United States, from sales pitches to board meetings. Most people use a small fraction of it. These PowerPoint tips and tricks for 2027 focus on features in current Microsoft 365 that save time while building slides and make the final deck clearer for the audience.
+
+Menu names below refer to PowerPoint for Microsoft 365 on Windows. Mac and web versions have most of the same features, sometimes in a slightly different place.
+
+## Build faster: set up the deck once
+
+### 1. Start in the Slide Master
+
+Go to **View**, **Slide Master**. Set fonts and colors on the top master, then adjust each layout. Every slide built on those layouts updates automatically. This single habit prevents the mixed fonts and drifting logos that make decks look amateur.
+
+### 2. Use real layouts, not text boxes
+
+Choose **Home**, **Layout** for every slide. Content placed in placeholders moves correctly when you change templates, and it reads properly in the accessibility checker.
+
+### 3. Reuse slides from other decks
+
+Use **Home**, **Reuse Slides** to pull slides from an existing presentation into the current one, keeping or dropping the source formatting.
+
+### 4. Let Designer suggest layouts
+
+**Design**, **Designer** offers layout ideas for the current slide, which is useful for photo-heavy or title slides. Treat it as a starting point, and keep layouts consistent across the deck.
+
+### 5. Draft with Copilot, then edit hard
+
+If your Microsoft 365 plan includes Copilot, it can draft slides from a prompt or a Word document. The draft is rarely final. Our article on [Copilot in PowerPoint](/blog/copilot-in-powerpoint) explains where it helps and where it does not.
+
+## Make every slide look designed
+
+### 6. Align and Distribute
+
+Select objects, then **Shape Format**, **Align**. Align edges, then use **Distribute Horizontally** or **Vertically** for even spacing.
+
+### 7. Open the Selection Pane
+
+**Home**, **Arrange**, **Selection Pane** (Alt + F10 on Windows) lists every object on the slide. Rename, hide or reorder objects that are stacked on top of each other.
+
+### 8. Use the Format Painter
+
+Double-click the Format Painter to copy formatting to several objects in a row. Press Esc to stop.
+
+### 9. Merge Shapes for custom icons
+
+Select two shapes, then **Shape Format**, **Merge Shapes** to union, combine, fragment, intersect or subtract them.
+
+### 10. Crop to a shape and aspect ratio
+
+Under **Picture Format**, open the arrow under Crop to crop to a shape or an aspect ratio such as 16:9 or 1:1, so photos match across slides.
+
+::pair Avoid: Six bullet points, three fonts and a photo squeezed into the corner. | Prefer: One headline that states the point, one visual and generous white space.
+
+| Shortcut | What it does |
+| Ctrl + D | Duplicate the selected object or slide |
+| Ctrl + G / Ctrl + Shift + G | Group and ungroup |
+| Shift + drag | Move in a straight line or resize in proportion |
+| Ctrl + drag | Copy an object while moving it |
+| F5 / Shift + F5 | Present from the start or from the current slide |
+| B or W | Black or white screen during a slide show |
+| Number + Enter | Jump to that slide during a slide show |
+
+## Add movement with purpose
+
+### 11. Morph transition
+
+Duplicate a slide, move or resize objects on the copy, then apply **Transitions**, **Morph**. PowerPoint animates the change smoothly. Morph is ideal for zooming into a chart detail or showing a process step by step.
+
+### 12. Zoom for non-linear navigation
+
+**Insert**, **Zoom** creates a Summary Zoom, Section Zoom or Slide Zoom. It lets you jump to the section the audience asks about, which works well in sales conversations.
+
+### 13. Keep animations simple
+
+Use Fade or Wipe to reveal one point at a time. Avoid spinning and bouncing effects in business decks.
+
+::bars Share of animation types we keep in client decks (illustrative) | Fade 45* | Wipe 25 | Morph 20 | Other effects 10
+
+::image /photos/powerpoint-tips-and-tricks.webp | Design slides for the back row of the room, not for your laptop screen
+
+## Present like a professional
+
+### 14. Rehearse with Speaker Coach
+
+**Slide Show**, **Rehearse with Coach** gives private feedback on pace, filler words and reading straight from slides.
+
+### 15. Use Presenter View
+
+Presenter View shows notes, a timer and the next slide. Test it with the actual projector or video call before the meeting.
+
+### 16. Turn on live subtitles
+
+**Slide Show**, **Subtitle Settings** can show live captions, and in some cases translated subtitles, while you speak.
+
+### 17. Know your recovery shortcuts
+
+If a slide goes wrong, press B to blank the screen, type a slide number and press Enter to jump, and keep talking.
+
+> The best presenters do not memorize slides. They know the one sentence each slide must land, and they put that sentence in the headline.
+
+## Finish and share the file
+
+### 18. Check accessibility
+
+**Review**, **Check Accessibility** flags missing alt text, low contrast and unclear reading order.
+
+### 19. Compress pictures
+
+**Picture Format**, **Compress Pictures** reduces file size so the deck can be emailed. Keep an uncompressed master copy.
+
+### 20. Export a video or PDF
+
+**File**, **Export** creates a PDF for reading or an MP4 video with timings and narration for on-demand viewing.
+
+For more on what to avoid, read [common PowerPoint design mistakes](/blog/common-powerpoint-design-mistakes), and if your current deck is beyond quick fixes, see how to [redesign an old PowerPoint presentation](/blog/redesign-old-powerpoint-presentation).
+
+## When tips are not enough
+
+Tips speed up the work, but a high-stakes deck often needs a clear story and consistent design from the start. Hashtarg designs PowerPoint presentations and branded templates for US companies: sales decks, investor presentations and company templates built on a proper Slide Master. See our [PowerPoint presentation service](/powerpoint-presentation) and [PowerPoint template design](/powerpoint-presentation/template-design), or [request a quote](/get-a-quote?service=PowerPoint).`,
+    faq: ['What is the most useful PowerPoint feature most people skip? | The Slide Master. Setting fonts, colors and layouts there keeps the whole deck consistent and saves hours of manual formatting.', 'How does the Morph transition work? | Duplicate a slide, change the position, size or color of objects on the copy, and apply Morph to the second slide. PowerPoint animates the difference.', 'How do I make a PowerPoint file smaller? | Use Picture Format, Compress Pictures, delete unused layouts and avoid embedding large videos. Keep a full-resolution master copy.', 'Is Copilot in PowerPoint included in every plan? | No. Copilot features depend on your Microsoft 365 plan and license, so check with your administrator or Microsoft.'],
+  },
+  {
+    slug: 'grocery-budget-tracker', t: 'Grocery budget tracker spreadsheet: build one in Excel or Google Sheets', c: 'Excel', d: '2026-12-31', art: 'tools', svc: 'Excel', img: '/photos/grocery-budget-tracker.webp', alt: 'Hand carrying an orange grocery basket filled with carrots, celery, radishes and leafy greens',
+    s: 'Build a grocery budget tracker spreadsheet in Excel or Google Sheets: log trips fast, total spending by week and category, and see where your food money goes.',
+    key: ['Track every grocery trip in one table: date, store, category and amount.', 'SUMIFS totals spending by week, month, store or category automatically.', 'Set a weekly budget and show the amount left with a simple formula and color.', 'A form or phone shortcut makes logging receipts take seconds.', 'Compare your numbers with USDA food plan benchmarks for context, not as a rule.'],
+    body: `Food prices are one of the household costs Americans notice most, and groceries are one of the few big budget lines you can change week to week. A grocery budget tracker spreadsheet shows exactly where the money goes, so you can cut what does not matter and keep what does. This guide shows how to build one in Excel or Google Sheets in under 30 minutes, with formulas you can copy.
+
+> This article is general information about organizing spending data. It is not financial advice. For advice on your situation, speak with a qualified financial professional.
+
+## Step 1: Create the trip log
+
+Start a sheet called Log with one row per receipt. Keep it simple, because a tracker you stop using is worth nothing.
+
+| Date | Store | Category | Amount | Paid with | Notes |
+| 1/3/2027 | Supermarket | Weekly shop | 142.80 | Debit card | Big stock-up |
+| 1/6/2027 | Warehouse club | Bulk | 96.15 | Credit card | Paper goods included |
+| 1/8/2027 | Farmers market | Produce | 24.00 | Cash | |
+| 1/10/2027 | Supermarket | Weekly shop | 88.40 | Debit card | |
+
+Select the data and press **Ctrl + T** in Excel to turn it into a table named, for example, Log. New rows are included in every formula automatically. In Google Sheets, use **Format**, **Convert to table**, or simply reference whole columns such as D2:D.
+
+Use **Data Validation** (Excel: Data, Data Validation; Google Sheets: Data, Data validation) to make Category and Store drop-down lists. Consistent spelling is what makes the totals work.
+
+## Step 2: Total spending by week and month
+
+Create a Summary sheet. To total a month, put the first day of the month in A2 and use:
+
+=SUMIFS(Log[Amount],Log[Date],">="&A2,Log[Date],"<"&EDATE(A2,1))
+
+In Google Sheets, use the column ranges instead: =SUMIFS(Log!D:D,Log!A:A,">="&A2,Log!A:A,"<"&EDATE(A2,1)).
+
+For weekly totals, add a helper column in the log with =A2-WEEKDAY(A2,2)+1, which returns the Monday of each week, then total by that date with SUMIFS. To total by category, swap the date criteria for the category name.
+
+## Step 3: Add a weekly budget and the amount left
+
+On the Summary sheet, enter your weekly budget in one cell, for example B1. Next to each week's total, add:
+
+- Remaining: =B1-C5 (where C5 is that week's spending)
+- Percent used: =C5/B1, formatted as a percentage
+
+Then apply conditional formatting: green when percent used is under 90 percent, amber up to 100 percent and red above it. A color you see at a glance changes behavior more than a number you have to read.
+
+::bars Example week: budget used by category (illustrative) | Produce 22 | Meat and fish 31* | Dairy 12 | Pantry 18 | Snacks and drinks 17
+
+::pair Avoid: Twenty categories that make every receipt a puzzle. | Prefer: Five to eight categories you can assign in two seconds.
+
+## Step 4: Make logging fast
+
+The tracker only works if logging is easy. A few options:
+
+- **Google Forms**: create a form with date, store, category and amount, link it to a sheet, and add it to your phone's home screen.
+- **Excel mobile app**: open the table on your phone and add a row at checkout.
+- **Weekly catch-up**: keep receipts in one envelope and enter them every Sunday in ten minutes.
+- **Bank export**: download card transactions as CSV and paste them into the log, then fill in the category.
+
+If you share the budget with a partner or roommates, store the file in OneDrive or Google Drive so everyone logs into the same table. Add a Person column if you want to see who bought what, and agree on the category list together before you start. A shared tracker also prevents the classic double shop, where two people buy the same items in the same week.
+
+::image /photos/grocery-budget-tracker.webp | Fresh produce is often the easiest category to plan and the easiest to waste
+
+## Step 5: Use the data to spend smarter
+
+Once you have a month or two of data, the spreadsheet starts to answer useful questions:
+
+- Which store gives you the lowest total for your usual basket?
+- How much do quick top-up trips add compared with one planned shop?
+- How does spending change in months with holidays, school breaks or guests?
+- Does a bulk membership pay off after the annual fee?
+
+A simple unit price column helps compare products: =Price/Quantity, with ounces or count in the quantity column. A pivot table (Excel: Insert, PivotTable; Google Sheets: Insert, Pivot table) summarizes spending by store and month in seconds. Our guide to [Excel pivot tables](/blog/excel-pivot-tables-for-business-reports) shows the same technique used for business reports.
+
+### Benchmarks for context
+
+The US Department of Agriculture publishes monthly Food Plans: Cost of Food at Home, with Thrifty, Low-Cost, Moderate-Cost and Liberal plans for different household types. They are useful context for setting a target, though local prices and dietary needs vary a lot.
+
+### Grocery tracker vs full household budget
+
+A grocery tracker is a focused tool. If you want the full picture of income, bills, savings and debt, connect it to a wider plan. Our [budget spreadsheet for 2027](/blog/budget-spreadsheet-2027) shows how, and the [debt payoff spreadsheet](/blog/debt-payoff-spreadsheet) guide covers paying down balances.
+
+## The same skills run a business
+
+Logging transactions, categorizing them and showing progress against a budget is exactly how businesses track costs, only with more data. Hashtarg builds Excel trackers and dashboards for US small businesses: expense logs, budget vs actual reports and one-page dashboards that update when you paste new data. See our [Excel data analysis service](/data-analysis-excel) or [request a quote](/get-a-quote?service=Excel).`,
+    faq: ['What should a grocery budget spreadsheet include? | At minimum: date, store, category and amount for each trip, plus a summary that totals spending by week or month against your budget.', 'How do I total grocery spending by month in Excel? | Use SUMIFS with two date conditions: on or after the first day of the month and before the first day of the next month, which EDATE can calculate.', 'Is there an official guide to how much a household spends on food? | The USDA publishes monthly Food Plans with cost estimates for different household types. Use them as context, since local prices and needs vary.', 'Is this financial advice? | No. It is general information about organizing spending data. Speak with a qualified financial professional about your own situation.'],
+  },
+  {
+    slug: 'debt-payoff-spreadsheet', t: 'Debt payoff spreadsheet: snowball vs avalanche, with Excel formulas', c: 'Excel', d: '2026-12-31', art: 'rule', svc: 'Excel', img: '/photos/debt-payoff-spreadsheet.webp', alt: 'Hand with a pencil checking a printed receipt next to a notebook and a calculator',
+    s: 'Build a debt payoff spreadsheet in Excel or Google Sheets to compare the snowball and avalanche methods, with formulas for interest, payoff time and a schedule.',
+    key: ['The snowball method pays the smallest balance first; the avalanche method pays the highest interest rate first.', 'Avalanche usually costs less interest; snowball gives faster early wins.', 'NPER estimates how many months a balance takes to pay off at a fixed payment.', 'A monthly schedule with interest, payment and balance columns shows the real timeline.', 'This is general information only, not financial advice.'],
+    body: `Credit card, auto and student loan balances are a reality for many American households, and a clear plan is often the hardest part of paying them down. A debt payoff spreadsheet turns a pile of statements into one table that shows what you owe, what it costs each month and when each balance could reach zero. This guide shows how to build one in Excel or Google Sheets and compare the two best-known methods: the debt snowball and the debt avalanche.
+
+> This article is general information about spreadsheets and common payoff methods. It is not financial, legal or tax advice. For guidance on your situation, consider a qualified financial professional or a nonprofit credit counselor, and see the Consumer Financial Protection Bureau (consumerfinance.gov) for free resources.
+
+## Snowball vs avalanche: the difference
+
+Both methods follow the same routine: pay the minimum on every debt, and put every extra dollar on one target debt. When that debt is paid, its payment rolls onto the next target. The only difference is the order.
+
+| Method | Target first | Main advantage | Main trade-off |
+| Debt snowball | Smallest balance | Quick wins that keep you motivated | Usually more total interest |
+| Debt avalanche | Highest interest rate (APR) | Usually the least total interest | First payoff can take longer |
+| Hybrid | A small balance first, then highest APR | Early win plus lower interest | Needs a clear rule to avoid drifting |
+
+Mathematically, avalanche minimizes interest because the most expensive debt shrinks first. In practice, many people stick with snowball because seeing an account closed early feels like progress. The best method is the one you will follow, and the spreadsheet lets you see the cost of each choice in dollars.
+
+::pair Avoid: Spreading a little extra across every card each month. | Prefer: Minimums on everything, and the whole extra amount on one target debt.
+
+## Step 1: List every debt
+
+Create a sheet called Debts with one row per account:
+
+| Debt | Balance | APR | Minimum payment |
+| Store card | 1,200 | 26.99% | 40 |
+| Credit card | 4,500 | 21.49% | 110 |
+| Auto loan | 9,000 | 7.50% | 280 |
+| Student loan | 14,000 | 5.50% | 160 |
+
+These numbers are an example only. Use the figures on your own statements. Then add a cell for your total monthly payment budget, for example 800, and calculate the extra amount with =Budget-SUM(minimums).
+
+To order the list, use **Data**, **Sort**: by Balance ascending for snowball, or by APR descending for avalanche. In Excel 365, =SORTBY(A2:D5,B2:B5,1) returns a snowball-ordered copy and =SORTBY(A2:D5,C2:C5,-1) an avalanche-ordered copy without changing the original.
+
+::bars Example balances by debt (illustrative) | Store card 1200 | Credit card 4500 | Auto loan 9000 | Student loan 14000*
+
+## Step 2: Useful formulas
+
+- **Monthly interest** on a balance: =Balance*APR/12. This is an estimate; card issuers usually calculate interest on the average daily balance.
+- **Months to pay off** at a fixed payment: =NPER(APR/12,-Payment,Balance). If the payment is less than the monthly interest, the result is an error, which is itself a warning.
+- **Payment needed** to clear a balance in a set number of months: =PMT(APR/12,Months,-Balance).
+- **Total interest** at a fixed payment: =NPER(APR/12,-Payment,Balance)*Payment-Balance.
+
+## Step 3: Build a monthly payoff schedule
+
+A schedule shows the snowball or avalanche rollover month by month. Create a sheet with a row per month and, for each debt, three columns: interest, payment and ending balance.
+
+1. Starting balance for month 1 comes from the Debts sheet; after that it is the previous month's ending balance.
+2. Interest: =MAX(0,PreviousBalance)*APR/12.
+3. Payment for non-target debts: =MIN(Minimum,PreviousBalance+Interest).
+4. Payment for the target debt: the remaining budget after all other payments, capped at PreviousBalance+Interest.
+5. Ending balance: =PreviousBalance+Interest-Payment.
+
+When the target balance reaches zero, the next debt in your chosen order becomes the target and receives the freed-up payment automatically if you calculate the target with a lookup on the first debt with a balance above zero. Add a summary row with total interest paid and the month each debt is cleared, then copy the sheet to compare snowball and avalanche side by side.
+
+::image /photos/debt-payoff-spreadsheet.webp | Checking statements against the spreadsheet once a month keeps the plan honest
+
+## Step 4: Chart your progress
+
+A line chart of total balance over time is the most motivating view. Add a stacked area chart by debt to see each one disappear. Keep the chart simple: one line for the plan and one for your actual balance as you update it each month. Our guide to [choosing the right chart](/blog/choose-the-right-chart) explains why a line works better than columns here.
+
+### Common mistakes to avoid
+
+- Forgetting fees, promotional rates that expire, or variable rates that change.
+- Using the new card statement balance without checking the interest charged that month.
+- Building a perfect model and never updating it with real payments.
+- Ignoring an emergency fund, which can push new spending back onto cards.
+
+For the wider picture, connect this sheet to a [budget spreadsheet for 2027](/blog/budget-spreadsheet-2027), and track extra income with a [side hustle income tracker](/blog/side-hustle-income-tracker).
+
+## Spreadsheets like this for your business
+
+The same logic powers business debt schedules, loan covenants and cash flow plans. Hashtarg builds Excel models and dashboards for US small businesses, including loan schedules, [cash flow dashboards](/blog/excel-cash-flow-dashboard) and one-page financial summaries for owners and lenders. See our [Excel data analysis service](/data-analysis-excel) or [request a quote](/get-a-quote?service=Excel).`,
+    faq: ['Is the snowball or avalanche method better? | Avalanche usually costs less in total interest because it targets the highest APR first. Snowball can be easier to stick with because small balances disappear sooner. Compare both in your spreadsheet.', 'How do I calculate months to pay off a debt in Excel? | Use =NPER(APR/12,-Payment,Balance). If the payment does not cover the monthly interest, Excel returns an error.', 'Why does my spreadsheet interest differ from my statement? | Card issuers usually charge interest on the average daily balance and may apply fees or different rates, so a monthly formula is an estimate.', 'Is this financial advice? | No. It is general information. Consider a qualified financial professional or a nonprofit credit counselor for advice on your situation.'],
+  },
+  {
+    slug: 'rent-vs-buy-calculator-excel', t: 'Rent vs buy calculator in Excel: build your own in 2027', c: 'Excel', d: '2026-12-31', art: 'story', svc: 'Excel', img: '/photos/rent-vs-buy-calculator-excel.webp', alt: 'Hand holding a house key on a keyring with a small house charm at a white front door',
+    s: 'Build a rent vs buy calculator in Excel: mortgage payment with PMT, ownership costs, equity, investment returns and a year-by-year comparison you can adjust.',
+    key: ['Compare total cost and net worth over time, not only rent against a mortgage payment.', 'PMT calculates the monthly principal and interest on a fixed-rate mortgage.', 'Include property tax, insurance, HOA, maintenance, closing and selling costs.', 'Count what the down payment could earn if you rented and invested it instead.', 'General information only: check tax questions with the IRS or a CPA.'],
+    body: `Whether to rent or buy a home is one of the biggest financial decisions many Americans make, and the answer depends on local prices, mortgage rates and how long you plan to stay. Online calculators are a good start, but they hide their assumptions. A rent vs buy calculator in Excel lets you see every assumption, change it and compare scenarios side by side.
+
+> This article explains how to build a spreadsheet model. It is general information, not financial, tax, legal or real estate advice. Mortgage terms, taxes and costs vary by state and lender. For decisions, speak with a licensed mortgage professional, a CPA or a financial advisor, and see the IRS for tax rules.
+
+## What a fair comparison includes
+
+Comparing rent with a monthly mortgage payment is misleading. A fair model compares the full cost of each path and the wealth you end up with after a set number of years.
+
+| Buying costs | Renting costs | What builds wealth |
+| Mortgage principal and interest | Monthly rent | Home equity (buying) |
+| Property tax | Renters insurance | Invested down payment (renting) |
+| Homeowners insurance | Expected rent increases | Invested monthly savings, whichever path is cheaper |
+| HOA dues, if any | Moving costs | |
+| Maintenance and repairs | | |
+| PMI if the down payment is under 20% on a conventional loan | | |
+| Closing costs and later selling costs | | |
+
+## Step 1: Set up an inputs sheet
+
+Put every assumption on one sheet with clear labels and a distinct fill color, so it is obvious what can be changed. Typical inputs:
+
+- Home price, down payment percent, mortgage rate and term in years
+- Property tax rate, annual insurance, monthly HOA
+- Annual maintenance as a percent of home value (many planners use about 1% as a rough starting assumption)
+- Closing costs and selling costs as a percent of price
+- Expected home price growth per year
+- Current monthly rent and expected rent increase per year
+- Expected investment return per year on money not spent
+- Years you expect to stay
+
+Every one of these is an estimate. The value of the spreadsheet is seeing how the answer changes when they move.
+
+## Step 2: Calculate the mortgage payment
+
+With the loan amount in B5 (price minus down payment), rate in B6 and term in years in B7:
+
+=PMT(B6/12,B7*12,-B5)
+
+This returns the monthly principal and interest on a fixed-rate loan. To split a year's payments into interest and principal, use CUMIPMT and CUMPRINC. For year 1:
+
+- Interest: =-CUMIPMT(B6/12,B7*12,B5,1,12,0)
+- Principal: =-CUMPRINC(B6/12,B7*12,B5,1,12,0)
+
+For year n, the start and end periods are (n-1)*12+1 and n*12. The remaining loan balance at the end of each year is the starting loan minus cumulative principal paid.
+
+::pair Avoid: Comparing this month's rent with this month's mortgage payment. | Prefer: Comparing total cost and net worth after the years you actually expect to stay.
+
+## Step 3: Build a year-by-year table
+
+Create a sheet with one row per year and these columns:
+
+1. Home value: previous value times (1 + growth rate).
+2. Buying cost for the year: mortgage payments, tax, insurance, HOA, maintenance and PMI while it applies.
+3. Rent for the year: previous rent times (1 + rent increase).
+4. Renting cost: rent plus renters insurance.
+5. Difference: whichever path is cheaper that year leaves money to invest.
+6. Renter's portfolio: previous balance times (1 + return), plus the down payment and closing costs in year 0, plus any yearly savings.
+7. Owner's equity if sold: home value minus loan balance minus selling costs.
+
+Net worth for each path is equity for the buyer and portfolio for the renter, plus any savings the owner invests in years when owning is cheaper. Add a final column with =OwnerNetWorth-RenterNetWorth. The first year it turns positive is a rough break-even point under your assumptions.
+
+::image /photos/rent-vs-buy-calculator-excel.webp | Buying can make sense when you expect to stay long enough to absorb the costs of moving in and out
+
+::bars How sensitive the answer is to each input in a typical model (illustrative) | Years you stay 90* | Home price growth 80 | Mortgage rate 70 | Investment return 65 | Maintenance 35
+
+### Test scenarios
+
+Use **Data**, **What-If Analysis**, **Data Table** to show the break-even year across a range of mortgage rates and home price growth rates. Or create three named scenarios with Scenario Manager: cautious, expected and optimistic. A line chart of both net worth paths over 10 to 15 years makes the result easy to explain to a partner.
+
+## What spreadsheets do not capture
+
+- **Taxes**: mortgage interest and property tax may be deductible only if you itemize, and many households take the standard deduction instead. Check current rules with the IRS or a CPA.
+- **Flexibility**: renting makes it easier to move for a job.
+- **Control**: owning lets you renovate and avoids non-renewal risk.
+- **Concentration**: a home ties a large share of wealth to one property in one market.
+
+For general spreadsheet planning, see our [budget spreadsheet for 2027](/blog/budget-spreadsheet-2027) and [debt payoff spreadsheet](/blog/debt-payoff-spreadsheet) guides. Investors comparing properties can also look at our [real estate syndication investor deck](/blog/real-estate-syndication-investor-deck) article.
+
+## Models and presentations for real estate businesses
+
+Hashtarg builds Excel models, dashboards and presentations for US real estate teams, brokers and investors: deal analyzers, portfolio dashboards and investor decks built from the numbers. See our [Excel data analysis service](/data-analysis-excel) and [real estate presentation design](/powerpoint-presentation/real-estate-presentation-design), or [request a quote](/get-a-quote?service=Excel).`,
+    faq: ['What should a rent vs buy calculator include? | Mortgage payment, property tax, insurance, HOA, maintenance, PMI, closing and selling costs on the buying side; rent, insurance and rent growth on the renting side; plus the investment return on money not spent.', 'How do I calculate a mortgage payment in Excel? | Use =PMT(annual rate/12, years*12, -loan amount). It returns monthly principal and interest for a fixed-rate loan.', 'Is buying always better in the long run? | Not necessarily. The result depends on how long you stay, price growth, rates and what the down payment would earn elsewhere. Test several scenarios.', 'Can I deduct mortgage interest? | Possibly, if you itemize deductions and meet IRS rules. Many households take the standard deduction instead. Check with the IRS or a CPA.'],
+  },
+  {
+    slug: 'timeline-in-powerpoint', t: 'How to make a timeline in PowerPoint: 3 methods, step by step', c: 'Presentations', d: '2026-12-31', art: 'visuals', svc: 'PowerPoint', img: '/photos/timeline-in-powerpoint.webp', alt: 'Open monthly paper planner with a calendar grid lying on a wooden desk',
+    s: 'How to make a timeline in PowerPoint step by step: SmartArt, custom shapes or a Gantt-style chart, plus design rules that make roadmaps easy to read.',
+    key: ['SmartArt is the fastest route: Insert, SmartArt, Process, Basic Timeline.', 'Custom shapes with Align and Distribute give the cleanest, most flexible result.', 'Use a Gantt-style bar timeline when tasks overlap or have durations.', 'Limit a slide to five to seven milestones and highlight today or the key date.', 'Reveal milestones one at a time with a simple Wipe animation.'],
+    body: `Timelines appear in almost every business presentation in the US: product roadmaps, project plans, company history slides, implementation schedules in sales proposals and quarterly milestones in board decks. A good timeline shows sequence and timing in seconds. A bad one is a crowded line of tiny text. This guide shows three ways to make a timeline in PowerPoint, from fastest to most flexible, using current PowerPoint for Microsoft 365.
+
+## Method 1: SmartArt timeline (fastest)
+
+1. Go to **Insert**, **SmartArt**.
+2. Choose **Process** on the left, then **Basic Timeline** or **Circle Accent Timeline**, and click OK.
+3. Type your milestones in the text pane. Press Enter for a new milestone and Tab to add a detail under one.
+4. Use **SmartArt Design**, **Change Colors** and the style gallery to match your theme.
+
+Already have a bulleted list of milestones? Select the text box, then **Home**, **Convert to SmartArt** and choose a timeline layout.
+
+SmartArt is quick, but it controls spacing for you. When you need full control, select the graphic and use **SmartArt Design**, **Convert**, **Convert to Shapes**. You get ordinary shapes you can move freely.
+
+## Method 2: Custom timeline with shapes (most flexible)
+
+This is how professional designers usually build timelines, and it takes about ten minutes.
+
+1. **Draw the line**: Insert, Shapes, Line. Hold Shift while dragging to keep it perfectly horizontal. Set a weight of 2 to 4 pt in a neutral color.
+2. **Add a marker**: draw a small circle (hold Shift for a perfect circle) and place it on the line.
+3. **Add labels**: a text box above for the date and one below for the milestone. Keep text short.
+4. **Group and duplicate**: group the marker and labels (Ctrl + G), then press Ctrl + D to duplicate it for each milestone.
+5. **Space evenly**: select all groups, then **Shape Format**, **Align**, **Distribute Horizontally**, and **Align Middle** to sit them on the line.
+6. **Highlight what matters**: color the current or most important milestone in your accent color and leave the rest neutral.
+
+If the dates are not evenly spaced, you can place markers proportionally instead. For a 12-month line, each month is one twelfth of the line length, and the Size and Position pane shows exact positions.
+
+::pair Avoid: Twelve milestones with full sentences squeezed along one line. | Prefer: Five to seven milestones with a date, a short label and one highlighted point.
+
+::image /photos/timeline-in-powerpoint.webp | Start a timeline on paper: dates first, then the few milestones that matter
+
+## Method 3: Gantt-style timeline (for overlapping work)
+
+When tasks overlap or have durations, a point-in-time timeline hides the important information. Use horizontal bars instead:
+
+- Insert a table with months as columns and tasks as rows, then draw rounded rectangles over the cells for each task's duration.
+- Or build a stacked bar chart in Excel and paste it into PowerPoint as a linked chart, so it updates with the plan. Our guide on [how to make a Gantt chart in Excel](/blog/gantt-chart-in-excel) shows each step.
+
+| Timeline type | Best for | Build method |
+| Milestone line | Company history, launch dates, roadmaps | SmartArt or shapes |
+| Phased band | Implementation plans in proposals | Rectangles in a row with phase names |
+| Gantt bars | Overlapping tasks with durations | Table with shapes, or linked Excel chart |
+| Vertical timeline | Mobile-friendly or long histories | Shapes stacked top to bottom |
+
+## Design rules that make timelines readable
+
+- **Headline the message**: instead of "Project timeline", write "Launch in June, two weeks ahead of the original plan".
+- **Five to seven milestones per slide**: split longer histories across slides or show only the key years.
+- **One accent color**: highlight today, the next milestone or the date the audience must decide on.
+- **Readable text**: at least 14 to 18 pt on a projected slide.
+- **Consistent date format**: Jan 2027 or Q1 2027, not a mix of styles.
+
+::bars Minimum font size for projected timeline text, in points | Milestone labels 18* | Dates 16 | Supporting detail 14
+
+> Ask what the audience must remember from the timeline. Usually it is one date. Design the slide so that date is the first thing anyone sees.
+
+## Add simple animation
+
+Select the line and apply **Animations**, **Wipe** with Effect Options **From Left**. Then apply Fade to each milestone group in order. The timeline builds as you talk, which keeps attention on the current point. The Morph transition also works well: duplicate the slide, move a highlight marker to the next milestone and apply Morph.
+
+### Keep the timeline easy to update
+
+Roadmaps change. Build the timeline so the next edit takes minutes, not an hour:
+
+- Name each milestone group in the Selection Pane (Home, Arrange, Selection Pane) so you can find it quickly.
+- Save the finished timeline as a slide in your company template or a reusable slide library, so colleagues start from the same design.
+- Keep the source dates in one place, such as an Excel sheet or a project tool, and update the slide from it rather than from memory.
+- Add a small "Last updated" date in the footer, so nobody presents an outdated plan by mistake.
+
+For more slide-building ideas, see our [PowerPoint tips and tricks](/blog/powerpoint-tips-and-tricks), and if the timeline is part of a quarterly update, our guide to a [quarterly business review presentation](/blog/quarterly-business-review-presentation) shows where it fits.
+
+## Need a roadmap slide that looks designed?
+
+Hashtarg designs PowerPoint presentations for US companies, including roadmaps, implementation timelines for sales proposals and board-ready milestone slides. See our [PowerPoint presentation service](/powerpoint-presentation) and [sales presentation design](/powerpoint-presentation/sales-presentation-design), or [request a quote](/get-a-quote?service=PowerPoint).`,
+    faq: ['Does PowerPoint have a timeline template? | Yes. Insert, SmartArt, Process includes Basic Timeline and Circle Accent Timeline, and File, New offers downloadable timeline templates.', 'How do I space timeline milestones evenly? | Select the milestone groups and use Shape Format, Align, Distribute Horizontally, then Align Middle to place them on the line.', 'How many milestones should a timeline slide have? | Usually five to seven. More than that makes text too small to read when projected.', 'Can I link a timeline to Excel? | Yes. Build a Gantt-style chart in Excel and paste it into PowerPoint as a linked chart so it updates when the plan changes.'],
+  },
+  {
+    slug: 'chart-in-google-sheets', t: 'How to make a chart in Google Sheets: step-by-step guide for 2027', c: 'Data', d: '2026-12-31', art: 'visuals', svc: 'Excel', img: '/photos/chart-in-google-sheets.webp', alt: 'Laptop on a white desk with a bar chart and figures on the screen',
+    s: 'How to make a chart in Google Sheets: insert a chart, pick the right type in the Chart editor, customize titles and colors, add trendlines and use it in Slides.',
+    key: ['Select your data, then Insert, Chart: Google Sheets suggests a chart type automatically.', 'The Chart editor has two tabs: Setup for data and type, Customize for design.', 'Use open-ended ranges such as A1:B so new rows appear in the chart.', 'Add trendlines, data labels and a highlight color from Customize, Series.', 'Insert the chart into Google Slides as a linked chart that updates with one click.'],
+    body: `Google Sheets is the spreadsheet of choice for many US small businesses, schools and remote teams, and charts are how most people turn its rows into something others understand. Making a chart takes seconds. Making one that communicates clearly takes a few extra steps. This guide covers both.
+
+## Step 1: Prepare the data and insert the chart
+
+Charts are only as clean as the table behind them. Before inserting a chart:
+
+- Put labels in the first column (months, regions, products) and numbers in the columns to the right.
+- Use one header row with short, clear names. These become the legend and series names.
+- Remove blank rows and merged cells inside the range.
+- Make sure numbers are real numbers, not text. Text-numbers align left by default and will not chart.
+
+| Month | Revenue | Expenses |
+| Jan | 42000 | 31000 |
+| Feb | 45500 | 32500 |
+| Mar | 51000 | 33000 |
+| Apr | 49800 | 34200 |
+
+### Insert the chart
+
+1. Select the range, including headers.
+2. Click **Insert**, then **Chart**.
+3. Google Sheets places a suggested chart on the sheet and opens the **Chart editor** on the right.
+
+To reopen the editor later, double-click the chart, or click the three-dot menu on the chart and choose **Edit chart**.
+
+## Step 2: Choose the right chart type (Setup tab)
+
+In **Setup**, open the Chart type list. Match the chart to the question:
+
+| Question | Chart type |
+| How did it change over time? | Line chart or column chart |
+| Which is biggest? | Bar chart, sorted |
+| What is the share of a whole? | Stacked bar, or a pie chart with only a few slices |
+| Is there a relationship? | Scatter chart |
+| Two measures with different scales? | Combo chart |
+
+Other Setup options worth knowing:
+
+- **Data range**: type an open-ended range such as A1:C to include rows you add later.
+- **Switch rows / columns**: flips what becomes the series and what becomes the axis.
+- **Use row 1 as headers** and **Use column A as labels**: fix charts that treat headers as data.
+- **Aggregate**: sums or averages repeated labels, handy for raw transaction lists.
+
+::pair Avoid: A 3D pie chart with twelve slices and a legend on the side. | Prefer: A sorted bar chart with direct labels and one highlighted bar.
+
+## Step 3: Customize the design (Customize tab)
+
+- **Chart & axis titles**: write the title as the finding, for example "Revenue grew 21% from January to March".
+- **Series**: change colors, add **Data labels**, and tick **Trendline** for a linear or other trend.
+- **Legend**: move it to the top or bottom, or turn it off when there is only one series.
+- **Horizontal and vertical axis**: set the minimum and maximum, and use number formats such as currency.
+- **Gridlines and ticks**: lighten or remove gridlines so the data stands out.
+
+To highlight one point, click the series, then click a single bar twice and change its color under **Format data point**.
+
+::bars Example: quarterly revenue in thousands (illustrative) | Q1 138 | Q2 151 | Q3 147 | Q4 172*
+
+::image /photos/chart-in-google-sheets.webp | A clear chart answers one question before anyone asks
+
+## Step 4: Useful extras
+
+### Sparklines in a cell
+
+For a compact trend next to each row, use =SPARKLINE(B2:M2). Options such as =SPARKLINE(B2:M2,{"charttype","column"}) change the style.
+
+### Charts from pivot tables
+
+Create a pivot table with **Insert**, **Pivot table**, then insert a chart from the pivot output to summarize large data sets.
+
+### Move, download or publish
+
+From the chart's three-dot menu you can **Move to own sheet**, **Download** as PNG, PDF or SVG, **Publish chart** to the web, or add **Alt text** for accessibility.
+
+### Fix common chart problems
+
+- **The chart shows nothing or a flat line**: the numbers are probably stored as text. Select the column and use **Format**, **Number**, **Number**, or remove stray spaces and currency symbols typed as text.
+- **Dates appear in the wrong order**: make sure the date column contains real dates, not text, and sort the source data by date.
+- **Headers are plotted as data**: tick **Use row 1 as headers** in Setup.
+- **Too many series**: filter the data first, or build the chart from a smaller summary table or pivot table.
+- **Labels overlap**: shorten category names, switch to a horizontal bar chart, or slant the axis labels under Customize, Horizontal axis.
+
+## Step 5: Use the chart in Google Slides
+
+Click the chart, copy it, and paste it into Google Slides. Choose **Link to spreadsheet** when asked. When the data changes, an **Update** button appears on the chart in Slides. You can also use **Insert**, **Chart**, **From Sheets** inside Slides.
+
+> A linked chart saves time every month, but anyone viewing the deck may be able to open the source sheet if they have access. Check sharing before you send it outside the company.
+
+More on presenting numbers: [choose the right chart](/blog/choose-the-right-chart), [data visualization best practices](/blog/data-visualization-best-practices) and [Google Slides tips and tricks](/blog/google-slides-tips).
+
+## Dashboards and reports, built for you
+
+One chart is easy. A monthly report with twenty charts that update from live data, and a deck that tells leadership what to do about it, is a bigger job. Hashtarg builds spreadsheets, dashboards and data-driven decks for US businesses in Google Sheets, Excel and Power BI. See our [Excel data analysis service](/data-analysis-excel), our [raw data to boardroom deck service](/raw-data-to-boardroom-deck), or [request a quote](/get-a-quote?service=Excel).`,
+    faq: ['How do I make a chart in Google Sheets? | Select the data including headers, then click Insert, Chart. Use the Chart editor to change the chart type and design.', 'How do I make a Google Sheets chart update with new data? | Use an open-ended data range such as A1:C in the Chart editor, so new rows at the bottom are included automatically.', 'How do I add a trendline in Google Sheets? | Open the Chart editor, go to Customize, Series, and tick Trendline. You can choose linear and other trend types.', 'Can I put a Google Sheets chart in Google Slides? | Yes. Copy and paste it and choose Link to spreadsheet, or use Insert, Chart, From Sheets in Slides. Click Update when the data changes.'],
+  },
+  {
+    slug: 'xlookup-vs-vlookup', t: 'XLOOKUP vs VLOOKUP: which to use and how, with examples', c: 'Excel', d: '2026-12-31', art: 'tools', svc: 'Excel', img: '/photos/xlookup-vs-vlookup.webp', alt: 'Hands typing on a laptop showing a data spreadsheet on a desk in an open-plan office',
+    s: 'XLOOKUP vs VLOOKUP explained: syntax, examples, exact and approximate match, common errors, version support and when to switch in Excel and Google Sheets.',
+    key: ['XLOOKUP looks up in any direction and defaults to an exact match.', 'VLOOKUP only looks to the right and defaults to an approximate match unless you add FALSE.', 'XLOOKUP has a built-in if_not_found argument, so IFERROR is rarely needed.', 'XLOOKUP needs Microsoft 365, Excel 2021 or later, or Google Sheets.', 'Keep VLOOKUP, or INDEX and MATCH, when files must open in older Excel versions.'],
+    body: `Lookups are the backbone of business spreadsheets in the US: pulling prices into an order sheet, matching employee IDs to departments or bringing budget figures into a report. For years VLOOKUP was the standard. XLOOKUP replaced it in modern Excel and is also available in Google Sheets. This guide explains the difference, shows the syntax side by side and helps you decide which to use.
+
+## The syntax side by side
+
+**VLOOKUP**
+
+=VLOOKUP(lookup_value, table_array, col_index_num, [range_lookup])
+
+**XLOOKUP**
+
+=XLOOKUP(lookup_value, lookup_array, return_array, [if_not_found], [match_mode], [search_mode])
+
+The key difference is how you tell Excel what to return. VLOOKUP needs a column number counted from the left of the table. XLOOKUP points directly at the column you want back.
+
+## A simple example
+
+Imagine a product list with SKU in column A, product name in column B and price in column C, in rows 2 to 500. You want the price for the SKU in cell F2.
+
+- VLOOKUP: =VLOOKUP(F2,A2:C500,3,FALSE)
+- XLOOKUP: =XLOOKUP(F2,A2:A500,C2:C500)
+
+Both return the same price. Now insert a new column between B and C. The VLOOKUP still returns column 3, which is now the wrong column. The XLOOKUP still points at the price column and keeps working.
+
+::pair Avoid: =VLOOKUP(F2,A:C,3) with no fourth argument, which silently uses approximate match. | Prefer: =XLOOKUP(F2,A:A,C:C,"Not found") with an exact match and a clear message.
+
+## The main differences
+
+| Feature | VLOOKUP | XLOOKUP |
+| Default match | Approximate (TRUE) | Exact |
+| Look to the left | No | Yes |
+| Return column | Column number | Direct range reference |
+| Breaks when columns are inserted | Often | No |
+| Built-in not-found value | No, needs IFERROR | Yes, fourth argument |
+| Search last to first | No | Yes, search_mode -1 |
+| Return several columns at once | No | Yes, results spill |
+| Works in Excel 2019 and earlier | Yes | No |
+
+::bars Common causes of lookup errors (illustrative) | Missing FALSE in VLOOKUP 40* | Wrong column number 30 | Extra spaces in keys 20 | Numbers stored as text 10
+
+## Step-by-step: useful XLOOKUP patterns
+
+### 1. Exact match with a friendly message
+
+=XLOOKUP(F2,A2:A500,C2:C500,"Not found")
+
+### 2. Look to the left
+
+If the SKU is in column C and the name in column A, XLOOKUP still works: =XLOOKUP(F2,C2:C500,A2:A500). VLOOKUP cannot do this without rearranging columns.
+
+### 3. Return several columns at once
+
+=XLOOKUP(F2,A2:A500,B2:D500) returns name, price and stock into three neighboring cells. In current Excel the results spill automatically.
+
+### 4. Find the most recent entry
+
+With search_mode -1, XLOOKUP searches from the bottom up: =XLOOKUP(F2,A2:A500,C2:C500,,0,-1) returns the last matching row, such as the latest price change for a SKU.
+
+### 5. Tiers, brackets and commission rates
+
+For tiered tables (for example, commission rates by sales threshold), use match_mode -1, which returns an exact match or the next smaller value: =XLOOKUP(Sales,Thresholds,Rates,,-1). Unlike approximate VLOOKUP, this works even if the table is not sorted.
+
+### 6. Wildcards
+
+match_mode 2 enables wildcards: =XLOOKUP("*"&F2&"*",B2:B500,C2:C500,,2) finds the first product name that contains the text in F2.
+
+### Reading lookup errors
+
+| Error | What it usually means | Typical fix |
+| #N/A | The value was not found | Check spelling, spaces and text-numbers, or add an if_not_found value |
+| #REF! | VLOOKUP column number is larger than the table | Correct the column number or switch to XLOOKUP |
+| #VALUE! | XLOOKUP lookup and return ranges are different sizes | Make both ranges cover the same rows |
+| #NAME? | The function is not recognized | The file is open in a version without XLOOKUP, or the name is misspelled |
+
+### Converting an old VLOOKUP to XLOOKUP
+
+1. Find the column VLOOKUP was searching, usually the first column of table_array. That becomes the lookup_array.
+2. Count across by the column number to find the return column. That becomes the return_array.
+3. If the VLOOKUP had FALSE or 0 as the fourth argument, leave match_mode out, since XLOOKUP is exact by default. If it had TRUE or nothing, use match_mode -1 to keep the same approximate behavior.
+4. Test a few rows against the old results before replacing the whole column.
+
+::image /photos/xlookup-vs-vlookup.webp | Most lookup errors come from messy keys, not from the formula itself
+
+## When to keep using VLOOKUP
+
+- **Older Excel versions**: XLOOKUP needs Microsoft 365, Excel 2021, Excel 2024 or Excel for the web. In Excel 2019 or earlier, an XLOOKUP formula shows an error.
+- **Shared templates**: if clients or partners use older versions, VLOOKUP or INDEX and MATCH is safer.
+- **Simple, stable tables**: a correct VLOOKUP with FALSE on a table that never changes does not need rewriting.
+
+INDEX and MATCH offers most of XLOOKUP's flexibility and works in every version: =INDEX(C2:C500,MATCH(F2,A2:A500,0)).
+
+> Most broken lookups come from the data, not the function. Trim extra spaces with TRIM, convert text-numbers with VALUE, and remove duplicates in the key column before blaming the formula. Our guide to [cleaning data in Excel](/blog/clean-data-in-excel) covers the fixes.
+
+### What about Google Sheets?
+
+Google Sheets supports XLOOKUP with the same arguments as Excel, as well as VLOOKUP and INDEX and MATCH. If your team moves files between Excel and Sheets, see our comparison of [Excel vs Google Sheets for business](/blog/excel-vs-google-sheets-for-business). For a faster workflow, see our list of [Excel shortcuts](/blog/excel-shortcuts) and how to use [AI to write Excel formulas](/blog/ai-to-write-excel-formulas) safely.
+
+## Spreadsheets that do not break
+
+Lookups are where many business workbooks quietly go wrong. Hashtarg builds and repairs Excel workbooks and dashboards for US businesses: clean data models, robust lookups and reports that update when you paste new data. See our [Excel data analysis service](/data-analysis-excel) or [request a quote](/get-a-quote?service=Excel).`,
+    faq: ['Is XLOOKUP better than VLOOKUP? | For most new work, yes. It defaults to exact match, looks in any direction, does not break when columns are inserted and has a built-in not-found value.', 'Which Excel versions have XLOOKUP? | Microsoft 365, Excel 2021, Excel 2024 and Excel for the web. Excel 2019 and earlier do not support it.', 'Does Google Sheets have XLOOKUP? | Yes. Google Sheets supports XLOOKUP with the same arguments as Excel.', 'Why does my VLOOKUP return the wrong value? | Often because the fourth argument is missing, so it uses approximate match. Add FALSE for an exact match, and check the column number.'],
+  },
+  {
+    slug: 'job-interview-presentation', t: 'Job interview presentation: how to prepare your slides and structure', c: 'Presentations', d: '2026-12-31', art: 'pitch', svc: 'PowerPoint', img: '/photos/job-interview-presentation.webp', alt: 'Modern empty conference room with black chairs, notepads and a screen',
+    s: 'How to prepare a job interview presentation: clarify the brief, structure your slides, design them cleanly, rehearse and handle questions in person or on video.',
+    key: ['Confirm the brief first: topic, time, audience, format and whether to send slides ahead.', 'Plan about one slide per minute or fewer, and finish with time to spare.', 'Answer the question asked, show your thinking and end with a clear recommendation.', 'Use simple, consistent slides with one message each; never share confidential employer data.', 'Rehearse aloud, test the technology and bring a PDF backup.'],
+    body: `More US employers now ask finalists to give a presentation as part of the interview, especially for management, sales, marketing, consulting, analytics, product and teaching roles. The presentation shows how you think, how you communicate and how you would approach the job. The slides matter, but they are there to support your thinking, not replace it.
+
+## Step 1: Clarify the brief
+
+Before you open PowerPoint or Google Slides, make sure you understand what is being asked. It is normal and professional to email the recruiter with questions such as:
+
+- How long is the presentation, and how much time is left for questions?
+- Who will be in the room, and what are their roles?
+- Is it in person or on video, and which software and equipment are available?
+- Should I send the slides in advance, and in which format?
+- Is there data or a case pack I should use, and can I make assumptions?
+
+Write the brief in one sentence at the top of your notes, for example: "In 15 minutes, show the hiring panel how I would grow inbound leads in my first 90 days." Every slide must serve that sentence.
+
+## Step 2: Structure the story
+
+Most interview presentations follow a version of this structure:
+
+1. **Title slide**: the topic, your name and the date.
+2. **The question and your answer**: restate the brief and give your recommendation up front.
+3. **Your understanding**: the situation, the problem and what matters most for this company.
+4. **Your approach**: how you would tackle it, with priorities and trade-offs.
+5. **Evidence**: relevant examples from your experience, with your role and results stated honestly.
+6. **Plan**: what you would do in the first 30, 60 and 90 days, or the next steps.
+7. **Summary and questions**: repeat the recommendation and invite discussion.
+
+::pair Avoid: Opening with five slides about your career history. | Prefer: Opening with your answer to their question, then using your experience as evidence.
+
+| Presentation length | Main slides (guideline) | Leave for questions |
+| 5 minutes | 3 to 5 | As agreed |
+| 10 minutes | 5 to 8 | At least 2 minutes of buffer |
+| 15 to 20 minutes | 8 to 12 | At least 3 minutes of buffer |
+| 30 minutes | 12 to 18 | Plan a pause halfway |
+
+These are guidelines, not rules. A slower pace with fewer slides almost always lands better than rushing.
+
+::bars How a 15-minute slot might be split, in minutes (illustrative) | Opening and answer 2 | Understanding 3 | Approach 4* | Evidence 3 | Plan and summary 3
+
+## Step 3: Design clean slides
+
+You do not need a designer for an interview deck, but you do need consistency:
+
+- Use a simple, neutral template, or the company's colors if they are public and you use them lightly. Do not copy the company's logo or templates without permission.
+- Write headlines as statements: "Focus on two channels that already convert" rather than "Marketing channels".
+- One idea per slide, with large text and a simple chart or diagram.
+- Keep detail in your notes or a short appendix you can open if asked.
+- Check spelling of the company name, products and people's names twice.
+
+> Never include confidential information from a current or past employer, such as client names, internal figures or documents, unless it is public. Use rounded or anonymized examples and say so.
+
+::image /photos/job-interview-presentation.webp | Rehearse for the actual room: where you will stand, where the screen is and who sits closest
+
+For more on slide structure, see our guides to the [executive summary slide](/blog/executive-summary-slide) and [presenting financial data to non-finance people](/blog/present-financial-data-to-non-finance-people). Our [PowerPoint tips and tricks](/blog/powerpoint-tips-and-tricks) cover the tools that make slides look tidy fast.
+
+## Step 4: Rehearse and prepare the technology
+
+- **Rehearse aloud** at least three times, timing yourself. PowerPoint's Rehearse with Coach gives private feedback on pace and filler words.
+- **Prepare answers** to the obvious questions: your assumptions, the risks, what you would do differently with more data.
+- **Bring backups**: the file on your laptop, a PDF copy, a copy in email or cloud storage and, if allowed, a USB drive.
+- **For video interviews**: test screen sharing on the platform they use, share a single window rather than the whole screen, close notifications and check your camera and microphone.
+- **Arrive early** for in-person interviews and ask to check the display connection.
+
+## Step 5: Deliver and handle questions
+
+Start with the recommendation, speak to people rather than the screen and pause after key points. When questions come, listen fully, repeat the question if the room is large and answer briefly. If you do not know, say how you would find out. Panels value clear reasoning more than a perfect answer.
+
+Close with one sentence that ties your recommendation to the role, then thank the panel. Afterward, a short thank-you email can include the PDF of your slides if it was not shared already.
+
+## Presentations that represent your business
+
+An interview presentation is a personal pitch. For companies, the same principles apply to every sales deck, investor update and company profile, with far more at stake. Hashtarg designs PowerPoint and Google Slides presentations for US businesses, from [company profile presentations](/powerpoint-presentation/company-profile-design) to sales and investor decks. See our [PowerPoint presentation service](/powerpoint-presentation) or [book a call](/book) to discuss your next deck.`,
+    faq: ['How many slides should a job interview presentation have? | As a guideline, about one slide per minute or fewer. A 10-minute presentation usually works with 5 to 8 main slides.', 'Should I send my interview slides in advance? | Only if asked. If you do, send a PDF so the layout stays the same, and bring your own copy on the day.', 'What should I include in a 30-60-90 day plan slide? | Priorities for each period: learning and relationships first, then early improvements, then measurable goals. Keep it to a few points per period.', 'Can I use data from my current employer? | Only if it is public. Use rounded or anonymized examples and never share confidential client names, figures or documents.'],
+  },
+  {
     slug: 'pitch-deck-design-cost-usa', t: 'How much does pitch deck design cost in the US? A 2027 pricing guide', c: 'Presentations', d: '2026-12-29', art: 'pitch', svc: 'PowerPoint', img: '/work/pp-nuvarelo.webp', alt: 'Startup pitch deck slides designed for an investor meeting',
     s: 'What US founders pay for pitch deck design in 2027, from freelancers to agencies, what drives the price and how to get an investor-ready deck without overpaying.',
     key: ['Most US startups pay between $1,500 and $8,000 for a professionally designed pitch deck.', 'Price depends on slide count, how much story and data work is needed, and how many revision rounds you get.', 'Freelancers are cheapest, US agencies the most expensive; specialist offshore studios sit in the middle with similar quality.', 'The cheapest deck is the one that does not need redesigning before your next round.', 'Ask for a fixed quote that lists slides, revisions, file formats and the delivery date.'],
