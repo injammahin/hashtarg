@@ -22,6 +22,7 @@ class VisitorTest extends TestCase
         $this->withHeader('User-Agent', 'Googlebot/2.1')->postJson('/api/track', ['k' => 'v', 's' => 'robot12345', 'p' => '/'])->assertNoContent();
         $this->withHeader('User-Agent', self::UA)->postJson('/api/track', ['k' => 'v', 's' => 'abcdefgh12', 'p' => '/admin/dashboard'])->assertNoContent();
         $this->withHeader('User-Agent', self::UA)->postJson('/api/track', ['k' => 'v', 's' => 'x', 'p' => '/'])->assertNoContent();
+        $this->withHeader('User-Agent', self::UA)->postJson('/api/track', ['k' => 'v', 's' => 'dhaka12345', 'p' => '/', 'tz' => 'Asia/Dhaka'])->assertNoContent();
         $this->assertDatabaseCount('page_views', 2);
         $this->assertDatabaseHas('page_views', ['path' => '/blog/excel-shortcuts', 'country' => 'US', 'device' => 'Mobile', 'browser' => 'Safari', 'os' => 'iOS', 'seconds' => 42, 'scroll' => 80, 'source' => 'google.com']);
 

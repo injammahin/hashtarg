@@ -14,6 +14,8 @@ class VisitorController extends Controller
 {
     private const LIVE = 5; // minutes since the last sign of activity
 
+    private const HIDE = ['BD']; // countries that are not counted or shown (the owner works from Bangladesh)
+
     // Public. k: v = page view, p = time and scroll on the current page, e = an action such as a click on "Get a quote".
     public function track(Request $r)
     {
@@ -27,6 +29,9 @@ class VisitorController extends Controller
         $now = now();
         switch ($d['k'] ?? '') {
             case 'v':
+                if (in_array(Visitor::country($d['tz'] ?? null, $d['l'] ?? null), self::HIDE, true)) {
+                    return response()->noContent();
+                }
                 if (random_int(1, 300) === 1) { // keeps the log to about 13 months
                     DB::table('page_views')->where('created_at', '<', $now->copy()->subDays(400))->delete();
                     DB::table('visit_events')->where('created_at', '<', $now->copy()->subDays(400))->delete();
@@ -67,9 +72,10 @@ class VisitorController extends Controller
         $from = $days === 1 ? $now->startOfDay() : $now->subDays($days - 1)->startOfDay();
         $before = $days === 1 ? $from->subDay() : $from->subDays($days);
         $cols = ['id', 'visit', 'path', 'source', 'country', 'device', 'browser', 'os', 'seconds', 'scroll', 'created_at', 'updated_at'];
-        $views = DB::table('page_views')->where('created_at', '>=', $from->utc())->orderBy('id')->get($cols);
-        $prev = DB::table('page_views')->where('created_at', '>=', $before->utc())->where('created_at', '<', $from->utc())->get(['visit', 'seconds']);
-        $events = DB::table('visit_events')->where('created_at', '>=', $from->utc())->orderBy('id')->get();
+        $shown = fn ($q) => $q->where(fn ($w) => $w->whereNull('country')->orWhereNotIn('country', self::HIDE));
+        $views = $shown(DB::table('page_views'))->where('created_at', '>=', $from->utc())->orderBy('id')->get($cols);
+        $prev = $shown(DB::table('page_views'))->where('created_at', '>=', $before->utc())->where('created_at', '<', $from->utc())->get(['visit', 'seconds']);
+        $events = DB::table('visit_events')->where('created_at', '>=', $from->utc())->orderBy('id')->get()->whereIn('visit', $views->pluck('visit')->unique()->all())->values();
         $visits = $views->groupBy('visit');
 
         // One point per hour today, otherwise one per day.
@@ -88,7 +94,7 @@ class VisitorController extends Controller
         $first = $visits->map(fn ($l) => $l->first());
         $pages = $views->groupBy('path')->map(fn ($l, $p) => ['n' => $p, 'v' => $l->count(), 'u' => $l->unique('visit')->count(), 's' => (int) round($l->avg('seconds')), 'sc' => (int) round($l->avg('scroll'))])->sortByDesc('v')->values();
         $exits = $visits->map(fn ($l) => $l->last()->path)->countBy();
-        $live = DB::table('page_views')->where('updated_at', '>=', now()->subMinutes(self::LIVE))->orderByDesc('updated_at')->get($cols)->unique('visit');
+        $live = $shown(DB::table('page_views'))->where('updated_at', '>=', now()->subMinutes(self::LIVE))->orderByDesc('updated_at')->get($cols)->unique('visit');
         $liveAll = $live->isEmpty() ? collect() : DB::table('page_views')->whereIn('visit', $live->pluck('visit'))->get(['visit', 'created_at', 'seconds'])->groupBy('visit');
         $ev = $events->groupBy('visit');
 

@@ -91,6 +91,6 @@ export default function Visitors() {
         {o && <motion.ol className="trail" initial={{ opacity: 0, height: 0 }} animate={{ opacity: 1, height: 'auto' }}>{v.pages.map((p, j) => <li key={j}><i>{j + 1}</i>{page(p.p)}<small>{dur(p.s)} · read {p.sc}%</small>{v.actions.filter(a => a.p === p.p).map((a, z) => <em key={z} className="hot">{ACTS[a.n]?.[0] || a.n}{a.x ? `: ${a.x}` : ''}</em>)}</li>)}{<li className="end"><i><Icon n="out" s={14} /></i><span className="pg"><b>Left the website</b></span><button type="button" className="btn line vdel" onClick={() => drop(v)}><Icon n="trash" s={16} />Remove this visit</button></li>}</motion.ol>}
       </div> })}
       {d.log.length > more && <button className="btn line more" onClick={() => setMore(more + 25)}>Show more visits</button>}</> : <p className="empty">No visits in this period yet.</p>}</Card>
-    <p className="fine2">Counted without cookies or personal data. A visit lasts while the browser tab stays open. Search engine robots, the admin panel and any browser where you have signed in to the admin panel are not counted. Countries are estimated from the visitor's time zone.</p>
+    <p className="fine2">Counted without cookies or personal data. A visit lasts while the browser tab stays open. Search engine robots, the admin panel and any browser where you have signed in to the admin panel are not counted, and neither are visits from Bangladesh. Countries are estimated from the visitor's time zone.</p>
   </div>
 }
